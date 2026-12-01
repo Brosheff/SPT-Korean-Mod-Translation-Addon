@@ -16,10 +16,15 @@ com.fums.bettercursors|Fums-BetterCursors
 viniHNS.CursedThings|viniHNS.CursedThings
 com.dvize.Donuts|com.dvize.Donuts.UI
 jrs.hideoutinteriors|jrs.hideoutinteriors
+jrs.hideoutextensions|jrs.hideoutextensions
+praedlab.hideoutposters|praedlab.hideoutposters
 7Bpencil.TransparentSights|smallui.transparentsights
 7Bpencil.WeaponCamoAndStickers|7Bpencil.WeaponCamoAndStickers.UI
 com.20fpsguy.parmesan|Parmesan - Partizan Rework
 com.20fpsguy.backpackgunslot|Backpack Gun Slot
+com.hj.improvedtabui|com.hj.improvedtabui
+com.dmnv.bettertacticaldeviceshandling|Better Tactical Devices Handling
+scopehandjob.spt416|Scope Handjob
 com.matsix.aosix|AOSix
 com.matsix.fogsix|FogSix
 com.matsix.pomsix|POMSix
@@ -51,9 +56,12 @@ com.deadlauncher.FlexibleBuilds|Flexible Builds
 com.flir.increaselookdirection|Increase Look Direction
 com.fontaine.fovfix|Fontaine's FOV Fix
 com.fontaine.spt-realism-common-lib|smallui.realismcurveeditor
-com.fontaine.spt-stance-overhaul|Stance Overhaul
+com.fontaine.spt-stance-overhaul|com.fontaine.spt-stance-overhaul
+com.sankese.malorian3516|SankeseArms
+com.yama.stanceweaponexclude|SankeseArms
 com.harmonyzt.breakoutoutlines|Breakout Outlines
 com.harmonyzt.underfire|com.harmonyzt.underfire
+com.harmonyzt.winteroutbreak|com.harmonyzt.winteroutbreak
 com.harmonyzt.BringBackConcussion|Bring Back Concussion
 com.harmonyzt.MusicExtender|Music Extender
 com.hysocs.adaptivebotculling|Adaptive Bot Culling
@@ -93,6 +101,8 @@ com.mybutthasarash.betterbepinex|BetterBepInEx
 com.mybutthasarash.sptcasino|com.mybutthasarash.sptcasino
 com.mybutthasarash.platedurability|com.mybutthasarash.platedurability
 com.mybutthasarash.forecaster|com.mybutthasarash.forecaster
+com.mybutthasarash.mercy|Mercy
+com.nicotine.client|Nicotine
 com.amos.wristaccessories|com.amos.wristaccessories
 com.ozen.continuousloadammo|ContinuousLoadAmmo
 com.ozen.foldables|com.ozen.foldables
@@ -134,6 +144,7 @@ com.vinihns.makeMedsGreatAgain|Make Meds Great Again!
 com.vinihns.makeshotgunsgreatagain|source3.make_shotguns_great_again
 com.vultify.nvgsightdimmer|NVG Sight Dimmer
 com.wtt.armory|mod_51b0c77c9951
+com.wtt.cag|com.wtt.cag
 com.wtt.commonlib|smallui.wttcommonlib
 com.yann.montretactique|com.yann.montretactique
 com.kennerz.perkbeverages|com.kennerz.perkbeverages
@@ -157,6 +168,10 @@ xyz.drakia.quickmovetocontainer|Quick Move To Container
 xyz.drakia.Sense|Sense
 xyz.drakia.waypoints|Waypoints
 jrs.k9companion|jrs.k9companion
+team.aminus.thejudge.client|team.aminus.thejudge
+team.aminus.arges.client|team.aminus.arges
+team.aminus.hoxton.client|team.aminus.hoxton
+itsripper.stripperclips|itsripper.stripperclips.server
 jrs.hideoutsiege|jrs.hideoutsiege
 xyz.pit.fireteam|pitfireteam.trader.locale'''.splitlines())
 

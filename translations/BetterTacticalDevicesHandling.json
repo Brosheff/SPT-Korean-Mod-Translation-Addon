@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "Better Tactical Devices Handling",
+  "mod_name": "Better Tactical Devices Handling",
+  "mod_version": "1.0.0",
+  "channels": {
+    "small_ui": [
+      {
+        "id": "wheel.vis_laser",
+        "source": "VIS LASER",
+        "translation": "가시광 레이저",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.ir_laser",
+        "source": "IR LASER",
+        "translation": "적외선 레이저",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.tac_light",
+        "source": "TAC LIGHT",
+        "translation": "전술 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.ir_illuminator",
+        "source": "IR ILLUMINATOR",
+        "translation": "적외선 조사기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.variant",
+        "source": "VARIANT",
+        "translation": "변형 모드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.mode",
+        "source": "MODE",
+        "translation": "모드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.on_off",
+        "source": "ON / OFF",
+        "translation": "켜기 / 끄기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.change_mode",
+        "source": "CHANGE MODE",
+        "translation": "모드 변경",
+        "match_mode": "exact"
+      },
+      {
+        "id": "chip.vis",
+        "source": "VIS",
+        "translation": "가시광",
+        "match_mode": "exact"
+      },
+      {
+        "id": "chip.ir",
+        "source": "IR",
+        "translation": "적외선",
+        "match_mode": "exact"
+      },
+      {
+        "id": "chip.light",
+        "source": "LIGHT",
+        "translation": "조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "chip.illum",
+        "source": "ILLUM",
+        "translation": "조사기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "chip.var",
+        "source": "VAR",
+        "translation": "변형",
+        "match_mode": "exact"
+      },
+      {
+        "id": "chip.power",
+        "source": "POWER",
+        "translation": "전원",
+        "match_mode": "exact"
+      },
+      {
+        "id": "state.on",
+        "source": "ON",
+        "translation": "켜짐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "state.off",
+        "source": "OFF",
+        "translation": "꺼짐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "inspect.all_off",
+        "source": "ALL OFF",
+        "translation": "모두 끄기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "inspect.locked_hint",
+        "source": "Take the weapon in hands to switch",
+        "translation": "전환하려면 무기를 손에 들어야 합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "dynamic.mode_index",
+        "source": "MODE {number}",
+        "translation": "모드 {number}",
+        "match_mode": "template"
+      },
+      {
+        "id": "dynamic.variant_fraction",
+        "source": "VAR {current}/{count}",
+        "translation": "변형 {current}/{count}",
+        "match_mode": "template"
+      },
+      {
+        "id": "dynamic.power_mode",
+        "source": "POWER M{number}",
+        "translation": "전원 모드 {number}",
+        "match_mode": "template"
+      },
+      {
+        "id": "dynamic.next_mode",
+        "source": "NEXT: MODE {number}",
+        "translation": "다음: 모드 {number}",
+        "match_mode": "template"
+      }
+    ]
+  }
+}

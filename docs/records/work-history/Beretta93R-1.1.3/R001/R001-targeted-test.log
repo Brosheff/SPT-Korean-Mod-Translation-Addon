@@ -1,0 +1,13 @@
+PASS: 10 source items, existing 24 rows preserved, new 6 rows, 30 key/source mappings, version ledger+public list
+PASS: 11 independent negative mutation cases rejected
+  negative-1: expected 30 locale rows
+  negative-2: source mismatch 727645411b11fbde71515ecb Description
+  negative-3: missing row 3293f0a8287d4ab48682b517 Name
+  negative-4: Korean meaning/model mismatch 3293f0a8287d4ab48682b517 Name
+  negative-5: Korean meaning/model mismatch 3293f0a8287d4ab48682b517 Description
+  negative-6: Korean meaning/model mismatch 727645411b11fbde71515ecb Description
+  negative-7: expected 30 locale rows
+  negative-8: profile identifier or version mismatch
+  negative-9: legacy 24 rows changed
+  negative-10: Name must use inherited item_decorated
+  negative-11: Korean meaning/model mismatch 727645411b11fbde71515ecb ShortName

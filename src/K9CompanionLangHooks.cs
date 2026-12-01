@@ -12,14 +12,17 @@ using TMPro;
 
 namespace SPT.ModKoreanAddon
 {
-    // K9 Companion 1.3.2: translate only the result of its OWN language lookup.
+    // K9 Companion 1.5.0: translate only the result of its OWN language lookup.
     // The source mod owns the UI, formatting, cached screen state and player choices.
     // Never edit the mod's lang folder, override ConfigEntry values, or re-enable 1.1.0 IL patches.
     internal static class K9CompanionLangHooks
     {
         private const string AssemblyName = "K9Companion";
         private const string ProfileId = "jrs.k9companion";
-        private const string ExpectedVersion = "1.3.2";
+        private const string ExpectedVersion = "1.5.0";
+        private const string PackRulePrefix = "k9-150-r002-";
+        private const string Raid150RulePrefix = "k9-150-r003-";
+        private const string PackTermPrefix = "k9-150-r002-term-";
         private const string NewRulePrefix = "k9-132-r002-";
         private const string RaidRulePrefix = "k9-132-r003-";
         private const string FinalRulePrefix = "k9-132-r005-";
@@ -87,6 +90,15 @@ namespace SPT.ModKoreanAddon
             "Stays home: "
         };
         // These are the command captions in K9Companion.DogMenu.Labels, not game-wide gestures.
+        // These 1.3.2 templates accept arbitrarily long values (e.g.
+        // "Take {0}" consumes "Take Rex's gear"); they can mis-translate new
+        // 1.5.0 composed messages before the precise R003 rules can match.
+        // Keep their JSON history, but do not install these unsafe broad rules.
+        private static readonly HashSet<string> ObsoleteBroadRaidTemplateIds = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "k9-132-r003-068", "k9-132-r003-078", "k9-132-r003-082",
+            "k9-132-r003-145", "k9-132-r003-169"
+        };
         private static readonly HashSet<string> DogMenuLabels = new HashSet<string>(StringComparer.Ordinal)
         {
             "Over there (attack)", "Come here", "Sit", "Lie down", "Open jacket", "Feed",
@@ -110,8 +122,12 @@ namespace SPT.ModKoreanAddon
         private static bool bindNamePatched;
         private static FieldInfo dogGroupsField;
         private static FieldInfo dogHudValueField;
+        private static FieldInfo dogApproachLineField;
         private static FieldInfo dogShownTabField;
         private static FieldInfo dogCamLabelField;
+        private static TextRules packTerms;
+        [ThreadStatic] private static string packRowShown;
+        [ThreadStatic] private static string packRowFallbackBreed;
         private static MethodInfo nativeLangMethod;
         private static string lastDogTabCaption;
         private static string lastDogCamCaption;
@@ -123,11 +139,14 @@ namespace SPT.ModKoreanAddon
             if (owner == null || data == null) return 0;
             var doc = data.Documents.SingleOrDefault(d => d.mod_id == ProfileId);
             if (doc == null || !doc.channels.TryGetValue("small_ui", out var rows)) return 0;
-            // Isolate 1.3.2 from unchecked 1.1.0 regex/segment translations.
+            // Isolate 1.5.0 from unchecked 1.1.0 regex/segment translations.
             // Reuse original exact entries, source-audited kennel composites, and
             // new 1.3.2 rules. Only the K9-owned Lang.T result is transformed.
             var selected = rows.Where(r => r.enabled && !string.IsNullOrEmpty(r.translation) &&
-                (r.id != null && (r.id.StartsWith(NewRulePrefix, StringComparison.Ordinal) ||
+                !ObsoleteBroadRaidTemplateIds.Contains(r.id) &&
+                (r.id != null && (r.id.StartsWith(PackRulePrefix, StringComparison.Ordinal) ||
+                                  r.id.StartsWith(Raid150RulePrefix, StringComparison.Ordinal) ||
+                                  r.id.StartsWith(NewRulePrefix, StringComparison.Ordinal) ||
                                   r.id.StartsWith(RaidRulePrefix, StringComparison.Ordinal) ||
                                   r.id.StartsWith(FinalRulePrefix, StringComparison.Ordinal)) ||
                  (VerifiedLegacyExactIds.Contains(r.id) || VerifiedRaidLegacyExactIds.Contains(r.id)) &&
@@ -135,11 +154,20 @@ namespace SPT.ModKoreanAddon
                  VerifiedLegacyComposites.Contains(r.id) ||
                  string.Equals(r.match_mode, "segment", StringComparison.Ordinal) &&
                  r.source == "ready to deploy")).ToArray();
-            if (!selected.Any(r => r.id != null && r.id.StartsWith(NewRulePrefix, StringComparison.Ordinal))) return 0;
+            if (!selected.Any(r => r.id != null && r.id.StartsWith(PackRulePrefix, StringComparison.Ordinal))) return 0;
+            var terms = selected.Where(r => r.id != null &&
+                r.id.StartsWith(PackTermPrefix, StringComparison.Ordinal)).ToArray();
+            var display = selected.Where(r => r.id == null ||
+                !r.id.StartsWith(PackTermPrefix, StringComparison.Ordinal)).ToArray();
+            if (terms.Length == 0) return 0;
             lock (Gate)
             {
                 if (active) return 0;
-                clientText = new TextRules(selected);
+                // The term dictionary is used only by source-audited DOGS shapes.
+                // A user-chosen dog name must never be translated just because it
+                // coincides with an English breed/colour name.
+                clientText = new TextRules(display);
+                packTerms = new TextRules(terms);
                 harmony = owner;
                 active = true;
                 AppDomain.CurrentDomain.AssemblyLoad += OnAssemblyLoad;
@@ -165,9 +193,13 @@ namespace SPT.ModKoreanAddon
                 patched = false;
                 harmony = null;
                 clientText = null;
+                packTerms = null;
+                packRowShown = null;
+                packRowFallbackBreed = null;
                 languageEntry = null;
                 dogGroupsField = null;
                 dogHudValueField = null;
+                dogApproachLineField = null;
                 dogShownTabField = null;
                 dogCamLabelField = null;
                 nativeLangMethod = null;
@@ -205,7 +237,7 @@ namespace SPT.ModKoreanAddon
                 entry == null || !entry.IsStatic ||
                 !typeof(ConfigEntry<string>).IsAssignableFrom(entry.FieldType))
             {
-                Warn("signature", new MissingMethodException("K9 Companion 1.3.2 Lang.T/Plugin.Language signature changed"));
+                Warn("signature", new MissingMethodException("K9 Companion 1.5.0 Lang.T/Plugin.Language signature changed"));
                 return 0;
             }
             lock (Gate)
@@ -219,13 +251,273 @@ namespace SPT.ModKoreanAddon
                     patched = true;
                     dogShownTabField = assembly.GetType("K9Companion.DogTab", false)?.GetField("shownTab", StaticFlags);
                     nativeLangMethod = method;
-                    // The in-raid notices, DOG screen, lobby and camera already use Lang.T.
-                    // The Y-menu DOG category and its F-key bind names bypass Lang.T.
-                    // Patch only the verified K9-owned display creation/command IDs.
-                    return 1 + TryPatchDogMenu(assembly) + TryPatchDogHud(assembly) + TryPatchDogRename(assembly) + TryPatchDogCam(assembly);
+                    int packRowHooks = TryPatchPackRow(assembly);
+                    // R003: original K9 1.5.0 source-audited raid UI only. Each
+                    // optional hook checks its own method signature and fails closed.
+                    int directUiHooks = TryPatchApproachLine(assembly);
+                    int raidHooks = TryPatchDogMenu(assembly)
+                        + TryPatchDogHud(assembly)
+                        + TryPatchDogRename(assembly)
+                        + TryPatchDogCam(assembly)
+                        + TryPatchDogInteraction(assembly)
+                        + TryPatchKennelTooltip(assembly)
+                        + TryPatchInteriorsArea(assembly);
+                    return 1 + packRowHooks + directUiHooks + raidHooks;
                 }
                 catch (Exception ex) { Warn("patch", ex); return 0; }
             }
+        }
+
+        // K9 1.5.0 DogScreen.RefreshBehaviour rewrites approachLine on every
+        // Refresh() tick without Lang.T. Translate only this K9-owned, final TMP
+        // label after the original has updated the behaviour buttons and state.
+        // Do not patch DogScreen.Text or the original setting/click callbacks.
+        private static int TryPatchApproachLine(Assembly assembly)
+        {
+            try
+            {
+                var screen = assembly.GetType("K9Companion.DogScreen", false);
+                var refresh = screen?.GetMethod("RefreshBehaviour",
+                    BindingFlags.Instance | BindingFlags.NonPublic, null, Type.EmptyTypes, null);
+                var labelField = screen?.GetField("approachLine",
+                    BindingFlags.Instance | BindingFlags.NonPublic);
+                if (refresh == null || refresh.ReturnType != typeof(void) ||
+                    labelField == null || labelField.FieldType != typeof(TextMeshProUGUI)) return 0;
+                harmony.Patch(refresh, postfix: new HarmonyMethod(
+                    typeof(K9CompanionLangHooks), nameof(AfterRefreshBehaviour)));
+                dogApproachLineField = labelField;
+                return 1;
+            }
+            catch (Exception ex) { Warn("approach-install", ex); return 0; }
+        }
+
+        private static void AfterRefreshBehaviour(object __instance)
+        {
+            if (!UseKoreanDisplay() || __instance == null || dogApproachLineField == null) return;
+            try
+            {
+                var label = dogApproachLineField.GetValue(__instance) as TextMeshProUGUI;
+                if (label == null) return;
+                string english = label.text;
+                if (!IsK9ApproachDescription(english)) return;
+                string translated = clientText.Translate(english, LocaleMode.CurrentCulture());
+                if (!string.Equals(translated, english, StringComparison.Ordinal)) label.text = translated;
+            }
+            catch (Exception ex) { Warn("approach-refresh", ex); }
+        }
+
+        // The only three approach descriptions assigned by the 1.5.0 source.
+        // The auto range is a displayed rounded number, never a config value to edit.
+        private static bool IsK9ApproachDescription(string english)
+        {
+            if (english == "Works its way in out of sight, then rushes the last few metres." ||
+                english == "Runs straight at them.") return true;
+            const string prefix = "Straight at anything within ";
+            const string suffix = " m, and works its way in to anything further off.";
+            if (string.IsNullOrEmpty(english) ||
+                !english.StartsWith(prefix, StringComparison.Ordinal) ||
+                !english.EndsWith(suffix, StringComparison.Ordinal)) return false;
+            string distance = english.Substring(prefix.Length,
+                english.Length - prefix.Length - suffix.Length);
+            return distance.Length > 0 && distance.All(c => c >= '0' && c <= '9');
+        }
+
+        // DogInteraction.Actions is K9's own Harmony prefix for player interaction.
+        // It has already built a K9-only AvailableInteractionState when it returns
+        // false. Translate action.Name only; never touch callbacks, disabled state,
+        // selected ID or stored dog names. Vanilla/other-mod interactions return true.
+        private static int TryPatchDogInteraction(Assembly assembly)
+        {
+            try
+            {
+                var owner = assembly.GetType("K9Companion.DogInteraction", false);
+                var method = owner?.GetMethod("Actions", StaticFlags);
+                var parameters = method?.GetParameters();
+                if (method == null || !method.IsStatic || method.ReturnType != typeof(bool) ||
+                    parameters == null || parameters.Length != 3 ||
+                    parameters[0].ParameterType.Name != "GamePlayerOwner" ||
+                    parameters[1].ParameterType.Name != "IInteractive" ||
+                    !parameters[2].ParameterType.IsByRef ||
+                    parameters[2].ParameterType.GetElementType()?.Name != "AvailableInteractionState") return 0;
+                harmony.Patch(method, postfix: new HarmonyMethod(typeof(K9CompanionLangHooks), nameof(AfterDogInteraction)));
+                return 1;
+            }
+            catch (Exception ex) { Warn("raid-interactions", ex); return 0; }
+        }
+
+        private static void AfterDogInteraction(bool __result, object[] __args)
+        {
+            if (!active || __result || !UseKoreanDisplay() || __args == null || __args.Length != 3) return;
+            try
+            {
+                object state = __args[2];
+                if (state == null) return;
+                var type = state.GetType();
+                const BindingFlags flags = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
+                object actions = type.GetProperty("Actions", flags)?.GetValue(state, null)
+                    ?? type.GetField("Actions", flags)?.GetValue(state);
+                if (!(actions is IEnumerable list)) return;
+                string culture = LocaleMode.CurrentCulture();
+                foreach (object action in list)
+                {
+                    if (action == null) continue;
+                    var actionType = action.GetType();
+                    var nameProperty = actionType.GetProperty("Name", flags);
+                    var nameField = actionType.GetField("Name", flags);
+                    string original = nameProperty?.GetValue(action, null) as string
+                        ?? nameField?.GetValue(action) as string;
+                    string translated = TranslateDogInteractionLabel(original, culture);
+                    if (translated == null || translated == original) continue;
+                    if (nameProperty != null && nameProperty.CanWrite) nameProperty.SetValue(action, translated, null);
+                    else if (nameField != null && !nameField.IsInitOnly) nameField.SetValue(action, translated);
+                }
+            }
+            catch (Exception ex) { Warn("raid-interaction-label", ex); }
+        }
+
+        private static string TranslateDogInteractionLabel(string english, string culture)
+        {
+            if (string.IsNullOrEmpty(english)) return english;
+            // Original literals from K9Companion/Companion.Orders.cs:Actions/Kennel.
+            // Prioritize precise dynamic patterns over the older generic 'Take {0}'.
+            const string takeStart = "Take ", takeEnd = "'s gear";
+            if (english.StartsWith(takeStart, StringComparison.Ordinal) &&
+                english.EndsWith(takeEnd, StringComparison.Ordinal) &&
+                english.Length > takeStart.Length + takeEnd.Length)
+                return english.Substring(takeStart.Length, english.Length - takeStart.Length - takeEnd.Length) + "의 장비 회수";
+            if (english.StartsWith("Revive ", StringComparison.Ordinal) && english.Length > 7)
+            {
+                string tail = english.Substring(7);
+                int reason = tail.IndexOf(": ", StringComparison.Ordinal);
+                if (reason < 0) return tail + " 소생";
+                return tail.Substring(0, reason) + " 소생: " + clientText.Translate(tail.Substring(reason + 2), culture);
+            }
+            if (english.StartsWith("Pet ", StringComparison.Ordinal) && english.Length > 4)
+                return english.Substring(4) + " 쓰다듬기";
+            if (english == "The food bowl is full") return "먹이 그릇이 가득 찼습니다";
+            if (english == "The water bowl is full") return "물그릇이 가득 찼습니다";
+            foreach (string kind in new[] { "food", "water" })
+            {
+                string prefix = "Fill the " + kind + " bowl (";
+                if (english.StartsWith(prefix, StringComparison.Ordinal) &&
+                    english.EndsWith("%)", StringComparison.Ordinal) &&
+                    int.TryParse(english.Substring(prefix.Length, english.Length - prefix.Length - 2), out _))
+                    return (kind == "food" ? "먹이 그릇" : "물그릇") + " 채우기 (" +
+                        english.Substring(prefix.Length);
+            }
+            // The native interaction action is called "Open " + JacketWord(item).
+            // Only these three jacket terms occur in the source 1.5.0 comment.
+            foreach (var term in new[] { "chest rig", "pocket vest", "camera vest" })
+                if (english == "Open " + term)
+                    return (term == "chest rig" ? "가슴 장비" :
+                        term == "pocket vest" ? "수납 조끼" : "카메라 조끼") + " 열기";
+            // K9's own existing exact/templated UI rows cover Feed, Give water,
+            // disabled reasons and Kennel upgrades.
+            string result = clientText.Translate(english, culture);
+            if (result != english) return result;
+            foreach (string prefix in new[] { "Feed: ", "Give water: " })
+                if (english.StartsWith(prefix, StringComparison.Ordinal))
+                    return clientText.Translate(prefix.Substring(0, prefix.Length - 2), culture) + ": " +
+                           clientText.Translate(english.Substring(prefix.Length), culture);
+            return english;
+        }
+
+        // Hideout Extensions' unmovable reason is a DISPLAY TOOLTIP, not an ID.
+        // Intercept only the K9-owned forwarding method; never patch its API.
+        private static int TryPatchKennelTooltip(Assembly assembly)
+        {
+            try
+            {
+                var type = assembly.GetType("K9Companion.HideoutExtensionsLink", false);
+                var method = type?.GetMethod("Refuse", StaticFlags);
+                var args = method?.GetParameters();
+                if (method == null || !method.IsStatic || method.ReturnType != typeof(void) ||
+                    args == null || args.Length != 2 || args[0].ParameterType != typeof(GameObject) ||
+                    args[1].ParameterType != typeof(string)) return 0;
+                harmony.Patch(method, prefix: new HarmonyMethod(typeof(K9CompanionLangHooks), nameof(BeforeKennelTooltip)));
+                return 1;
+            }
+            catch (Exception ex) { Warn("kennel-tooltip", ex); return 0; }
+        }
+
+        private static void BeforeKennelTooltip(ref string __1)
+        {
+            if (!UseKoreanDisplay() || string.IsNullOrEmpty(__1)) return;
+            try { __1 = clientText.Translate(__1, LocaleMode.CurrentCulture()); }
+            catch (Exception ex) { Warn("kennel-tooltip-label", ex); }
+        }
+
+        // InteriorsLink.Add(key,displayName,root): key remains unchanged and
+        // user-given names are retained. The external plugin consumes only name.
+        private static int TryPatchInteriorsArea(Assembly assembly)
+        {
+            try
+            {
+                var type = assembly.GetType("K9Companion.InteriorsLink", false);
+                var method = type?.GetMethod("Add", StaticFlags);
+                var args = method?.GetParameters();
+                if (method == null || !method.IsStatic || method.ReturnType != typeof(void) ||
+                    args == null || args.Length != 3 || args[0].ParameterType != typeof(string) ||
+                    args[1].ParameterType != typeof(string) || args[2].ParameterType != typeof(Transform)) return 0;
+                harmony.Patch(method, prefix: new HarmonyMethod(typeof(K9CompanionLangHooks), nameof(BeforeInteriorsArea)));
+                return 1;
+            }
+            catch (Exception ex) { Warn("kennel-interiors", ex); return 0; }
+        }
+
+        private static void BeforeInteriorsArea(string __0, ref string __1)
+        {
+            if (!UseKoreanDisplay() || __0 == null || !__0.StartsWith("k9.kennel.", StringComparison.Ordinal) ||
+                string.IsNullOrEmpty(__1) || !__1.EndsWith("'s kennel", StringComparison.Ordinal)) return;
+            string dogName = __1.Substring(0, __1.Length - "'s kennel".Length);
+            __1 = (dogName == "the dog" ? "반려견" : dogName) + "의 견사";
+        }
+
+        // PackRow writes a display name from PackDog.Shown. On an unnamed dog,
+        // it is a breed fallback; when Name is set, it is user-owned data even
+        // if it happens to be "Beagle". Keep the synchronous rendering scope
+        // until the original PackRow returns or throws.
+        private static int TryPatchPackRow(Assembly assembly)
+        {
+            try
+            {
+                var screen = assembly.GetType("K9Companion.DogScreen", false);
+                var row = screen?.GetMethod("PackRow", BindingFlags.Instance | BindingFlags.NonPublic);
+                var parameters = row?.GetParameters();
+                if (row == null || row.ReturnType != typeof(void) || parameters == null ||
+                    parameters.Length != 3 || parameters[0].ParameterType.FullName != "K9Companion.PackDog" ||
+                    parameters[1].ParameterType != typeof(float) || parameters[2].ParameterType != typeof(float)) return 0;
+                harmony.Patch(row,
+                    prefix: new HarmonyMethod(typeof(K9CompanionLangHooks), nameof(BeforePackRow)),
+                    finalizer: new HarmonyMethod(typeof(K9CompanionLangHooks), nameof(AfterPackRow)));
+                return 1;
+            }
+            catch (Exception ex) { Warn("pack-row", ex); return 0; }
+        }
+
+        private static void BeforePackRow(object __0)
+        {
+            packRowShown = null;
+            packRowFallbackBreed = null;
+            if (!active || __0 == null) return;
+            try
+            {
+                var type = __0.GetType();
+                var name = type.GetField("Name", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(__0) as string;
+                var shown = type.GetProperty("Shown", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(__0, null) as string;
+                var breed = type.GetProperty("Breed", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(__0, null);
+                var breedName = breed?.GetType().GetField("Name", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(breed) as string;
+                packRowShown = shown;
+                if (string.IsNullOrEmpty(name) && string.Equals(shown, breedName, StringComparison.Ordinal))
+                    packRowFallbackBreed = breedName;
+            }
+            catch (Exception ex) { Warn("pack-row-name", ex); }
+        }
+
+        private static void AfterPackRow()
+        {
+            packRowShown = null;
+            packRowFallbackBreed = null;
         }
 
         private static int TryPatchDogMenu(Assembly assembly)
@@ -508,6 +800,28 @@ namespace SPT.ModKoreanAddon
             {
                 if (!UseKoreanDisplay()) return;
                 var culture = LocaleMode.CurrentCulture();
+                if (packRowShown != null && string.Equals(__0, packRowShown.ToUpperInvariant(), StringComparison.Ordinal))
+                {
+                    // Preserve explicit user-chosen names; translate only native breed fallback.
+                    __result = packRowFallbackBreed != null && packTerms != null
+                        ? packTerms.Translate(packRowFallbackBreed.ToUpperInvariant(), culture) : __0;
+                    return;
+                }
+                // K9 1.5.0 DogScreen.Refresh and RefreshKennel compose an
+                // already complete TMP line before calling Lang.T. The generic
+                // template rules translate only the outer sentence, leaving the
+                // state/lock reason English. Translate only these two audited
+                // forms, without touching stored dog names or UI callbacks.
+                if (TryTranslateDogStatusLine(__0, culture, out var statusLine))
+                {
+                    __result = statusLine;
+                    return;
+                }
+                if (TryTranslateKennelNextLine(__0, culture, out var kennelLine))
+                {
+                    __result = kennelLine;
+                    return;
+                }
                 // The lobby, dog command Y-menu and approach-mode captions build
                 // nested strings before passing them to Lang.T. The upstream
                 // language loader resolves their pieces recursively; our addon
@@ -528,15 +842,184 @@ namespace SPT.ModKoreanAddon
                     }
                     break;
                 }
+                // DOGS rows and adoption cards are composed after the native lookup.
+                // Interpret only the exact, source-audited 1.5.0 shapes, never the
+                // dog's stored name, breed ID, coat ID, UI object or callback.
+                if (TryTranslatePackDisplay(__0, culture, out var packDisplay))
+                    translated = packDisplay;
                 if (!string.IsNullOrEmpty(translated)) __result = translated;
             }
             catch (Exception ex) { Warn("display", ex); }
         }
 
+        // Only DogScreen.Refresh builds the K9 dog header with these exact
+        // separators and one of K9.Condition's fixed status words. Other Lang.T
+        // callers, including dog names and item names, are left untouched.
+        private static bool TryTranslateDogStatusLine(string english, string culture, out string translated)
+        {
+            translated = null;
+            const string separator = "  ·  ";
+            if (!english.StartsWith("K9 dog" + separator, StringComparison.Ordinal)) return false;
+            string[] parts = english.Split(new[] { separator }, StringSplitOptions.None);
+            if ((parts.Length != 2 && parts.Length != 3) || parts[0] != "K9 dog") return false;
+            string state = UnwrapK9Colour(parts[1]);
+            if (state != "No dog yet" && state != "Dead" &&
+                state != "Unknown" && state != "Critical" &&
+                state != "Badly injured" && state != "Injured" &&
+                state != "Hungry" && state != "Thirsty" && state != "Healthy") return false;
+            string heading = clientText.Translate(parts[0], culture);
+            string status = TranslateK9ColourPart(parts[1], culture);
+            if (parts.Length == 2)
+            {
+                translated = heading + separator + status;
+                return true;
+            }
+            // Where is K9.NotDeployable(), which can include a player-chosen
+            // name and an injury percentage. It must stay one full input to
+            // the existing exact/template rule, not be translated word-by-word.
+            string where = TranslateK9ColourPart(parts[2], culture);
+            translated = heading + separator + status + separator + where;
+            return true;
+        }
+
+        // Only DogScreen.RefreshKennel generates "Next: <level>  ·  <reason>".
+        // Exact known level names guard against accidentally rewriting any
+        // other mod's, or even another K9 consumer's, general "Next:" text.
+        private static bool TryTranslateKennelNextLine(string english, string culture, out string translated)
+        {
+            translated = null;
+            const string prefix = "Next: ", separator = "  ·  ";
+            if (!english.StartsWith(prefix, StringComparison.Ordinal)) return false;
+            string[] parts = english.Substring(prefix.Length).Split(new[] { separator }, StringSplitOptions.None);
+            if (parts.Length != 2 || (parts[0] != "Makeshift Kennel" &&
+                parts[0] != "Working Dog Station" && parts[0] != "Tactical K9 Facility")) return false;
+            // The first part uses the old, source-verified Next: <level> rule;
+            // the second is exactly KennelUi.Locked or the Rest Space hint.
+            // Applying an outer generic template first loses the inner match.
+            string first = clientText.Translate(prefix + parts[0], culture);
+            string reason = clientText.Translate(parts[1], culture);
+            translated = first + separator + reason;
+            return true;
+        }
+
+        private static string UnwrapK9Colour(string text)
+        {
+            const string end = "</color>";
+            if (!text.StartsWith("<color=", StringComparison.Ordinal) ||
+                !text.EndsWith(end, StringComparison.Ordinal)) return text;
+            int tagEnd = text.IndexOf('>');
+            return tagEnd < 0 ? text : text.Substring(tagEnd + 1,
+                text.Length - tagEnd - 1 - end.Length);
+        }
+
+        private static string TranslateK9ColourPart(string text, string culture)
+        {
+            const string end = "</color>";
+            if (!text.StartsWith("<color=", StringComparison.Ordinal) ||
+                !text.EndsWith(end, StringComparison.Ordinal)) return clientText.Translate(text, culture);
+            int tagEnd = text.IndexOf('>');
+            if (tagEnd < 0) return text;
+            string open = text.Substring(0, tagEnd + 1);
+            string inner = text.Substring(tagEnd + 1, text.Length - tagEnd - 1 - end.Length);
+            return open + clientText.Translate(inner, culture) + end;
+        }
+
+        // K9 1.5.0 DOGS panel: labels assembled in DogScreen.Pack.cs bypass
+        // native Lang's standalone English dictionary. All branches are scoped
+        // to K9.Lang.T and a source-specific, unambiguous display shape.
+        private static bool TryTranslatePackDisplay(string english, string culture, out string translated)
+        {
+            translated = null;
+            if (string.IsNullOrEmpty(english) || clientText == null || packTerms == null) return false;
+
+            const string coatStart = "  <size=70%><color=#9a9a94>";
+            const string coatEnd = "</color></size>";
+            int titleAt = english.IndexOf(coatStart, StringComparison.Ordinal);
+            if (titleAt > 0 && english.EndsWith(coatEnd, StringComparison.Ordinal))
+            {
+                string name = english.Substring(0, titleAt);
+                string breed = english.Substring(titleAt + coatStart.Length,
+                    english.Length - titleAt - coatStart.Length - coatEnd.Length);
+                string breedKo = packTerms.Translate(breed, culture);
+                if (!string.Equals(breedKo, breed, StringComparison.Ordinal))
+                {
+                    translated = name + coatStart + breedKo + coatEnd;
+                    return true;
+                }
+            }
+
+            // 1.5.0 adoption-card label: never modify the source breed, coat IDs,
+            // inventory card, or the button's original action.
+            const string adoptHead = "ADOPT ", adoptMid = "  <size=75%>", adoptTail = "</size>";
+            int adoptAt = english.IndexOf(adoptMid, StringComparison.Ordinal);
+            if (english.StartsWith(adoptHead, StringComparison.Ordinal) &&
+                adoptAt > adoptHead.Length && english.EndsWith(adoptTail, StringComparison.Ordinal))
+            {
+                string breed = english.Substring(adoptHead.Length, adoptAt - adoptHead.Length);
+                string coat = english.Substring(adoptAt + adoptMid.Length,
+                    english.Length - adoptAt - adoptMid.Length - adoptTail.Length);
+                string breedKo = packTerms.Translate(breed, culture);
+                string coatKo = packTerms.Translate(coat, culture);
+                if (breedKo != breed && coatKo != coat)
+                {
+                    translated = breedKo + " 입양" + adoptMid + coatKo + adoptTail;
+                    return true;
+                }
+            }
+
+            // Breeds already owned: the breed is repeated on both sides of the
+            // English sentence. Checking equality prevents user names from being
+            // interpreted as a breed name.
+            const string ownedMid = "): you have a ", ownedTail = " already";
+            int leftAt = english.IndexOf(" (", StringComparison.Ordinal);
+            int ownedAt = english.IndexOf(ownedMid, StringComparison.Ordinal);
+            if (leftAt > 0 && ownedAt > leftAt && english.EndsWith(ownedTail, StringComparison.Ordinal))
+            {
+                string breed = english.Substring(0, leftAt);
+                string coat = english.Substring(leftAt + 2, ownedAt - leftAt - 2);
+                string second = english.Substring(ownedAt + ownedMid.Length,
+                    english.Length - ownedAt - ownedMid.Length - ownedTail.Length);
+                if (string.Equals(breed, second, StringComparison.Ordinal))
+                {
+                    string breedKo = packTerms.Translate(breed, culture);
+                    string coatKo = packTerms.Translate(coat, culture);
+                    if (breedKo != breed && coatKo != coat)
+                    {
+                        translated = breedKo + " (" + coatKo + "): 이미 키우고 있는 품종입니다";
+                        return true;
+                    }
+                }
+            }
+
+            // PackRow assembles status, growth, kennel, health, and optional coat.
+            // This is a display-only value from DogScreen.Text, never pack state.
+            string[] parts = english.Split(new[] { "  ·  " }, StringSplitOptions.None);
+            if ((parts.Length == 4 || parts.Length == 5) &&
+                (parts[0] == "comes on raids" || parts[0] == "at its kennel") &&
+                parts[3].StartsWith("health ", StringComparison.Ordinal) &&
+                parts[3].EndsWith("%", StringComparison.Ordinal))
+            {
+                string kennel = parts[2];
+                const string building = " (building)";
+                bool isBuilding = kennel.EndsWith(building, StringComparison.Ordinal);
+                if (isBuilding) kennel = kennel.Substring(0, kennel.Length - building.Length);
+                string translatedKennel = clientText.Translate(kennel, culture);
+                if (isBuilding) translatedKennel += " (" + clientText.Translate("building", culture) + ")";
+                parts[0] = clientText.Translate(parts[0], culture);
+                parts[1] = clientText.Translate(parts[1], culture);
+                parts[2] = translatedKennel;
+                parts[3] = clientText.Translate(parts[3], culture);
+                if (parts.Length == 5) parts[4] = packTerms.Translate(parts[4], culture);
+                translated = string.Join("  ·  ", parts);
+                return true;
+            }
+            return false;
+        }
+
         private static void Warn(string key, Exception ex)
         {
-            SPT.EditableTranslations.MinimalLog.WarnOnce("K9Lang132:" + key,
-                () => "K9 Companion 1.3.2 language translation skipped: " + ex.Message);
+            SPT.EditableTranslations.MinimalLog.WarnOnce("K9Lang150:" + key,
+                () => "K9 Companion 1.5.0 language translation skipped: " + ex.Message);
         }
     }
 }

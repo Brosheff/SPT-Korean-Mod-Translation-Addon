@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "praedlab.hideoutposters",
+  "plugin_name": "Hideout Posters",
+  "mod_version": "0.5.22",
+  "categories": [
+    {
+      "source": "Collection",
+      "translation": "수집"
+    },
+    {
+      "source": "Poster",
+      "translation": "포스터"
+    },
+    {
+      "source": "Free placement",
+      "translation": "자유 배치"
+    },
+    {
+      "source": "In raid",
+      "translation": "레이드"
+    },
+    {
+      "source": "Look",
+      "translation": "외형"
+    },
+    {
+      "source": "Range Day",
+      "translation": "Range Day"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Collection",
+      "key": "Collection mode",
+      "source_display_name": "Collection mode",
+      "source_description": "Challenge mode: your posters start LOCKED. Find them on walls during raids and tear them down to unlock them for your hideout",
+      "translation_display_name": "수집 모드",
+      "translation_description": "도전 모드입니다. 시작할 때 모든 포스터가 잠겨 있습니다. 레이드 중 벽에 붙은 포스터를 찾아 떼어 내면 은신처에서 사용할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Max image size (px)",
+      "source_display_name": "Max image size (px)",
+      "source_description": "Bigger images are shrunk to this size (longest side) when loaded: faster hideout loading and less video memory, no visible loss on a wall poster. Your files are not changed. Reload the hideout to apply",
+      "translation_display_name": "최대 이미지 크기(px)",
+      "translation_description": "이미지를 불러올 때 긴 변을 이 크기로 축소합니다. 은신처 로딩이 빨라지고 비디오 메모리 사용량이 줄어들며, 벽에 붙인 포스터의 외관에는 눈에 띄는 차이가 없습니다. 원본 이미지 파일은 변경되지 않습니다. 적용하려면 은신처를 다시 불러오세요.",
+      "values": []
+    },
+    {
+      "section": "Collection",
+      "key": "Take poster key",
+      "source_display_name": "Take poster key",
+      "source_description": "In raid: tear down the poster you are looking at (collection mode)",
+      "translation_display_name": "포스터 떼기 키",
+      "translation_description": "레이드에서 바라보고 있는 포스터를 떼어 냅니다(수집 모드).",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Size",
+      "source_display_name": "Size",
+      "source_description": "Size of ALL posters (1 = original size). Each image also remembers its own size (mouse wheel while placing)",
+      "translation_display_name": "포스터 전체 크기",
+      "translation_description": "모든 포스터의 크기입니다(1 = 원래 크기). 포스터를 배치할 때 마우스 휠로 조절한 개별 크기도 각각 저장됩니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Bug report",
+      "source_display_name": "Bug report",
+      "source_description": "Click when a poster looks wrong: writes its full state to BepInEx/LogOutput.log (send that file with your bug report)",
+      "translation_display_name": "버그 보고",
+      "translation_description": "포스터가 비정상적으로 보이면 이 설정을 누르세요. 전체 상태를 BepInEx/LogOutput.log에 기록합니다. 버그를 신고할 때 해당 파일을 함께 보내세요.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Placement mode key",
+      "source_display_name": "Placement mode key",
+      "source_description": "Start / cancel placing a poster anywhere in the hideout",
+      "translation_display_name": "자유 배치 모드 키",
+      "translation_description": "은신처 어디에서나 포스터 배치를 시작하거나 취소합니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Place key",
+      "source_display_name": "Place key",
+      "source_description": "Hang the poster where you look",
+      "translation_display_name": "포스터 설치 키",
+      "translation_description": "바라보는 위치에 포스터를 겁니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Next image key",
+      "source_display_name": "Next image key",
+      "source_description": "Next image while placing",
+      "translation_display_name": "다음 이미지 키",
+      "translation_description": "포스터 배치 중 다음 이미지로 전환합니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Previous image key",
+      "source_display_name": "Previous image key",
+      "source_description": "Previous image while placing",
+      "translation_display_name": "이전 이미지 키",
+      "translation_description": "포스터 배치 중 이전 이미지로 전환합니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Remove key",
+      "source_display_name": "Remove key",
+      "source_description": "Take down the free poster you are looking at",
+      "translation_display_name": "포스터 제거 키",
+      "translation_description": "바라보고 있는 자유 배치 포스터를 떼어 냅니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Poster falls after damage",
+      "source_display_name": "Poster falls after damage",
+      "source_description": "A poster shot too much comes off the wall and falls to the floor (about this many 9 mm hits, big calibers count more). It is back on the wall, brand new, next time you load the hideout. 0 = never",
+      "translation_display_name": "손상 시 포스터 낙하",
+      "translation_description": "포스터에 총탄을 많이 맞히면 벽에서 떨어져 바닥으로 내려옵니다. 약 9mm 탄환의 명중 횟수를 기준으로 하며, 대구경 탄환은 더 큰 영향을 줍니다. 다음에 은신처를 불러오면 손상되지 않은 상태로 벽에 돌아옵니다. 0이면 떨어지지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Back to the list key",
+      "source_display_name": "Back to the list key",
+      "source_description": "While placing: reopen the poster window on the same poster",
+      "translation_display_name": "포스터 목록으로 돌아가기 키",
+      "translation_description": "배치 중 같은 포스터가 선택된 상태로 포스터 목록 창을 다시 엽니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Rotate left key",
+      "source_display_name": "Rotate left key",
+      "source_description": "While placing: hold to turn the poster to the left (CTRL + mouse wheel also turns it). Avoid Q / E: the game uses them to lean",
+      "translation_display_name": "왼쪽 회전 키",
+      "translation_description": "배치 중 누르고 있으면 포스터를 왼쪽으로 회전합니다(Ctrl + 마우스 휠로도 회전 가능). Q/E는 게임의 몸 기울이기 키이므로 피하세요.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Rotate right key",
+      "source_display_name": "Rotate right key",
+      "source_description": "While placing: hold to turn the poster to the right",
+      "translation_display_name": "오른쪽 회전 키",
+      "translation_description": "배치 중 누르고 있으면 포스터를 오른쪽으로 회전합니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Light key",
+      "source_display_name": "Light key",
+      "source_description": "While placing: off -> backlit (glows like a light box) -> lamp (a small lamp above lights it like in a gallery)",
+      "translation_display_name": "포스터 조명 변경 키",
+      "translation_description": "배치 중 조명을 꺼짐 → 뒷면 발광(라이트박스처럼 빛남) → 상단 램프(전시장처럼 위에서 비춤) 순서로 변경합니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Repair all posters key",
+      "source_display_name": "Repair all posters key",
+      "source_description": "Removes the bullet holes from every free poster around you (shooting range reset)",
+      "translation_display_name": "모든 포스터 복구 키",
+      "translation_description": "주변 자유 배치 포스터에 생긴 총탄 구멍을 모두 제거합니다(사격장 초기화).",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Fixings key",
+      "source_display_name": "Fixings key",
+      "source_description": "While placing: choose how the poster holds (pins, tape, nails, staples, clips, magnets, duct tape...). SHIFT + this key: which corner is curled",
+      "translation_display_name": "고정 방식 변경 키",
+      "translation_description": "배치 중 포스터 고정 방식(압정, 테이프, 못, 스테이플, 집게, 자석, 덕트 테이프 등)을 선택합니다. Shift + 이 키를 누르면 말려 올라갈 모서리를 선택합니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Edit poster key",
+      "source_display_name": "Edit poster key",
+      "source_description": "Look at a hung poster and press this key to edit it (size, angle, light, color, fixings, image, position). [P] puts it back as it was",
+      "translation_display_name": "포스터 편집 키",
+      "translation_description": "걸려 있는 포스터를 바라보고 이 키를 누르면 크기, 각도, 조명, 색상, 고정 방식, 이미지와 위치를 수정할 수 있습니다. [P]를 누르면 편집 전 상태로 돌아갑니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Light switch key",
+      "source_display_name": "Light switch key",
+      "source_description": "Look at a lit poster and press this key to switch its light on / off. SHIFT + this key: switch ALL poster lights of the hideout",
+      "translation_display_name": "포스터 조명 스위치 키",
+      "translation_description": "조명이 있는 포스터를 바라보고 누르면 해당 포스터의 조명을 켜거나 끕니다. Shift + 이 키를 누르면 은신처의 모든 포스터 조명을 전환합니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Keys help key",
+      "source_display_name": "Keys help key",
+      "source_description": "While placing: show / hide the list of all keys",
+      "translation_display_name": "조작키 도움말 키",
+      "translation_description": "배치 중 모든 조작키의 목록을 표시하거나 숨깁니다.",
+      "values": []
+    },
+    {
+      "section": "Free placement",
+      "key": "Straighten key",
+      "source_display_name": "Straighten key",
+      "source_description": "While placing: put the poster back straight (middle mouse button by default)",
+      "translation_display_name": "포스터 각도 초기화 키",
+      "translation_description": "배치 중 포스터를 바르게 세웁니다(기본값: 마우스 가운데 버튼).",
+      "values": []
+    },
+    {
+      "section": "In raid",
+      "key": "Posters in raids",
+      "source_display_name": "Posters in raids",
+      "source_description": "Your posters appear at random on walls during raids, around you as you explore",
+      "translation_display_name": "레이드에 포스터 등장",
+      "translation_description": "레이드에서 이동하며 탐색하는 동안 주변 벽에 포스터가 무작위로 나타납니다.",
+      "values": []
+    },
+    {
+      "section": "In raid",
+      "key": "Posters per raid",
+      "source_display_name": "Posters per raid",
+      "source_description": "How many of your posters are put up during a raid",
+      "translation_display_name": "레이드당 포스터 수",
+      "translation_description": "레이드 한 번에 배치되는 포스터 수입니다.",
+      "values": []
+    },
+    {
+      "section": "Look",
+      "key": "Fixings",
+      "source_display_name": "Fixings",
+      "source_description": "How free and raid posters hold on the wall",
+      "translation_display_name": "포스터 고정 방식",
+      "translation_description": "자유 배치 포스터와 레이드 포스터를 벽에 고정하는 방식을 선택합니다.",
+      "values": [
+        {
+          "source": "Random",
+          "translation": "무작위"
+        },
+        {
+          "source": "Pins",
+          "translation": "압정"
+        },
+        {
+          "source": "Tape",
+          "translation": "테이프"
+        },
+        {
+          "source": "None",
+          "translation": "없음"
+        }
+      ]
+    },
+    {
+      "section": "Look",
+      "key": "Curled corner",
+      "source_display_name": "Curled corner",
+      "source_description": "One corner sometimes comes unstuck from the wall",
+      "translation_display_name": "포스터 모서리 말림",
+      "translation_description": "포스터의 모서리 하나가 때때로 벽에서 떨어져 말립니다.",
+      "values": []
+    },
+    {
+      "section": "Look",
+      "key": "Light power",
+      "source_display_name": "Light power",
+      "source_description": "Strength of all poster lights: backlight, neons and spots (0 = no light at all, 1 = normal, 3 = max)",
+      "translation_display_name": "포스터 조명 밝기",
+      "translation_description": "포스터의 모든 조명(뒷면 조명, 네온, 스포트라이트)의 밝기입니다. 0 = 꺼짐, 1 = 보통, 3 = 최대.",
+      "values": []
+    },
+    {
+      "section": "Look",
+      "key": "Blinking speed",
+      "source_display_name": "Blinking speed",
+      "source_description": "Speed of blinking neons, police lights and chasing lights (0.25 = very slow, 1 = normal, 2 = very fast)",
+      "translation_display_name": "조명 점멸 속도",
+      "translation_description": "네온·경광등·흐르는 조명 효과의 점멸 속도입니다. 0.25 = 매우 느림, 1 = 보통, 2 = 매우 빠름.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Shooting range TV sharpness",
+      "source_display_name": "Shooting range TV sharpness",
+      "source_description": "Resolution of the shooting range TVs when you are at the range, so you can see your bullet holes on them (1 = game default, 2 = twice as sharp). Away from the range they go back to the game default, so the rest of the hideout stays smooth",
+      "translation_display_name": "사격장 TV 선명도",
+      "translation_description": "사격장에 있을 때 TV의 해상도를 높여 탄흔을 쉽게 확인합니다(1 = 게임 기본값, 2 = 기본 해상도의 두 배). 사격장에서 멀어지면 기본 해상도로 돌아가 은신처의 성능을 유지합니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Shooting range TV in color",
+      "source_display_name": "Shooting range TV in color",
+      "source_description": "Shooting range TVs show a clean color picture instead of the black and white striped one",
+      "translation_display_name": "사격장 TV 컬러 표시",
+      "translation_description": "사격장 TV의 흑백 줄무늬 화면 대신 깨끗한 컬러 화면을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Spotter scope on range TVs",
+      "source_display_name": "Spotter scope on range TVs",
+      "source_description": "When you hit a poster, a shooting range TV turns and zooms on it so you can see your holes, like a spotting scope. It goes back to its target after a while",
+      "translation_display_name": "사격장 TV 관측경 기능",
+      "translation_description": "포스터에 탄환이 명중하면 사격장 TV가 그 위치를 향해 회전하고 확대해 탄흔을 보여 줍니다. 잠시 뒤 원래 표적으로 돌아갑니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Spotter scope close-up (cm)",
+      "source_display_name": "Spotter scope close-up (cm)",
+      "source_description": "How much of the poster the TV shows around your last hole, in cm (smaller = stronger zoom)",
+      "translation_display_name": "관측경 확대 범위(cm)",
+      "translation_description": "최근 탄흔 주변을 TV에 표시하는 포스터 영역의 크기(cm)입니다. 값이 작을수록 더 크게 확대됩니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Bullet hole size",
+      "source_display_name": "Bullet hole size",
+      "source_description": "Size of bullet holes on posters (1 = real size, bigger = easier to see). Calibers keep their difference. New holes use it right away, old ones after reloading the hideout",
+      "translation_display_name": "포스터 탄흔 크기",
+      "translation_description": "포스터의 탄흔 크기입니다(1 = 실제 크기, 값이 클수록 보기 쉬움). 탄종별 크기 차이는 유지됩니다. 새 탄흔에는 즉시 적용되고 기존 탄흔에는 은신처를 다시 불러온 후 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Range Day",
+      "key": "Language",
+      "source_display_name": "Language",
+      "source_description": "Range Day language. Auto follows your system language (French if French, otherwise English)",
+      "translation_display_name": "Range Day 언어",
+      "translation_description": "Range Day에서 사용할 언어입니다. 자동(Auto)은 운영체제의 UI 언어를 따르며, 원본 코드에서는 해당 언어 리소스가 없을 때 영어로 대체합니다.",
+      "values": [
+        {
+          "source": "Auto",
+          "translation": "자동"
+        },
+        {
+          "source": "Français",
+          "translation": "프랑스어"
+        },
+        {
+          "source": "English",
+          "translation": "영어"
+        },
+        {
+          "source": "Deutsch",
+          "translation": "독일어"
+        },
+        {
+          "source": "Español",
+          "translation": "스페인어"
+        },
+        {
+          "source": "Italiano",
+          "translation": "이탈리아어"
+        },
+        {
+          "source": "Português",
+          "translation": "포르투갈어"
+        },
+        {
+          "source": "Polski",
+          "translation": "폴란드어"
+        },
+        {
+          "source": "Русский",
+          "translation": "러시아어"
+        },
+        {
+          "source": "Čeština",
+          "translation": "체코어"
+        },
+        {
+          "source": "Türkçe",
+          "translation": "튀르키예어"
+        },
+        {
+          "source": "Magyar",
+          "translation": "헝가리어"
+        },
+        {
+          "source": "Română",
+          "translation": "루마니아어"
+        },
+        {
+          "source": "Slovenčina",
+          "translation": "슬로바키아어"
+        },
+        {
+          "source": "中文",
+          "translation": "중국어"
+        },
+        {
+          "source": "日本語",
+          "translation": "일본어"
+        }
+      ]
+    },
+    {
+      "section": "Range Day",
+      "key": "Rewards",
+      "source_display_name": "Rewards",
+      "source_description": "Range Day sends real game items as rewards. Turn off to play Range Day without touching your game economy",
+      "translation_display_name": "Range Day 보상",
+      "translation_description": "Range Day의 보상을 실제 게임 아이템으로 지급합니다. 끄면 게임 내 경제에 영향을 주지 않고 Range Day를 플레이할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Range Day",
+      "key": "Reward multiplier",
+      "source_display_name": "Reward multiplier",
+      "source_description": "Number of items sent per reward",
+      "translation_display_name": "보상 수량 배율",
+      "translation_description": "보상 한 건당 지급하는 아이템 수입니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Shooting range night mode",
+      "source_display_name": "Shooting range night mode",
+      "source_description": "Turns off the shooting range lamps: practice with your flashlight, laser or night vision. Your poster lights and the TVs stay on",
+      "translation_display_name": "사격장 야간 모드",
+      "translation_description": "사격장 조명을 꺼서 손전등, 레이저 또는 야간투시경으로 훈련할 수 있습니다. 포스터 조명과 TV는 계속 켜져 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Ammo card on range TVs",
+      "source_display_name": "Ammo card on range TVs",
+      "source_description": "While a range TV is zoomed on your hole, a banner at the bottom shows your ammo, its penetration, its damage and the shot distance",
+      "translation_display_name": "사격장 TV 탄약 정보",
+      "translation_description": "사격장 TV가 탄흔을 확대하는 동안 화면 아래에 사용 탄약, 관통력, 피해량 및 사격 거리를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "Poster",
+      "key": "Spotter scope zoom time (s)",
+      "source_display_name": "Spotter scope zoom time (s)",
+      "source_description": "Seconds the TV stays zoomed on your hole after each shot, then it goes back",
+      "translation_display_name": "관측경 확대 유지 시간(초)",
+      "translation_description": "명중 후 TV가 탄흔을 확대해 표시하는 시간(초)입니다. 시간이 지나면 원래 시점으로 돌아갑니다.",
+      "values": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "original_sha256": "86f29b6befe6450aab02803ad87ff2cc75d8c7d7743dcaebff87327ea713d42e",
+  "candidate_count": 1713,
+  "candidate_categories": {
+    "quest_title": 443,
+    "objective_candidate": 1206,
+    "new_quest_description": 32,
+    "new_quest_success": 32
+  },
+  "decision_counts": {
+    "generated_quest_and_runtime_source_required": 443,
+    "generated_condition_id_required": 1198,
+    "existing_addon_different_source_manual_resolution": 4,
+    "speaker_trader_id_required_before_dialogue_translation": 64,
+    "existing_addon_same_source_verify_provider_and_display": 4
+  },
+  "cross_mod_overlap_rows": 8,
+  "exact_source_overlap": 4,
+  "different_source_overlap": 4,
+  "override_standins": 8,
+  "wiki_desc_success": 64,
+  "missing_inputs": [
+    "SPT_Data/database/templates/quests.json",
+    "SPT_Data/database/locales/global/kr.json",
+    "SPT_Data/database/locales/global/en.json",
+    "tasks_pve.json",
+    "tasks_pve_en.json",
+    "tasks_pve_ko.json",
+    "wtt_ids.json",
+    "WTT CommonLib runtime",
+    "generated db/CustomQuests"
+  ],
+  "report_limit": "Only cross-matches with addon translations profiles; does not know actual merged SPT locale."
+}

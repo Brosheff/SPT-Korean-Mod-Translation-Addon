@@ -10,6 +10,7 @@ import re
 from pathlib import Path, PurePosixPath
 import sys
 import zipfile
+import xml.etree.ElementTree as ET
 from profile_metadata import recorded_version
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -56,6 +57,75 @@ def check_unreferenced_imgui_font_types(root):
             errors.append(path.relative_to(root).as_posix() +
                           ': direct UnityEngine.Font/FontStyle needs missing UnityEngine.TextRenderingModule; use ImguiFontCompat')
     return errors
+
+
+def check_runtime_contract_source_closure(root):
+    """Catch local C# helper types referenced by the contract harness but not compiled.
+
+    RuntimeContracts intentionally compiles only the production loader and its
+    dependencies, rather than the full game-dependent src/ tree. This check is
+    a narrow preflight, not a replacement for the actual C# contract build.
+    """
+    project = root / 'build/RuntimeContracts/RuntimeContracts.csproj'
+    if not project.is_file():
+        return ['missing runtime contract project: build/RuntimeContracts/RuntimeContracts.csproj']
+    try:
+        xml = ET.parse(project)
+    except ET.ParseError as exc:
+        return [f'invalid RuntimeContracts.csproj: {exc}']
+    compiled = set()
+    for node in xml.findall('.//Compile'):
+        for entry in node.get('Include', '').split(';'):
+            if entry and '*' not in entry and '$(' not in entry:
+                compiled.add((project.parent / entry.replace('\\', '/')).resolve())
+    errors = [f'RuntimeContracts source missing: {p}' for p in sorted(compiled)
+              if not p.is_file()]
+    if errors:
+        return errors
+
+    # Discard comments and string literals to avoid treating examples and log
+    # text as type references. Only report a declared local type when the
+    # compiled sources actually use it as a call/type construction.
+    literal_or_comment = re.compile(
+        r'@"(?:[^"]|"")*"|\$?"(?:\\.|[^"\\])*"|/\*[\s\S]*?\*/|//[^\n]*')
+    def code(text):
+        return literal_or_comment.sub(' ', text)
+    compiled_text = '\n'.join(code(p.read_text(encoding='utf-8-sig'))
+                              for p in sorted(compiled))
+    for source in sorted((root / 'src').glob('*.cs')):
+        if source.resolve() in compiled:
+            continue
+        stripped = code(source.read_text(encoding='utf-8-sig'))
+        for symbol in re.findall(r'\b(?:class|struct|interface|enum|record)\s+(\w+)', stripped):
+            name = re.escape(symbol)
+            if (re.search(r'\b' + name + r'\s*(?:\.|\()', compiled_text) or
+                    re.search(r'\bnew\s+' + name + r'\s*\(', compiled_text)):
+                errors.append(f'RuntimeContracts omits referenced production type {symbol}: '
+                              + source.relative_to(root).as_posix())
+    return errors
+
+def check_bepinplugin_version_equals(root):
+    """Catch comparing BepInPlugin.Version (System.Version) as a string.
+
+    Affected optional Harmony hooks used string.Equals(Version, string), causing
+    CS1503 in the net48 client build. This is a narrow preflight only; it does
+    not replace actual compilation or cover arbitrary C# type errors.
+    """
+    errors = []
+    for path in sorted((root / 'src').rglob('*.cs')):
+        source = path.read_text(encoding='utf-8-sig')
+        # Require a BepInPlugin pattern variable and its direct use in the
+        # string.Equals call. Avoid flagging unrelated Version variables.
+        for variable in set(re.findall(r'\bis\s+BepInPlugin\s+(\w+)', source)):
+            first_arg = (r'\b(?:string|String)\.Equals\s*\(\s*' +
+                         re.escape(variable) + r'\.Version\s*,')
+            second_arg = (r'\b(?:string|String)\.Equals\s*\(\s*[^,()]+\s*,\s*' +
+                          re.escape(variable) + r'\.Version\s*[,)]')
+            if re.search(first_arg, source) or re.search(second_arg, source):
+                errors.append(path.relative_to(root).as_posix() +
+                              ': BepInPlugin.Version is System.Version; compare a string rendering or use Version equality')
+    return errors
+
 
 def source_checks(root):
     errors = []
@@ -131,6 +201,8 @@ def source_checks(root):
     from check_csharp_delimiters import check_sources
     errors.extend(check_sources(root))
     errors.extend(check_unreferenced_imgui_font_types(root))
+    errors.extend(check_bepinplugin_version_equals(root))
+    errors.extend(check_runtime_contract_source_closure(root))
     # Static checks for explicit capacities and identical-key/identical-source conflicts.
     # Different sources remain distinct candidates. Never report this as in-game proof.
     from audit_locale_integrity import audit

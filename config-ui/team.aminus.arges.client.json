@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "team.aminus.arges.client",
+  "plugin_name": "M135 Arges spin-up",
+  "mod_version": "1.0.5",
+  "categories": [
+    {
+      "source": "Weapon",
+      "translation": "무기"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Weapon",
+      "key": "Fire rate (RPM)",
+      "source_display_name": "Fire rate (RPM)",
+      "source_description": "Automatic fire rate for the M135 Arges. Takes effect on the next burst.",
+      "translation_display_name": "발사속도(RPM)",
+      "translation_description": "M135 아르게스의 자동 사격 발사속도를 설정합니다. 변경 사항은 다음 점사부터 적용됩니다.",
+      "values": []
+    }
+  ]
+}

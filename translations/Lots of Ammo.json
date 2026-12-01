@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.vinihns.lotsofammo",
+  "mod_name": "Lots of Ammo",
+  "mod_version": "2.0.0",
+  "channels": {
+    "locale": [
+      {
+        "key": "675f634ff132d4b47f2c1281 Name",
+        "source": "9x19mm Hornady Critical Defense FTX®",
+        "translation": "9x19mm Hornady Critical Defense FTX®",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "675f634ff132d4b47f2c1281 ShortName",
+        "source": "9mm FTX",
+        "translation": "9mm FTX",
+        "match_mode": "exact"
+      },
+      {
+        "key": "675f634ff132d4b47f2c1281 Description",
+        "source": "The 9x19mm Hornady Critical Defense FTX® is a popular choice for self-defense. The patented FTX® bullet design ensures reliable expansion and penetration. Manufactured by Hornady.",
+        "translation": "9x19mm 호너디 크리티컬 디펜스 FTX®는 호신용으로 널리 선택되는 탄약입니다. 특허받은 FTX® 탄두 설계로 안정적인 확장과 관통 성능을 제공합니다. 호너디에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6760722b169af95328139b80 Name",
+        "source": "9x19mm Federal HST",
+        "translation": "9x19mm Federal HST",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6760722b169af95328139b80 ShortName",
+        "source": "9mm HST",
+        "translation": "9mm HST",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6760722b169af95328139b80 Description",
+        "source": "The 9x19mm Federal HST is a popular choice for self-defense. The HST bullet design ensures reliable expansion and penetration, while the nickel-plated cases provide reliable feeding and corrosion resistance. Manufactured by Federal.",
+        "translation": "9x19mm 페더럴 HST는 호신용으로 널리 선택되는 탄약입니다. HST 탄두 설계로 안정적인 확장과 관통 성능을 제공하며, 니켈 도금 탄피는 원활한 급탄과 부식 방지에 도움이 됩니다. 페더럴에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6760a728fa36a05e723d69e7 Name",
+        "source": "9x19mm Soft Point (SP)",
+        "translation": "9x19mm Soft Point (SP)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6760a728fa36a05e723d69e7 ShortName",
+        "source": "9x19mm SP",
+        "translation": "9x19mm SP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6760a728fa36a05e723d69e7 Description",
+        "source": "The 9x19mm Soft Point (SP) is a popular choice for self-defense. The soft point bullet design ensures reliable expansion and penetration.",
+        "translation": "9x19mm 소프트 포인트(SP)는 호신용으로 널리 선택되는 탄약입니다. 납이 노출된 소프트 포인트 탄두 설계로 안정적인 확장과 관통 성능을 제공합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67606fd205e98fee67b22293 Name",
+        "source": "9x19mm Tula",
+        "translation": "9x19mm Tula",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67606fd205e98fee67b22293 ShortName",
+        "source": "9mm Steel",
+        "translation": "9mm Steel",
+        "match_mode": "exact"
+      },
+      {
+        "key": "67606fd205e98fee67b22293 Description",
+        "source": "The 9x19mm Tula steel case ammunition is a popular choice for range training. The steel cases are coated with a polymer layer to ensure \"reliable\" feeding and extraction. Manufactured by Tula.",
+        "translation": "9x19mm 툴라 강철 탄피 탄약은 사격장 훈련에 널리 사용됩니다. 강철 탄피에는 급탄과 탄피 배출의 \"안정성\"을 확보하기 위한 폴리머 코팅이 적용되어 있습니다. 툴라에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6761690ac456a89d5bb0d14b Name",
+        "source": ".300 Blackout TAC-TX",
+        "translation": ".300 Blackout TAC-TX",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6761690ac456a89d5bb0d14b ShortName",
+        "source": ".300 TAC-TX",
+        "translation": ".300 TAC-TX",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6761690ac456a89d5bb0d14b Description",
+        "source": "The .300 Blackout TAC-TX is a popular choice for hunting and defense applications. The TAC-TX has an all-copper design and a specially engineered nose cavity. This results in rapid expansion, devastating energy transfer and weight retention. Manufactured by Barnes.",
+        "translation": ".300 블랙아웃 TAC-TX는 사냥과 방어용으로 널리 선택되는 탄약입니다. TAC-TX 탄두는 전체 구리 구조와 특별히 설계된 탄두 앞부분의 공동을 갖추고 있습니다. 이를 통해 빠르게 확장하면서 강한 에너지를 전달하고 탄두 중량을 유지합니다. 반스에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6761830c70f9c039ee0e73f2 Name",
+        "source": ".300 Blackout TCX",
+        "translation": ".300 Blackout TCX",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6761830c70f9c039ee0e73f2 ShortName",
+        "source": ".300 TCX",
+        "translation": ".300 TCX",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6761830c70f9c039ee0e73f2 Description",
+        "source": "The .300 Blackout TCX (Total Copper X-panding) is a popular choice for hunting and defense applications. It has consistent penetration that meets or exceeds FBI standards, and expansion that reliably outperforms typical JHP (Jacketed Hollow Point) projectiles. Manufactured by Lehigh Defense.",
+        "translation": ".300 블랙아웃 TCX(Total Copper X-panding)는 사냥과 방어용으로 널리 선택되는 탄약입니다. FBI 기준을 충족하거나 초과하는 일관된 관통 성능을 갖추며, 일반적인 재킷형 할로 포인트(JHP) 탄두보다 안정적으로 우수한 확장 성능을 발휘합니다. 리하이 디펜스에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67670e9615726ef8b12a8388 Name",
+        "source": ".357 Magnum FMJ +P+",
+        "translation": ".357 Magnum FMJ +P+",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67670e9615726ef8b12a8388 ShortName",
+        "source": "FMJ +P+",
+        "translation": "FMJ +P+",
+        "match_mode": "exact"
+      },
+      {
+        "key": "67670e9615726ef8b12a8388 Description",
+        "source": "An American-made high-power experimental .357 Magnum revolver cartridge manufactured by Bowman Armaments.",
+        "translation": "보우먼 아머먼츠에서 제조한 미국산 고위력 실험용 .357 Magnum 리볼버 탄약입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6767352b148c068905b8a911 Name",
+        "source": ".338 Lapua Magnum SP",
+        "translation": ".338 Lapua Magnum SP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6767352b148c068905b8a911 ShortName",
+        "source": ".338 SP",
+        "translation": ".338 SP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6767352b148c068905b8a911 Description",
+        "source": "A .338 Lapua Magnum (8.6x70mm) cartridge with a 16.2-gram lead core bullet featuring a soft point and a brass jacket, housed in a brass case. Designed primarily for hunting and long-range precision shooting, this cartridge offers exceptional stopping power and devastating terminal performance upon impact. The soft point design ensures controlled expansion, maximizing tissue damage while maintaining deep penetration. Although highly effective against unarmored and lightly armored targets, the bullet's design also increases the likelihood of ricochets when striking hard surfaces.",
+        "translation": "황동 탄피에 황동 피갑으로 감싼 소프트 포인트 방식의 16.2g 납심 탄두가 들어 있는 .338 Lapua Magnum(8.6x70mm) 탄약입니다. 주로 사냥과 장거리 정밀 사격을 위해 설계되었으며, 뛰어난 저지력과 강력한 착탄 효과를 발휘합니다. 소프트 포인트 구조는 제어된 확장을 유도해 깊은 관통력을 유지하면서 조직 손상을 극대화합니다. 방탄 장비가 없거나 경장갑을 착용한 표적에 매우 효과적이지만, 단단한 표면에 맞았을 때 도탄이 발생할 가능성도 높아집니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67683cf96dd721014a55c205 Name",
+        "source": "7.62x51mm M118LR Match",
+        "translation": "7.62x51mm M118LR Match",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67683cf96dd721014a55c205 ShortName",
+        "source": "M118LR Match",
+        "translation": "M118LR Match",
+        "match_mode": "exact"
+      },
+      {
+        "key": "67683cf96dd721014a55c205 Description",
+        "source": "A 7.62x51mm cartridge with a 175-grain Boat Tail Hollow Point (BTHP) bullet in a brass case, designed for long-range precision shooting. Known for its accuracy and consistency, it excels in military sniper operations and competitive shooting.",
+        "translation": "황동 탄피에 175그레인 보트테일 할로 포인트(BTHP) 탄두를 장전한 7.62x51mm 탄약으로, 장거리 정밀 사격용으로 설계되었습니다. 우수한 명중 정확도와 일관된 성능으로 군용 저격 작전과 사격 경기에서 뛰어난 성능을 발휘합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67689886d281a6080adbdb51 Name",
+        "source": "5.56x45mm Polymer Case",
+        "translation": "5.56x45mm Polymer Case",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67689886d281a6080adbdb51 ShortName",
+        "source": "Polymer",
+        "translation": "Polymer",
+        "match_mode": "exact"
+      },
+      {
+        "key": "67689886d281a6080adbdb51 Description",
+        "source": "A 5.56x45mm cartridge with a polymer case. The polymer case is lightweight and corrosion-resistant, making it an excellent choice for training and range shooting.",
+        "translation": "폴리머 탄피를 사용한 5.56x45mm 탄약입니다. 폴리머 탄피는 가볍고 부식에 강해 훈련 및 사격장 사격에 적합합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "fc4a9f63b7be246fa0669c46 Name",
+        "source": ".50 AE AP",
+        "translation": ".50 AE AP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "fc4a9f63b7be246fa0669c46 ShortName",
+        "source": "AP",
+        "translation": "AP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "fc4a9f63b7be246fa0669c46 Description",
+        "source": "A .50 Action Express cartridge with a 250-grain armor-piercing bullet: a hardened steel penetrator in a copper jacket, its sharp tip exposed at the nose. It gives up some of the FMJ's stopping power for far better performance against body armor, and wears the barrel faster.",
+        "translation": "구리 피갑 안에 경화 강철 관통자를 넣고 날카로운 끝부분을 탄두 앞쪽에 노출시킨 250그레인 철갑탄을 사용하는 .50 액션 익스프레스 탄약입니다. 일반 풀 메탈 재킷(FMJ) 탄에 비해 저지력은 다소 떨어지지만 방탄복에 대한 성능이 훨씬 뛰어나며, 총열 마모가 더 빠릅니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6643eb33e6a42c5684471906 Name",
+        "source": ".50 Beowulf FMJ",
+        "translation": ".50 Beowulf FMJ",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6643eb33e6a42c5684471906 ShortName",
+        "source": "FMJ",
+        "translation": "FMJ",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6643eb33e6a42c5684471906 Description",
+        "source": "The .50 Beowulf (12.7x42mm RB) is a big-bore cartridge developed by Alexander Arms for the AR-15: a straight case with a rebated rim the size of the 7.62x39, feeding single-stack from standard magazines. This Alexander Arms load carries a 350-grain full metal jacket flat-point bullet: the all-round option, with a heavy hit and modest penetration.",
+        "translation": "AR-15용으로 알렉산더 암즈가 개발한 대구경 .50 Beowulf(12.7x42mm RB) 탄약입니다. 7.62x39mm와 비슷한 크기의 리베이티드 림을 갖춘 직선형 탄피를 사용하며, 일반 탄창에서 단열로 급탄됩니다. 알렉산더 암즈의 이 탄약은 350그레인 평두형 풀 메탈 재킷(FMJ) 탄두를 사용합니다. 강한 타격력과 보통 수준의 관통력을 갖춘 범용 탄종입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6642b6b15d80dec030dafa7a Name",
+        "source": ".50 Beowulf HP",
+        "translation": ".50 Beowulf HP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6642b6b15d80dec030dafa7a ShortName",
+        "source": "HP",
+        "translation": "HP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6642b6b15d80dec030dafa7a Description",
+        "source": "The .50 Beowulf (12.7x42mm RB) is a big-bore cartridge developed by Alexander Arms for the AR-15: a straight case with a rebated rim the size of the 7.62x39, feeding single-stack from standard magazines. A 350-grain jacketed hollow point loaded on Starline brass: it opens up violently in unprotected targets and is stopped by almost any armor.",
+        "translation": "AR-15용으로 알렉산더 암즈가 개발한 대구경 .50 Beowulf(12.7x42mm RB) 탄약입니다. 7.62x39mm와 비슷한 크기의 리베이티드 림을 갖춘 직선형 탄피를 사용하며, 일반 탄창에서 단열로 급탄됩니다. 스타라인 황동 탄피에 350그레인 재킷형 할로 포인트(HP) 탄두를 장전했습니다. 방탄 장비가 없는 표적에서는 크게 확장되지만, 대부분의 방탄 장비에 막힙니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6643ea180814e77a3a18db58 Name",
+        "source": ".50 Beowulf Hydra-Shok JHP",
+        "translation": ".50 Beowulf Hydra-Shok JHP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6643ea180814e77a3a18db58 ShortName",
+        "source": "Hydra-Shok",
+        "translation": "Hydra-Shok",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6643ea180814e77a3a18db58 Description",
+        "source": "The .50 Beowulf (12.7x42mm RB) is a big-bore cartridge developed by Alexander Arms for the AR-15: a straight case with a rebated rim the size of the 7.62x39, feeding single-stack from standard magazines. A Federal-style Hydra-Shok jacketed hollow point in a nickel-plated case: the centre post in the cavity gives controlled expansion, with a little more penetration than the plain HP.",
+        "translation": "AR-15용으로 알렉산더 암즈가 개발한 대구경 .50 Beowulf(12.7x42mm RB) 탄약입니다. 7.62x39mm와 비슷한 크기의 리베이티드 림을 갖춘 직선형 탄피를 사용하며, 일반 탄창에서 단열로 급탄됩니다. 니켈 도금 탄피에 페더럴 방식의 하이드라쇼크 재킷형 할로 포인트(JHP) 탄두를 장전했습니다. 탄두 앞쪽 공동의 중심 기둥은 제어된 확장을 유도하며, 일반 할로 포인트(HP) 탄두보다 관통력이 약간 높습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "fc7c51363636fe14217914ed Name",
+        "source": ".50 Beowulf AP",
+        "translation": ".50 Beowulf AP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "fc7c51363636fe14217914ed ShortName",
+        "source": "AP",
+        "translation": "AP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "fc7c51363636fe14217914ed Description",
+        "source": "The .50 Beowulf (12.7x42mm RB) is a big-bore cartridge developed by Alexander Arms for the AR-15: a straight case with a rebated rim the size of the 7.62x39, feeding single-stack from standard magazines. An armor-piercing load built: an exposed hardened steel arrowhead ahead of a copper slug in a short jacket. It trades stopping power for penetration and is hard on the barrel.",
+        "translation": "AR-15용으로 알렉산더 암즈가 개발한 대구경 .50 Beowulf(12.7x42mm RB) 탄약입니다. 7.62x39mm와 비슷한 크기의 리베이티드 림을 갖춘 직선형 탄피를 사용하며, 일반 탄창에서 단열로 급탄됩니다. 짧은 피갑 속 구리 탄자 앞에 경화 강철 화살촉형 관통자가 노출되도록 제작한 철갑탄입니다. 저지력을 희생하는 대신 관통력을 높였으며 총열에도 부담을 줍니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "c12322bf716a13dac69a45d7 Name",
+        "source": ".50 Beowulf Canister",
+        "translation": ".50 Beowulf Canister",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "c12322bf716a13dac69a45d7 ShortName",
+        "source": "Canister",
+        "translation": "Canister",
+        "match_mode": "exact"
+      },
+      {
+        "key": "c12322bf716a13dac69a45d7 Description",
+        "source": "The .50 Beowulf (12.7x42mm RB) is a big-bore cartridge developed by Alexander Arms for the AR-15: a straight case with a rebated rim the size of the 7.62x39, feeding single-stack from standard magazines. A canister load: a polymer cage holding eight lead balls in two layers, released at the muzzle. It turns the rifle into a short-range shotgun.",
+        "translation": "AR-15용으로 알렉산더 암즈가 개발한 대구경 .50 Beowulf(12.7x42mm RB) 탄약입니다. 7.62x39mm와 비슷한 크기의 리베이티드 림을 갖춘 직선형 탄피를 사용하며, 일반 탄창에서 단열로 급탄됩니다. 납 구슬 8개를 2층으로 담은 폴리머 용기를 사용하는 캐니스터 탄약으로, 총구를 벗어나면 구슬이 방출됩니다. 소총을 근거리 산탄총처럼 사용할 수 있게 합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "0cd973a3253f183b1c0b42bf Name",
+        "source": ".50 Beowulf FTX",
+        "translation": ".50 Beowulf FTX",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "0cd973a3253f183b1c0b42bf ShortName",
+        "source": "FTX",
+        "translation": "FTX",
+        "match_mode": "exact"
+      },
+      {
+        "key": "0cd973a3253f183b1c0b42bf Description",
+        "source": "The .50 Beowulf (12.7x42mm RB) is a big-bore cartridge developed by Alexander Arms for the AR-15: a straight case with a rebated rim the size of the 7.62x39, feeding single-stack from standard magazines. The Alexander Arms factory load with the 300-grain Hornady FTX (Flex Tip eXpanding) bullet on Alexander Arms brass: a red polymer tip ahead of a jacketed lead core gives a spitzer nose for a flatter trajectory and drives the expansion even at the modest Beowulf velocities. The lightest of the single-projectile Beowulf loads.",
+        "translation": "AR-15용으로 알렉산더 암즈가 개발한 대구경 .50 Beowulf(12.7x42mm RB) 탄약입니다. 7.62x39mm와 비슷한 크기의 리베이티드 림을 갖춘 직선형 탄피를 사용하며, 일반 탄창에서 단열로 급탄됩니다. 알렉산더 암즈의 공장 생산 탄약으로, 알렉산더 암즈 황동 탄피에 300그레인 호너디 FTX(Flex Tip eXpanding) 탄두를 사용합니다. 피갑을 씌운 납심 앞의 빨간색 폴리머 팁은 탄두에 뾰족한 형상을 부여해 탄도를 더 평탄하게 하고, 상대적으로 낮은 Beowulf 탄속에서도 확장을 촉진합니다. 단일 탄자식 Beowulf 탄약 중 가장 가볍습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "5472cda055fbde487e98e491 Name",
+        "source": ".50 Beowulf Xtreme Penetrator",
+        "translation": ".50 Beowulf Xtreme Penetrator",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "5472cda055fbde487e98e491 ShortName",
+        "source": "XP",
+        "translation": "XP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "5472cda055fbde487e98e491 Description",
+        "source": "The .50 Beowulf (12.7x42mm RB) is a big-bore cartridge developed by Alexander Arms for the AR-15: a straight case with a rebated rim the size of the 7.62x39, feeding single-stack from standard magazines. Underwood's load with the 350-grain Lehigh Defense Xtreme Penetrator on Starline brass: a lead-free, solid copper monolithic bullet. Instead of expanding, the four flutes of its nose use the target's own fluids to throw high-pressure jets sideways, cutting a wide wound channel while the bullet keeps all of its weight and keeps driving deep.",
+        "translation": "AR-15용으로 알렉산더 암즈가 개발한 대구경 .50 Beowulf(12.7x42mm RB) 탄약입니다. 7.62x39mm와 비슷한 크기의 리베이티드 림을 갖춘 직선형 탄피를 사용하며, 일반 탄창에서 단열로 급탄됩니다. 스타라인 황동 탄피에 납을 사용하지 않은 350그레인 리하이 디펜스 익스트림 페네트레이터 일체형 구리 탄두를 장전한 언더우드 탄약입니다. 탄두가 확장되는 대신 앞부분의 홈 4개가 표적 내부의 체액을 옆으로 고압 분출시켜 넓은 상처 통로를 형성하며, 탄두는 중량을 유지한 채 깊이 관통합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6760ad706c5e0d271ce34f5a Name",
+        "source": "5.56x45mm M855 Ammo Can (420 pcs)",
+        "translation": "5.56x45mm M855 탄약 팩 (420발)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6760ad706c5e0d271ce34f5a ShortName",
+        "source": "M855 Ammo Can",
+        "translation": "M855 Ammo Can",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6760ad706c5e0d271ce34f5a Description",
+        "source": "The 5.56x45mm M855 Ammo Can contains 420 rounds of 5.56x45mm M855 ammunition. The ammo is packed in a durable steel ammo can for long-term storage.",
+        "translation": "5.56x45mm M855 탄약 420발이 들어 있는 탄약 팩입니다. 장기 보관에 적합한 내구성 높은 강철 탄약통에 포장되어 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6766bb770e1c2aa50294916f Name",
+        "source": "5.56x45mm M855 Ammo Box (1200 pcs)",
+        "translation": "5.56x45mm M855 탄약 팩 (1200발)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6766bb770e1c2aa50294916f ShortName",
+        "source": "M855 Ammo Box",
+        "translation": "M855 Ammo Box",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6766bb770e1c2aa50294916f Description",
+        "source": "The 5.56x45mm M855 Ammo Box contains 1200 rounds of 5.56x45mm M855 ammunition. The ammo is packed in a durable wooden ammo box for long-term storage.",
+        "translation": "5.56x45mm M855 탄약 1,200발이 들어 있는 탄약 팩입니다. 장기 보관에 적합한 튼튼한 나무 탄약 상자에 포장되어 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "e8f5463abdd2b4543ad8d06b Name",
+        "source": "10mm Auto FMJ",
+        "translation": "10mm Auto FMJ",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "e8f5463abdd2b4543ad8d06b ShortName",
+        "source": "FMJ",
+        "translation": "FMJ",
+        "match_mode": "exact"
+      },
+      {
+        "key": "e8f5463abdd2b4543ad8d06b Description",
+        "source": "The 10mm Auto (10x25mm) was developed in the early 1980s around Jeff Cooper's idea of a flat-shooting, hard-hitting service pistol cartridge, and at full power it is one of the strongest rounds a standard-size pistol can fire. This Sellier & Bellot load carries a 180-grain full metal jacket flat-nose bullet: the plain all-round option of the caliber.",
+        "translation": "10mm Auto(10x25mm)는 1980년대 초 제프 쿠퍼가 구상한 탄도가 평탄하고 타격력이 강한 제식 권총 탄약을 바탕으로 개발되었습니다. 최대 장약으로 장전하면 일반 크기의 권총에서 발사할 수 있는 탄약 중에서도 손꼽히게 강력합니다. 셀리에 & 벨로트의 이 탄약에는 180그레인 평두형 풀 메탈 재킷(FMJ) 탄두가 사용되며, 해당 구경에서 두루 사용할 수 있는 기본형 탄약입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "56379d5cf94c8205b6310193 Name",
+        "source": "10mm Auto XTP JHP",
+        "translation": "10mm Auto XTP JHP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "56379d5cf94c8205b6310193 ShortName",
+        "source": "XTP",
+        "translation": "XTP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "56379d5cf94c8205b6310193 Description",
+        "source": "The 10mm Auto (10x25mm) was developed in the early 1980s around Jeff Cooper's idea of a flat-shooting, hard-hitting service pistol cartridge, and at full power it is one of the strongest rounds a standard-size pistol can fire. Hornady's Custom load with the 180-grain XTP jacketed hollow point at full 10mm velocity: controlled expansion and a very heavy hit on unprotected targets, stopped by almost any armor.",
+        "translation": "10mm Auto(10x25mm)는 1980년대 초 제프 쿠퍼가 구상한 탄도가 평탄하고 타격력이 강한 제식 권총 탄약을 바탕으로 개발되었습니다. 최대 장약으로 장전하면 일반 크기의 권총에서 발사할 수 있는 탄약 중에서도 손꼽히게 강력합니다. 호너디 커스텀 탄약은 180그레인 XTP 재킷형 할로 포인트(JHP) 탄두를 10mm Auto의 최대 출력 속도로 발사합니다. 통제된 확장과 비방호 표적에 대한 매우 강한 타격력을 제공하지만, 거의 모든 방탄 장비에 저지됩니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "2cd7fe765b5c4c3d0c658dc0 Name",
+        "source": "10mm Auto Xtreme Penetrator",
+        "translation": "10mm Auto Xtreme Penetrator",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "2cd7fe765b5c4c3d0c658dc0 ShortName",
+        "source": "XP",
+        "translation": "XP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2cd7fe765b5c4c3d0c658dc0 Description",
+        "source": "The 10mm Auto (10x25mm) was developed in the early 1980s around Jeff Cooper's idea of a flat-shooting, hard-hitting service pistol cartridge, and at full power it is one of the strongest rounds a standard-size pistol can fire. Underwood's load with the 140-grain Lehigh Defense Xtreme Penetrator in a nickel-plated case: a lead-free, solid copper bullet whose cross-shaped nose does not expand. The four scoops throw fluid sideways and the bullet keeps all of its weight, driving deep through barriers and soft armor.",
+        "translation": "10mm Auto(10x25mm)는 1980년대 초 제프 쿠퍼가 구상한 탄도가 평탄하고 타격력이 강한 제식 권총 탄약을 바탕으로 개발되었습니다. 최대 장약으로 장전하면 일반 크기의 권총에서 발사할 수 있는 탄약 중에서도 손꼽히게 강력합니다. 언더우드의 이 탄약은 니켈 도금 탄피에 140그레인 리하이 디펜스 익스트림 페네트레이터 탄두를 사용합니다. 탄두는 납을 사용하지 않은 일체형 구리 구조이며, 십자형 탄두 앞부분은 확장되지 않습니다. 앞부분의 홈 4개가 유체를 옆으로 밀어내며, 탄두는 중량을 모두 유지한 채 장애물과 연질 방탄 장비를 깊이 관통합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "e3f78a76321aaa8a7523cd92 Name",
+        "source": "10mm Auto AP",
+        "translation": "10mm Auto AP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "e3f78a76321aaa8a7523cd92 ShortName",
+        "source": "AP",
+        "translation": "AP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "e3f78a76321aaa8a7523cd92 Description",
+        "source": "The 10mm Auto (10x25mm) was developed in the early 1980s around Jeff Cooper's idea of a flat-shooting, hard-hitting service pistol cartridge, and at full power it is one of the strongest rounds a standard-size pistol can fire. An armor-piercing load built on Starline brass: a sharp hardened steel cone stands out of a short copper jacket. It gives up stopping power for penetration and is hard on the barrel.",
+        "translation": "10mm Auto(10x25mm)는 1980년대 초 제프 쿠퍼가 구상한 탄도가 평탄하고 타격력이 강한 제식 권총 탄약을 바탕으로 개발되었습니다. 최대 장약으로 장전하면 일반 크기의 권총에서 발사할 수 있는 탄약 중에서도 손꼽히게 강력합니다. 스타라인 황동 탄피를 사용한 철갑탄(AP)으로, 짧은 구리 피갑 밖으로 뾰족한 경화 강철 원뿔형 관통자가 돌출되어 있습니다. 저지력을 희생하는 대신 관통력을 높였으며, 총열에 큰 부담을 줍니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "8db573eed8c91a46b9bed038 Name",
+        "source": ".458 SOCOM FMJ",
+        "translation": ".458 SOCOM FMJ",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "8db573eed8c91a46b9bed038 ShortName",
+        "source": "FMJ",
+        "translation": "FMJ",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8db573eed8c91a46b9bed038 Description",
+        "source": "The .458 SOCOM (11.63x40mm) is a big-bore cartridge developed by Teppo Jutsu in 2000 for the AR-15, with US special operations in mind: a rebated-rim case that feeds single-stack from standard magazines and fires heavy .458 bullets. Underwood's load with a 350-grain full metal jacket flat-nose bullet: the all-round option, with a heavy hit and modest penetration.",
+        "translation": ".458 SOCOM(11.63x40mm)은 미국 특수작전 부대의 사용을 염두에 두고 테포 주쓰가 2000년에 AR-15용으로 개발한 대구경 탄약입니다. 림이 몸통보다 좁은 탄피를 사용하며, 일반 탄창에서 단열로 급탄하고 무거운 .458 구경 탄두를 발사합니다. 언더우드의 이 탄약은 350그레인 평두형 풀 메탈 재킷(FMJ) 탄두를 사용합니다. 타격력은 강하지만 관통력은 비교적 평범한 범용 탄약입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "a11c63c7684f4ab34ce64a6c Name",
+        "source": ".458 SOCOM HP",
+        "translation": ".458 SOCOM HP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a11c63c7684f4ab34ce64a6c ShortName",
+        "source": "HP",
+        "translation": "HP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a11c63c7684f4ab34ce64a6c Description",
+        "source": "The .458 SOCOM (11.63x40mm) is a big-bore cartridge developed by Teppo Jutsu in 2000 for the AR-15, with US special operations in mind: a rebated-rim case that feeds single-stack from standard magazines and fires heavy .458 bullets. Underwood's load with a 300-grain Hornady jacketed hollow point: it opens up violently in unprotected targets and is stopped by almost any armor.",
+        "translation": ".458 SOCOM(11.63x40mm)은 미국 특수작전 부대의 사용을 염두에 두고 테포 주쓰가 2000년에 AR-15용으로 개발한 대구경 탄약입니다. 림이 몸통보다 좁은 탄피를 사용하며, 일반 탄창에서 단열로 급탄하고 무거운 .458 구경 탄두를 발사합니다. 언더우드의 이 탄약에는 300그레인 호너디 재킷형 할로 포인트(JHP) 탄두가 사용됩니다. 방호 장비가 없는 표적에서는 크게 확장되지만, 거의 모든 방탄 장비에 저지됩니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "2aafbab46b6f3d4f3af86059 Name",
+        "source": ".458 SOCOM SP",
+        "translation": ".458 SOCOM SP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "2aafbab46b6f3d4f3af86059 ShortName",
+        "source": "SP",
+        "translation": "SP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2aafbab46b6f3d4f3af86059 Description",
+        "source": "The .458 SOCOM (11.63x40mm) is a big-bore cartridge developed by Teppo Jutsu in 2000 for the AR-15, with US special operations in mind: a rebated-rim case that feeds single-stack from standard magazines and fires heavy .458 bullets. Wilson Combat's load with the 350-grain Hornady soft point: the exposed lead tip gives controlled expansion, with more penetration than the hollow point.",
+        "translation": ".458 SOCOM(11.63x40mm)은 미국 특수작전 부대의 사용을 염두에 두고 테포 주쓰가 2000년에 AR-15용으로 개발한 대구경 탄약입니다. 림이 몸통보다 좁은 탄피를 사용하며, 일반 탄창에서 단열로 급탄하고 무거운 .458 구경 탄두를 발사합니다. 윌슨 컴뱃의 이 탄약에는 350그레인 호너디 소프트 포인트(SP) 탄두가 사용됩니다. 노출된 납 탄두 끝부분은 통제된 확장을 유도하며, 할로 포인트 탄두보다 관통력이 높습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "8e786e929266b687d3d128fc Name",
+        "source": ".458 SOCOM MFX",
+        "translation": ".458 SOCOM MFX",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "8e786e929266b687d3d128fc ShortName",
+        "source": "MFX",
+        "translation": "MFX",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8e786e929266b687d3d128fc Description",
+        "source": "The .458 SOCOM (11.63x40mm) is a big-bore cartridge developed by Teppo Jutsu in 2000 for the AR-15, with US special operations in mind: a rebated-rim case that feeds single-stack from standard magazines and fires heavy .458 bullets. Wilson Combat's load with the 250-grain Hornady MonoFlex: a lead-free copper alloy bullet with a polymer tip that holds together and keeps about 95% of its weight. The lightest .458 load, with a flatter trajectory and better accuracy.",
+        "translation": ".458 SOCOM(11.63x40mm)은 미국 특수작전 부대의 사용을 염두에 두고 테포 주쓰가 2000년에 AR-15용으로 개발한 대구경 탄약입니다. 림이 몸통보다 좁은 탄피를 사용하며, 일반 탄창에서 단열로 급탄하고 무거운 .458 구경 탄두를 발사합니다. 윌슨 컴뱃의 이 탄약에는 250그레인 호너디 모노플렉스(MonoFlex) 탄두가 사용됩니다. 납을 사용하지 않은 구리 합금 탄두에 폴리머 팁을 적용해 형태를 유지하며, 원래 중량의 약 95%를 보존합니다. .458 구경 탄종 중 가장 가벼운 탄약으로, 탄도가 더 평탄하고 명중률이 높습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "05ab1a70728b08fb84aa00fd Name",
+        "source": ".458 SOCOM Controlled Fracturing",
+        "translation": ".458 SOCOM Controlled Fracturing",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "05ab1a70728b08fb84aa00fd ShortName",
+        "source": "CF",
+        "translation": "CF",
+        "match_mode": "exact"
+      },
+      {
+        "key": "05ab1a70728b08fb84aa00fd Description",
+        "source": "The .458 SOCOM (11.63x40mm) is a big-bore cartridge developed by Teppo Jutsu in 2000 for the AR-15, with US special operations in mind: a rebated-rim case that feeds single-stack from standard magazines and fires heavy .458 bullets. Wilson Combat's load with the 300-grain Lehigh Defense Controlled Fracturing bullet: the nose breaks into fragments at a set depth while the solid base keeps going, for a wide wound in unprotected targets.",
+        "translation": ".458 SOCOM(11.63x40mm)은 미국 특수작전 부대의 사용을 염두에 두고 테포 주쓰가 2000년에 AR-15용으로 개발한 대구경 탄약입니다. 림이 몸통보다 좁은 탄피를 사용하며, 일반 탄창에서 단열로 급탄하고 무거운 .458 구경 탄두를 발사합니다. 윌슨 컴뱃의 이 탄약에는 300그레인 리하이 디펜스 컨트롤드 프랙처링(Controlled Fracturing) 탄두가 사용됩니다. 정해진 깊이에서 탄두 앞부분이 파편으로 분리되고 단단한 후방부는 계속 관통하여, 방호 장비가 없는 표적에 넓은 상처를 남깁니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "c5c8f1df6359264c06c380d4 Name",
+        "source": ".458 SOCOM Xtreme Penetrator",
+        "translation": ".458 SOCOM Xtreme Penetrator",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "c5c8f1df6359264c06c380d4 ShortName",
+        "source": "XP",
+        "translation": "XP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "c5c8f1df6359264c06c380d4 Description",
+        "source": "The .458 SOCOM (11.63x40mm) is a big-bore cartridge developed by Teppo Jutsu in 2000 for the AR-15, with US special operations in mind: a rebated-rim case that feeds single-stack from standard magazines and fires heavy .458 bullets. Underwood's load with the 302-grain Lehigh Defense Xtreme Penetrator: a lead-free, solid copper monolithic bullet. Instead of expanding, the flutes of its nose throw fluid jets sideways, cutting a wide wound channel while the bullet keeps all of its weight and keeps driving deep.",
+        "translation": ".458 SOCOM(11.63x40mm)은 미국 특수작전 부대의 사용을 염두에 두고 테포 주쓰가 2000년에 AR-15용으로 개발한 대구경 탄약입니다. 림이 몸통보다 좁은 탄피를 사용하며, 일반 탄창에서 단열로 급탄하고 무거운 .458 구경 탄두를 발사합니다. 언더우드의 이 탄약에는 납을 사용하지 않은 302그레인 리하이 디펜스 익스트림 페네트레이터 일체형 구리 탄두가 사용됩니다. 탄두는 확장되는 대신 앞부분의 홈을 통해 유체를 옆으로 분출하여 넓은 상처 통로를 만들며, 중량을 모두 유지한 채 깊이 관통합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "a2706c278469074839aad6b0 Name",
+        "source": ".45-70 Govt Core-Lokt SP",
+        "translation": ".45-70 Govt Core-Lokt SP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a2706c278469074839aad6b0 ShortName",
+        "source": "SP",
+        "translation": "SP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a2706c278469074839aad6b0 Description",
+        "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. Remington's Core-Lokt load with a 405-grain soft point bullet: the classic hunting round, with controlled expansion and a heavy, slow hit.",
+        "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약입니다. 오늘날에도 대형 수렵 동물을 사냥할 때 무연화약을 장전해 사용합니다. 레밍턴의 코어-록트(Core-Lokt) 탄약에는 405그레인 소프트 포인트(SP) 탄두가 사용됩니다. 확장이 통제되며 무겁고 느린 타격을 가하는 고전적인 수렵용 탄약입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "9d192e1e08e9cdec89c586b4 Name",
+        "source": ".45-70 Govt FTX",
+        "translation": ".45-70 Govt FTX",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "9d192e1e08e9cdec89c586b4 ShortName",
+        "source": "FTX",
+        "translation": "FTX",
+        "match_mode": "exact"
+      },
+      {
+        "key": "9d192e1e08e9cdec89c586b4 Description",
+        "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. Hornady's LEVERevolution load with a 325-grain FTX bullet: a polymer tip and a flatter trajectory, built for lever-action rifles with tubular magazines.",
+        "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약입니다. 오늘날에도 대형 수렵 동물을 사냥할 때 무연화약을 장전해 사용합니다. 호너디의 레버레볼루션(LEVERevolution) 탄약에는 325그레인 FTX 탄두가 사용됩니다. 폴리머 팁을 채택해 탄도가 더 평탄하며, 관형 탄창을 사용하는 레버액션 소총용으로 제작되었습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "b95bf5b62d684bc1a5666f54 Name",
+        "source": ".45-70 Govt JHP",
+        "translation": ".45-70 Govt JHP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "b95bf5b62d684bc1a5666f54 ShortName",
+        "source": "JHP",
+        "translation": "JHP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "b95bf5b62d684bc1a5666f54 Description",
+        "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. Underwood's load with a 300-grain Hornady jacketed hollow point: the lightest of the line and one of the fastest, it opens up violently in unprotected targets and is stopped by almost any armor.",
+        "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약입니다. 오늘날에도 대형 수렵 동물을 사냥할 때 무연화약을 장전해 사용합니다. 언더우드의 이 탄약에는 300그레인 호너디 재킷형 할로 포인트(JHP) 탄두가 사용됩니다. 이 계열에서 가장 가벼우면서도 가장 빠른 축에 속하며, 방호 장비가 없는 표적에서 격렬하게 확장되지만 거의 모든 방탄 장비에 저지됩니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "1a1ce7b91d8f4d47e299b78a Name",
+        "source": ".45-70 Govt Hard Cast",
+        "translation": ".45-70 Govt Hard Cast",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "1a1ce7b91d8f4d47e299b78a ShortName",
+        "source": "HC",
+        "translation": "HC",
+        "match_mode": "exact"
+      },
+      {
+        "key": "1a1ce7b91d8f4d47e299b78a Description",
+        "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. Buffalo Bore's load with a 430-grain hard cast lead LBT-LFN bullet: it does not expand and pushes deep through heavy bone and thick hide, with a strong recoil.",
+        "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약입니다. 오늘날에도 대형 수렵 동물을 사냥할 때 무연화약을 장전해 사용합니다. 버펄로 보어의 이 탄약에는 430그레인 경질 주조 납제 LBT-LFN 탄두가 사용됩니다. 탄두는 확장되지 않고 굵은 뼈와 두꺼운 가죽을 깊이 관통하지만, 반동이 강합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "8d02a933231150ef18c66c1b Name",
+        "source": ".45-70 Govt Xtreme Penetrator",
+        "translation": ".45-70 Govt Xtreme Penetrator",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "8d02a933231150ef18c66c1b ShortName",
+        "source": "XP",
+        "translation": "XP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8d02a933231150ef18c66c1b Description",
+        "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. Underwood's load with the 305-grain Lehigh Defense Xtreme Penetrator: a solid copper monolithic bullet that does not expand and keeps all of its weight, for deep penetration without a steel core.",
+        "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약입니다. 오늘날에도 대형 수렵 동물을 사냥할 때 무연화약을 장전해 사용합니다. 언더우드의 이 탄약에는 305그레인 리하이 디펜스 익스트림 페네트레이터 탄두가 사용됩니다. 강철 관통심 없이도 깊이 관통하도록 설계된 확장되지 않는 일체형 구리 탄두이며, 중량을 모두 유지합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "4c22baa7918ff03793b0a92f Name",
+        "source": ".45-70 Govt AP",
+        "translation": ".45-70 Govt AP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "4c22baa7918ff03793b0a92f ShortName",
+        "source": "AP",
+        "translation": "AP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "4c22baa7918ff03793b0a92f Description",
+        "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. A special hot load made for the mod: a 350-grain bullet with a copper jacket and an exposed hardened steel penetrator, over a powder charge well above factory pressure. It defeats heavy armor, but the recoil is brutal and it punishes the barrel and the action.",
+        "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약입니다. 오늘날에도 대형 수렵 동물을 사냥할 때 무연화약을 장전해 사용합니다. 이 모드를 위해 특별히 제작한 고압 장약 탄약으로, 공장 생산 탄약의 약실 압력을 크게 초과하는 화약을 장전했습니다. 350그레인 탄두에는 구리 피갑과 외부에 노출된 경화 강철 관통자가 사용됩니다. 두꺼운 방탄 장비도 관통하지만 반동이 매우 강하고 총열과 작동 기구에 큰 부담을 줍니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      }
+    ]
+  }
+}

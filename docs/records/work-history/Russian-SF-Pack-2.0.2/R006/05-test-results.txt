@@ -1,0 +1,26 @@
+# R006 재현 가능한 검사 출력 요약
+
+검사 환경: 제공된 R005 소스 ZIP 및 원본 Russian-SF-Pack-2.0.2.zip을 분리해 분석한 정적 도구 환경. 실제 게임과 C# 빌드는 미실행.
+
+```text
+OK: Russian SF R001; 5 sources, 20 items, 60 exact source matches, 15 intentional ShortName retains
+OK: Russian SF R002; 2 original JSON files, 21 items, 63 exact source matches, 10 intentional ShortName retains
+OK: Russian SF R003; 19 items/57 fields; 52 exact, 2 source_variants, 3 conflicting ID fields
+OK: Russian SF Pack R004; 16 items, 48 exact source fields, 11 identifiers kept, 1 dust-cover Description harmonized; 362 other rows protected
+OK: R005; SVCh 8 + SVDM 12 items, 60 source fields, 15 English-kept, collision 3 fields blocked, 60 R005 rows protected
+OK: R006; 27 items/81 exact source fields; 3 assertion mistranslations repaired; 22 ShortNames intentionally retained; 363 other rows protected
+OK: C# source delimiter precheck (compiler validation still required)
+OK: runtime source/F12 checks
+OK: GPT document layout
+OK: GPT handoff evidence; NOT proof of build, runtime execution or human review quality
+
+Negative (deliberate mutations):
+OK negative test: unrelated row modified caught: unrelated 363 locale rows altered
+OK negative test: revised claim modified caught: non-polite description: 6aa728ec8877550fb7ea7c69
+OK negative test: source original mismatch caught: mismatched source: 6aa728ec8877550fb7ea7c69/Description
+
+Expected NOT COMPLETE:
+--require-complete returned exit=1, FAILED: 20901 issue(s), including 20788 blocked candidates and pending stages.
+```
+
+전체 번역 검사 `build/validate_translations.py`는 exit=0; 프로필/내부 항목 통계는 검사기 표준 출력 로그 참조. 검사 성공은 실제 게임 동작의 증거가 아닙니다.

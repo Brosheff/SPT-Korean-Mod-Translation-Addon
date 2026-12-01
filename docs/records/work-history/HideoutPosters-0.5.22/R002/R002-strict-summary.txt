@@ -1,0 +1,17 @@
+R002 strict require-complete check: FAIL (expected; not complete)
+Head:
+FAIL: 51c12a6277411951ac1e429a346851b0d0cc376356ccf4d5128bc505689538f7: blocked target prevents completion
+FAIL: f8c1f6a0a23a0ab80773c5b1d1518f64102317441453c3820790c6f0139ff8f7: blocked target prevents completion
+FAIL: 543d4a21191220ae7dc5ffcc5cc4b41358a1268f43813d4c75e3809fb1e25841: blocked target prevents completion
+FAIL: 249dc71f26fd36ecb2166ea88db66c1e0646af859a9225d733e9f706a1cba369: blocked target prevents completion
+FAIL: b86e926e9aa8a3b711ae25a2292639689c6fb70f7e9571fd1afee3920e6d146a: blocked target prevents completion
+FAIL: ae99456db1d2e76b192ea6683b023e96baadd62bb052b388d16f9439679d0882: blocked target prevents completion
+Tail:
+FAIL: stage workload: required stage incomplete
+FAIL: stage translation: required stage incomplete
+FAIL: stage connection: required stage incomplete
+FAIL: stage reverse: required stage incomplete
+FAIL: stage regression: required stage incomplete
+FAIL: stage delivery: required stage incomplete
+FAIL: stage handoff: required stage incomplete
+FAILED: 2419 issue(s)

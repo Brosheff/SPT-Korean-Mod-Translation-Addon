@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.wtt.cag",
+  "plugin_name": "WTT-CAG",
+  "mod_version": "1.1.0",
+  "categories": [
+    {
+      "source": "Keyboard",
+      "translation": "키보드"
+    },
+    {
+      "source": "Thermal",
+      "translation": "열상"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Keyboard",
+      "key": "Fusion Goggle Thermal Mode",
+      "source_display_name": "Fusion Goggle Thermal Mode",
+      "source_description": "Steps the worn goggle through its thermal modes. On the fused goggles the last step switches the thermal off.",
+      "translation_display_name": "융합형 고글 열상 모드 전환",
+      "translation_description": "착용 중인 고글의 열상 모드를 순서대로 전환합니다. 융합형 고글에서는 마지막 단계에서 열상 기능을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "Thermal",
+      "key": "Disable Thermal Overlays",
+      "source_display_name": "Disable Thermal Overlays",
+      "source_description": "Turn off the thermal overlay and HUD on the fusion night vision goggles, leaving plain night vision.",
+      "translation_display_name": "열상 오버레이 비활성화",
+      "translation_description": "융합형 야간투시경의 열상 오버레이와 HUD를 끄고 일반 야간투시 기능만 사용합니다.",
+      "values": []
+    }
+  ]
+}

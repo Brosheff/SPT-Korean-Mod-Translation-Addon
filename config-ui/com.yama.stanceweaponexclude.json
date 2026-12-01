@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.yama.stanceweaponexclude",
+  "plugin_name": "Stance Weapon Exclude",
+  "mod_version": "1.1.0",
+  "categories": [
+    {
+      "source": "Excluded weapons",
+      "translation": "제외할 무기"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Excluded weapons",
+      "key": "Weapon template ids",
+      "source_display_name": "Weapon template ids",
+      "source_description": "Stance Overhaul is switched off while you hold one of these weapons (item template ids, comma separated). Default: the Sankese Arms guns with their own animations (Malorian Arms 3516, Pale Rider, Mauser C96).",
+      "translation_display_name": "무기 템플릿 ID",
+      "translation_description": "여기에 지정한 무기를 들고 있으면 Stance Overhaul이 비활성화됩니다. 아이템 템플릿 ID를 쉼표로 구분해 입력하세요. 기본값은 자체 애니메이션을 사용하는 Sankese Arms의 Malorian Arms 3516, Pale Rider, Mauser C96입니다.",
+      "values": []
+    }
+  ]
+}

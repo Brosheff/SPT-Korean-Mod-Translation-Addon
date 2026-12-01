@@ -1,0 +1,4205 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.mybutthasarash.mercy",
+  "plugin_name": "Mercy",
+  "mod_version": "1.0.0",
+  "categories": [
+    {
+      "source": "1. General",
+      "translation": "1. 일반"
+    },
+    {
+      "source": "2. Surrender",
+      "translation": "2. 항복"
+    },
+    {
+      "source": "3. Captors and squads",
+      "translation": "3. 포로 통제 및 분대"
+    },
+    {
+      "source": "4. Prisoner escape and recovery",
+      "translation": "4. 포로 탈출 및 회복"
+    },
+    {
+      "source": "5. Commands and dialogue",
+      "translation": "5. 명령 및 대화"
+    },
+    {
+      "source": "6. Animations",
+      "translation": "6. 애니메이션"
+    },
+    {
+      "source": "7. Debugging",
+      "translation": "7. 디버깅"
+    }
+  ],
+  "entries": [
+    {
+      "section": "1. General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Off: no new surrenders, and bots already held are let go.",
+      "translation_display_name": "모드 활성화",
+      "translation_description": "끄면 새로운 항복이 발생하지 않으며, 이미 붙잡혀 있는 AI도 풀려납니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Bots surrender on their own",
+      "source_display_name": "Bots surrender on their own",
+      "source_description": "Hurt, pinned down, out of ammo, outnumbered or left alone, a bot may give up. Off: only debug keys and scenarios start a surrender.",
+      "translation_display_name": "AI의 자발적 항복",
+      "translation_description": "AI는 부상, 제압 사격, 탄약 부족, 수적 열세 또는 고립 상황에서 스스로 항복할 수 있습니다. 끄면 디버그 단축키나 시나리오로만 항복이 시작됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "PMCs can surrender",
+      "source_display_name": "PMCs can surrender",
+      "source_description": "Off: only Scavs give up.",
+      "translation_display_name": "PMC 항복 허용",
+      "translation_description": "끄면 스캐브만 항복합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Bots take prisoners",
+      "source_display_name": "Bots take prisoners",
+      "source_description": "A Scav or PMC can give up to a hostile bot, not only to you. That bot then decides whether to take him prisoner, spare him, ignore him or keep fighting (section 3).",
+      "translation_display_name": "AI의 포로 확보 허용",
+      "translation_description": "스캐브나 PMC는 플레이어뿐 아니라 적대적인 AI에게도 항복할 수 있습니다. 항복을 받은 AI는 포로로 잡을지, 살려줄지, 무시할지, 계속 싸울지 결정합니다(3번 분류).",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Your teammates can surrender",
+      "source_display_name": "Your teammates can surrender",
+      "source_description": "Off: bots on your side (your group, Pit Fireteam teammates) never give up on their own, so they stay under your orders. Debug keys still work on them.",
+      "translation_display_name": "아군의 항복 허용",
+      "translation_description": "끄면 같은 그룹이나 Pit Fireteam 분대원 등 아군 AI는 자발적으로 항복하지 않고 계속 플레이어의 명령을 따릅니다. 디버그 단축키로는 여전히 항복시킬 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Order menu",
+      "source_display_name": "Order menu",
+      "source_description": "Look at a held bot up close and press the menu key to give orders (section 5).",
+      "translation_display_name": "명령 메뉴 활성화",
+      "translation_description": "붙잡힌 AI를 가까이에서 바라보고 메뉴 단축키를 누르면 명령을 내릴 수 있습니다(5번 분류).",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Bosses can surrender (restart)",
+      "source_display_name": "Bosses can surrender (restart)",
+      "source_description": "Off: bosses and their followers never surrender. On: followers can, far more reluctantly than PMCs, and a boss only once his whole squad is dead (Boss settings in section 2, under Show advanced). Raiders don't need this. Needs a game restart.",
+      "translation_display_name": "보스 항복 허용(재시작 필요)",
+      "translation_description": "끄면 보스와 호위병은 항복하지 않습니다. 켜면 호위병은 PMC보다 훨씬 드물게 항복하며, 보스는 분대원 전원이 사망해야만 항복할 수 있습니다(2번 분류의 고급 보스 설정). 레이더에게는 이 옵션이 필요하지 않습니다. 게임을 재시작해야 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "SAIN: use personality",
+      "source_display_name": "SAIN: use personality",
+      "source_description": "Cowards and Timmys give up sooner and run more; Chads and GigaChads hold out and fight more. No effect without SAIN.",
+      "translation_display_name": "SAIN 성격 반영",
+      "translation_description": "Cowards와 Timmys는 더 빨리 항복하고 더 자주 도주합니다. Chads와 GigaChads는 더 오래 버티며 싸웁니다. SAIN이 없으면 효과가 없습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "SAIN: use suppression",
+      "source_display_name": "SAIN: use suppression",
+      "source_description": "Counts SAIN's suppression level as well as the game's own incoming-fire signal (the higher one is used). No effect without SAIN.",
+      "translation_display_name": "SAIN 제압도 반영",
+      "translation_description": "게임 자체의 피격·사격 위협 신호와 SAIN의 제압도를 함께 고려하며, 둘 중 높은 값을 사용합니다. SAIN이 없으면 효과가 없습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "SAIN: take control while held",
+      "source_display_name": "SAIN: take control while held",
+      "source_description": "SAIN would keep steering a bot whose SAIN layer was active when he gave up. On: SAIN is told to stand down while he is held. No effect without SAIN.",
+      "translation_display_name": "포로 상태에서 SAIN 제어 중단",
+      "translation_description": "AI가 항복할 때 SAIN 행동 레이어가 활성화되어 있으면 SAIN이 계속 그 AI를 조종할 수 있습니다. 켜면 포로로 붙잡힌 동안 SAIN에 제어 중단을 요청합니다. SAIN이 없으면 효과가 없습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Pause while a bot is asleep",
+      "source_display_name": "Pause while a bot is asleep",
+      "source_description": "If another mod (ORBIT's Ghost Mode) puts a held bot to sleep, he drops any plan to fetch a gun and decides again when he wakes.",
+      "translation_display_name": "AI 수면 중 행동 계획 일시 중지",
+      "translation_description": "다른 모드(예: ORBIT의 고스트 모드)가 붙잡힌 AI를 잠재우면 무기를 찾으러 가려던 계획을 취소하고, 깨어난 뒤 상황을 다시 판단합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "ORBIT: keep encounters awake",
+      "source_display_name": "ORBIT: keep encounters awake",
+      "source_description": "While a bot holds a prisoner, ORBIT is asked not to put those two to sleep, and allowed again when it ends. Nobody is woken up. Needs ORBIT 3.1.1 or later.",
+      "translation_display_name": "ORBIT: 포로 상황에서 수면 방지",
+      "translation_description": "AI가 포로를 붙잡고 있는 동안 ORBIT에 양측을 잠재우지 말도록 요청하고, 상황이 끝나면 다시 수면을 허용합니다. 잠든 AI를 강제로 깨우지는 않습니다. ORBIT 3.1.1 이상이 필요합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Disarmed bots know they are unarmed",
+      "source_display_name": "Disarmed bots know they are unarmed",
+      "source_description": "The game keeps treating a bot's dropped gun as his loaded weapon, so other AI (SAIN) sent disarmed men to fight or throw grenades. On: a bot this mod disarmed reads as having no ammo until a gun is back in his hands.",
+      "translation_display_name": "무장 해제된 AI의 무기 상태 보정",
+      "translation_description": "게임이 AI가 버린 총을 여전히 장전된 무기로 취급하여 다른 AI 시스템(예: SAIN)이 무장 해제된 AI를 전투에 투입하거나 수류탄을 던지도록 지시하는 문제가 있습니다. 켜면 이 모드가 무장 해제한 AI는 총을 다시 손에 쥘 때까지 탄약이 없는 것으로 판정됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Surrender layer priority (restart)",
+      "source_display_name": "Surrender layer priority (restart)",
+      "source_description": "BigBrain priority of a held bot's behaviour. SAIN uses 20-24 and 80, ORBIT 19. Needs a game restart.",
+      "translation_display_name": "항복 행동 레이어 우선순위(재시작 필요)",
+      "translation_description": "붙잡힌 AI의 행동에 사용하는 BigBrain 우선순위입니다. SAIN은 20~24와 80, ORBIT은 19를 사용합니다. 게임을 재시작해야 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Captor layer priority (restart)",
+      "source_display_name": "Captor layer priority (restart)",
+      "source_description": "BigBrain priority of a bot guarding a prisoner: below SAIN's avoid-threat layer (80) and the surrender layer, above SAIN's combat layers (20-24). Needs a game restart.",
+      "translation_display_name": "포로 감시 행동 레이어 우선순위(재시작 필요)",
+      "translation_description": "포로를 감시하는 AI의 BigBrain 우선순위입니다. SAIN의 위협 회피 레이어(80)와 항복 레이어보다 낮고, SAIN의 전투 레이어(20~24)보다 높아야 합니다. 게임을 재시작해야 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Scav base chance",
+      "source_display_name": "Scav base chance",
+      "source_description": "How readily Scavs give up: at full pressure an average Scav surrenders about 1 check in 6. Scaled by pressure, nerve, personality, kit and experience.",
+      "translation_display_name": "스캐브 기본 항복 확률",
+      "translation_description": "스캐브가 얼마나 쉽게 항복하는지 설정합니다. 압박도가 최대일 때 평균적인 스캐브는 판정 약 6회 중 1회꼴로 항복합니다. 압박도, 담력, 성격, 장비 및 경험치에 따라 조정됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "PMC base chance",
+      "source_display_name": "PMC base chance",
+      "source_description": "How readily PMCs give up: about a third of a Scav's odds.",
+      "translation_display_name": "PMC 기본 항복 확률",
+      "translation_description": "PMC의 항복 가능성을 설정합니다. 스캐브 항복 확률의 약 3분의 1입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Boss base chance",
+      "source_display_name": "Boss base chance",
+      "source_description": "Boss followers; only with Bosses can surrender on (section 1). Bosses themselves use the last survivor settings below.",
+      "translation_display_name": "보스 호위병 기본 항복 확률",
+      "translation_description": "보스 호위병에게 적용됩니다. 1번 분류에서 '보스 항복 허용'을 켜야 작동합니다. 보스 자신에게는 아래의 최후 생존자 설정이 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Boss last survivor can surrender",
+      "source_display_name": "Boss last survivor can surrender",
+      "source_description": "A boss never gives up while any of his guards may still be alive (far away, asleep or despawned counts as alive). Once every guard is confirmed dead he may consider it. A boss who spawned alone never does. Needs Bosses can surrender on (section 1).",
+      "translation_display_name": "보스 최후 생존 시 항복 허용",
+      "translation_description": "호위병이 한 명이라도 살아 있을 가능성이 있으면 보스는 항복하지 않습니다(멀리 있거나 잠들었거나 사라진 호위병도 생존으로 간주). 모든 호위병의 사망이 확인되면 항복을 고려할 수 있습니다. 처음부터 혼자 등장한 보스는 항복하지 않습니다. 1번 분류에서 '보스 항복 허용'을 켜야 합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Boss last survivor chance",
+      "source_display_name": "Boss last survivor chance",
+      "source_description": "Highest chance of a lone boss giving up, at full stress (badly hurt, pinned down, out of ammo); nerve, personality and experience lower it. He weighs it at most 3 times per raid, each time only if he is clearly worse off than when he last refused.",
+      "translation_display_name": "최후 생존 보스의 항복 확률",
+      "translation_description": "혼자 남은 보스가 심각한 부상, 제압 또는 탄약 부족 등 극도의 압박을 받을 때 적용되는 최대 항복 확률입니다. 담력, 성격, 경험치에 따라 낮아집니다. 레이드당 최대 3회만 검토하며, 이전에 항복을 거부했을 때보다 상황이 확실히 나빠진 경우에만 다시 판단합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Chance against bots",
+      "source_display_name": "Chance against bots",
+      "source_description": "Multiplies the chance of giving up when the threat is a bot instead of you (you: 1).",
+      "translation_display_name": "AI에게 항복할 확률 배율",
+      "translation_description": "위협 대상이 플레이어가 아닌 AI일 때 항복 확률에 곱하는 값입니다. 플레이어 대상의 배율은 1입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Reasons needed",
+      "source_display_name": "Reasons needed",
+      "source_description": "How many separate reasons must apply at once (injury, ammo, fire, being outnumbered, losing his squad). Severe injury, being pinned down or a Stop demand count on their own.",
+      "translation_display_name": "항복에 필요한 요인 수",
+      "translation_description": "부상, 탄약 부족, 사격 위협, 수적 열세, 분대원 손실 가운데 동시에 충족해야 하는 서로 다른 요인의 수입니다. 심각한 부상, 강한 제압 또는 정지 명령은 각각 하나만으로도 충분한 요인이 됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Cooldown after a surrender (s)",
+      "source_display_name": "Cooldown after a surrender (s)",
+      "source_description": "Once he is fighting again, how long before he can give up again.",
+      "translation_display_name": "항복 후 재항복 대기시간(초)",
+      "translation_description": "AI가 다시 전투를 시작한 뒤, 또다시 항복할 수 있을 때까지 기다리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Bolt when shot",
+      "source_display_name": "Bolt when shot",
+      "source_description": "Hit while his hands are up, by anyone: he runs.",
+      "translation_display_name": "항복 중 피격 시 도주",
+      "translation_description": "양손을 든 상태에서 누구에게든 총격을 당하면 도망칩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Hits ignored after giving up (s)",
+      "source_display_name": "Hits ignored after giving up (s)",
+      "source_description": "A man hit this soon after dropping his gun was shot by someone who hadn't seen his hands go up yet: he stays down instead of bolting. Later hits still make him run.",
+      "translation_display_name": "항복 직후 피격 무시 시간(초)",
+      "translation_description": "총을 버린 직후에는 항복한 모습을 아직 못 본 상대가 쐈다고 간주해 도주하지 않고 항복 상태를 유지합니다. 이 시간이 지난 뒤 공격받으면 도망칩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Fast weapon drop",
+      "source_display_name": "Fast weapon drop",
+      "source_description": "Empties his hands with the game's quick holster before throwing the gun. Off: the normal holster animation.",
+      "translation_display_name": "빠른 무기 투하",
+      "translation_description": "게임의 빠른 무기 집어넣기 동작으로 손을 비운 뒤 총을 던집니다. 끄면 일반적인 무기 집어넣기 애니메이션을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Cut a reload short",
+      "source_display_name": "Cut a reload short",
+      "source_description": "A reload in progress would hold up the drop. On: it is finished at once (as the game does for bots) and the gun drops. Off: he finishes the reload first.",
+      "translation_display_name": "장전 동작 즉시 마무리",
+      "translation_description": "장전 중이면 무기를 버리는 동작이 지연됩니다. 켜면 게임의 AI 처리 방식처럼 진행 중인 장전을 즉시 마치고 총을 버립니다. 끄면 장전이 끝날 때까지 기다립니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Nerve min",
+      "source_display_name": "Nerve min",
+      "source_description": "Each bot rolls his nerve once per raid between min and max. High nerve: slower to give up, quicker to try something.",
+      "translation_display_name": "최소 담력",
+      "translation_description": "각 AI는 레이드마다 최소·최대값 사이에서 담력 수치를 한 번 정합니다. 담력이 높을수록 항복이 늦고 다른 행동을 시도하는 속도가 빨라집니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Nerve max",
+      "source_display_name": "Nerve max",
+      "source_description": "Upper end of the nerve roll.",
+      "translation_display_name": "최대 담력",
+      "translation_description": "레이드 시작 시 결정되는 담력 수치의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "High nerve from",
+      "source_display_name": "High nerve from",
+      "source_description": "Bots at or above this nerve come back with only a knife if they find no gun.",
+      "translation_display_name": "높은 담력 판정 기준",
+      "translation_description": "담력이 이 값 이상인 AI는 총을 찾지 못해도 칼만 들고 다시 전투에 나설 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Check every (s)",
+      "source_display_name": "Check every (s)",
+      "source_description": "How often each bot in a fight weighs giving up (a hit or near miss brings the next check forward).",
+      "translation_display_name": "항복 판단 주기(초)",
+      "translation_description": "전투 중인 AI가 항복할지 다시 판단하는 주기입니다. 피격되거나 탄환이 가까이 스치면 다음 판단 시점이 앞당겨집니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Recheck after a hit (s)",
+      "source_display_name": "Recheck after a hit (s)",
+      "source_description": "Being hit or shot at brings his next check forward to this soon (at most every 0.8 s).",
+      "translation_display_name": "피격 후 재판단 지연(초)",
+      "translation_description": "피격되거나 사격을 받으면 이 시간 뒤에 다시 항복 여부를 판단합니다. 다만 판정은 최대 0.8초마다 한 번씩만 이루어집니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Threat seen within (s)",
+      "source_display_name": "Threat seen within (s)",
+      "source_description": "He only gives up to a threat he sees now, saw this recently, or is under fire from while he knows of him.",
+      "translation_display_name": "위협 목격 유효시간(초)",
+      "translation_description": "현재 보이는 상대, 최근 이 시간 안에 목격한 상대, 또는 위치를 알고 있고 자신을 사격 중인 상대에게만 항복합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Nerve resistance",
+      "source_display_name": "Nerve resistance",
+      "source_description": "How much nerve holds him back. 1: a bot with full nerve never gives up.",
+      "translation_display_name": "담력에 의한 항복 억제 정도",
+      "translation_description": "담력이 항복을 얼마나 억제하는지 설정합니다. 1이면 담력이 최대인 AI는 절대 항복하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Chance starts at pressure",
+      "source_display_name": "Chance starts at pressure",
+      "source_description": "Below this pressure the chance is 0; it rises to the full base chance at pressure 1.",
+      "translation_display_name": "항복 확률 발생 압박도",
+      "translation_description": "압박도가 이 값 미만이면 항복 확률은 0이며, 압박도가 1이 되면 기본 항복 확률에 도달합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Scav pressure needed",
+      "source_display_name": "Scav pressure needed",
+      "source_description": "Pressure a Scav needs (with enough reasons) before he rolls at all.",
+      "translation_display_name": "스캐브의 항복 판단 압박도",
+      "translation_description": "스캐브가 항복 확률 판정을 시작하는 최소 압박도입니다. 필요한 항복 요인 수를 이미 충족해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Scav max chance",
+      "source_display_name": "Scav max chance",
+      "source_description": "Cap on a Scav's chance per check, after everything.",
+      "translation_display_name": "스캐브 최대 항복 확률",
+      "translation_description": "모든 요인을 반영한 뒤 스캐브가 한 번의 판정에서 가질 수 있는 항복 확률의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "PMC pressure needed",
+      "source_display_name": "PMC pressure needed",
+      "source_description": "Pressure a PMC needs before he rolls at all.",
+      "translation_display_name": "PMC의 항복 판단 압박도",
+      "translation_description": "PMC가 항복 확률 판정을 시작하는 최소 압박도입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "PMC max chance",
+      "source_display_name": "PMC max chance",
+      "source_description": "Cap on a PMC's chance per check.",
+      "translation_display_name": "PMC 최대 항복 확률",
+      "translation_description": "PMC가 한 번의 판정에서 가질 수 있는 항복 확률의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Boss pressure needed",
+      "source_display_name": "Boss pressure needed",
+      "source_description": "Pressure a boss or follower needs before he rolls at all.",
+      "translation_display_name": "보스·호위병의 항복 판단 압박도",
+      "translation_description": "보스나 호위병이 항복 확률 판정을 시작하는 최소 압박도입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Boss max chance",
+      "source_display_name": "Boss max chance",
+      "source_description": "Cap on a boss's or follower's chance per check.",
+      "translation_display_name": "보스·호위병 최대 항복 확률",
+      "translation_description": "보스나 호위병이 한 번의 판정에서 가질 수 있는 항복 확률의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Personality multiplier min",
+      "source_display_name": "Personality multiplier min",
+      "source_description": "Applied to the bravest SAIN personalities.",
+      "translation_display_name": "성격 배율 최솟값",
+      "translation_description": "SAIN에서 가장 용감한 성격 유형에 적용하는 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Personality multiplier max",
+      "source_display_name": "Personality multiplier max",
+      "source_description": "Applied to Cowards.",
+      "translation_display_name": "성격 배율 최댓값",
+      "translation_description": "SAIN의 Cowards 성격 유형에 적용하는 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Armour confidence",
+      "source_display_name": "Armour confidence",
+      "source_description": "How much class 6 armour dulls the fear of incoming fire and being outnumbered. Never removes it.",
+      "translation_display_name": "방탄복에 따른 자신감",
+      "translation_description": "6등급 방탄복이 적의 사격과 수적 열세에 대한 두려움을 줄이는 정도입니다. 두려움이 완전히 사라지지는 않습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Kit value weight",
+      "source_display_name": "Kit value weight",
+      "source_description": "A man with expensive kit has more to lose: up to this much more willing to give up.",
+      "translation_display_name": "장비 가치 반영 가중치",
+      "translation_description": "고가 장비를 잃을 위험 때문에 항복할 가능성이 높아지는 정도입니다. 이 값만큼 항복 성향이 높아질 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Kit value full at (roubles)",
+      "source_display_name": "Kit value full at (roubles)",
+      "source_description": "Handbook value of everything he carries for the full kit value weight.",
+      "translation_display_name": "장비 가치 최대 반영 기준(루블)",
+      "translation_description": "장비 가치 가중치를 최대로 적용할 때 기준이 되는 소지품 전체의 핸드북 가격입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Experience composure",
+      "source_display_name": "Experience composure",
+      "source_description": "Level and difficulty make him calmer: up to this much less likely to give up. Never immune.",
+      "translation_display_name": "경험에 따른 침착함",
+      "translation_description": "레벨과 난이도가 높을수록 침착해져 항복 확률이 최대 이 값만큼 낮아집니다. 항복 가능성이 완전히 없어지지는 않습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Re-value kit every (s)",
+      "source_display_name": "Re-value kit every (s)",
+      "source_description": "How often the value of a bot's kit is looked up again.",
+      "translation_display_name": "장비 가치 재평가 주기(초)",
+      "translation_description": "AI가 소지한 장비의 가치를 다시 계산하는 주기입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Hurt below (health)",
+      "source_display_name": "Hurt below (health)",
+      "source_description": "Health fraction where injury starts to count (a little at first, fully near death).",
+      "translation_display_name": "부상 판정 체력 비율",
+      "translation_description": "체력 비율이 이 값 아래로 내려가면 부상이 압박도에 반영되기 시작합니다. 처음에는 영향이 작지만 죽음에 가까워질수록 커집니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Head or thorax below (health)",
+      "source_display_name": "Head or thorax below (health)",
+      "source_description": "Injury also counts a badly hurt head or thorax, a destroyed limb and bleeding; the worst of these is used.",
+      "translation_display_name": "머리·흉부 부상 판정 체력 비율",
+      "translation_description": "머리나 흉부의 심각한 부상뿐 아니라 파괴된 팔다리와 출혈도 계산하며, 그중 가장 심각한 상태를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Severe injury from",
+      "source_display_name": "Severe injury from",
+      "source_description": "Injury this bad is a reason on its own (still a roll, still nerve and personality).",
+      "translation_display_name": "심각한 부상 판정 기준",
+      "translation_description": "부상 정도가 이 수준에 도달하면 단독으로 항복 사유가 됩니다. 항복 확률 판정과 담력·성격 보정은 여전히 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Severe injury pressure floor",
+      "source_display_name": "Severe injury pressure floor",
+      "source_description": "Pressure is at least this while he is severely injured.",
+      "translation_display_name": "심각한 부상 시 최소 압박도",
+      "translation_description": "심각한 부상 상태에서는 압박도가 적어도 이 값 이상으로 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Severe injury chance boost",
+      "source_display_name": "Severe injury chance boost",
+      "source_description": "Multiplies the chance per check while severely injured.",
+      "translation_display_name": "심각한 부상 시 항복 확률 배율",
+      "translation_description": "심각한 부상을 입었을 때 각 항복 판정의 확률에 곱하는 값입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Weight: injury",
+      "source_display_name": "Weight: injury",
+      "source_description": "How much injury adds to pressure.",
+      "translation_display_name": "압박도 가중치: 부상",
+      "translation_description": "부상으로 압박도가 얼마나 높아지는지 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Weight: out of ammo",
+      "source_display_name": "Weight: out of ammo",
+      "source_description": "No rounds left for his gun and none to reload, or no gun at all.",
+      "translation_display_name": "압박도 가중치: 탄약 부족",
+      "translation_description": "총에 탄이 남지 않았고 재장전할 탄약도 없거나, 총 자체가 없는 상태를 반영합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Weight: suppression",
+      "source_display_name": "Weight: suppression",
+      "source_description": "Incoming fire: hits and shots passing close to him.",
+      "translation_display_name": "압박도 가중치: 제압 사격",
+      "translation_description": "명중탄과 가까이 지나간 탄환 등 적의 사격으로 받는 압박을 반영합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Suppression half-life (s)",
+      "source_display_name": "Suppression half-life (s)",
+      "source_description": "How fast the effect of incoming fire fades.",
+      "translation_display_name": "제압 효과 반감 시간(초)",
+      "translation_description": "적의 사격으로 인한 제압 효과가 얼마나 빨리 사라지는지 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Full suppression at (shots)",
+      "source_display_name": "Full suppression at (shots)",
+      "source_description": "Recent shots at him for the full suppression weight. One stray shot counts for little.",
+      "translation_display_name": "최대 제압 효과에 필요한 사격 횟수",
+      "translation_description": "최근 자신을 향해 발사된 탄환이 이 수에 도달하면 제압 가중치가 최대로 적용됩니다. 우발적으로 한 발만 날아온 경우에는 영향이 작습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Pinned down from",
+      "source_display_name": "Pinned down from",
+      "source_description": "Suppression this heavy is a reason on its own, like severe injury. 1.1 turns it off.",
+      "translation_display_name": "강한 제압 상태 판정 기준",
+      "translation_description": "제압도가 이 값 이상이면 심각한 부상처럼 단독으로 항복 사유가 됩니다. 1.1로 설정하면 이 판정을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Pinned down pressure floor",
+      "source_display_name": "Pinned down pressure floor",
+      "source_description": "Pressure is at least this while he is pinned down.",
+      "translation_display_name": "강한 제압 상태의 최소 압박도",
+      "translation_description": "강하게 제압당한 동안 압박도가 적어도 이 값 이상으로 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Near miss within (m)",
+      "source_display_name": "Near miss within (m)",
+      "source_description": "An enemy shot passing this close to him (nothing solid in between) counts as fire at him; closer counts more.",
+      "translation_display_name": "근접 탄환 판정 거리(m)",
+      "translation_description": "적의 탄환이 이 거리 안을 지나가고 사이에 장애물이 없으면 사격을 받은 것으로 간주합니다. 더 가까이 지나갈수록 영향이 커집니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Near miss checked up to (m)",
+      "source_display_name": "Near miss checked up to (m)",
+      "source_description": "Shots from farther away than this are not checked for near misses.",
+      "translation_display_name": "근접 탄환 검사 최대 거리(m)",
+      "translation_description": "이보다 멀리서 발사된 탄환은 근접 통과 여부를 검사하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Weight: outnumbered",
+      "source_display_name": "Weight: outnumbered",
+      "source_description": "How much being outnumbered adds to pressure.",
+      "translation_display_name": "압박도 가중치: 수적 열세",
+      "translation_description": "수적 열세가 압박도를 얼마나 높이는지 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Fully outnumbered at",
+      "source_display_name": "Fully outnumbered at",
+      "source_description": "Enemies per friendly (counting himself) for the full outnumbered weight.",
+      "translation_display_name": "최대 수적 열세 판정 비율",
+      "translation_description": "아군 1명당 적의 수가 이 비율이면 수적 열세 가중치가 최대로 적용됩니다. 아군 수에는 AI 자신도 포함됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Enemy counts for (s)",
+      "source_display_name": "Enemy counts for (s)",
+      "source_description": "An enemy he saw this recently counts toward being outnumbered.",
+      "translation_display_name": "적 목격 기억시간(초)",
+      "translation_description": "최근 이 시간 안에 목격한 적을 수적 열세 계산에 포함합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Weight: squad",
+      "source_display_name": "Weight: squad",
+      "source_description": "Squadmates killed recently, or his squad alive but none of them close.",
+      "translation_display_name": "압박도 가중치: 분대 상황",
+      "translation_description": "최근 사망한 분대원이 있거나 분대원이 살아 있어도 근처에 아무도 없는 상황을 반영합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Squad loss counts for (s)",
+      "source_display_name": "Squad loss counts for (s)",
+      "source_description": "How long a dead squadmate weighs on him.",
+      "translation_display_name": "분대원 사망 영향 유지시간(초)",
+      "translation_description": "분대원 사망으로 인한 압박을 유지하는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Squad too far away",
+      "source_display_name": "Squad too far away",
+      "source_description": "Squad factor when his squad is alive but nobody is within the ally radius.",
+      "translation_display_name": "분대원 원거리 이탈 반영값",
+      "translation_description": "분대원들이 살아 있지만 아군 판정 반경 안에 아무도 없을 때 적용하는 분대 관련 계수입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Allies within (m)",
+      "source_display_name": "Allies within (m)",
+      "source_description": "Squadmates closer than this count as near him.",
+      "translation_display_name": "아군 근접 판정 거리(m)",
+      "translation_description": "이 거리 안에 있는 분대원은 가까이 있는 것으로 간주합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Acknowledged within (m)",
+      "source_display_name": "Acknowledged within (m)",
+      "source_description": "You take his surrender by coming this close in sight, aiming at him for a moment, or giving an order. A bot takes it by taking custody.",
+      "translation_display_name": "항복 수락 거리(m)",
+      "translation_description": "플레이어는 시야가 확보된 상태에서 이 거리 안으로 접근하거나, 잠시 조준하거나, 명령을 내리면 항복을 수락합니다. 다른 AI는 포로의 관리권을 넘겨받으면 항복을 수락합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Unanswered surrender min (s)",
+      "source_display_name": "Unanswered surrender min (s)",
+      "source_description": "Nobody has taken his surrender: he stays compliant this long (longer while someone closes in), then looks after himself.",
+      "translation_display_name": "미수락 항복 유지 최소시간(초)",
+      "translation_description": "아무도 항복을 받아주지 않으면 이 시간 동안 복종 상태를 유지하다가 스스로 행동을 결정합니다. 누군가 다가오는 중이면 더 오래 기다립니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Unanswered surrender max (s)",
+      "source_display_name": "Unanswered surrender max (s)",
+      "source_description": "Upper end of the unanswered wait.",
+      "translation_display_name": "미수락 항복 유지 최대시간(초)",
+      "translation_description": "항복을 받아주지 않았을 때 기다리는 시간의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Surrender",
+      "key": "Drop retry after (s)",
+      "source_display_name": "Drop retry after (s)",
+      "source_description": "If the game hasn't emptied his hands by then, the drop is checked and asked again. After 3 tries he fights instead.",
+      "translation_display_name": "무기 투하 재시도 대기시간(초)",
+      "translation_description": "이 시간이 지나도 게임이 AI의 손을 비우지 못하면 무기 투하 상태를 다시 확인하고 투하를 재요청합니다. 세 번 시도해도 실패하면 다시 전투를 시작합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Take prisoner chance",
+      "source_display_name": "Take prisoner chance",
+      "source_description": "When guarding him is practical (gun with rounds, not under fire, no other threat in sight, prisoner in sight and close): the chance the bot takes custody, before personality.",
+      "translation_display_name": "포로 확보 확률",
+      "translation_description": "포로를 감시할 여건이 될 때(탄약이 든 총이 있고, 사격을 받고 있지 않으며, 눈앞에 다른 위협이 없고, 항복한 사람이 가까이 보일 때), 성격을 고려하기 전에 AI가 포로로 확보할 기본 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Spare chance",
+      "source_display_name": "Spare chance",
+      "source_description": "Not taking custody: the chance he still holds his fire instead of fighting on. Being unable to guard a man never by itself means killing him.",
+      "translation_display_name": "살려줄 확률",
+      "translation_description": "포로로 확보하지 않을 때, 계속 싸우는 대신 사격을 중지할 확률입니다. 포로를 감시할 수 없다는 이유만으로 그를 죽이는 것은 아닙니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Ignore surrenders",
+      "source_display_name": "Ignore surrenders",
+      "source_description": "A bot may decide a man giving up to him isn't worth his time: no custody, no orders, no walk over for gear, no fight. He holds fire and goes on with his raid. The man soon notices, lowers his hands, takes his gun back if he safely can (or moves to safety), and the two leave each other be for a while. Other bots still guarding the man keep him covered.",
+      "translation_display_name": "항복 무시 허용",
+      "translation_description": "AI는 항복한 상대에게 시간을 쓸 가치가 없다고 판단할 수 있습니다. 이때 포로로 잡거나 명령하거나 장비를 주우러 가지 않으며, 싸우지도 않고 사격을 중지한 채 레이드를 계속합니다. 항복한 상대는 잠시 뒤 이를 알아차리고 손을 내린 후, 안전하면 총을 되찾거나 안전한 곳으로 이동합니다. 양측은 한동안 서로를 건드리지 않습니다. 다른 AI가 여전히 그를 감시 중이라면 엄호는 계속됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Ignore chance",
+      "source_display_name": "Ignore chance",
+      "source_description": "Base chance a bot ignores a surrender, rolled once before he decides anything else.",
+      "translation_display_name": "항복 무시 확률",
+      "translation_description": "AI가 다른 결정을 내리기 전에 한 번 판정하는 항복 무시 기본 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Ignore: personality and situation",
+      "source_display_name": "Ignore: personality and situation",
+      "source_description": "0: every bot uses the plain ignore chance. 1: full influence. Bold or timid bots, a bot busy with another threat, far away or unable to guard ignore more; careful ones, looters, rivals and men with valuable kit get more attention. Never a man who hurt him.",
+      "translation_display_name": "항복 무시: 성격·상황 영향",
+      "translation_description": "0이면 모든 AI가 기본 무시 확률을 사용하고, 1이면 성격과 상황의 영향을 온전히 받습니다. 대담하거나 소심한 AI, 다른 위협에 대응 중이거나 멀리 떨어져 있거나 감시가 어려운 AI는 항복을 더 자주 무시합니다. 신중한 AI나 전리품을 노리는 AI는 상대가 경쟁 세력이거나 값비싼 장비를 갖고 있을 때 더 주의를 기울입니다. 자신을 다치게 한 상대의 항복은 무시하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Truce after an ignored surrender (s)",
+      "source_display_name": "Truce after an ignored surrender (s)",
+      "source_description": "After an ignored surrender the man and that bot (and the squadmates who held fire) don't fire at each other for this long, armed or not, so a target left over from the fight can't start a firefight. Ends at once if either hits the other. 0: no truce.",
+      "translation_display_name": "무시한 항복 이후 휴전 시간(초)",
+      "translation_description": "항복을 무시한 뒤 이 시간 동안 항복한 사람과 해당 AI(및 사격을 중지한 분대원)는 무장 여부와 관계없이 서로 사격하지 않습니다. 이전 교전에서 남은 공격 대상 정보가 재교전을 일으키지 않도록 합니다. 어느 한쪽이 상대를 맞히면 즉시 종료됩니다. 0이면 휴전하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Bot-held prisoners at once",
+      "source_display_name": "Bot-held prisoners at once",
+      "source_description": "Across the map. Further surrenders to bots are spared or refused instead of taken.",
+      "translation_display_name": "AI가 동시에 확보할 수 있는 포로 수",
+      "translation_description": "맵 전체에서 AI가 동시에 붙잡아 둘 수 있는 포로 수입니다. 한도를 넘어서 AI에게 항복한 상대는 포로로 잡히는 대신 살려주거나 항복을 거부당합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Hold time min (s)",
+      "source_display_name": "Hold time min (s)",
+      "source_description": "How long a bot keeps a prisoner before letting him go (or earlier, by his plan). Never indefinite.",
+      "translation_display_name": "포로 감시 최소 시간(초)",
+      "translation_description": "AI가 포로를 풀어주기 전까지 붙잡아 두는 최소 시간입니다. 계획에 따라 더 일찍 풀어줄 수 있으며, 무기한 감금하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Hold time max (s)",
+      "source_display_name": "Hold time max (s)",
+      "source_description": "Upper end of the hold time.",
+      "translation_display_name": "포로 감시 최대 시간(초)",
+      "translation_description": "포로를 붙잡아 두는 시간의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Your allies make bots surrender",
+      "source_display_name": "Your allies make bots surrender",
+      "source_description": "Bots on your side can make a bot give up and hold fire, but never guard him themselves; you can take over their prisoner with the order menu.",
+      "translation_display_name": "아군의 적 AI 항복 유도",
+      "translation_description": "아군 AI도 다른 AI를 항복시키고 사격을 중지하게 할 수 있지만, 직접 포로를 감시하지는 않습니다. 플레이어는 명령 메뉴로 해당 포로의 통제를 넘겨받을 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captors end encounters on their own",
+      "source_display_name": "Captors end encounters on their own",
+      "source_description": "Once done with a prisoner (disarmed, gear taken), a bot decides what next: tell him to go, walk away, or leave a squadmate to watch him. Off: every encounter waits for the hold time and ends with a Leave order.",
+      "translation_display_name": "AI의 자율적인 포로 통제 종료",
+      "translation_description": "포로의 무장을 해제하거나 장비를 확보하는 등 할 일을 마치면 AI가 다음 행동을 결정합니다. 포로를 보내거나, 자리를 떠나거나, 분대원에게 감시를 맡길 수 있습니다. 끄면 모든 포로 통제가 감시 시간이 끝날 때까지 이어지고 '떠나라' 명령으로 종료됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Squadmate may stay behind",
+      "source_display_name": "Squadmate may stay behind",
+      "source_description": "A captor walking away may hand his prisoner to the squadmate covering him; the squad moves on and the guard follows a little later.",
+      "translation_display_name": "분대원의 잔류 감시 허용",
+      "translation_description": "포로를 두고 떠나는 AI가 엄호 중인 분대원에게 포로를 넘길 수 있습니다. 나머지 분대는 이동하고 감시병은 잠시 뒤 합류합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captors take dropped gear",
+      "source_display_name": "Captors take dropped gear",
+      "source_description": "A bot captor weighs what his prisoner dropped (value, gaps in his own kit, room, safety, his nature) and may take some, all or nothing. Real inventory moves only.",
+      "translation_display_name": "AI의 투하 장비 회수",
+      "translation_description": "포로가 버린 장비의 가치, AI에게 부족한 장비, 수납 공간, 안전, 성향을 고려해 일부 또는 전부를 가져가거나 아무것도 가져가지 않을 수 있습니다. 실제 인벤토리의 아이템만 옮깁니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captors demand gear",
+      "source_display_name": "Captors demand gear",
+      "source_description": "A captor without body armour, a rig or a backpack may order his prisoner to drop one that fits him and is worth having, then picks it up.",
+      "translation_display_name": "AI의 장비 투하 요구",
+      "translation_description": "방탄복, 전술 조끼 또는 배낭이 없는 AI는 포로에게 자신에게 맞고 쓸 만한 장비를 내려놓으라고 명령한 뒤 주울 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Kneel order chance",
+      "source_display_name": "Kneel order chance",
+      "source_description": "Chance a captor's plan orders his prisoner onto his knees (needs Kneel on Get down, section 5).",
+      "translation_display_name": "무릎 꿇기 명령 확률",
+      "translation_description": "포로 통제 계획에 무릎 꿇기 명령을 포함할 확률입니다(5번 분류의 '엎드려 명령 시 무릎 꿇기' 설정 필요).",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Hands on head order chance",
+      "source_display_name": "Hands on head order chance",
+      "source_description": "Chance a captor's plan includes Hands on head once the prisoner is disarmed.",
+      "translation_display_name": "머리 위로 손 올리기 명령 확률",
+      "translation_description": "포로의 무장을 해제한 뒤 통제 계획에 '머리 위로 손 올려' 명령을 포함할 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Turn around order chance",
+      "source_display_name": "Turn around order chance",
+      "source_description": "Chance a captor's plan includes Turn around (before he takes the prisoner's gear, or to keep him looking away).",
+      "translation_display_name": "뒤돌기 명령 확률",
+      "translation_description": "포로의 장비를 가져가기 전이나 시선을 다른 방향으로 돌리게 할 때 통제 계획에 '뒤돌아' 명령을 포함할 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Close in chance",
+      "source_display_name": "Close in chance",
+      "source_description": "Chance (once per custody) a captor walks closer to a disarmed prisoner to give orders and control him. Only with nothing threatening him; stops on any threat.",
+      "translation_display_name": "포로에게 접근할 확률",
+      "translation_description": "포로 통제 중 한 번 판정하여, AI가 무장 해제된 포로에게 다가가 명령하고 통제할 확률입니다. 위협이 없을 때만 접근하며, 위협이 생기면 중단합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Lethal intent chance",
+      "source_display_name": "Lethal intent chance",
+      "source_description": "Base chance, decided once when a bot takes custody, that he means to shoot the man when he is done with him, even if he complies. More for aggressive personalities and rivals, less for timid ones.",
+      "translation_display_name": "포로 처형 의도 확률",
+      "translation_description": "AI가 포로를 확보할 때 한 번 결정하는 기본 확률입니다. 포로가 명령에 따르더라도 할 일을 마친 뒤 사살할 의도를 가질 수 있습니다. 공격적인 성격이거나 경쟁 세력인 경우 높아지고, 소심한 경우 낮아집니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Fire at a runner chance",
+      "source_display_name": "Fire at a runner chance",
+      "source_description": "Base chance a captor opens fire on a prisoner who runs from custody unarmed instead of letting him go. A man going for a weapon is always fought.",
+      "translation_display_name": "도주 포로 사격 확률",
+      "translation_description": "무장하지 않은 포로가 도주할 때, 그냥 보내는 대신 사격할 기본 확률입니다. 포로가 무기를 집으려 하면 항상 교전합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Squad holds fire",
+      "source_display_name": "Squad holds fire",
+      "source_description": "When a bot takes, spares or ignores a prisoner, his nearby squadmates hold their fire at that man too. Every other enemy is fought as normal.",
+      "translation_display_name": "분대원의 사격 중지",
+      "translation_description": "AI가 포로를 확보하거나 살려주거나 항복을 무시하면 근처 분대원도 그 포로에게 사격하지 않습니다. 다른 적과는 평소처럼 교전합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Other bots may spare him",
+      "source_display_name": "Other bots may spare him",
+      "source_description": "Bots outside the captor's squad who see a man with his hands up decide for themselves: hold fire, ignore him for another threat, let him leave, or fight.",
+      "translation_display_name": "다른 AI의 항복자 보호 허용",
+      "translation_description": "포로를 붙잡은 AI의 분대에 속하지 않은 AI도 손을 든 상대를 보면 스스로 사격 중지, 무시, 떠나보내기, 교전 여부를 결정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Squadmate covers the captor",
+      "source_display_name": "Squadmate covers the captor",
+      "source_description": "One free squadmate takes a spot to the side and covers the prisoner while the captor works. Never one of your allies.",
+      "translation_display_name": "분대원의 포로 엄호",
+      "translation_description": "여유가 있는 분대원 한 명이 옆쪽 위치를 잡아, 포로를 통제하는 AI를 대신해 포로를 엄호합니다. 플레이어의 아군은 이 역할을 맡지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captors keep their gun on the prisoner",
+      "source_display_name": "Captors keep their gun on the prisoner",
+      "source_description": "A bot captor raises his sights onto his prisoner and keeps them there longer the more dangerous he judges him (close, moving, armed, hands coming down), lowering to the ready in between. Off: he only watches him.",
+      "translation_display_name": "AI의 포로 조준 유지",
+      "translation_description": "AI는 포로를 조준하고, 위험하다고 판단할수록(가까움, 움직임, 무장, 손을 내림) 더 오래 조준을 유지합니다. 그 사이에는 총을 준비 자세로 내립니다. 끄면 포로를 감시만 합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captor aim: time raised at low threat (s)",
+      "source_display_name": "Captor aim: time raised at low threat (s)",
+      "source_description": "How long a captor keeps his sights up on a prisoner he sees as little danger, before lowering to the ready.",
+      "translation_display_name": "낮은 위협에서 조준 유지 시간(초)",
+      "translation_description": "AI가 위험도가 낮다고 보는 포로를 향해 조준을 유지하다 준비 자세로 내리기까지의 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captor aim: time raised at high threat (s)",
+      "source_display_name": "Captor aim: time raised at high threat (s)",
+      "source_description": "How long he keeps them up on a prisoner he sees as dangerous.",
+      "translation_display_name": "높은 위협에서 조준 유지 시간(초)",
+      "translation_description": "AI가 위험하다고 보는 포로를 향해 조준을 유지하는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captor aim: always raised from threat",
+      "source_display_name": "Captor aim: always raised from threat",
+      "source_description": "From this threat (0 to 1) up, the sights never come down. 1: never always raised.",
+      "translation_display_name": "조준을 계속 유지할 위협도",
+      "translation_description": "포로의 위협도가 이 값(0~1) 이상이면 AI는 조준을 내리지 않습니다. 1이면 항상 조준을 유지하는 상태가 발생하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Guard range (m)",
+      "source_display_name": "Guard range (m)",
+      "source_description": "Farther than this a bot won't take custody unless he can walk up to the man. The surrender itself can happen at any range.",
+      "translation_display_name": "포로 확보 거리(미터)",
+      "translation_description": "이 거리보다 멀리 있는 상대는 AI가 직접 접근할 수 있을 때만 포로로 확보합니다. 항복 자체는 거리와 관계없이 발생할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Walk up from (m)",
+      "source_display_name": "Walk up from (m)",
+      "source_description": "A captor farther than his order range walks up along a complete path, only while nothing threatens him. 0: never walks up.",
+      "translation_display_name": "포로에게 접근 시작 거리(미터)",
+      "translation_description": "AI가 명령을 내릴 수 있는 거리보다 멀면, 위협이 없을 때 완성된 이동 경로를 따라 포로에게 접근합니다. 0이면 접근하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Guard distance (m)",
+      "source_display_name": "Guard distance (m)",
+      "source_description": "Where a captor who walks up stops (closer only if he lost sight of the prisoner).",
+      "translation_display_name": "접근 시 정지 거리(미터)",
+      "translation_description": "포로에게 걸어간 AI가 멈추는 거리입니다. 포로를 놓쳐 시야에서 사라졌을 때만 더 가까이 다가갑니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Walk-up speed",
+      "source_display_name": "Walk-up speed",
+      "source_description": "Fraction of his walking speed (never a sprint).",
+      "translation_display_name": "포로 접근 이동속도 비율",
+      "translation_description": "포로에게 접근할 때 평상시 걷기 속도에 적용할 비율입니다. 전력질주하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Close-in distance (m)",
+      "source_display_name": "Close-in distance (m)",
+      "source_description": "Where a captor who closes in stops: out of arm's reach, never on the dropped gun.",
+      "translation_display_name": "근접 통제 정지 거리(미터)",
+      "translation_description": "AI가 포로를 가까이서 통제하려고 다가갈 때 멈추는 거리입니다. 포로의 팔이 닿지 않는 곳에 서며, 버려진 총 위에 서지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Between orders min (s)",
+      "source_display_name": "Between orders min (s)",
+      "source_description": "Time between a bot captor's orders, between min and max.",
+      "translation_display_name": "명령 사이 최소 간격(초)",
+      "translation_description": "AI가 연달아 명령할 때 적용하는 최소 시간 간격입니다. 최소값과 최대값 사이에서 결정됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Between orders max (s)",
+      "source_display_name": "Between orders max (s)",
+      "source_description": "Upper end of the time between orders.",
+      "translation_display_name": "명령 사이 최대 간격(초)",
+      "translation_description": "AI가 연달아 명령할 때 적용하는 시간 간격의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Bot order range (m)",
+      "source_display_name": "Bot order range (m)",
+      "source_description": "A bot only gives an order within this range and in sight.",
+      "translation_display_name": "AI 명령 가능 거리(미터)",
+      "translation_description": "AI는 포로가 이 거리 안에 있고 시야에 들어올 때만 명령을 내립니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Give up custody after busy (s)",
+      "source_display_name": "Give up custody after busy (s)",
+      "source_description": "Pulled into another fight this long, a captor stops guarding; the prisoner is on his own and the hold-fire stays as decided.",
+      "translation_display_name": "교전 중 포로 감시 포기 시간(초)",
+      "translation_description": "다른 교전에 이 시간만큼 끌려들어 가면 AI는 포로 감시를 중단합니다. 포로는 스스로 행동하며, 사격 중지 여부는 이전 결정대로 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Back to guarding after quiet (s)",
+      "source_display_name": "Back to guarding after quiet (s)",
+      "source_description": "After a fight he goes back to guarding once no enemy is in sight and no fire came in for this long.",
+      "translation_display_name": "교전 후 감시 재개 대기시간(초)",
+      "translation_description": "교전이 끝나고 시야에 적이 없으며 이 시간 동안 사격을 받지 않으면 AI가 포로 감시를 재개합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Fight at least (s)",
+      "source_display_name": "Fight at least (s)",
+      "source_description": "Once he turns to a threat he stays on it at least this long (no flip-flopping).",
+      "translation_display_name": "최소 교전 유지 시간(초)",
+      "translation_description": "AI가 위협에 대응하기 시작하면 최소 이 시간 동안 교전에 집중합니다. 적과 포로 사이에서 행동을 반복해서 바꾸지 않도록 합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Captors look around",
+      "source_display_name": "Captors look around",
+      "source_description": "A guarding captor glances away now and then. Each glance is a real opening the prisoner can see.",
+      "translation_display_name": "포로 감시 중 주변 살피기",
+      "translation_description": "포로를 감시하는 AI가 가끔 다른 방향을 살펴봅니다. 그 순간은 포로가 알아차리고 이용할 수 있는 실제 빈틈입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Ending: linger min (s)",
+      "source_display_name": "Ending: linger min (s)",
+      "source_description": "How long a captor stays once nothing is left to do, before the ending he chose (cautious men longer).",
+      "translation_display_name": "통제 종료 전 최소 대기시간(초)",
+      "translation_description": "더 할 일이 없어졌을 때 AI가 선택한 종료 행동을 실행하기 전까지 머무는 최소 시간입니다. 신중한 AI일수록 오래 머무릅니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Ending: linger max (s)",
+      "source_display_name": "Ending: linger max (s)",
+      "source_description": "Upper end of the linger time.",
+      "translation_display_name": "통제 종료 전 최대 대기시간(초)",
+      "translation_description": "통제 종료 전 머무는 시간의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Ending: walk away weight",
+      "source_display_name": "Ending: walk away weight",
+      "source_description": "Base weight of simply walking off (the prisoner is left standing or kneeling) against telling him to go.",
+      "translation_display_name": "통제 종료: 그냥 떠날 가중치",
+      "translation_description": "포로에게 떠나라고 명령하는 대신, 포로가 서 있거나 무릎 꿇은 상태로 남도록 두고 AI가 그냥 떠나는 행동의 기본 가중치입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Ending: no recapture for (s)",
+      "source_display_name": "Ending: no recapture for (s)",
+      "source_description": "After a captor lets a man go, walks away or ignores him, he and his squad don't take the same man again for this long, and the man doesn't give up to them again. Fighting stays possible.",
+      "translation_display_name": "통제 종료 후 재포획 금지 시간(초)",
+      "translation_description": "포로를 풀어주거나 자리를 떠나거나 항복을 무시한 뒤, 이 시간 동안 해당 AI와 분대는 같은 상대를 다시 포로로 잡지 않으며, 그 상대도 다시 항복하지 않습니다. 교전은 여전히 발생할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: appetite",
+      "source_display_name": "Gear: appetite",
+      "source_description": "Base appetite for an item worth taking, before personality (Rats most, cautious men least).",
+      "translation_display_name": "장비: 획득 선호도",
+      "translation_description": "아이템을 가져갈 만하다고 판단하는 기본 선호도입니다. 성격을 반영하기 전 값이며, '랫' 성향의 AI는 가장 적극적이고 신중한 AI는 가장 소극적입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: worth taking from (roubles)",
+      "source_display_name": "Gear: worth taking from (roubles)",
+      "source_description": "Handbook value below which an item isn't worth the walk, unless it fills an empty slot of his.",
+      "translation_display_name": "장비: 최소 획득 가치(루블)",
+      "translation_description": "장비의 빈 슬롯을 채울 수 있는 경우를 제외하면, 이 가격 미만의 아이템은 주우러 갈 가치가 없다고 판단합니다. 가격은 게임 내 도감 기준입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: items per prisoner",
+      "source_display_name": "Gear: items per prisoner",
+      "source_description": "Most items a captor takes from one prisoner.",
+      "translation_display_name": "장비: 포로 한 명당 회수 상한",
+      "translation_description": "AI가 포로 한 명에게서 가져갈 수 있는 최대 아이템 수입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: risk accepted",
+      "source_display_name": "Gear: risk accepted",
+      "source_description": "How much loss of control he accepts to fetch an item (0: only with cover or the prisoner kneeling and turned away; 1: regardless).",
+      "translation_display_name": "장비: 허용 위험도",
+      "translation_description": "아이템을 주우러 갈 때 포로에 대한 통제력을 잃을 위험을 얼마나 감수하는지 결정합니다. 0이면 엄호가 있거나 포로가 무릎을 꿇고 등을 돌린 경우에만 회수하며, 1이면 상황과 관계없이 회수합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: collect demanded weapons",
+      "source_display_name": "Gear: collect demanded weapons",
+      "source_description": "Weapons the prisoner dropped because this captor demanded it are always wanted and fetched first, when they fit and the walk is safe enough. Off: weighed like any other item.",
+      "translation_display_name": "장비: 요구한 무기 우선 회수",
+      "translation_description": "이 AI의 명령에 따라 포로가 내려놓은 무기는 사용 가능하고 회수 경로가 충분히 안전하면 반드시 회수 대상으로 삼고 우선 주우러 갑니다. 끄면 다른 아이템과 같은 기준으로 평가합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: risk accepted for weapons",
+      "source_display_name": "Gear: risk accepted for weapons",
+      "source_description": "Like Gear: risk accepted, for the weapons he made him drop.",
+      "translation_display_name": "장비: 요구한 무기 회수 위험도",
+      "translation_description": "'장비: 허용 위험도'와 같은 기준을 적용하지만, AI가 포로에게 버리라고 명령한 무기에만 적용합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: knife pick-up chance",
+      "source_display_name": "Gear: knife pick-up chance",
+      "source_description": "Base chance a captor bothers with a dropped knife (more if he has none); leaving it is final.",
+      "translation_display_name": "장비: 투하된 칼 회수 확률",
+      "translation_description": "AI가 떨어진 칼을 주우려 할 기본 확률입니다. 자신에게 칼이 없으면 더 높아집니다. 줍지 않기로 결정하면 이후에도 회수하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: fetch after release",
+      "source_display_name": "Gear: fetch after release",
+      "source_description": "Gear he wanted but didn't dare fetch while guarding is picked up once the released man is well away, if nothing threatens him.",
+      "translation_display_name": "장비: 석방 후 회수",
+      "translation_description": "포로를 감시하는 동안 위험해서 가져오지 못했던 장비는, 포로를 풀어주고 충분히 멀어진 뒤 주변에 위협이 없으면 회수합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: give up fetching after (s)",
+      "source_display_name": "Gear: give up fetching after (s)",
+      "source_description": "Per item.",
+      "translation_display_name": "장비: 회수 포기까지의 시간(초)",
+      "translation_description": "아이템 하나마다 적용하는 회수 시간 제한입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: step beside it",
+      "source_display_name": "Gear: step beside it",
+      "source_description": "A captor fetching an item stands beside it (clear of the prisoner and walls) instead of walking onto it. Off: walks straight to the item.",
+      "translation_display_name": "장비: 아이템 옆에 서기",
+      "translation_description": "AI가 아이템을 주우러 갈 때 포로와 벽을 피해 아이템 옆에 섭니다. 끄면 아이템이 있는 위치로 곧장 이동합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: close by within (m)",
+      "source_display_name": "Gear: close by within (m)",
+      "source_description": "Walking distance within which an item counts as close; farther items get a deliberate decision.",
+      "translation_display_name": "장비: 근거리 판정 거리(미터)",
+      "translation_description": "걸어서 이 거리 이내에 있는 아이템을 가까운 것으로 판단합니다. 더 먼 아이템은 회수할지 별도로 결정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: never farther than (m)",
+      "source_display_name": "Gear: never farther than (m)",
+      "source_description": "Items farther than this (walking distance) are left where they are.",
+      "translation_display_name": "장비: 최대 회수 거리(미터)",
+      "translation_description": "도보 이동 거리가 이 값보다 먼 아이템은 회수하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: distance weight",
+      "source_display_name": "Gear: distance weight",
+      "source_description": "How much the walk counts against fetching a distant item. 0: distance costs nothing.",
+      "translation_display_name": "장비: 거리 가중치",
+      "translation_description": "먼 아이템을 회수할 때 이동 거리가 불리하게 작용하는 정도입니다. 0이면 거리에 따른 불이익이 없습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: reweigh after (s)",
+      "source_display_name": "Gear: reweigh after (s)",
+      "source_description": "A postponed item is weighed again this often, or as soon as the situation changes.",
+      "translation_display_name": "장비: 재평가 주기(초)",
+      "translation_description": "회수를 미룬 아이템은 이 주기마다 또는 상황이 달라지는 즉시 회수 여부를 다시 평가합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: postpone at most",
+      "source_display_name": "Gear: postpone at most",
+      "source_description": "After this many postponements he stops weighing it while he guards the man.",
+      "translation_display_name": "장비: 최대 회수 연기 횟수",
+      "translation_description": "회수를 이 횟수만큼 미루면 포로를 감시하는 동안 해당 아이템을 더는 평가하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: sees it land within (m)",
+      "source_display_name": "Gear: sees it land within (m)",
+      "source_description": "He only knows where an item lies if he saw it land there; otherwise he looks for it for a while.",
+      "translation_display_name": "장비: 투하 위치 목격 거리(미터)",
+      "translation_description": "AI는 이 거리 안에서 아이템이 떨어지는 장면을 봤을 때만 위치를 압니다. 보지 못했다면 잠시 아이템을 찾습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Gear: search for (s)",
+      "source_display_name": "Gear: search for (s)",
+      "source_description": "How long he looks for an item he never saw land.",
+      "translation_display_name": "장비: 아이템 탐색 시간(초)",
+      "translation_description": "아이템이 떨어지는 장면을 보지 못했을 때 위치를 찾는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Judgement: rival faction weight",
+      "source_display_name": "Judgement: rival faction weight",
+      "source_description": "Multiplies every lethal chance when captor and prisoner are rivals: BEAR and USEC, or a Scav and a PMC.",
+      "translation_display_name": "적대 판단: 경쟁 세력 가중치",
+      "translation_description": "포로와 AI가 경쟁 세력일 때 모든 살상 결정의 확률에 곱하는 값입니다. 예를 들어 BEAR와 USEC, 또는 스캐브와 PMC 사이에 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Judgement: he shot me weight",
+      "source_display_name": "Judgement: he shot me weight",
+      "source_description": "Multiplies the lethal chance when this prisoner hit him or his squad recently.",
+      "translation_display_name": "적대 판단: 자신을 공격한 상대 가중치",
+      "translation_description": "포로가 최근 AI 자신이나 분대원을 맞혔을 때 살상 확률에 곱하는 값입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Judgement: remembers being shot (s)",
+      "source_display_name": "Judgement: remembers being shot (s)",
+      "source_description": "How long being hit by this man counts.",
+      "translation_display_name": "적대 판단: 피격 기억 시간(초)",
+      "translation_description": "이 포로에게 공격당한 사실이 판단에 영향을 주는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Judgement: kept a weapon weight",
+      "source_display_name": "Judgement: kept a weapon weight",
+      "source_description": "Multiplies the lethal chance when he saw the prisoner keep a weapon back.",
+      "translation_display_name": "적대 판단: 무기 은닉 가중치",
+      "translation_description": "포로가 무기를 숨겨 갖고 있는 것을 AI가 목격했을 때 살상 확률에 곱하는 값입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Judgement: refusal turns lethal",
+      "source_display_name": "Judgement: refusal turns lethal",
+      "source_description": "Base chance he opens fire when the prisoner still keeps a weapon after repeated demands.",
+      "translation_display_name": "적대 판단: 반복 거부 시 사격 확률",
+      "translation_description": "포로에게 무기를 버리라고 여러 번 요구했는데도 계속 소지하고 있을 때 AI가 사격할 기본 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Judgement: lethal cap",
+      "source_display_name": "Judgement: lethal cap",
+      "source_description": "Cap on any one lethal decision.",
+      "translation_display_name": "적대 판단: 살상 확률 상한",
+      "translation_description": "각각의 살상 여부 판단에 적용하는 확률 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Squad: hears it within (m)",
+      "source_display_name": "Squad: hears it within (m)",
+      "source_description": "Squadmates this close follow a decision to spare or ignore a man (custody reaches the whole squad).",
+      "translation_display_name": "분대: 결정 전달 거리(미터)",
+      "translation_description": "이 거리 안의 분대원은 항복자를 살려주거나 무시하겠다는 결정을 따릅니다. 포로 확보 결정은 분대 전체에 전달됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Squad: refuses anyway chance",
+      "source_display_name": "Squad: refuses anyway chance",
+      "source_description": "Chance a squadmate doesn't go along with his squad's decision. 0 forbids it.",
+      "translation_display_name": "분대: 사격 중지 결정 거부 확률",
+      "translation_description": "분대원이 분대의 결정을 따르지 않을 확률입니다. 0이면 결정을 거부하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Squad: watch him for (s)",
+      "source_display_name": "Squad: watch him for (s)",
+      "source_description": "Idle squadmates of the captor near the prisoner stand and watch him this long. 0: never.",
+      "translation_display_name": "분대: 포로 감시 시간(초)",
+      "translation_description": "포로 근처에서 대기 중인 분대원이 이 시간 동안 서서 포로를 감시합니다. 0이면 감시하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Others: notice within (m)",
+      "source_display_name": "Others: notice within (m)",
+      "source_description": "Other bots notice a surrendered man this close.",
+      "translation_display_name": "기타 AI: 항복자 인지 거리(미터)",
+      "translation_description": "다른 AI가 이 거리 이내에서 항복한 상대를 알아차립니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Others: hold fire chance",
+      "source_display_name": "Others: hold fire chance",
+      "source_description": "Base chance a bot holds fire at a man with his hands up, before personality, danger and what he has seen him do.",
+      "translation_display_name": "기타 AI: 사격 중지 확률",
+      "translation_description": "다른 AI가 손을 든 상대에게 사격하지 않을 기본 확률입니다. 성격, 위험, 그 상대가 보인 행동을 반영하기 전의 값입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Others: let him run chance",
+      "source_display_name": "Others: let him run chance",
+      "source_description": "Base chance a bot that spared him lets him run unarmed instead of firing.",
+      "translation_display_name": "기타 AI: 비무장 도주 허용 확률",
+      "translation_description": "항복자를 살려주기로 한 AI가 그가 무장하지 않은 채 달아날 때 사격하지 않고 보내줄 기본 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Hold-fire decision kept for (s)",
+      "source_display_name": "Hold-fire decision kept for (s)",
+      "source_description": "A decision about a surrendered man is kept this long unless something meaningful changes (he draws, hits someone, runs).",
+      "translation_display_name": "사격 중지 결정 유지 시간(초)",
+      "translation_description": "항복한 상대에 대한 결정을 유지하는 시간입니다. 무기를 꺼내거나 누군가를 맞히거나 달아나는 등 의미 있는 변화가 생기면 다시 판단합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Hold fire after an unarmed release (s)",
+      "source_display_name": "Hold fire after an unarmed release (s)",
+      "source_description": "Bots that held fire at a man keep holding it this long after he is let go unarmed, so his ex-captor deals with whoever is shooting instead. Ends at once if he takes a weapon in his hands. 0: off.",
+      "translation_display_name": "비무장 석방 후 사격 중지 시간(초)",
+      "translation_description": "항복한 상대에게 사격을 중지했던 AI들은 그가 무장하지 않은 상태로 풀려난 뒤에도 이 시간 동안 사격을 중지합니다. 이에 따라 이전 포로 통제자는 그를 공격하는 상대와 교전할 수 있습니다. 그가 무기를 손에 쥐면 즉시 종료됩니다. 0이면 비활성화됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Cover: distance from prisoner (m)",
+      "source_display_name": "Cover: distance from prisoner (m)",
+      "source_description": "Where the covering squadmate prefers to stand, off to the side of the captor.",
+      "translation_display_name": "엄호: 포로와의 거리(미터)",
+      "translation_description": "엄호하는 분대원이 포로 통제자의 옆쪽에서 선호하는 포로와의 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Cover: captor waits (s)",
+      "source_display_name": "Cover: captor waits (s)",
+      "source_description": "Before fetching gear or closing in, a captor whose cover isn't in place waits this long, then goes ahead. 0: never waits.",
+      "translation_display_name": "엄호: 포로 통제자 대기시간(초)",
+      "translation_description": "장비를 회수하거나 포로에게 접근하기 전, 엄호 인원이 아직 제자리에 없으면 AI가 이 시간 동안 기다렸다가 진행합니다. 0이면 기다리지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Cover: reaction time (s)",
+      "source_display_name": "Cover: reaction time (s)",
+      "source_description": "How fast the covering squadmate reacts to a prisoner going for a weapon (slower from the corner of his eye or while moving).",
+      "translation_display_name": "엄호: 위협 반응 시간(초)",
+      "translation_description": "포로가 무기를 집으려 할 때 엄호 분대원이 반응하기까지 걸리는 시간입니다. 시야 가장자리에서 보거나 이동 중이면 더 늦어집니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Cover: guard looks around",
+      "source_display_name": "Cover: guard looks around",
+      "source_description": "The covering squadmate looks out now and then; those moments are real openings for the prisoner.",
+      "translation_display_name": "엄호: 주변 살피기",
+      "translation_description": "엄호 중인 분대원이 가끔 주변을 살펴봅니다. 그 순간은 포로가 실제로 이용할 수 있는 빈틈입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Captors and squads",
+      "key": "Cover: leave role after fighting (s)",
+      "source_display_name": "Cover: leave role after fighting (s)",
+      "source_description": "A covering squadmate drawn into a fight for longer than this leaves the role; another may take it.",
+      "translation_display_name": "엄호: 교전 후 임무 이탈 시간(초)",
+      "translation_description": "엄호 분대원이 이 시간보다 오래 교전에 휘말리면 엄호 임무에서 빠집니다. 다른 분대원이 그 자리를 대신할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Notices being left",
+      "source_display_name": "Notices being left",
+      "source_description": "A held man whose bot captor walks away, and whom nobody else covers, notices it, lowers his hands and leaves or goes for a gun. Off: he reacts as if his captor vanished (run, hide or draw).",
+      "translation_display_name": "포로가 통제자의 이탈을 감지",
+      "translation_description": "포로를 붙잡은 AI가 자리를 떠나고 다른 누구도 포로를 감시하지 않으면, 포로가 이를 알아차리고 손을 내린 뒤 떠나거나 무기를 확보하려 합니다. 끄면 통제자가 갑자기 사라졌을 때처럼 도주·은신·무기 꺼내기 중 하나로 대응합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fetch his gun after being ignored (m)",
+      "source_display_name": "Fetch his gun after being ignored (m)",
+      "source_description": "Ignored by the bot he gave up to, a man walks back for his dropped gun if it lies within this walking distance, is reachable and nobody has him covered; otherwise he moves to safety. 0: never.",
+      "translation_display_name": "무시당한 포로의 무기 회수 거리(미터)",
+      "translation_description": "항복을 받은 AI에게 무시당한 포로는 떨어뜨린 총이 이 거리 안에 있고 접근 가능하며 아무도 자신을 감시하지 않으면 걸어가서 회수합니다. 그렇지 않으면 안전한 곳으로 이동합니다. 0이면 회수하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Go back for his own gun",
+      "source_display_name": "Go back for his own gun",
+      "source_description": "After getting away, he returns for his dropped gun if it is still there and you weren't near it.",
+      "translation_display_name": "탈출 후 자신의 총 회수",
+      "translation_description": "포로가 벗어난 뒤 떨어뜨린 총이 그대로 있고 플레이어가 그 주변에 없었다면 총을 회수하러 돌아갑니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Look for another gun",
+      "source_display_name": "Look for another gun",
+      "source_description": "After getting away unarmed, he may go for a loose gun or one on a body nearby.",
+      "translation_display_name": "다른 총 수색",
+      "translation_description": "무장하지 않은 채 벗어나면 주변에 떨어진 총이나 시체가 소지한 총을 찾아 확보할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fight with a knife",
+      "source_display_name": "Fight with a knife",
+      "source_description": "High-nerve bots with no gun to find come back with their knife.",
+      "translation_display_name": "담력이 강한 AI의 칼 반격",
+      "translation_description": "담력이 높은 AI는 확보할 총이 없다면 칼을 들고 다시 싸우러 돌아옵니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Break chance",
+      "source_display_name": "Break chance",
+      "source_description": "When you give him an opening (look away, reload, step out of sight): the chance each time he weighs it that he acts. Scaled by his nerve.",
+      "translation_display_name": "통제에서 벗어날 확률",
+      "translation_description": "플레이어가 시선을 돌리거나 재장전하거나 시야 밖으로 이동해 빈틈을 보였을 때, 포로가 상황을 판단할 때마다 행동에 나설 확률입니다. 포로의 담력에 따라 조정됩니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Incoming fire breaks a hold-up",
+      "source_display_name": "Incoming fire breaks a hold-up",
+      "source_description": "A hit or near miss on a prisoner or his bot captor from anyone outside the hold-up ends it: the captor fights, the prisoner gets to safety. A human captor keeps control.",
+      "translation_display_name": "외부 사격 시 포로 통제 해제",
+      "translation_description": "포로 통제에 관여하지 않은 누군가가 포로나 그를 통제하는 AI에게 명중탄 또는 근접탄을 가하면 통제가 종료됩니다. 통제자는 교전하고 포로는 안전한 곳으로 이동합니다. 사람이 포로를 통제하는 경우에는 통제가 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fight back when fleeing",
+      "source_display_name": "Fight back when fleeing",
+      "source_description": "A man getting away who comes under fire and carries a usable gun may draw it instead of running for cover. Off: cover only.",
+      "translation_display_name": "도주 중 반격 허용",
+      "translation_description": "벗어나던 포로가 공격받고 사용 가능한 총을 소지하고 있다면 엄폐물로 도망치는 대신 총을 꺼내 반격할 수 있습니다. 끄면 엄폐만 시도합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Quick hand-back to his own AI",
+      "source_display_name": "Quick hand-back to his own AI",
+      "source_description": "A man let go or left behind is handed to his own AI (SAIN, ORBIT, the game) as soon as he is on his feet and on his way. Off: he flees in legs and regroups first.",
+      "translation_display_name": "원래 AI 제어로 빠르게 복귀",
+      "translation_description": "풀려나거나 버려진 포로가 일어나 이동을 시작하면 가능한 한 빨리 원래 AI(SAIN, ORBIT 또는 게임 기본 AI)로 제어를 넘깁니다. 끄면 여러 구간에 걸쳐 도주하고 재집결한 뒤 제어를 넘깁니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Runs when another prisoner is shot",
+      "source_display_name": "Runs when another prisoner is shot",
+      "source_description": "A held bot who sees another one shot runs.",
+      "translation_display_name": "다른 포로의 피격을 보면 도주",
+      "translation_description": "붙잡힌 AI가 다른 포로가 총에 맞는 장면을 목격하면 도망칩니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: must last (s)",
+      "source_display_name": "Opening: must last (s)",
+      "source_description": "For gradual openings (you look away, he loses sight of you) he waits this long on top of his reaction time. Clear ones (reloading, inventory, gun away) only take his reaction time.",
+      "translation_display_name": "빈틈: 최소 지속 시간(초)",
+      "translation_description": "플레이어가 시선을 돌리거나 포로가 플레이어를 보지 못하는 등 점진적인 빈틈에는 기본 반응 시간에 이 시간을 더해 기다립니다. 재장전·인벤토리 열기·총을 손에서 놓기처럼 명확한 빈틈에는 기본 반응 시간만 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: roll every (s)",
+      "source_display_name": "Opening: roll every (s)",
+      "source_description": "While an opening lasts he reassesses this often (varied a little each time).",
+      "translation_display_name": "빈틈: 재판단 간격(초)",
+      "translation_description": "빈틈이 지속되는 동안 이 간격마다 탈출 행동을 다시 판단합니다. 실제 간격은 매번 조금씩 달라집니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: gun nearby boost",
+      "source_display_name": "Opening: gun nearby boost",
+      "source_description": "His own gun close, reachable and away from you multiplies the break chance by up to 1 + this.",
+      "translation_display_name": "빈틈: 주변 자신의 총 가중치 증가",
+      "translation_description": "자신의 총이 가까이 있고 접근 가능하며 플레이어에게서 떨어져 있으면 통제에서 벗어날 확률에 최대 (1 + 설정값)배의 배율이 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: squad nearby boost",
+      "source_display_name": "Opening: squad nearby boost",
+      "source_description": "Free squadmates close by make him up to 1 + this more likely to act on an opening.",
+      "translation_display_name": "빈틈: 근처 자유로운 분대원 가중치 증가",
+      "translation_description": "자유롭게 움직이는 분대원이 근처에 있으면 빈틈에 행동할 가능성이 최대 (1 + 설정값)배 높아집니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: knife range (m)",
+      "source_display_name": "Opening: knife range (m)",
+      "source_description": "Closer than this a knife is an option.",
+      "translation_display_name": "빈틈: 칼 공격 거리(미터)",
+      "translation_description": "대상과의 거리가 이 값보다 가까우면 칼 공격을 선택할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: draw range (m)",
+      "source_display_name": "Opening: draw range (m)",
+      "source_description": "Closer than this drawing a gun he still carries is an option.",
+      "translation_display_name": "빈틈: 총 꺼내기 거리(미터)",
+      "translation_description": "대상과의 거리가 이 값보다 가까우면 아직 소지 중인 총을 꺼내는 행동을 선택할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: scramble range (m)",
+      "source_display_name": "Opening: scramble range (m)",
+      "source_description": "His dropped gun within this distance (and reachable) is an option: he runs for it.",
+      "translation_display_name": "빈틈: 떨어진 총 확보 거리(미터)",
+      "translation_description": "떨어뜨린 자신의 총이 이 거리 안에 있고 접근 가능하면 그 총을 향해 달려가는 행동을 선택할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: gun safe from you beyond (m)",
+      "source_display_name": "Opening: gun safe from you beyond (m)",
+      "source_description": "The closer you stand to his dropped gun, the less he wants to go for it.",
+      "translation_display_name": "빈틈: 총 주변 플레이어와의 안전거리(미터)",
+      "translation_description": "플레이어가 포로가 떨어뜨린 총에 가까이 있을수록 포로가 총을 확보하러 가려는 의지가 약해집니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: run only beyond (m)",
+      "source_display_name": "Opening: run only beyond (m)",
+      "source_description": "Closer than this, running isn't an option.",
+      "translation_display_name": "빈틈: 도주 가능한 최소 거리(미터)",
+      "translation_description": "대상과의 거리가 이 값보다 가까우면 도주를 선택할 수 없습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: draw weight",
+      "source_display_name": "Opening: draw weight",
+      "source_description": "How the options compare; each is scaled by nerve, personality and the situation.",
+      "translation_display_name": "빈틈: 총 꺼내기 가중치",
+      "translation_description": "빈틈에 취할 수 있는 행동의 상대 가중치입니다. 각 선택지는 담력·성격·상황에 따라 추가 조정됩니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: knife weight",
+      "source_display_name": "Opening: knife weight",
+      "source_description": "Relative weight of a knife attack.",
+      "translation_display_name": "빈틈: 칼 공격 가중치",
+      "translation_description": "칼 공격을 선택할 때 적용하는 상대 가중치입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: scramble weight",
+      "source_display_name": "Opening: scramble weight",
+      "source_description": "Relative weight of running for his dropped gun.",
+      "translation_display_name": "빈틈: 떨어진 총 확보 가중치",
+      "translation_description": "떨어뜨린 총을 확보하러 달려가는 행동의 상대 가중치입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: run weight",
+      "source_display_name": "Opening: run weight",
+      "source_description": "Relative weight of running away.",
+      "translation_display_name": "빈틈: 도주 가중치",
+      "translation_description": "멀리 도망치는 행동의 상대 가중치입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: slip into cover weight",
+      "source_display_name": "Opening: slip into cover weight",
+      "source_description": "Ducking out of sight nearby instead of running far. Likelier for low nerve, cautious men and bad legs.",
+      "translation_display_name": "빈틈: 가까운 엄폐물로 숨기 가중치",
+      "translation_description": "멀리 도망치는 대신 근처 엄폐물로 이동해 시야에서 벗어나는 행동의 가중치입니다. 담력이 낮거나 신중한 AI, 다리 상태가 나쁜 AI일수록 이 행동을 선택하기 쉽습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: scramble time limit (s)",
+      "source_display_name": "Opening: scramble time limit (s)",
+      "source_description": "A run for his gun gives up after this long.",
+      "translation_display_name": "빈틈: 떨어진 총 확보 제한 시간(초)",
+      "translation_description": "떨어뜨린 자신의 총을 향해 달려가는 행동을 이 시간이 지나면 포기합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Opening: no second scramble for (s)",
+      "source_display_name": "Opening: no second scramble for (s)",
+      "source_description": "After a scramble is stopped, so he doesn't flip back and forth.",
+      "translation_display_name": "빈틈: 총 확보 재시도 대기시간(초)",
+      "translation_description": "총을 확보하러 가는 행동이 중단되면 이 시간 동안 재시도하지 않아 행동이 반복해서 바뀌는 것을 방지합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Reaction time min (s)",
+      "source_display_name": "Reaction time min (s)",
+      "source_description": "Each bot rolls his reaction time once per raid between min and max. What he sees reaches his decisions only after it (quicker with high nerve, slower when hurt).",
+      "translation_display_name": "최소 반응 시간(초)",
+      "translation_description": "각 AI는 레이드마다 최소·최대값 사이에서 반응 시간을 한 번 정합니다. 본 상황은 이 반응 시간이 지난 후에야 행동 판단에 반영됩니다. 담력이 높으면 빨라지고 부상 중이면 느려집니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Reaction time max (s)",
+      "source_display_name": "Reaction time max (s)",
+      "source_description": "Upper end of the reaction time roll.",
+      "translation_display_name": "최대 반응 시간(초)",
+      "translation_description": "레이드마다 결정하는 반응 시간의 최댓값입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Warning shot holds him (s)",
+      "source_display_name": "Warning shot holds him (s)",
+      "source_description": "A shot from you that passes close (not a hit) keeps him still this long, scaled by nerve.",
+      "translation_display_name": "경고 사격에 제압되는 시간(초)",
+      "translation_description": "플레이어가 포로 가까이로 쏜 총탄이 명중하지 않고 스쳐 지나가면, 포로는 담력에 따라 조정된 이 시간 동안 움직이지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Order holds him (s)",
+      "source_display_name": "Order holds him (s)",
+      "source_description": "A fresh order holds him to it this long before he looks for an opening again.",
+      "translation_display_name": "명령 준수 유지 시간(초)",
+      "translation_description": "새 명령을 받은 포로는 이 시간 동안 명령을 따르며 다시 탈출할 빈틈을 찾지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Coming closer counts after (m)",
+      "source_display_name": "Coming closer counts after (m)",
+      "source_description": "You closing this much distance (within 8 m) is noticed and may get a reaction.",
+      "translation_display_name": "플레이어 접근 감지 거리 변화(미터)",
+      "translation_description": "플레이어가 8미터 이내에서 이만큼 더 가까워지면 포로가 접근을 알아차리고 반응할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Quickdraw sidearm",
+      "source_display_name": "Quickdraw sidearm",
+      "source_description": "A sidearm drawn when he resists uses the game's fast pistol draw. Primaries always use their normal draw.",
+      "translation_display_name": "보조무기 빠르게 꺼내기",
+      "translation_description": "포로가 저항하면서 보조무기를 꺼낼 때 게임의 빠른 권총 꺼내기 동작을 사용합니다. 주무기는 항상 일반 꺼내기 동작을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Draw hand-off limit (s)",
+      "source_display_name": "Draw hand-off limit (s)",
+      "source_description": "While he draws, the mod keeps him (facing you, not firing) until the weapon is ready, at most this long, then hands him to his AI.",
+      "translation_display_name": "총 꺼내기 후 AI 제어 인계 제한(초)",
+      "translation_description": "포로가 총을 꺼내는 동안 모드가 플레이어를 바라보되 사격하지 않도록 제어합니다. 무기 준비가 끝나거나 최대 이 시간이 지나면 원래 AI에게 제어를 넘깁니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Retry a refused draw (s)",
+      "source_display_name": "Retry a refused draw (s)",
+      "source_description": "A draw the game refuses (hands still busy) is tried again for this long without a new decision.",
+      "translation_display_name": "총 꺼내기 거부 시 재시도 시간(초)",
+      "translation_description": "손이 바쁜 등 게임이 총 꺼내기를 거부하면 새로운 행동 결정을 내리지 않고 이 시간 동안 다시 시도합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Covered within (deg)",
+      "source_display_name": "Covered within (deg)",
+      "source_description": "Your aim further off him than this counts as an opening. So do reloading, the inventory, no gun in hand and no line of sight.",
+      "translation_display_name": "감시 중으로 판정하는 조준 각도(도)",
+      "translation_description": "플레이어의 조준 방향이 포로에게서 이 각도보다 벗어나면 탈출할 빈틈으로 간주합니다. 재장전·인벤토리 열기·총 미소지·시야 차단도 빈틈에 해당합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Captor gone beyond (m)",
+      "source_display_name": "Captor gone beyond (m)",
+      "source_description": "The captor counts as walking away when farther than this AND farther than his closest approach plus the margin below.",
+      "translation_display_name": "통제자 이탈 판정 거리(미터)",
+      "translation_description": "통제자가 이 거리보다 멀고 동시에 가장 가까이 접근했던 거리에서 아래의 추가 거리만큼 더 멀어졌을 때 자리를 떠난 것으로 판정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Captor walks away by (m)",
+      "source_display_name": "Captor walks away by (m)",
+      "source_description": "How much farther than his closest approach the captor must go before it counts as leaving.",
+      "translation_display_name": "통제자 이탈 추가 거리(미터)",
+      "translation_description": "통제자가 가장 가까이 접근했던 위치에서 이 거리만큼 더 멀어져야 이탈한 것으로 판정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Captor out of sight for (s)",
+      "source_display_name": "Captor out of sight for (s)",
+      "source_description": "He can't see his captor this long: he treats him as gone.",
+      "translation_display_name": "통제자가 시야에서 사라진 시간(초)",
+      "translation_description": "포로가 통제자를 이 시간 동안 보지 못하면 통제자가 떠난 것으로 간주합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Left: reaction min (s)",
+      "source_display_name": "Left: reaction min (s)",
+      "source_description": "Once it is clear his captor has left him, this long before he acts (scaled by nerve and personality, at most 2.5 s).",
+      "translation_display_name": "방치된 포로의 최소 반응 시간(초)",
+      "translation_description": "통제자가 포로를 떠난 것이 확실해진 후 행동하기까지의 최소 시간입니다. 담력과 성격에 따라 조정되며 최대 2.5초입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Left: reaction max (s)",
+      "source_display_name": "Left: reaction max (s)",
+      "source_description": "Upper end of that reaction.",
+      "translation_display_name": "방치된 포로의 최대 반응 시간(초)",
+      "translation_description": "통제자가 떠났을 때 포로가 반응하기까지의 최대 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Sees a prisoner shot within (m)",
+      "source_display_name": "Sees a prisoner shot within (m)",
+      "source_description": "How close another held bot must be to react to a prisoner being shot.",
+      "translation_display_name": "다른 포로 피격 목격 거리(미터)",
+      "translation_description": "붙잡힌 AI가 다른 포로의 피격에 반응하려면 그 포로가 이 거리 안에 있어야 합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Runs when he sees it chance",
+      "source_display_name": "Runs when he sees it chance",
+      "source_description": "Chance he runs when he sees it.",
+      "translation_display_name": "다른 포로 피격 목격 시 도주 확률",
+      "translation_description": "다른 포로가 총에 맞는 장면을 목격했을 때 도망칠 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Flee distance from captivity (m)",
+      "source_display_name": "Flee distance from captivity (m)",
+      "source_description": "A man fleeing or let go keeps going, leg by leg through cover, until he is this far from where he was held and from the threat he last saw, and out of its sight.",
+      "translation_display_name": "포로 상태에서 벗어난 뒤 도주 거리(미터)",
+      "translation_description": "도주하거나 풀려난 포로는 붙잡혀 있던 곳과 마지막으로 본 위협에서 이 거리만큼 멀어지고 위협의 시야에서 벗어날 때까지 엄폐물을 거쳐 여러 구간으로 이동합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Retreat distance (m)",
+      "source_display_name": "Retreat distance (m)",
+      "source_description": "How far a single retreat leg aims to take him.",
+      "translation_display_name": "한 번에 후퇴할 거리(미터)",
+      "translation_description": "한 번의 후퇴 구간에서 이동하려는 목표 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Retreat time limit (s)",
+      "source_display_name": "Retreat time limit (s)",
+      "source_description": "A retreat leg ends after this long wherever he is.",
+      "translation_display_name": "후퇴 구간 제한 시간(초)",
+      "translation_description": "이 시간이 지나면 현재 위치와 관계없이 해당 후퇴 구간을 종료합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Arrived within (m)",
+      "source_display_name": "Arrived within (m)",
+      "source_description": "How close to a destination counts as there.",
+      "translation_display_name": "목적지 도착 판정 거리(미터)",
+      "translation_description": "목적지에서 이 거리 이내에 들어오면 도착한 것으로 판정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Grace after running (s)",
+      "source_display_name": "Grace after running (s)",
+      "source_description": "After he starts running, how long before he can be caught again.",
+      "translation_display_name": "도주 후 재포획 유예시간(초)",
+      "translation_description": "포로가 달리기 시작한 뒤 다시 붙잡힐 수 있을 때까지의 유예시간입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Catch: within (m)",
+      "source_display_name": "Catch: within (m)",
+      "source_description": "Aiming at a running man this close makes him give up again.",
+      "translation_display_name": "재포획: 유효 거리(미터)",
+      "translation_description": "도주 중인 포로가 이 거리 안에 있을 때 조준하면 다시 항복하게 만들 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Catch: aim within (deg)",
+      "source_display_name": "Catch: aim within (deg)",
+      "source_description": "How directly you must aim at him to catch him again.",
+      "translation_display_name": "재포획: 조준 허용 각도(도)",
+      "translation_description": "도주 중인 포로를 다시 붙잡기 위해 조준이 포로에게서 벗어날 수 있는 허용 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Catch: aim for (s)",
+      "source_display_name": "Catch: aim for (s)",
+      "source_description": "How long you must hold that aim.",
+      "translation_display_name": "재포획: 조준 유지 시간(초)",
+      "translation_description": "도주 중인 포로를 다시 항복시키려면 조준을 유지해야 하는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Catch: resist chance",
+      "source_display_name": "Catch: resist chance",
+      "source_description": "Times nerve: with a gun still on him, the chance he draws instead of giving up again.",
+      "translation_display_name": "재포획: 저항 확률",
+      "translation_description": "포로가 아직 총을 소지한 경우 다시 항복하지 않고 총을 꺼내 저항할 확률입니다. 담력에 따라 배율이 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "No going back for a gun (s)",
+      "source_display_name": "No going back for a gun (s)",
+      "source_description": "Once he has fled, a gun lying where he was held is left alone this long; guns elsewhere stay options.",
+      "translation_display_name": "도주 후 기존 위치의 총 회수 제한(초)",
+      "translation_description": "도주가 시작되면 이 시간 동안 포로가 붙잡혔던 위치의 총은 회수하지 않습니다. 다른 위치에 있는 총은 계속 확보 대상으로 남습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Remembers the capture (s)",
+      "source_display_name": "Remembers the capture (s)",
+      "source_description": "After his release a man remembers where he was held and the threat he last saw for this long; unarmed, he doesn't drift back there.",
+      "translation_display_name": "포획 장소와 위협을 기억하는 시간(초)",
+      "translation_description": "풀려난 포로는 이 시간 동안 붙잡혔던 장소와 마지막으로 본 위협을 기억합니다. 무장하지 않은 상태라면 그 장소로 다시 돌아가지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Keep away radius (m)",
+      "source_display_name": "Keep away radius (m)",
+      "source_description": "Within that memory, an unarmed ex-prisoner whose own AI walks him back this close to the capture spot is taken away again for one leg.",
+      "translation_display_name": "포획 장소 재접근 방지 반경(미터)",
+      "translation_description": "기억이 유지되는 동안 원래 AI가 무장하지 않은 전 포로를 포획 장소의 이 거리 안으로 다시 데려오면, 한 구간 동안 다시 멀어지도록 제어합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Keep away legs at most",
+      "source_display_name": "Keep away legs at most",
+      "source_description": "How many times per release he is steered away again.",
+      "translation_display_name": "포획 장소 재접근 방지 최대 횟수",
+      "translation_description": "포로가 한 번 풀려날 때마다 다시 멀어지도록 경로를 바꿀 수 있는 최대 횟수입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Allow for the captor walking (s)",
+      "source_display_name": "Allow for the captor walking (s)",
+      "source_description": "Escape routes are judged against where a walking captor will be in this many seconds, so he doesn't leave the same way. 0: only the captor's position.",
+      "translation_display_name": "통제자의 예상 이동 시간(초)",
+      "translation_description": "도주 경로를 선택할 때 이 시간 뒤에 이동 중인 통제자가 있을 위치를 고려하여 같은 방향으로 도망치지 않도록 합니다. 0이면 통제자의 현재 위치만 고려합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Hand back after (m)",
+      "source_display_name": "Hand back after (m)",
+      "source_description": "With quick hand-back on: handed to his own AI once this far from where he was held (or sooner once out of sight and 4 m away).",
+      "translation_display_name": "원래 AI 제어로 복귀하는 거리(미터)",
+      "translation_description": "빠른 AI 제어 복귀가 켜져 있으면 포획 지점에서 이 거리만큼 멀어진 뒤 원래 AI에 제어를 넘깁니다. 시야에서 벗어나고 4미터 이상 떨어졌다면 더 빨리 넘길 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Hand back within (s)",
+      "source_display_name": "Hand back within (s)",
+      "source_description": "With quick hand-back on: his own AI has him after this long on his way, whatever the distance.",
+      "translation_display_name": "원래 AI 제어로 복귀하는 시간(초)",
+      "translation_description": "빠른 AI 제어 복귀가 켜져 있으면 이동을 시작한 뒤 이 시간이 지나면 이동 거리와 관계없이 원래 AI에 제어를 넘깁니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Own gun: keep away from you (m)",
+      "source_display_name": "Own gun: keep away from you (m)",
+      "source_description": "He only goes back for his gun if you are at least this far from it.",
+      "translation_display_name": "자신의 총: 플레이어와의 최소 거리(미터)",
+      "translation_description": "포로는 플레이어가 떨어뜨린 자신의 총에서 최소 이 거리만큼 떨어져 있어야 그 총을 회수하러 돌아갑니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Other guns: search radius (m)",
+      "source_display_name": "Other guns: search radius (m)",
+      "source_description": "How far he looks for another gun.",
+      "translation_display_name": "다른 총: 수색 반경(미터)",
+      "translation_description": "포로가 다른 총을 찾는 최대 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Other guns: keep away from you (m)",
+      "source_display_name": "Other guns: keep away from you (m)",
+      "source_description": "He only goes for another gun if you are at least this far from it.",
+      "translation_display_name": "다른 총: 플레이어와의 최소 거리(미터)",
+      "translation_description": "포로는 플레이어가 다른 총에서 최소 이 거리만큼 떨어져 있어야 그 총을 확보하러 갑니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Give up walking after (s)",
+      "source_display_name": "Give up walking after (s)",
+      "source_description": "A walk to a gun is abandoned after this long.",
+      "translation_display_name": "총 회수 이동 제한 시간(초)",
+      "translation_description": "총을 확보하러 걸어가는 행동은 이 시간이 지나면 포기합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Pick-up range (m)",
+      "source_display_name": "Pick-up range (m)",
+      "source_description": "How close he must be to pick a gun up.",
+      "translation_display_name": "총 줍기 거리(미터)",
+      "translation_description": "포로가 총을 주우려면 이 거리 안에 있어야 합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Pick-up time limit (s)",
+      "source_display_name": "Pick-up time limit (s)",
+      "source_description": "A pick-up that hasn't finished by then is given up.",
+      "translation_display_name": "총 줍기 제한 시간(초)",
+      "translation_description": "이 시간이 지나도 총을 줍는 동작이 끝나지 않으면 포기합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fire: near miss within (m)",
+      "source_display_name": "Fire: near miss within (m)",
+      "source_description": "How close a round must pass the prisoner or his captor to count as fire at them.",
+      "translation_display_name": "사격: 근접탄 판정 거리(미터)",
+      "translation_description": "총탄이 포로나 그를 통제하는 AI의 이 거리 안을 지나가면 그들을 향한 사격으로 판정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fire: no new surrender for (s)",
+      "source_display_name": "Fire: no new surrender for (s)",
+      "source_description": "After a hold-up is broken by fire, neither man can give up or take a prisoner again until this long after the last round near him.",
+      "translation_display_name": "사격: 새 항복·포획 금지 시간(초)",
+      "translation_description": "외부 사격으로 포로 통제가 해제되면 두 AI 모두 마지막으로 근접탄이 지나간 때부터 이 시간이 지날 때까지 다시 항복하거나 포로를 확보할 수 없습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fire: go for his gun within (m)",
+      "source_display_name": "Fire: go for his gun within (m)",
+      "source_description": "Under fire, a prisoner only dashes for his own dropped gun this close to it; otherwise he goes for cover. 0: never.",
+      "translation_display_name": "사격: 자신의 총 확보 거리(미터)",
+      "translation_description": "사격을 받는 포로는 떨어뜨린 자신의 총이 이 거리 안에 있을 때만 총을 향해 달려갑니다. 그렇지 않으면 엄폐물로 이동합니다. 0이면 총을 회수하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fire: cover within (m)",
+      "source_display_name": "Fire: cover within (m)",
+      "source_description": "How far a prisoner looks for a spot hidden from the fire.",
+      "translation_display_name": "사격: 엄폐물 탐색 반경(미터)",
+      "translation_description": "포로가 사격에서 숨을 수 있는 엄폐 위치를 찾는 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Fire: move to cover at most (s)",
+      "source_display_name": "Fire: move to cover at most (s)",
+      "source_description": "A move to cover ends after this long wherever he is, and his own AI has him from there.",
+      "translation_display_name": "사격: 엄폐물 이동 제한 시간(초)",
+      "translation_description": "엄폐물로 이동하는 행동은 이 시간이 지나면 현재 위치와 관계없이 종료되며, 그 자리에서 원래 AI에게 제어를 넘깁니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Hiding: cover search radius (m)",
+      "source_display_name": "Hiding: cover search radius (m)",
+      "source_description": "How far he looks for a hidden spot when he slips away.",
+      "translation_display_name": "은신: 엄폐물 탐색 반경(미터)",
+      "translation_description": "포로가 몰래 빠져나갈 때 몸을 숨길 장소를 찾는 최대 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Movement: points tried",
+      "source_display_name": "Movement: points tried",
+      "source_description": "Candidate spots per retreat or cover search.",
+      "translation_display_name": "이동: 경로 후보 지점 수",
+      "translation_description": "후퇴 또는 엄폐물 탐색 시 고려하는 후보 지점의 수입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Movement: retries when stuck",
+      "source_display_name": "Movement: retries when stuck",
+      "source_description": "New routes tried when he gets stuck.",
+      "translation_display_name": "이동: 경로 막힘 재시도 횟수",
+      "translation_description": "이동 중 막혔을 때 새 경로를 시도하는 횟수입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Movement: stuck after (s)",
+      "source_display_name": "Movement: stuck after (s)",
+      "source_description": "Without making progress for this long he counts as stuck.",
+      "translation_display_name": "이동: 정체 판정 시간(초)",
+      "translation_description": "이 시간 동안 이동 진전이 없으면 이동이 막힌 것으로 판정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Prisoner escape and recovery",
+      "key": "Movement: progress (m)",
+      "source_display_name": "Movement: progress (m)",
+      "source_description": "Movement that counts as progress.",
+      "translation_display_name": "이동: 진전 판정 거리(미터)",
+      "translation_description": "이 거리만큼 이동해야 경로를 따라 전진한 것으로 판정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Menu key",
+      "source_display_name": "Menu key",
+      "source_description": "Opens the order menu while you look at a held bot; press again to give the highlighted order.",
+      "translation_display_name": "명령 메뉴 단축키",
+      "translation_description": "붙잡힌 AI를 바라보는 동안 명령 메뉴를 엽니다. 다시 누르면 현재 선택한 명령을 내립니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Next order key",
+      "source_display_name": "Next order key",
+      "source_description": "Moves the highlight down.",
+      "translation_display_name": "다음 명령 선택 키",
+      "translation_description": "명령 메뉴의 선택 항목을 아래로 이동합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Previous order key",
+      "source_display_name": "Previous order key",
+      "source_description": "Moves the highlight up.",
+      "translation_display_name": "이전 명령 선택 키",
+      "translation_description": "명령 메뉴의 선택 항목을 위로 이동합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Interact key opens the menu",
+      "source_display_name": "Interact key opens the menu",
+      "source_description": "Looking at a held man within order range: your Interact key (F unless rebound) opens the menu and gives the highlighted order. The key is kept from the game meanwhile, so it never also opens a door or loots.",
+      "translation_display_name": "상호작용 키로 명령 메뉴 열기",
+      "translation_description": "명령할 수 있는 거리에서 붙잡힌 AI를 바라보고 상호작용 키(변경하지 않았다면 F)를 누르면 메뉴가 열리며, 다시 누르면 선택한 명령을 내립니다. 메뉴에서 사용하는 동안에는 게임의 상호작용 입력을 차단하므로 문을 열거나 물건을 줍는 동작이 동시에 실행되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Number keys",
+      "source_display_name": "Number keys",
+      "source_description": "While the menu is open, 1-9 give the numbered order and 0 closes it; the hotbar ignores those keys meanwhile. Numpad: the numpad works too. Off: no number keys.",
+      "translation_display_name": "숫자 키로 명령 선택",
+      "translation_description": "메뉴가 열려 있을 때 1~9를 누르면 해당 번호의 명령을 실행하고 0을 누르면 메뉴를 닫습니다. 이때 단축 슬롯은 해당 숫자 키에 반응하지 않습니다. Numpad는 숫자 키패드 포함을 선택하면 키패드도 사용할 수 있으며, 사용 안 함을 선택하면 숫자 키를 사용할 수 없습니다.",
+      "values": [
+        {
+          "source": "Off",
+          "translation": "사용 안 함"
+        },
+        {
+          "source": "TopRow",
+          "translation": "상단 숫자 키"
+        },
+        {
+          "source": "Numpad",
+          "translation": "숫자 키패드 포함"
+        }
+      ]
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Mouse wheel selects",
+      "source_display_name": "Mouse wheel selects",
+      "source_description": "While the menu is open the mouse wheel moves the highlight (and doesn't change your walking speed).",
+      "translation_display_name": "마우스 휠로 명령 선택",
+      "translation_description": "메뉴가 열려 있을 때 마우스 휠로 선택 항목을 이동합니다. 이때 휠을 굴려도 이동 속도는 바뀌지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Menu size",
+      "source_display_name": "Menu size",
+      "source_description": "On top of the automatic scaling to your screen height.",
+      "translation_display_name": "명령 메뉴 크기",
+      "translation_description": "화면 높이에 따라 자동으로 조절되는 크기에 추가로 적용하는 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "On-screen hints",
+      "source_display_name": "On-screen hints",
+      "source_description": "A small prompt when you can give orders, and debug confirmations.",
+      "translation_display_name": "화면 안내 표시",
+      "translation_description": "명령을 내릴 수 있을 때 짧은 안내를 표시하고, 디버그 동작의 확인 메시지도 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Hide all Mercy UI",
+      "source_display_name": "Hide all Mercy UI",
+      "source_description": "For screenshots and recording: nothing of Mercy's is drawn (hints, overlay, scenario menu and panel), and the order menu is off, so your interact key works as normal next to prisoners. Debug and scenario keys still work. Toggle it in a raid with the key below.",
+      "translation_display_name": "Mercy UI 모두 숨기기",
+      "translation_description": "스크린샷이나 녹화용 설정입니다. 켜면 Mercy의 안내문, 오버레이, 시나리오 메뉴와 패널이 모두 표시되지 않으며 명령 메뉴도 비활성화됩니다. 따라서 포로 옆에서도 상호작용 키가 평소처럼 작동합니다. 디버그 및 시나리오 단축키는 계속 작동합니다. 아래 단축키로 레이드 중에도 켜고 끌 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Hide all Mercy UI key",
+      "source_display_name": "Hide all Mercy UI key",
+      "source_description": "Switches Hide all Mercy UI on and off.",
+      "translation_display_name": "Mercy UI 숨기기 단축키",
+      "translation_description": "Mercy UI 모두 숨기기 설정을 켜거나 끕니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Stop demand",
+      "source_display_name": "Stop demand",
+      "source_description": "Saying the game's Stop line to a bot under your crosshair asks him to surrender: it brings his surrender check forward and adds pressure; it doesn't make him comply.",
+      "translation_display_name": "정지 외침으로 항복 요구",
+      "translation_description": "조준선 아래의 AI에게 게임의 정지 음성 대사를 외치면 항복을 요구합니다. 항복 판단 시점을 앞당기고 압박도를 높이지만, 반드시 명령에 따르게 만들지는 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Shout Stop key",
+      "source_display_name": "Shout Stop key",
+      "source_description": "Optional. Makes your character say the Stop line; counts as the same demand.",
+      "translation_display_name": "정지 외침 단축키",
+      "translation_description": "선택 사항입니다. 누르면 캐릭터가 게임의 정지 대사를 말하며 동일한 항복 요구로 처리됩니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Kneel on Get down",
+      "source_display_name": "Kneel on Get down",
+      "source_description": "Get down puts him on both knees with his hands behind his head; On your feet brings him back up. Off (or where the ground doesn't allow it): a crouch with hands up.",
+      "translation_display_name": "엎드려 명령 시 무릎 꿇기",
+      "translation_description": "엎드려 명령을 내리면 포로가 두 무릎을 꿇고 두 손을 머리 뒤에 둡니다. 일어서 명령을 내리면 일어납니다. 이 설정이 꺼져 있거나 지형상 무릎을 꿇을 수 없으면 양손을 든 채 웅크립니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Hands on head order",
+      "source_display_name": "Hands on head order",
+      "source_description": "The menu offers Hands on head (and Hands up to undo it). A man still holding something drops it first.",
+      "translation_display_name": "머리 위에 손 명령 활성화",
+      "translation_description": "명령 메뉴에 머리 위에 손을 추가하고, 양손 들어 명령으로 취소할 수 있습니다. 포로가 손에 물건을 들고 있다면 먼저 내려놓습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Turn around order",
+      "source_display_name": "Turn around order",
+      "source_description": "The menu offers Turn around: he turns his back to whoever gave the order and stays that way.",
+      "translation_display_name": "뒤돌아 명령 활성화",
+      "translation_description": "명령 메뉴에 뒤돌아를 추가합니다. 포로는 명령을 내린 사람에게 등을 돌리고 그 방향을 유지합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Kit order",
+      "source_display_name": "Kit order",
+      "source_description": "The menu offers the order to drop his kit.",
+      "translation_display_name": "장비 투하 명령 활성화",
+      "translation_description": "명령 메뉴에 포로가 소지한 장비를 버리도록 지시하는 명령을 추가합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Armour order",
+      "source_display_name": "Armour order",
+      "source_description": "The menu offers the order to drop his armour.",
+      "translation_display_name": "방어구 투하 명령 활성화",
+      "translation_description": "명령 메뉴에 포로가 방어구를 버리도록 지시하는 명령을 추가합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Follow order",
+      "source_display_name": "Follow order",
+      "source_description": "The menu offers Follow me.",
+      "translation_display_name": "따라와 명령 활성화",
+      "translation_description": "명령 메뉴에 따라와 명령을 추가합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Prisoners may keep a weapon",
+      "source_display_name": "Prisoners may keep a weapon",
+      "source_description": "Drop your weapons covers every gun and his knife. Each time he decides whether to give up all of them or quietly keep one (a sidearm or knife first). Off: he always drops everything.",
+      "translation_display_name": "포로가 무기 하나를 숨길 수 있음",
+      "translation_description": "무기 버려 명령은 모든 총기와 칼에 적용됩니다. 포로는 명령을 받을 때마다 전부 버릴지, 보조무기나 칼을 우선하여 한 개를 몰래 남길지 판단합니다. 끄면 모든 무기를 항상 버립니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Bot voice lines",
+      "source_display_name": "Bot voice lines",
+      "source_description": "Held bots use the game's own lines (hold fire, roger, negative...).",
+      "translation_display_name": "AI 음성 대사 사용",
+      "translation_description": "붙잡힌 AI가 게임에 원래 포함된 음성 대사(사격 중지, 알겠다, 거부 등)를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Talk while held",
+      "source_display_name": "Talk while held",
+      "source_description": "A held bot sometimes speaks on his own (mutters, asks for help) and replies to what you do. Lines his voice lacks are skipped.",
+      "translation_display_name": "포로 상태에서 자발적 대화",
+      "translation_description": "붙잡힌 AI가 가끔 혼잣말을 하거나 도움을 요청하고, 플레이어의 행동에도 말로 반응합니다. 해당 AI 음성에 없는 대사는 건너뜁니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Answer orders out loud",
+      "source_display_name": "Answer orders out loud",
+      "source_description": "He answers an order (roger, going; negative if he can't) after a short, varied delay.",
+      "translation_display_name": "명령에 음성으로 응답",
+      "translation_description": "포로는 명령을 받은 뒤 매번 조금씩 달라지는 짧은 지연 후 알겠다, 이동하겠다 등의 대사로 응답합니다. 수행할 수 없는 명령은 거절하는 대사를 말합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Defiant remarks",
+      "source_display_name": "Defiant remarks",
+      "source_description": "Bold bots sometimes insult you instead. Only Scav voices have such lines.",
+      "translation_display_name": "반항적인 대사 허용",
+      "translation_description": "대담한 AI는 때때로 복종하는 대신 욕설을 내뱉습니다. 이러한 대사는 스캐브 음성에만 존재합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Captors speak",
+      "source_display_name": "Captors speak",
+      "source_description": "Bot captors talk: surrender demands, orders, warnings, hand-overs, in their own voice. The order applies either way.",
+      "translation_display_name": "AI 통제자의 음성 대사",
+      "translation_description": "포로를 통제하는 AI가 자신의 음성으로 항복 요구, 명령, 경고, 인계 대사를 말합니다. 음성 출력 여부와 관계없이 명령 자체는 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Speak your orders",
+      "source_display_name": "Speak your orders",
+      "source_description": "Your character says a matching line when you give an order from the menu. Never counts as a Stop demand.",
+      "translation_display_name": "플레이어 명령 음성 출력",
+      "translation_description": "명령 메뉴에서 명령을 내리면 플레이어 캐릭터가 그에 맞는 음성 대사를 말합니다. 이 대사는 정지 항복 요구로 처리되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Order range (m)",
+      "source_display_name": "Order range (m)",
+      "source_description": "How close you must be to give orders.",
+      "translation_display_name": "명령 가능 거리(미터)",
+      "translation_description": "포로에게 명령을 내리기 위해 접근해야 하는 최대 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Follow distance (m)",
+      "source_display_name": "Follow distance (m)",
+      "source_description": "How far behind you a following prisoner walks.",
+      "translation_display_name": "포로 추종 거리(미터)",
+      "translation_description": "따라오는 포로가 플레이어 뒤에서 유지하려는 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Follow slack (m)",
+      "source_display_name": "Follow slack (m)",
+      "source_description": "How far you can move before he walks after you.",
+      "translation_display_name": "포로 추종 이동 여유 거리(미터)",
+      "translation_description": "플레이어가 이 거리만큼 움직여야 포로가 뒤따라 움직이기 시작합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Time per dropped item (s)",
+      "source_display_name": "Time per dropped item (s)",
+      "source_description": "How long each item takes when he drops his kit.",
+      "translation_display_name": "장비 한 개당 투하 시간(초)",
+      "translation_description": "포로가 장비를 버릴 때 물건 한 개를 내려놓는 데 걸리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Get down puts hands on head",
+      "source_display_name": "Get down puts hands on head",
+      "source_description": "Get down also puts his hands on his head, unless he was told Hands up during this surrender. Off: Get down never moves his hands.",
+      "translation_display_name": "엎드려 명령 시 머리 위에 손",
+      "translation_description": "엎드려 명령을 내리면 포로가 손도 머리 위로 올립니다. 다만 현재 항복 중 이미 양손 들어 명령을 받은 경우에는 적용하지 않습니다. 끄면 엎드려 명령으로 손의 위치를 바꾸지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Turn around from his knees",
+      "source_display_name": "Turn around from his knees",
+      "source_description": "A kneeling man told to turn gets up, turns and kneels again facing away. Off: the order is refused while he kneels.",
+      "translation_display_name": "무릎 꿇은 상태에서 뒤돌기",
+      "translation_description": "무릎을 꿇은 포로에게 뒤돌라고 명령하면 일어나 방향을 바꾼 뒤 반대쪽을 향해 다시 무릎을 꿇습니다. 끄면 무릎을 꿇은 상태에서는 뒤돌기 명령을 거부합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Stop: range (m)",
+      "source_display_name": "Stop: range (m)",
+      "source_description": "He must be under your crosshair, this close, with a clear line to you.",
+      "translation_display_name": "정지 외침: 유효 거리(미터)",
+      "translation_description": "AI가 조준선 아래에 있고, 플레이어와의 거리가 이 값 이내이며, 시야가 가로막히지 않아야 합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Stop: cooldown (s)",
+      "source_display_name": "Stop: cooldown (s)",
+      "source_description": "Per bot: repeated shouting within this time does nothing more.",
+      "translation_display_name": "정지 외침: 재사용 대기시간(초)",
+      "translation_description": "AI 한 명마다 적용됩니다. 이 시간 안에 반복해서 외쳐도 추가 효과가 없습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Stop: lasts (s)",
+      "source_display_name": "Stop: lasts (s)",
+      "source_description": "How long the demand weighs on him (it doesn't stack).",
+      "translation_display_name": "정지 외침: 영향 지속 시간(초)",
+      "translation_description": "항복 요구가 AI의 판단에 영향을 주는 시간입니다. 반복 요구해도 효과가 누적되지는 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Stop: pressure",
+      "source_display_name": "Stop: pressure",
+      "source_description": "Added to his pressure while it lasts; also counts as a reason.",
+      "translation_display_name": "정지 외침: 압박도 증가량",
+      "translation_description": "항복 요구의 영향이 지속되는 동안 AI의 압박도에 더해지는 값이며, 항복 판단 사유로도 계산됩니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Stop: chance boost",
+      "source_display_name": "Stop: chance boost",
+      "source_description": "Multiplies his chance on the checks while it lasts.",
+      "translation_display_name": "정지 외침: 항복 확률 배율",
+      "translation_description": "항복 요구의 영향이 지속되는 동안 항복 판단 확률에 적용하는 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Keep one back chance",
+      "source_display_name": "Keep one back chance",
+      "source_description": "Base chance on the first demand that he keeps a weapon, before nerve, personality, wounds and how many guns cover him. Never more than 0.6.",
+      "translation_display_name": "무기 한 개 은닉 기본 확률",
+      "translation_description": "첫 무기 투하 요구를 받았을 때 무기 하나를 남길 기본 확률입니다. 담력, 성격, 부상, 자신을 겨누는 총기의 수에 따라 조정되며 최종 확률은 0.6을 넘지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Keep his only weapon",
+      "source_display_name": "Keep his only weapon",
+      "source_description": "Multiplies that chance when the weapon he'd keep is his only one.",
+      "translation_display_name": "마지막 남은 무기 은닉 확률 배율",
+      "translation_description": "숨기려는 무기가 포로에게 남은 유일한 무기일 때 은닉 확률에 곱하는 값입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Comply when told again",
+      "source_display_name": "Comply when told again",
+      "source_description": "Base chance he hands over what he kept when the demand is repeated.",
+      "translation_display_name": "재요구 시 숨긴 무기 제출 확률",
+      "translation_description": "숨겨 둔 무기를 다시 버리라고 요구받으면 실제로 내놓을 기본 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Escalate when told again",
+      "source_display_name": "Escalate when told again",
+      "source_description": "Base chance a repeated demand makes a bold man go for the weapon he kept, there and then.",
+      "translation_display_name": "재요구 시 무기 사용 시도 확률",
+      "translation_description": "대담한 포로가 무기 투하 요구를 다시 받았을 때 즉시 숨긴 무기를 꺼내려 할 기본 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Kept weapon draw weight",
+      "source_display_name": "Kept weapon draw weight",
+      "source_description": "A man who kept a weapon on purpose weighs drawing it this much more when a real opening comes.",
+      "translation_display_name": "숨긴 무기 꺼내기 가중치 배율",
+      "translation_description": "의도적으로 무기를 숨겨 둔 포로가 실제 빈틈을 발견했을 때 해당 무기를 꺼내려는 판단의 가중치에 곱하는 값입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Captor repeats a demand at most",
+      "source_display_name": "Captor repeats a demand at most",
+      "source_description": "Times a bot captor who noticed a kept weapon demands it again before he decides what to do.",
+      "translation_display_name": "AI 통제자의 무기 투하 재요구 최대 횟수",
+      "translation_description": "포로가 숨긴 무기를 알아챈 AI 통제자가 다음 행동을 결정하기 전에 그 무기를 다시 내놓으라고 요구하는 최대 횟수입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Holstered pistol seen within (m)",
+      "source_display_name": "Holstered pistol seen within (m)",
+      "source_description": "A bot captor notices a pistol left in the holster only this close, in sight.",
+      "translation_display_name": "권총집 속 권총 발견 거리(미터)",
+      "translation_description": "AI 통제자가 권총집에 남겨 둔 권총을 눈으로 확인할 수 있는 최대 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Voice cooldown (s)",
+      "source_display_name": "Voice cooldown (s)",
+      "source_description": "Least time between two lines of one held bot.",
+      "translation_display_name": "포로 음성 재생 최소 간격(초)",
+      "translation_description": "붙잡힌 AI 한 명이 음성 대사를 두 번 말할 때 필요한 최소 간격입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Talk every min (s)",
+      "source_display_name": "Talk every min (s)",
+      "source_description": "How often he gets a chance to speak on his own, between min and max.",
+      "translation_display_name": "포로 자발적 발화 최소 간격(초)",
+      "translation_description": "포로가 스스로 말을 걸 기회를 얻는 간격의 최솟값입니다. 최소·최대값 사이에서 간격이 정해집니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Talk every max (s)",
+      "source_display_name": "Talk every max (s)",
+      "source_description": "Upper end of that interval.",
+      "translation_display_name": "포로 자발적 발화 최대 간격(초)",
+      "translation_description": "포로가 스스로 말을 걸 기회를 얻는 간격의 최댓값입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Talk chance",
+      "source_display_name": "Talk chance",
+      "source_description": "Chance he actually says something at each of those moments.",
+      "translation_display_name": "포로 자발적 발화 확률",
+      "translation_description": "스스로 말할 기회가 왔을 때 실제로 대사를 말할 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Reply chance",
+      "source_display_name": "Reply chance",
+      "source_description": "Chance he reacts out loud to something you do.",
+      "translation_display_name": "포로 음성 반응 확률",
+      "translation_description": "플레이어의 행동에 포로가 말로 반응할 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Take turns within (m)",
+      "source_display_name": "Take turns within (m)",
+      "source_description": "Held bots this close to each other don't talk over one another.",
+      "translation_display_name": "포로 간 발화 순서 조정 거리(미터)",
+      "translation_description": "서로 이 거리 안에 있는 포로들은 동시에 말하지 않고 차례로 말합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Gap between speakers (s)",
+      "source_display_name": "Gap between speakers (s)",
+      "source_description": "Pause between two held bots' lines.",
+      "translation_display_name": "포로 간 대사 간격(초)",
+      "translation_description": "서로 다른 두 포로가 연달아 말할 때 두 대사 사이의 대기시간입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Answer delay min (s)",
+      "source_display_name": "Answer delay min (s)",
+      "source_description": "Delay before he answers an order, between min and max.",
+      "translation_display_name": "명령 응답 최소 지연(초)",
+      "translation_description": "명령을 받은 포로가 대답하기 전 기다리는 시간의 최솟값입니다. 최소·최대값 사이에서 정해집니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Answer delay max (s)",
+      "source_display_name": "Answer delay max (s)",
+      "source_description": "Upper end of the answer delay.",
+      "translation_display_name": "명령 응답 최대 지연(초)",
+      "translation_description": "명령을 받은 포로가 대답하기 전 기다리는 시간의 최댓값입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Captor line gap (s)",
+      "source_display_name": "Captor line gap (s)",
+      "source_description": "Least time between two non-urgent lines of one captor.",
+      "translation_display_name": "AI 통제자 대사 최소 간격(초)",
+      "translation_description": "AI 통제자 한 명이 긴급하지 않은 대사를 연속해서 말할 때 필요한 최소 간격입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "One voice per encounter",
+      "source_display_name": "One voice per encounter",
+      "source_description": "The captor gives the orders; a covering squadmate only speaks for his role. One line at a time per encounter; urgent warnings interrupt.",
+      "translation_display_name": "교전 상황별 동시 발화 제한",
+      "translation_description": "포로 통제자는 명령하고, 엄호 중인 분대원은 자신의 역할에 맞는 말만 합니다. 한 번의 교전 상황에서 한 번에 한 사람만 말하며, 긴급 경고는 대화를 끊고 나올 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Commands and dialogue",
+      "key": "Gap between voices in an encounter (s)",
+      "source_display_name": "Gap between voices in an encounter (s)",
+      "source_description": "After one man of the encounter finishes a line, another non-urgent line waits this long.",
+      "translation_display_name": "교전 상황 내 대사 간격(초)",
+      "translation_description": "한 교전 상황에서 누군가 발화를 마친 뒤 다른 사람이 긴급하지 않은 대사를 말하기까지 기다리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Face the captor",
+      "source_display_name": "Face the captor",
+      "source_description": "Turns to face whoever holds him.",
+      "translation_display_name": "포로 통제자 바라보기",
+      "translation_description": "포로가 자신을 통제하는 상대를 향해 돌아섭니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Stance with hands up",
+      "source_display_name": "Stance with hands up",
+      "source_description": "1 = standing, 0 = full crouch.",
+      "translation_display_name": "양손 든 자세의 높이",
+      "translation_description": "양손을 든 자세의 높이를 조절합니다. 1: 선 자세, 0: 완전히 웅크린 자세입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands behind head",
+      "source_display_name": "Hands behind head",
+      "source_description": "Laced: fingers interlaced. OneOverTheOther: one hand over the other. SideBySide: palms side by side, fingers meeting.",
+      "translation_display_name": "머리 뒤에 손을 놓는 방식",
+      "translation_description": "손가락 깍지 끼기: 손가락을 서로 맞물립니다. 한 손 겹치기: 한 손을 다른 손 위에 올립니다. 손바닥 나란히 놓기: 손바닥을 나란히 놓고 손가락을 맞댑니다.",
+      "values": [
+        {
+          "source": "Laced",
+          "translation": "손가락 깍지 끼기"
+        },
+        {
+          "source": "OneOverTheOther",
+          "translation": "한 손을 다른 손 위에 겹치기"
+        },
+        {
+          "source": "SideBySide",
+          "translation": "손바닥을 나란히 놓기"
+        }
+      ]
+    },
+    {
+      "section": "6. Animations",
+      "key": "Open hands",
+      "source_display_name": "Open hands",
+      "source_description": "How far the fingers open while the hands are up. 0: the game's own gripping curl.",
+      "translation_display_name": "양손을 들었을 때 손가락 펴기",
+      "translation_description": "양손을 들었을 때 손가락을 벌리는 정도입니다. 0이면 게임 기본의 손가락을 감아 쥔 자세를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel variants",
+      "source_display_name": "Kneel variants",
+      "source_description": "Men kneel upright, settled back on their heels, or forward and tense, chosen from who they are and how they feel. Off: everyone kneels upright.",
+      "translation_display_name": "무릎 꿇는 자세의 변형",
+      "translation_description": "포로의 성격과 감정에 따라 상체를 세우거나, 발뒤꿈치에 몸을 싣거나, 긴장한 채 앞으로 기울여 무릎을 꿇습니다. 끄면 모두 상체를 세운 자세로 무릎을 꿇습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Brace on the knee when rising",
+      "source_display_name": "Brace on the knee when rising",
+      "source_description": "The front hand pushes on the front thigh while he rises over that leg.",
+      "translation_display_name": "일어날 때 무릎 짚기",
+      "translation_description": "일어날 때 앞쪽 손으로 앞쪽 허벅지를 짚고 그 다리에 힘을 줘 몸을 일으킵니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Step to a spot with room",
+      "source_display_name": "Step to a spot with room",
+      "source_description": "No room to kneel where he stands: he looks round for a spot that fits and walks there with his hands up first.",
+      "translation_display_name": "무릎 꿇을 공간 찾아 이동",
+      "translation_description": "현재 위치에서 무릎 꿇을 공간이 없으면, 주변에서 적절한 위치를 찾아 양손을 든 채 먼저 걸어갑니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Crouch when kneeling is impossible",
+      "source_display_name": "Crouch when kneeling is impossible",
+      "source_description": "Where kneeling isn't possible: on, he crouches with his hands up; off, he stays standing. Either way the reason is logged.",
+      "translation_display_name": "무릎 꿇을 수 없으면 웅크리기",
+      "translation_description": "무릎을 꿇을 수 없는 곳에서 켜면 양손을 들고 웅크리며, 끄면 선 자세를 유지합니다. 어느 경우든 해당 사유는 로그에 기록됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Turn with stepping feet",
+      "source_display_name": "Turn with stepping feet",
+      "source_description": "Big turns use the game's standing-turn animation (the feet step). Off: always a pivot.",
+      "translation_display_name": "발을 움직여 방향 전환",
+      "translation_description": "크게 방향을 바꿀 때 게임의 서서 돌기 애니메이션을 사용해 발을 옮깁니다. 끄면 항상 제자리에서 회전합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle",
+      "source_display_name": "Wiggle",
+      "source_description": "Now and then a held bot leans left and right with his hands up (the friendly wiggle).",
+      "translation_display_name": "좌우로 몸 흔들기",
+      "translation_description": "붙잡힌 AI가 때때로 양손을 든 채 몸을 좌우로 기울이는 친근한 몸짓을 합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger",
+      "source_display_name": "Middle finger",
+      "source_description": "A held bot may flip you off once with his left hand while the right stays up. Only a gesture: no fight, no draw.",
+      "translation_display_name": "가운뎃손가락 제스처",
+      "translation_description": "붙잡힌 AI가 오른손을 든 채 왼손으로 한 번 가운뎃손가락을 들어 모욕할 수 있습니다. 몸짓일 뿐 전투하거나 무기를 꺼내지는 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Demeanor styles",
+      "source_display_name": "Demeanor styles",
+      "source_description": "Each held bot carries himself one of four ways (resigned, frightened, cautious, defiant), shaping how he kneels, looks, fidgets and speaks. Never changes what he decides.",
+      "translation_display_name": "포로의 태도 유형",
+      "translation_description": "붙잡힌 AI는 체념·공포·경계·반항의 네 가지 태도 중 하나를 보이며, 무릎 꿇기·시선·몸짓·말투에 영향을 줍니다. 행동을 결정하는 판단에는 영향을 주지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head movement",
+      "source_display_name": "Head movement",
+      "source_description": "Held bots watch their captor and now and then glance at what they know about: their gun, where fire came from, a way out.",
+      "translation_display_name": "머리 움직임",
+      "translation_description": "붙잡힌 AI는 자신을 통제하는 상대를 주시하고, 때때로 자신의 총·사격이 날아온 방향·탈출로처럼 알고 있는 대상을 바라봅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneeling idle movement",
+      "source_display_name": "Kneeling idle movement",
+      "source_description": "While he kneels: an occasional small weight shift and settling of the elbows.",
+      "translation_display_name": "무릎 꿇은 상태의 대기 동작",
+      "translation_description": "무릎 꿇은 동안 가끔 체중을 조금 옮기고 팔꿈치 위치를 가다듬습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Flinch at near misses",
+      "source_display_name": "Flinch at near misses",
+      "source_description": "A round passing close to a held bot's head makes him duck and hunch for half a second.",
+      "translation_display_name": "근접 탄착에 움찔하기",
+      "translation_description": "총알이 붙잡힌 AI의 머리 가까이 지나가면 약 0.5초 동안 몸을 숙이고 웅크립니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: upper arm raise (deg)",
+      "source_display_name": "Arms: upper arm raise (deg)",
+      "source_description": "Elbow height: 0 = level with the shoulder, positive = above.",
+      "translation_display_name": "팔: 위팔 들어 올림(도)",
+      "translation_description": "팔꿈치 높이를 조절합니다. 0은 어깨와 같은 높이이며 양수일수록 위로 올라갑니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: upper arm forward (deg)",
+      "source_display_name": "Arms: upper arm forward (deg)",
+      "source_description": "0 = straight out to the side, 90 = straight ahead.",
+      "translation_display_name": "팔: 위팔 전방 각도(도)",
+      "translation_description": "0이면 팔을 몸 양옆으로 곧게 뻗고, 90이면 정면으로 뻗습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: forearm forward (deg)",
+      "source_display_name": "Arms: forearm forward (deg)",
+      "source_description": "0 = forearm straight up, positive tips the hands forward.",
+      "translation_display_name": "팔: 아래팔 전방 기울기(도)",
+      "translation_description": "0이면 아래팔이 수직으로 올라가고, 양수이면 손이 앞으로 기울어집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: forearm inward (deg)",
+      "source_display_name": "Arms: forearm inward (deg)",
+      "source_description": "Positive tips the hands in towards the head.",
+      "translation_display_name": "팔: 아래팔 안쪽 기울기(도)",
+      "translation_description": "양수이면 손이 머리 쪽으로 기울어집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: stay upright",
+      "source_display_name": "Arms: stay upright",
+      "source_description": "How much raised arms keep to true vertical when his upper body leans. 0: they lean with his chest; 1: fully upright.",
+      "translation_display_name": "팔: 수직 자세 유지",
+      "translation_description": "상체를 기울일 때 들어 올린 팔이 수직을 유지하는 정도입니다. 0: 가슴과 함께 기울어짐, 1: 완전히 수직 유지.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: forearm twist (deg)",
+      "source_display_name": "Arms: forearm twist (deg)",
+      "source_description": "Turns the forearms about their length, to swing the palms forward.",
+      "translation_display_name": "팔: 아래팔 비틀림(도)",
+      "translation_description": "아래팔의 길이 방향 축을 중심으로 회전시켜 손바닥이 앞으로 향하도록 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: pose strength",
+      "source_display_name": "Arms: pose strength",
+      "source_description": "Below 1 lets breathing and sway show through the arms.",
+      "translation_display_name": "팔: 자세 유지 강도",
+      "translation_description": "1보다 낮으면 팔에서 호흡과 몸의 흔들림이 더 드러납니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: raise time (s)",
+      "source_display_name": "Arms: raise time (s)",
+      "source_description": "How long the hands take to go up.",
+      "translation_display_name": "팔: 들어 올리는 시간(초)",
+      "translation_description": "양손을 들어 올리는 데 걸리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: lower time (s)",
+      "source_display_name": "Arms: lower time (s)",
+      "source_description": "How long the hands take to come down.",
+      "translation_display_name": "팔: 내리는 시간(초)",
+      "translation_description": "양손을 내리는 데 걸리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: fast lower time (s)",
+      "source_display_name": "Arms: fast lower time (s)",
+      "source_description": "Shot, bolting, or scrambling for his gun.",
+      "translation_display_name": "팔: 긴급히 내리는 시간(초)",
+      "translation_description": "총에 맞거나 도주하거나 자신의 총을 급히 집으려 할 때 팔을 내리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: draw lower time (s)",
+      "source_display_name": "Arms: draw lower time (s)",
+      "source_description": "When he goes for a gun or knife he kept, the arms come down this fast while the draw starts.",
+      "translation_display_name": "팔: 무기 꺼낼 때 내리는 시간(초)",
+      "translation_description": "숨겨 둔 총이나 칼을 꺼내기 시작할 때 팔을 내리는 데 걸리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: tremble (deg)",
+      "source_display_name": "Arms: tremble (deg)",
+      "source_description": "0 turns it off.",
+      "translation_display_name": "팔: 떨림 각도(도)",
+      "translation_description": "팔의 떨림 각도입니다. 0이면 떨림을 사용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Arms: tremble speed",
+      "source_display_name": "Arms: tremble speed",
+      "source_description": "How fast the tremble shakes.",
+      "translation_display_name": "팔: 떨림 속도",
+      "translation_description": "팔이 떨리는 속도를 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Turn to you after (deg)",
+      "source_display_name": "Turn to you after (deg)",
+      "source_description": "He re-aims his face only once you have moved this far around him, so he doesn't twitch with every step.",
+      "translation_display_name": "상대를 향해 다시 도는 최소 각도(도)",
+      "translation_description": "상대가 포로의 주위를 이 각도만큼 이동한 뒤에야 얼굴 방향을 다시 맞춥니다. 상대가 한 걸음 옮길 때마다 움찔하며 방향을 바꾸는 현상을 줄입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Turn speed (deg per s)",
+      "source_display_name": "Turn speed (deg per s)",
+      "source_description": "How fast he turns on his feet.",
+      "translation_display_name": "방향 전환 속도(도/초)",
+      "translation_description": "발을 디디며 방향을 바꾸는 속도를 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands on head: move time (s)",
+      "source_display_name": "Hands on head: move time (s)",
+      "source_description": "Standing: how long the hands take from up to the back of his head, and back.",
+      "translation_display_name": "머리 뒤에 손: 이동 시간(초)",
+      "translation_description": "선 자세에서 양손을 든 위치와 머리 뒤 사이로 옮기는 데 걸리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands on head: head down max (deg)",
+      "source_display_name": "Hands on head: head down max (deg)",
+      "source_description": "With his hands behind his head the neck can only bow a little; replaces Head: down max meanwhile.",
+      "translation_display_name": "머리 뒤에 손: 고개 숙임 최대 각도(도)",
+      "translation_description": "양손을 머리 뒤에 둔 동안 목을 조금만 숙일 수 있습니다. 이때 일반적인 머리 아래쪽 최대 각도 설정을 대신합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands on head: head up max (deg)",
+      "source_display_name": "Hands on head: head up max (deg)",
+      "source_description": "Looking up with the hands on his head.",
+      "translation_display_name": "머리 뒤에 손: 고개 들기 최대 각도(도)",
+      "translation_description": "양손을 머리 뒤에 둔 동안 위를 바라볼 수 있는 최대 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands on head: head turn max (deg)",
+      "source_display_name": "Hands on head: head turn max (deg)",
+      "source_description": "Standing with his hands on his head: the hands go round with the head.",
+      "translation_display_name": "머리 뒤에 손: 좌우 회전 최대 각도(도)",
+      "translation_description": "선 자세에서 양손을 머리에 대고 고개를 돌리면 손도 머리와 함께 움직입니다. 좌우로 돌릴 수 있는 최대 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: chance",
+      "source_display_name": "Wiggle: chance",
+      "source_description": "Per opportunity, before personality and nerve (cowards more, bold men less). Opportunities: soon after he settles, and when you look back at him after an opening.",
+      "translation_display_name": "몸 흔들기: 시도당 확률",
+      "translation_description": "기회가 왔을 때 몸을 좌우로 흔들 기본 확률입니다. 성격과 담력에 따라 겁이 많을수록 높아지고 대담할수록 낮아집니다. 기회는 자세를 가다듬은 직후와 빈틈이 생긴 뒤 상대가 다시 쳐다볼 때 주어집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: max chance",
+      "source_display_name": "Wiggle: max chance",
+      "source_description": "Cap on the final chance per opportunity.",
+      "translation_display_name": "몸 흔들기: 최대 확률",
+      "translation_description": "기회 한 번당 최종 몸 흔들기 확률의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: cooldown (s)",
+      "source_display_name": "Wiggle: cooldown (s)",
+      "source_description": "Per bot, kept across recaptures.",
+      "translation_display_name": "몸 흔들기: 재사용 대기시간(초)",
+      "translation_description": "AI 한 명마다 적용하며, 다시 붙잡혀도 대기시간이 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: strength",
+      "source_display_name": "Wiggle: strength",
+      "source_description": "Fraction of a full lean.",
+      "translation_display_name": "몸 흔들기: 기울임 강도",
+      "translation_description": "몸을 완전히 기울이는 동작에 대한 비율입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: swings",
+      "source_display_name": "Wiggle: swings",
+      "source_description": "Leans, alternating sides, then back to upright.",
+      "translation_display_name": "몸 흔들기: 좌우 기울임 횟수",
+      "translation_description": "양옆으로 번갈아 기울이는 횟수입니다. 동작 후에는 바로 선 자세로 돌아옵니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: swing time (s)",
+      "source_display_name": "Wiggle: swing time (s)",
+      "source_description": "Per lean.",
+      "translation_display_name": "몸 흔들기: 한 번 기울이는 시간(초)",
+      "translation_description": "한 번 몸을 기울이는 데 걸리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: after settling min (s)",
+      "source_display_name": "Wiggle: after settling min (s)",
+      "source_description": "Delay after his arms are fully up before the first opportunity, between min and max.",
+      "translation_display_name": "몸 흔들기: 자세 안정 후 최소 지연(초)",
+      "translation_description": "양팔을 완전히 올린 뒤 첫 동작 기회가 생기기까지의 최소 대기시간입니다. 최소·최대값 사이에서 결정됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: after settling max (s)",
+      "source_display_name": "Wiggle: after settling max (s)",
+      "source_description": "Upper end of that delay.",
+      "translation_display_name": "몸 흔들기: 자세 안정 후 최대 지연(초)",
+      "translation_description": "양팔을 완전히 올린 뒤 첫 동작 기회까지의 대기시간 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: window (s)",
+      "source_display_name": "Wiggle: window (s)",
+      "source_description": "A chosen wiggle waits at most this long for a suitable moment, else it is skipped.",
+      "translation_display_name": "몸 흔들기: 실행 대기 한도(초)",
+      "translation_description": "동작을 선택한 뒤 적절한 순간을 최대 이 시간만큼 기다립니다. 그때까지 기회가 없으면 동작을 건너뜁니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: sample gap (s)",
+      "source_display_name": "Wiggle: sample gap (s)",
+      "source_description": "Least time between two wiggle rolls for one bot.",
+      "translation_display_name": "몸 흔들기: 확률 판정 최소 간격(초)",
+      "translation_description": "AI 한 명이 몸 흔들기 확률을 연속으로 판정할 때 필요한 최소 간격입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Wiggle: clearance (m)",
+      "source_display_name": "Wiggle: clearance (m)",
+      "source_description": "Free space needed on both sides; a wall closer than this skips the wiggle.",
+      "translation_display_name": "몸 흔들기: 양옆 필요 공간(미터)",
+      "translation_description": "몸 양옆에 확보해야 하는 빈 공간입니다. 벽이 이 거리보다 가까우면 몸 흔들기 동작을 건너뜁니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger: chance",
+      "source_display_name": "Middle finger: chance",
+      "source_description": "Per surrender, rolled once after he settles, raised for bold personalities and high nerve, lowered for timid ones.",
+      "translation_display_name": "가운뎃손가락: 항복당 확률",
+      "translation_description": "항복 후 자세가 안정되면 한 번 판정합니다. 대담하고 담력이 높을수록 확률이 높아지고 소심할수록 낮아집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger: personality influence",
+      "source_display_name": "Middle finger: personality influence",
+      "source_description": "0: every bot uses the plain chance; 1: full personality and nerve bias.",
+      "translation_display_name": "가운뎃손가락: 성격 영향도",
+      "translation_description": "0이면 모든 AI에 기본 확률을 적용하고, 1이면 성격과 담력이 확률에 최대한 영향을 줍니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger: max chance",
+      "source_display_name": "Middle finger: max chance",
+      "source_description": "Cap on the final per-surrender chance.",
+      "translation_display_name": "가운뎃손가락: 최대 확률",
+      "translation_description": "항복 한 번당 가운뎃손가락 제스처의 최종 확률 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger: cooldown (s)",
+      "source_display_name": "Middle finger: cooldown (s)",
+      "source_description": "Per bot, kept across recaptures.",
+      "translation_display_name": "가운뎃손가락: 재사용 대기시간(초)",
+      "translation_description": "AI 한 명마다 적용하며, 다시 붙잡혀도 대기시간이 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger: after settling min (s)",
+      "source_display_name": "Middle finger: after settling min (s)",
+      "source_description": "When the roll happens after his arms are fully up, between min and max.",
+      "translation_display_name": "가운뎃손가락: 자세 안정 후 최소 지연(초)",
+      "translation_description": "양팔을 완전히 들어 올린 뒤 제스처 확률을 판정하기까지의 최소 지연시간입니다. 최소·최대값 사이에서 결정됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger: after settling max (s)",
+      "source_display_name": "Middle finger: after settling max (s)",
+      "source_description": "Upper end of that delay.",
+      "translation_display_name": "가운뎃손가락: 자세 안정 후 최대 지연(초)",
+      "translation_description": "양팔을 완전히 들어 올린 뒤 제스처 확률을 판정하기까지의 지연시간 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Middle finger: window (s)",
+      "source_display_name": "Middle finger: window (s)",
+      "source_description": "A chosen gesture waits at most this long for a suitable moment, else it is skipped.",
+      "translation_display_name": "가운뎃손가락: 실행 대기 한도(초)",
+      "translation_description": "제스처를 선택한 뒤 적절한 순간을 최대 이 시간만큼 기다립니다. 그때까지 기회가 없으면 생략합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Gesture arm blend (s)",
+      "source_display_name": "Gesture arm blend (s)",
+      "source_description": "How quickly the gesturing arm leaves and rejoins the hands-up pose.",
+      "translation_display_name": "제스처 팔 전환 시간(초)",
+      "translation_description": "제스처에 사용하는 팔이 양손 든 자세에서 벗어났다가 다시 돌아오기까지 전환하는 데 걸리는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Demeanor: strength",
+      "source_display_name": "Demeanor: strength",
+      "source_description": "How different the styles look. 0: everyone neutral.",
+      "translation_display_name": "태도 유형: 표현 강도",
+      "translation_description": "태도 유형마다 보이는 움직임 차이의 크기입니다. 0이면 모두 중립적인 모습입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: glance every min (s)",
+      "source_display_name": "Head: glance every min (s)",
+      "source_description": "Time between glances, between min and max, scaled by demeanor.",
+      "translation_display_name": "머리: 시선 이동 최소 간격(초)",
+      "translation_description": "시선 이동 사이의 최소 대기시간입니다. 최소·최대값 사이에서 결정되며 태도 유형에 따라 달라집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: glance every max (s)",
+      "source_display_name": "Head: glance every max (s)",
+      "source_description": "Upper end of the glance interval.",
+      "translation_display_name": "머리: 시선 이동 최대 간격(초)",
+      "translation_description": "시선 이동 사이 대기시간의 상한입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: turn max (deg)",
+      "source_display_name": "Head: turn max (deg)",
+      "source_description": "Left/right from his body, standing.",
+      "translation_display_name": "머리: 좌우 회전 최대 각도(도)",
+      "translation_description": "선 자세에서 몸통을 기준으로 머리를 좌우로 돌릴 수 있는 최대 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: down max (deg)",
+      "source_display_name": "Head: down max (deg)",
+      "source_description": "How far he looks down.",
+      "translation_display_name": "머리: 아래쪽 최대 각도(도)",
+      "translation_description": "머리를 숙여 아래를 바라볼 수 있는 최대 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: up max (deg)",
+      "source_display_name": "Head: up max (deg)",
+      "source_description": "How far he looks up (at most 12 with his hands behind his head).",
+      "translation_display_name": "머리: 위쪽 최대 각도(도)",
+      "translation_description": "고개를 들어 위를 바라볼 수 있는 최대 각도입니다. 양손을 머리 뒤에 둔 상태에서는 최대 12도로 제한됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: speed (deg per s)",
+      "source_display_name": "Head: speed (deg per s)",
+      "source_description": "Top speed of a head turn.",
+      "translation_display_name": "머리: 회전 속도(도/초)",
+      "translation_description": "머리가 방향을 바꾸는 최대 속도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: torso turn max (deg)",
+      "source_display_name": "Head: torso turn max (deg)",
+      "source_description": "Standing: a look far to the side turns his upper back by up to this much; never his hips.",
+      "translation_display_name": "머리: 상체 보조 회전 최대 각도(도)",
+      "translation_description": "선 자세에서 머리를 크게 옆으로 돌릴 때 등 위쪽도 최대 이 각도만큼 따라 회전합니다. 엉덩이는 회전하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: kneeling turn max (deg)",
+      "source_display_name": "Head: kneeling turn max (deg)",
+      "source_description": "Kneeling with his hands behind his head: how far the head turns from his chest.",
+      "translation_display_name": "머리: 무릎 꿇은 자세의 좌우 회전 각도(도)",
+      "translation_description": "무릎을 꿇고 양손을 머리 뒤에 둔 상태에서 가슴을 기준으로 머리를 좌우로 돌릴 수 있는 최대 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Head: kneeling torso turn max (deg)",
+      "source_display_name": "Head: kneeling torso turn max (deg)",
+      "source_description": "Kneeling: how far his upper back may turn from his hips to help a look.",
+      "translation_display_name": "머리: 무릎 꿇은 자세의 상체 회전 각도(도)",
+      "translation_description": "무릎을 꿇은 상태에서 시선 이동을 돕기 위해 엉덩이를 기준으로 등 위쪽이 회전할 수 있는 최대 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneeling idle strength",
+      "source_display_name": "Kneeling idle strength",
+      "source_description": "How big the kneeling idle movements are.",
+      "translation_display_name": "무릎 꿇은 대기 동작 강도",
+      "translation_description": "무릎 꿇은 상태에서 대기 중 나타나는 작은 움직임의 크기입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Flinch: strength",
+      "source_display_name": "Flinch: strength",
+      "source_description": "How big the flinch is.",
+      "translation_display_name": "움찔 동작: 강도",
+      "translation_description": "총알이 가까이 지나갈 때 움찔하는 동작의 크기입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Flinch: cooldown (s)",
+      "source_display_name": "Flinch: cooldown (s)",
+      "source_description": "Automatic fire can't restart it faster than this; each flinch leaves the next weaker for a while.",
+      "translation_display_name": "움찔 동작: 재사용 대기시간(초)",
+      "translation_description": "연속 사격으로 이 시간보다 자주 움찔 동작이 시작되지 않도록 제한합니다. 한 번 움찔할 때마다 잠시 동안 다음 동작의 강도가 약해집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: steady time (s)",
+      "source_display_name": "Kneel: steady time (s)",
+      "source_description": "Steady descent: one foot back, a knee down, the other beside it.",
+      "translation_display_name": "무릎 꿇기: 침착한 자세 전환 시간(초)",
+      "translation_description": "침착하게 내려앉는 동작입니다. 한쪽 발을 뒤로 빼고 한쪽 무릎을 내린 다음 다른 무릎을 그 옆에 놓습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: frightened time (s)",
+      "source_display_name": "Kneel: frightened time (s)",
+      "source_description": "Frightened descent: both knees down nearly together, hunched.",
+      "translation_display_name": "무릎 꿇기: 겁먹은 자세 전환 시간(초)",
+      "translation_description": "겁에 질려 웅크린 채 양쪽 무릎을 거의 동시에 내리는 동작입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: one knee first time (s)",
+      "source_display_name": "Kneel: one knee first time (s)",
+      "source_description": "Down on one knee, a pause, then the other.",
+      "translation_display_name": "무릎 꿇기: 한쪽 무릎부터 내리는 시간(초)",
+      "translation_description": "한쪽 무릎을 먼저 꿇고 잠깐 멈춘 뒤 다른 무릎도 내리는 동작입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: steady weight",
+      "source_display_name": "Kneel: steady weight",
+      "source_description": "Relative chance of each descent before personality, nerve, wounds and kit adjust it. 0 turns a style off.",
+      "translation_display_name": "무릎 꿇기: 침착한 동작 선택 가중치",
+      "translation_description": "성격·담력·부상·장비의 영향을 반영하기 전, 각 무릎 꿇기 동작이 선택될 상대적 확률입니다. 0이면 해당 동작을 사용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: frightened weight",
+      "source_display_name": "Kneel: frightened weight",
+      "source_description": "Relative chance of the frightened descent.",
+      "translation_display_name": "무릎 꿇기: 겁먹은 동작 선택 가중치",
+      "translation_description": "겁먹은 상태로 무릎을 꿇는 동작이 선택될 상대적 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: one knee first weight",
+      "source_display_name": "Kneel: one knee first weight",
+      "source_description": "Relative chance of the one-knee-first descent.",
+      "translation_display_name": "무릎 꿇기: 한쪽 무릎부터 내리는 동작 가중치",
+      "translation_description": "한쪽 무릎을 먼저 꿇는 동작이 선택될 상대적 확률입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: stand up time (s)",
+      "source_display_name": "Kneel: stand up time (s)",
+      "source_description": "Compliant rise (ordered up, let go).",
+      "translation_display_name": "무릎 꿇기: 지시에 따른 기립 시간(초)",
+      "translation_description": "일어나라는 명령을 받거나 풀려났을 때 순순히 일어나는 동작의 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: defensive stand time (s)",
+      "source_display_name": "Kneel: defensive stand time (s)",
+      "source_description": "Prompt, guarded rise when he draws or reacts to danger.",
+      "translation_display_name": "무릎 꿇기: 방어적 기립 시간(초)",
+      "translation_description": "무기를 꺼내거나 위험에 반응할 때 경계하며 빠르게 일어나는 동작의 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: quick stand time (s)",
+      "source_display_name": "Kneel: quick stand time (s)",
+      "source_description": "Escape rise (bolting, scrambling, shot): his fastest. Wounds and heavy kit slow every rise.",
+      "translation_display_name": "무릎 꿇기: 긴급 기립 시간(초)",
+      "translation_description": "달아나거나 급히 움직이거나 총에 맞았을 때 사용하는 가장 빠른 기립 동작의 시간입니다. 부상과 무거운 장비는 모든 기립 동작을 늦춥니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: brace chance",
+      "source_display_name": "Kneel: brace chance",
+      "source_description": "For a compliant rise; more for an escape and when wounded, less while drawing.",
+      "translation_display_name": "무릎 꿇기: 다리 짚기 확률",
+      "translation_description": "순순히 일어날 때 다리를 짚을 확률입니다. 탈출하거나 부상당했을 때 높아지고, 무기를 꺼낼 때 낮아집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: leg pose strength",
+      "source_display_name": "Kneel: leg pose strength",
+      "source_description": "1: full kneel. Lower blends towards the game's crouch (for tuning).",
+      "translation_display_name": "무릎 꿇기: 다리 자세 강도",
+      "translation_description": "1이면 완전한 무릎 꿇기 자세입니다. 낮추면 게임 기본의 웅크린 자세와 섞여 보입니다. 자세 조정용 설정입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: torso lean (deg)",
+      "source_display_name": "Kneel: torso lean (deg)",
+      "source_description": "Forward lean of the back while kneeling.",
+      "translation_display_name": "무릎 꿇기: 상체 전방 기울기(도)",
+      "translation_description": "무릎 꿇은 상태에서 등을 앞으로 기울이는 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: transition lean scale",
+      "source_display_name": "Kneel: transition lean scale",
+      "source_description": "Scales each style's forward lean in the middle of a transition.",
+      "translation_display_name": "무릎 꿇기: 자세 전환 중 기울기 배율",
+      "translation_description": "자세를 전환하는 중간 단계에서 각 동작 유형의 전방 기울기에 곱하는 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: knee height (m)",
+      "source_display_name": "Kneel: knee height (m)",
+      "source_description": "Knee joint above the ground. Raise if knees sink, lower if they float.",
+      "translation_display_name": "무릎 꿇기: 무릎 높이(미터)",
+      "translation_description": "지면에서 무릎 관절까지의 높이입니다. 무릎이 땅에 파묻히면 값을 높이고, 공중에 뜨면 낮춥니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: thigh angle (deg)",
+      "source_display_name": "Kneel: thigh angle (deg)",
+      "source_description": "Thighs forward of vertical; more puts the knees further ahead of the hips.",
+      "translation_display_name": "무릎 꿇기: 허벅지 각도(도)",
+      "translation_description": "수직 방향을 기준으로 허벅지가 앞으로 기울어진 각도입니다. 높일수록 무릎이 엉덩이보다 더 앞에 놓입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: knee spread (m)",
+      "source_display_name": "Kneel: knee spread (m)",
+      "source_description": "Knees this much wider than the hips, each side.",
+      "translation_display_name": "무릎 꿇기: 무릎 벌림 거리(미터)",
+      "translation_description": "양쪽 무릎을 각각 엉덩이 너비보다 바깥쪽으로 추가로 벌리는 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: hips forward (m)",
+      "source_display_name": "Kneel: hips forward (m)",
+      "source_description": "Hips ahead (+) or behind (-) of where he stands.",
+      "translation_display_name": "무릎 꿇기: 엉덩이 전후 위치(미터)",
+      "translation_description": "선 자세에서의 기준 위치보다 엉덩이를 앞(양수)이나 뒤(음수)로 옮기는 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: settled weight",
+      "source_display_name": "Kneel: settled weight",
+      "source_description": "How often men settle back over their heels (upright = 1). 0: never.",
+      "translation_display_name": "무릎 꿇기: 발뒤꿈치에 앉는 자세 가중치",
+      "translation_description": "몸을 발뒤꿈치 쪽으로 내려앉는 자세의 상대적 빈도입니다. 상체를 세운 자세의 가중치는 1이며, 0이면 이 자세를 사용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: tense weight",
+      "source_display_name": "Kneel: tense weight",
+      "source_description": "How often men kneel forward and tense (upright = 1). 0: never.",
+      "translation_display_name": "무릎 꿇기: 긴장한 전방 자세 가중치",
+      "translation_description": "앞으로 기울인 긴장된 자세로 무릎 꿇는 상대적 빈도입니다. 상체를 세운 자세의 가중치는 1이며, 0이면 이 자세를 사용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: settled thigh angle (deg)",
+      "source_display_name": "Kneel: settled thigh angle (deg)",
+      "source_description": "Thighs forward of vertical when settled back.",
+      "translation_display_name": "무릎 꿇기: 뒤로 앉을 때 허벅지 각도(도)",
+      "translation_description": "발뒤꿈치 쪽으로 몸을 내려앉았을 때 수직 기준으로 허벅지가 앞으로 기울어진 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: tense forward lean (deg)",
+      "source_display_name": "Kneel: tense forward lean (deg)",
+      "source_description": "Extra forward lean of the tense kneel.",
+      "translation_display_name": "무릎 꿇기: 긴장 자세의 추가 전방 기울기(도)",
+      "translation_description": "긴장된 무릎 꿇기 자세에서 상체를 추가로 앞으로 기울이는 각도입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: keep a variant at least (s)",
+      "source_display_name": "Kneel: keep a variant at least (s)",
+      "source_description": "A man changes how he kneels at most this often, and only on a real change of mood.",
+      "translation_display_name": "무릎 꿇기: 자세 유형 최소 유지시간(초)",
+      "translation_description": "무릎 꿇기 자세 유형은 이 시간보다 자주 바뀌지 않으며 실제로 감정 상태가 변했을 때만 전환됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: max ground step (m)",
+      "source_display_name": "Kneel: max ground step (m)",
+      "source_description": "Ground under each knee and foot must be within this of where he stands, or he doesn't kneel.",
+      "translation_display_name": "무릎 꿇기: 허용 지면 높이차(미터)",
+      "translation_description": "무릎과 발이 닿는 지면의 높이가 현재 서 있는 위치에서 이 값보다 크게 차이 나면 무릎을 꿇지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: max slope (deg)",
+      "source_display_name": "Kneel: max slope (deg)",
+      "source_description": "Steeper ground under a knee or foot: he doesn't kneel.",
+      "translation_display_name": "무릎 꿇기: 허용 최대 경사(도)",
+      "translation_description": "무릎이나 발 아래 지면의 경사가 이 값보다 가파르면 무릎을 꿇지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Kneel: room search radius (m)",
+      "source_display_name": "Kneel: room search radius (m)",
+      "source_description": "How far from where he stands a spot with room is looked for.",
+      "translation_display_name": "무릎 꿇기: 공간 탐색 반경(미터)",
+      "translation_description": "현재 선 위치에서 무릎 꿇을 수 있는 빈 공간을 찾는 최대 반경입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands behind head: strength",
+      "source_display_name": "Hands behind head: strength",
+      "source_description": "0 keeps the hands-up arms while kneeling.",
+      "translation_display_name": "머리 뒤에 손: 자세 적용 강도",
+      "translation_description": "0이면 무릎 꿇은 상태에서도 양손을 든 팔 자세를 유지합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands behind head: distance (m)",
+      "source_display_name": "Hands behind head: distance (m)",
+      "source_description": "How far behind the head the palms rest.",
+      "translation_display_name": "머리 뒤에 손: 손바닥 뒤쪽 거리(미터)",
+      "translation_description": "손바닥을 머리 뒤쪽으로 얼마나 떨어뜨려 놓는지 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands behind head: height (m)",
+      "source_display_name": "Hands behind head: height (m)",
+      "source_description": "Palms this far above the top of the neck.",
+      "translation_display_name": "머리 뒤에 손: 목 위쪽 높이(미터)",
+      "translation_description": "손바닥을 목 윗부분보다 얼마나 높게 놓는지 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands behind head: elbows out",
+      "source_display_name": "Hands behind head: elbows out",
+      "source_description": "How far the elbows point out to the sides.",
+      "translation_display_name": "머리 뒤에 손: 팔꿈치 벌림",
+      "translation_description": "팔꿈치를 몸 양옆 바깥쪽으로 얼마나 벌리는지 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Animations",
+      "key": "Hands behind head: helmet extra (m)",
+      "source_display_name": "Hands behind head: helmet extra (m)",
+      "source_description": "Hands kept this much further from the head when he wears a helmet.",
+      "translation_display_name": "머리 뒤에 손: 헬멧 착용 시 추가 거리(미터)",
+      "translation_description": "헬멧을 쓰고 있을 때 양손을 머리에서 이 거리만큼 더 떨어뜨려 놓습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Debug keys",
+      "source_display_name": "Debug keys",
+      "source_description": "Turns on the debug keys in this section (the keys are listed under Show advanced). Each acts only on the bot under your crosshair.",
+      "translation_display_name": "디버그 단축키 활성화",
+      "translation_description": "이 분류의 디버그 단축키를 활성화합니다. 단축키 목록은 고급 설정 표시를 켜면 볼 수 있습니다. 각 단축키는 조준점 아래에 있는 AI에게만 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: surrender",
+      "source_display_name": "Key: surrender",
+      "source_description": "The bot under your crosshair surrenders.",
+      "translation_display_name": "단축키: 강제 항복",
+      "translation_description": "조준점 아래에 있는 AI를 항복시킵니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: give an opening",
+      "source_display_name": "Key: give an opening",
+      "source_description": "The held bot under your crosshair treats you as not covering him for a few seconds; his own rolls decide what he does.",
+      "translation_display_name": "단축키: 경계의 빈틈 만들기",
+      "translation_description": "조준점 아래에서 붙잡힌 AI가 몇 초 동안 자신이 감시받지 않는다고 판단합니다. 이후 행동은 AI 자체 확률 판정에 따라 결정됩니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: pretend you left",
+      "source_display_name": "Key: pretend you left",
+      "source_description": "The held bot under your crosshair acts as if you walked off.",
+      "translation_display_name": "단축키: 자리를 떠난 척하기",
+      "translation_description": "조준점 아래에서 붙잡힌 AI가 플레이어가 자리를 떠난 것처럼 행동합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: surrender to his enemy",
+      "source_display_name": "Key: surrender to his enemy",
+      "source_description": "The bot under your crosshair gives up to the bot he is fighting, and that bot decides what to do.",
+      "translation_display_name": "단축키: 교전 상대에게 항복",
+      "translation_description": "조준점 아래에 있는 AI가 자신과 교전 중인 다른 AI에게 항복합니다. 항복을 받은 AI가 이후 행동을 결정합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: captor ignores him",
+      "source_display_name": "Key: captor ignores him",
+      "source_description": "The bot the held man under your crosshair gave up to ignores the surrender now (the roll skipped; everything after is real).",
+      "translation_display_name": "단축키: AI 통제자가 항복 무시",
+      "translation_description": "조준점 아래의 포로가 항복한 상대 AI가 이제 항복을 무시하도록 합니다. 항복 무시 확률 판정만 건너뛰며, 이후 결과는 실제 게임 처리대로 진행됩니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Overlay",
+      "source_display_name": "Overlay",
+      "source_description": "Lists every held bot: phase, order, nerve, arms.",
+      "translation_display_name": "디버그 상태 오버레이",
+      "translation_description": "붙잡혀 있는 모든 AI의 단계, 현재 명령, 담력, 무기 상태를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario tools",
+      "source_display_name": "Scenario tools",
+      "source_description": "Debug only, spawns bots. On: the scenario key opens the scenario menu in a raid to spawn a test encounter, watch it and clean it up. Does nothing when off.",
+      "translation_display_name": "시나리오 시험 도구",
+      "translation_description": "디버깅 전용이며 AI를 생성합니다. 켜면 레이드 중 시나리오 단축키로 시험 교전 상황을 생성·관찰·정리하는 메뉴를 열 수 있습니다. 끄면 작동하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario menu key",
+      "source_display_name": "Scenario menu key",
+      "source_description": "Opens and closes the scenario menu (unbound by default).",
+      "translation_display_name": "시나리오 메뉴 단축키",
+      "translation_description": "시나리오 메뉴를 열거나 닫습니다. 기본값에는 단축키가 지정되어 있지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Verbose logs",
+      "source_display_name": "Verbose logs",
+      "source_description": "Logs every roll, including the ones that change nothing.",
+      "translation_display_name": "상세 판정 로그",
+      "translation_description": "결과가 바뀌지 않은 경우까지 포함해 모든 확률 판정 결과를 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Profile",
+      "source_display_name": "Profile",
+      "source_description": "Costs nothing when off. On: logs frame times, GC activity and this mod's own cost, for comparing runs with the mod on and off.",
+      "translation_display_name": "성능 프로파일링",
+      "translation_description": "끄면 별도 부하가 없습니다. 켜면 프레임 시간, 가비지 컬렉션(GC) 활동과 이 모드의 성능 비용을 기록해 모드 사용 전후를 비교할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: force run",
+      "source_display_name": "Key: force run",
+      "source_description": "The held bot under your crosshair runs now (no roll).",
+      "translation_display_name": "단축키: 강제 도주",
+      "translation_description": "조준점 아래에 붙잡힌 AI를 확률 판정 없이 즉시 도주시킵니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: force gun grab",
+      "source_display_name": "Key: force gun grab",
+      "source_description": "The held bot under your crosshair scrambles for his dropped gun now (no roll), if it's there and reachable.",
+      "translation_display_name": "단축키: 강제 무기 회수",
+      "translation_description": "조준점 아래에 붙잡힌 AI가 버린 총이 존재하고 회수 가능한 위치에 있으면 확률 판정 없이 즉시 집으러 갑니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: captor decides to kill",
+      "source_display_name": "Key: captor decides to kill",
+      "source_description": "The bot captor under your crosshair (or the captor of the prisoner under it) makes the lethal decision now; what follows is real and logged.",
+      "translation_display_name": "단축키: AI 통제자의 처형 결정",
+      "translation_description": "조준점 아래에 있는 AI 통제자 또는 조준한 포로의 통제자가 즉시 치명적인 결정을 내립니다. 이후 동작은 실제로 처리되고 로그에 기록됩니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: hands on head",
+      "source_display_name": "Key: hands on head",
+      "source_description": "The held bot under your crosshair gets Hands on head (or Hands up), from any distance.",
+      "translation_display_name": "단축키: 머리 위에 손",
+      "translation_description": "조준점 아래에 붙잡힌 AI에게 거리 제한 없이 머리 위에 손(또는 양손 들기) 명령을 내립니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key: turn around",
+      "source_display_name": "Key: turn around",
+      "source_description": "The held bot under your crosshair gets Turn around, from any distance.",
+      "translation_display_name": "단축키: 뒤돌아",
+      "translation_description": "조준점 아래에 붙잡힌 AI에게 거리 제한 없이 뒤돌아 명령을 내립니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Key range (m)",
+      "source_display_name": "Key range (m)",
+      "source_description": "How far the debug keys reach.",
+      "translation_display_name": "디버그 단축키 사거리(미터)",
+      "translation_description": "디버그 단축키가 영향을 줄 수 있는 최대 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Opening lasts (s)",
+      "source_display_name": "Opening lasts (s)",
+      "source_description": "How long the opening key's opening lasts.",
+      "translation_display_name": "경계의 빈틈 지속 시간(초)",
+      "translation_description": "경계의 빈틈 만들기 단축키로 발생한 빈틈이 지속되는 시간입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Order prisoners held by bots",
+      "source_display_name": "Order prisoners held by bots",
+      "source_description": "Debug keys on only: the order menu also opens on a man held by a bot, marked DEBUG; your first order takes him over cleanly.",
+      "translation_display_name": "AI가 통제하는 포로에게 명령",
+      "translation_description": "디버그 단축키를 켠 경우에만 AI가 붙잡은 포로에게도 명령 메뉴가 열립니다. 메뉴에는 DEBUG가 표시되며, 첫 명령을 내리면 플레이어가 해당 포로의 통제권을 정상적으로 인수합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Override nerve",
+      "source_display_name": "Override nerve",
+      "source_description": "Every bot uses the value below instead of his own roll, live.",
+      "translation_display_name": "담력값 강제 지정",
+      "translation_description": "모든 AI가 자신의 확률 판정값 대신 아래에 설정한 담력값을 실시간으로 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Nerve value",
+      "source_display_name": "Nerve value",
+      "source_description": "The nerve every bot uses while Override nerve is on.",
+      "translation_display_name": "강제 담력값",
+      "translation_description": "담력값 강제 지정이 켜져 있는 동안 모든 AI에게 적용할 담력값입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Test: Drop your weapons answer",
+      "source_display_name": "Test: Drop your weapons answer",
+      "source_description": "Forces the prisoner's answer to Drop your weapons (Auto: his own decision).",
+      "translation_display_name": "시험: 무기 투하 명령 응답",
+      "translation_description": "포로가 무기 투하 명령에 어떻게 응답할지 강제로 지정합니다. Auto는 AI 자체 결정에 맡깁니다.",
+      "values": [
+        {
+          "source": "Auto",
+          "translation": "AI 자율 결정"
+        },
+        {
+          "source": "DropsAll",
+          "translation": "무기 모두 버림"
+        },
+        {
+          "source": "KeepsOne",
+          "translation": "무기 하나 숨김"
+        },
+        {
+          "source": "Refuses",
+          "translation": "무기 투하 거부"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Repeat errors every (s)",
+      "source_display_name": "Repeat errors every (s)",
+      "source_description": "The same error is logged at most this often.",
+      "translation_display_name": "동일 오류 로그 반복 간격(초)",
+      "translation_description": "같은 오류를 이 간격보다 자주 기록하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: decisions",
+      "source_display_name": "Log: decisions",
+      "source_description": "Each choice a held bot makes with its main reasons.",
+      "translation_display_name": "로그: AI 판단",
+      "translation_description": "붙잡힌 AI가 내리는 각 결정과 주요 판단 근거를 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: hold-fire decisions",
+      "source_display_name": "Log: hold-fire decisions",
+      "source_description": "Every hold-fire decision with its reasons. A bot that fires anyway is always logged as RESTRAINT LEAK.",
+      "translation_display_name": "로그: 사격 중지 판단",
+      "translation_description": "사격을 중지할지 내리는 모든 판단과 근거를 기록합니다. 지시를 무시하고 발사한 AI는 반드시 RESTRAINT LEAK로 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: captor judgement",
+      "source_display_name": "Log: captor judgement",
+      "source_description": "Every lethal decision point with its inputs, and how a kill decision is carried out.",
+      "translation_display_name": "로그: 포로 처형 판단",
+      "translation_description": "치명적 결정을 내리는 모든 시점의 입력 조건과 실제 처형 결정의 실행 과정을 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: gear decisions",
+      "source_display_name": "Log: gear decisions",
+      "source_description": "Each item a captor weighs and each pick-up's result.",
+      "translation_display_name": "로그: 장비 획득 판단",
+      "translation_description": "포로 통제자가 검토하는 각 장비와 회수 시도 결과를 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: squad cover",
+      "source_display_name": "Log: squad cover",
+      "source_description": "Who covers whom, coverage gained and lost, what the guard sees and does.",
+      "translation_display_name": "로그: 분대 엄호",
+      "translation_description": "누가 누구를 엄호하는지, 엄호가 시작·해제되는 시점과 경계 담당자가 보고 행동하는 내용을 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: incoming fire",
+      "source_display_name": "Log: incoming fire",
+      "source_description": "What broke a hold-up, each side's reaction and the prisoner's choice under fire.",
+      "translation_display_name": "로그: 외부 사격",
+      "translation_description": "외부 사격으로 포로 통제가 무너지는 원인, 양측의 반응, 총격 속 포로의 선택을 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: encounter endings",
+      "source_display_name": "Log: encounter endings",
+      "source_description": "Captor wrap-up decisions, ignored surrenders and truces, hand-backs, being left, gear demands.",
+      "translation_display_name": "로그: 교전 상황 종료",
+      "translation_description": "통제자의 상황 마무리 판단, 항복 무시와 휴전, AI 제어권 복귀, 통제자 이탈, 장비 투하 요구를 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: escapes",
+      "source_display_name": "Log: escapes",
+      "source_description": "Escape destinations, refused weapon recoveries, hand-backs, keep-away legs, renewed hostility.",
+      "translation_display_name": "로그: 포로 탈출",
+      "translation_description": "도주 목적지, 무기 회수 실패, AI 제어권 복귀, 거리 확보를 위한 도주 구간, 적대 행동 재개를 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: voice",
+      "source_display_name": "Log: voice",
+      "source_description": "Every line said and whether audio actually started (or why not).",
+      "translation_display_name": "로그: 음성 대사",
+      "translation_description": "각 음성 대사와 실제 오디오 재생 시작 여부, 재생되지 않은 이유를 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: gestures",
+      "source_display_name": "Log: gestures",
+      "source_description": "Wiggle and middle finger rolls, starts, skips and interruptions.",
+      "translation_display_name": "로그: 제스처",
+      "translation_description": "좌우 몸 흔들기와 가운뎃손가락 제스처의 확률 판정, 시작, 생략, 중단을 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: attention",
+      "source_display_name": "Log: attention",
+      "source_description": "Each glance and each change of demeanor.",
+      "translation_display_name": "로그: 시선·태도",
+      "translation_description": "시선 이동과 태도 변화를 각각 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: kneeling",
+      "source_display_name": "Log: kneeling",
+      "source_description": "Kneel starts, finishes (with a timeline), reversals, fallbacks and interruptions.",
+      "translation_display_name": "로그: 무릎 꿇기",
+      "translation_description": "무릎 꿇기 시작·완료 시점(시간 흐름 포함), 반대 동작으로 전환, 대체 동작과 중단을 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: pose diagnostics",
+      "source_display_name": "Log: pose diagnostics",
+      "source_description": "Once a second per kneeling bot: the angles that twist or turn him.",
+      "translation_display_name": "로그: 자세 진단",
+      "translation_description": "무릎을 꿇은 AI마다 1초에 한 번씩 몸의 비틀림이나 회전에 영향을 주는 각도를 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Log: released bot for (s)",
+      "source_display_name": "Log: released bot for (s)",
+      "source_description": "After a hand-back, log lines at +15 s, +30 s and this say where he is and which AI drives him. 0: off.",
+      "translation_display_name": "로그: 해방 후 AI 관찰 시간(초)",
+      "translation_description": "AI 제어권이 복귀한 뒤 15초, 30초 및 설정한 시점에 AI의 위치와 제어 중인 AI 시스템을 기록합니다. 0이면 사용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Profile report every (s)",
+      "source_display_name": "Profile report every (s)",
+      "source_description": "How often the profile report is logged.",
+      "translation_display_name": "성능 보고 간격(초)",
+      "translation_description": "성능 프로파일링 보고서를 기록하는 간격입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: menu up",
+      "source_display_name": "Scenario: menu up",
+      "source_description": "While the scenario menu is open.",
+      "translation_display_name": "시나리오: 위로 이동",
+      "translation_description": "시나리오 메뉴가 열려 있을 때 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: menu down",
+      "source_display_name": "Scenario: menu down",
+      "source_description": "While the scenario menu is open.",
+      "translation_display_name": "시나리오: 아래로 이동",
+      "translation_description": "시나리오 메뉴가 열려 있을 때 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: previous value",
+      "source_display_name": "Scenario: previous value",
+      "source_description": "While the scenario menu is open.",
+      "translation_display_name": "시나리오: 이전 값",
+      "translation_description": "시나리오 메뉴가 열려 있을 때 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: next value",
+      "source_display_name": "Scenario: next value",
+      "source_description": "While the scenario menu is open.",
+      "translation_display_name": "시나리오: 다음 값",
+      "translation_description": "시나리오 메뉴가 열려 있을 때 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: activate",
+      "source_display_name": "Scenario: activate",
+      "source_description": "Launches, fires an event, or runs the highlighted action.",
+      "translation_display_name": "시나리오: 실행",
+      "translation_description": "선택한 시나리오를 시작하거나 이벤트를 발생시키거나 강조된 동작을 실행합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: overlay",
+      "source_display_name": "Scenario: overlay",
+      "source_description": "While a scenario runs: participants, relationships, phases and a short timeline, top left.",
+      "translation_display_name": "시나리오: 상태 오버레이",
+      "translation_description": "시나리오가 실행 중일 때 화면 왼쪽 위에 참가자, 관계, 진행 단계와 간략한 시간 흐름을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: allow several at once",
+      "source_display_name": "Scenario: allow several at once",
+      "source_description": "Off: a scenario can only be launched when none is running.",
+      "translation_display_name": "시나리오: 동시 실행 허용",
+      "translation_description": "끄면 진행 중인 시나리오가 없는 경우에만 새 시나리오를 시작할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: bots at most",
+      "source_display_name": "Scenario: bots at most",
+      "source_description": "Across all running scenarios; a launch that would exceed it is refused.",
+      "translation_display_name": "시나리오: 최대 AI 수",
+      "translation_description": "실행 중인 모든 시나리오에 적용되는 AI 수 제한입니다. 새 시나리오를 시작하면 제한을 초과할 경우 실행을 거부합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: spawn timeout (s)",
+      "source_display_name": "Scenario: spawn timeout (s)",
+      "source_description": "A participant not spawned and active within this is reported as failed and the launch cleaned up.",
+      "translation_display_name": "시나리오: 생성 제한 시간(초)",
+      "translation_description": "참가 AI가 이 시간 안에 생성되고 활성화되지 않으면 실패로 표시하고 해당 시나리오의 시작 과정을 정리합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: no magazine check on spawn",
+      "source_display_name": "Scenario: no magazine check on spawn",
+      "source_description": "Scenario bots only: the magazine check at spawn is postponed. Raid bots are not touched.",
+      "translation_display_name": "시나리오: 생성 시 탄창 검사 생략",
+      "translation_description": "시나리오용 AI에만 적용합니다. 생성할 때 수행하는 탄창 검사를 뒤로 미루며, 일반 레이드 AI에는 영향을 주지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: hold bots until all are ready",
+      "source_display_name": "Scenario: hold bots until all are ready",
+      "source_description": "Scenario bots stand still until every participant is placed and active, then all start together.",
+      "translation_display_name": "시나리오: 모두 준비될 때까지 대기",
+      "translation_description": "모든 참가 AI가 배치되고 활성화될 때까지 움직이지 않게 합니다. 준비가 끝나면 모두 동시에 움직이기 시작합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Scenario: delay one spawn (s)",
+      "source_display_name": "Scenario: delay one spawn (s)",
+      "source_description": "Holds the last participant's activation this long, to test staging. 0: off.",
+      "translation_display_name": "시나리오: 참가자 생성 지연(초)",
+      "translation_description": "준비 단계 시험을 위해 마지막 참가자의 활성화를 지정한 시간만큼 지연합니다. 0이면 사용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel: gizmos",
+      "source_display_name": "Kneel: gizmos",
+      "source_description": "With the overlay on: marks the knees, feet and hands of kneeling bots on screen.",
+      "translation_display_name": "무릎 꿇기: 디버그 표시",
+      "translation_description": "상태 오버레이를 켜면 무릎 꿇은 AI의 무릎, 발, 손 위치를 화면에 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: kneel key",
+      "source_display_name": "Kneel test: kneel key",
+      "source_description": "The held bot under your crosshair gets Get down, from any distance.",
+      "translation_display_name": "무릎 꿇기 시험: 무릎 꿇기 단축키",
+      "translation_description": "조준점 아래에 붙잡힌 AI에게 거리 제한 없이 무릎 꿇기 명령을 내립니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: stand key",
+      "source_display_name": "Kneel test: stand key",
+      "source_description": "The On your feet order, the same way.",
+      "translation_display_name": "무릎 꿇기 시험: 일어서 단축키",
+      "translation_description": "동일한 방식으로 일어서 명령을 내립니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: loop key",
+      "source_display_name": "Kneel test: loop key",
+      "source_description": "Kneel, hold, stand, hold, repeated Kneel test: cycles times. Any real order stops it.",
+      "translation_display_name": "무릎 꿇기 시험: 반복 단축키",
+      "translation_description": "무릎 꿇기, 대기, 일어서기, 대기를 설정한 반복 횟수만큼 수행합니다. 실제 명령을 내리면 즉시 반복이 중단됩니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: interrupt key",
+      "source_display_name": "Kneel test: interrupt key",
+      "source_description": "Starts the chosen transition and interrupts it at the chosen point with the chosen event.",
+      "translation_display_name": "무릎 꿇기 시험: 동작 중단 단축키",
+      "translation_description": "선택한 자세 전환을 시작한 뒤 지정한 시점에 선택한 사건을 발생시켜 동작을 중단시킵니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: urgent rise key",
+      "source_display_name": "Kneel test: urgent rise key",
+      "source_description": "A kneeling bot under the crosshair gets up for real (Escape: forced run; Defensive: forced draw or a simulated hit).",
+      "translation_display_name": "무릎 꿇기 시험: 긴급 기립 단축키",
+      "translation_description": "조준점 아래 무릎 꿇은 AI가 실제로 급히 일어납니다. Escape는 강제 도주, Defensive는 강제 무기 꺼내기 또는 가상 피격을 뜻합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: cycles",
+      "source_display_name": "Kneel test: cycles",
+      "source_description": "Repeats of the loop key.",
+      "translation_display_name": "무릎 꿇기 시험: 반복 횟수",
+      "translation_description": "반복 단축키로 수행할 횟수입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: interruption",
+      "source_display_name": "Kneel test: interruption",
+      "source_description": "Reverse: the opposite order. Hit: a simulated hit (no damage). Run: forced run. Draw: forced draw. Kill: kills him.",
+      "translation_display_name": "무릎 꿇기 시험: 중단 사건",
+      "translation_description": "Reverse: 반대 명령을 내립니다. Hit: 실제 피해 없는 가상 피격입니다. Run: 강제 도주, Draw: 강제 무기 꺼내기, Kill: AI를 사망시킵니다.",
+      "values": [
+        {
+          "source": "Reverse",
+          "translation": "반대 명령"
+        },
+        {
+          "source": "Hit",
+          "translation": "가상 피격"
+        },
+        {
+          "source": "Run",
+          "translation": "강제 도주"
+        },
+        {
+          "source": "Draw",
+          "translation": "강제 무기 꺼내기"
+        },
+        {
+          "source": "Kill",
+          "translation": "AI 사망"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: interrupts",
+      "source_display_name": "Kneel test: interrupts",
+      "source_description": "Which transition the interruption test runs.",
+      "translation_display_name": "무릎 꿇기 시험: 중단할 전환 동작",
+      "translation_description": "중단 시험을 실시할 자세 전환 동작을 선택합니다.",
+      "values": [
+        {
+          "source": "GoingDown",
+          "translation": "무릎 꿇는 중"
+        },
+        {
+          "source": "GettingUp",
+          "translation": "일어서는 중"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: interrupt at",
+      "source_display_name": "Kneel test: interrupt at",
+      "source_description": "How far into that transition (0 start, 1 end).",
+      "translation_display_name": "무릎 꿇기 시험: 중단 시점",
+      "translation_description": "자세 전환이 진행된 비율입니다. 0은 시작, 1은 끝입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: style",
+      "source_display_name": "Kneel test: style",
+      "source_description": "Forces the descent style for every kneel. Auto: chosen by the bot.",
+      "translation_display_name": "무릎 꿇기 시험: 하강 동작",
+      "translation_description": "매번 무릎을 꿇을 때 적용할 동작 유형을 강제로 지정합니다. Auto는 AI가 직접 결정합니다.",
+      "values": [
+        {
+          "source": "Auto",
+          "translation": "자동"
+        },
+        {
+          "source": "Steady",
+          "translation": "침착하게 무릎 꿇기"
+        },
+        {
+          "source": "Frightened",
+          "translation": "겁먹고 무릎 꿇기"
+        },
+        {
+          "source": "OneKneeFirst",
+          "translation": "한쪽 무릎 먼저 꿇기"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: rise",
+      "source_display_name": "Kneel test: rise",
+      "source_description": "Forces the rise for an ordered stand-up. Auto: compliant for orders.",
+      "translation_display_name": "무릎 꿇기 시험: 기립 동작",
+      "translation_description": "일어서라는 명령을 받았을 때의 기립 동작을 강제로 지정합니다. Auto는 명령에 순응하는 기립 동작을 사용합니다.",
+      "values": [
+        {
+          "source": "Auto",
+          "translation": "자동"
+        },
+        {
+          "source": "Compliant",
+          "translation": "순응하며 기립"
+        },
+        {
+          "source": "Defensive",
+          "translation": "방어적으로 기립"
+        },
+        {
+          "source": "Escape",
+          "translation": "도주하며 기립"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: brace",
+      "source_display_name": "Kneel test: brace",
+      "source_description": "Always / Never forces the knee brace on rises.",
+      "translation_display_name": "무릎 꿇기 시험: 다리 짚기",
+      "translation_description": "일어날 때 무릎이나 다리를 짚는 동작을 항상 수행하거나 수행하지 않게 합니다.",
+      "values": [
+        {
+          "source": "Auto",
+          "translation": "자동"
+        },
+        {
+          "source": "Always",
+          "translation": "항상"
+        },
+        {
+          "source": "Never",
+          "translation": "사용 안 함"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: escape outcome",
+      "source_display_name": "Kneel test: escape outcome",
+      "source_description": "When a bot escaping from his knees is covered again: forces what he does. Auto: his own roll.",
+      "translation_display_name": "무릎 꿇기 시험: 탈출 결과",
+      "translation_description": "무릎 꿇은 AI가 탈출하려다 다시 감시받게 됐을 때의 반응을 강제로 지정합니다. Auto는 AI 자체 확률 판정에 맡깁니다.",
+      "values": [
+        {
+          "source": "Auto",
+          "translation": "자동"
+        },
+        {
+          "source": "Commit",
+          "translation": "탈출 강행"
+        },
+        {
+          "source": "BackDown",
+          "translation": "다시 순응"
+        },
+        {
+          "source": "StandUp",
+          "translation": "일어서기"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: pose isolate",
+      "source_display_name": "Kneel test: pose isolate",
+      "source_description": "Turns one part of the kneeling pose off to see which one distorts it. All: normal.",
+      "translation_display_name": "무릎 꿇기 시험: 자세 요소 분리",
+      "translation_description": "무릎 꿇기 자세의 구성 요소를 하나씩 비활성화해 어느 부분이 자세를 왜곡하는지 확인합니다. All은 정상적으로 모든 요소를 적용합니다.",
+      "values": [
+        {
+          "source": "All",
+          "translation": "전체 적용(정상)"
+        },
+        {
+          "source": "LookAlign",
+          "translation": "시선 정렬 끄기"
+        },
+        {
+          "source": "PelvisSquare",
+          "translation": "골반 정렬 끄기"
+        },
+        {
+          "source": "TorsoSquare",
+          "translation": "상체 정렬 끄기"
+        },
+        {
+          "source": "LegHinge",
+          "translation": "다리 관절 굽힘 끄기"
+        },
+        {
+          "source": "Head",
+          "translation": "머리 움직임 끄기"
+        },
+        {
+          "source": "Hands",
+          "translation": "머리 뒤 양손 자세 끄기"
+        },
+        {
+          "source": "BodyOnly",
+          "translation": "몸통 동작만(머리·손 제외)"
+        }
+      ]
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Kneel test: brace palm flip",
+      "source_display_name": "Kneel test: brace palm flip",
+      "source_description": "Turns the bracing hand over, if the back of the hand shows on the thigh.",
+      "translation_display_name": "무릎 꿇기 시험: 지지 손바닥 뒤집기",
+      "translation_description": "허벅지를 짚은 손의 손등이 위로 드러날 때 지지하는 손을 뒤집습니다.",
+      "values": []
+    },
+    {
+      "section": "7. Debugging",
+      "key": "Head neutral test",
+      "source_display_name": "Head neutral test",
+      "source_description": "Every held man only looks at his captor: no glances, tilt, tremble, flinch or gestures.",
+      "translation_display_name": "머리 중립 자세 시험",
+      "translation_description": "붙잡힌 AI가 자신을 통제하는 상대만 바라봅니다. 시선 이동, 머리 기울임, 떨림, 움찔하기, 제스처를 모두 하지 않습니다.",
+      "values": []
+    }
+  ]
+}

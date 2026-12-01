@@ -10,7 +10,7 @@
   <ItemGroup>
     <Compile Include="Program.cs" />
     <!-- Compile the production loader, never a rewritten test implementation. -->
-    <Compile Include="..\..\src\EditableProfiles.cs;..\..\src\ConfigManagerProfiles.cs;..\..\src\ClientLocaleModOverlay.cs;..\..\src\LocaleDisplayRules.cs;..\..\src\LocaleMode.cs;..\..\src\LocaleText.cs;..\..\src\TextRules.cs;..\..\src\MinimalLog.cs;..\..\src\QuartermasterContractLocales.cs" />
+    <Compile Include="..\..\src\EditableProfiles.cs;..\..\src\ConfigManagerProfiles.cs;..\..\src\ClientLocaleModOverlay.cs;..\..\src\LocaleDisplayRules.cs;..\..\src\LocaleMode.cs;..\..\src\LocaleText.cs;..\..\src\TextRules.cs;..\..\src\MinimalLog.cs;..\..\src\QuartermasterContractLocales.cs;..\..\src\GamblerTraderOddsLocale.cs" />
     <Reference Include="Newtonsoft.Json">
       <HintPath>$(ReferenceRoot)\client\Newtonsoft.Json.dll</HintPath>
       <Private>true</Private>

@@ -1,0 +1,59 @@
+{
+  "release_zip": "ShinnisQuestsBackport-0.4.0.zip",
+  "release_sha256": "413fbd67fef2476273bf9f2252593897a42c2e47d84081818821e6de31558cd3",
+  "developer_source_sha256": "86f29b6befe6450aab02803ad87ff2cc75d8c7d7743dcaebff87327ea713d42e",
+  "spt_kr_2_1_1_sha256": "0d3316cfbb276f04207dd31dc7c30d15f8e67af7b20e8faa2748a17a882dc596",
+  "provided_global_english_sha256": "5334136bb45abf0db57e2ab452e7a92f513c5c0d84fced45818be954c0890971",
+  "provided_global_korean_sha256": "5c619aa2af8903a5c6f19190b9a289a32d25e2b75488b991def5476152740e04",
+  "reference_files": {
+    "user-supplied-kr.json": "5c619aa2af8903a5c6f19190b9a289a32d25e2b75488b991def5476152740e04",
+    "ShinnisQuestsBackport-0.4.0.zip": "413fbd67fef2476273bf9f2252593897a42c2e47d84081818821e6de31558cd3",
+    "SPT-KR-2.1.1.zip": "0d3316cfbb276f04207dd31dc7c30d15f8e67af7b20e8faa2748a17a882dc596",
+    "user-supplied-en.json": "5334136bb45abf0db57e2ab452e7a92f513c5c0d84fced45818be954c0890971",
+    "1.0-QuestBackport-0.4.0.zip": "86f29b6befe6450aab02803ad87ff2cc75d8c7d7743dcaebff87327ea713d42e"
+  },
+  "release_quest_count": 443,
+  "release_quest_group_count": 12,
+  "release_english_locale_key_count": 1937,
+  "release_korean_locale_key_count": 1937,
+  "release_locales_english_vs_korean_same_count": 831,
+  "release_locales_english_vs_korean_diff_count": 1106,
+  "csv_candidate_count": 1713,
+  "source_csv_rows_present_in_released_locale": 1713,
+  "source_csv_objective_ids_present_in_released_finish_conditions": 1206,
+  "release_english_conflict_keys": [],
+  "release_korean_conflict_keys": [],
+  "R007_locale_preserved": 515,
+  "R008_locale_added": 328,
+  "R008_addition_by_kind": {
+    "quest_title": 113,
+    "quest_objective": 215
+  },
+  "cumulative_locale_count": 843,
+  "remaining_unregistered_candidates": 870,
+  "remaining_by_decision_and_kind": {
+    "release_korean_exists_review_semantics__quest_title": 269,
+    "release_korean_exists_review_semantics__quest_objective": 459,
+    "registered_R001_R007__quest_objective": 419,
+    "needs_human_translation_or_changed_source__quest_title": 29,
+    "needs_human_translation_or_changed_source__quest_objective": 113,
+    "registered_R001_R007__quest_description": 32,
+    "registered_R001_R007__quest_title": 32,
+    "registered_R001_R007__quest_success": 32,
+    "registered_R008__quest_title": 113,
+    "registered_R008__quest_objective": 215
+  },
+  "remaining_korean_source_exists_by_kind": {
+    "quest_title": 269,
+    "quest_objective": 459
+  },
+  "remaining_english_source_by_kind": {
+    "quest_title": 29,
+    "quest_objective": 113
+  },
+  "reference_4_1_5_english_matches_user_english": true,
+  "reference_4_1_5_korean_same_user_korean_count": 13795,
+  "csharp_build": "NOT_RUN",
+  "in_game": "NOT_RUN",
+  "status": "partial"
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "scopehandjob.spt416",
+  "plugin_name": "Scope Handjob",
+  "mod_version": "1.0.3",
+  "categories": [
+    {
+      "source": "1. General",
+      "translation": "1. 일반 설정"
+    },
+    {
+      "source": "2. Timing",
+      "translation": "2. 동작 시간"
+    },
+    {
+      "source": "3. Stance Overhaul",
+      "translation": "3. Stance Overhaul 연동"
+    },
+    {
+      "source": "4. Gun Shake",
+      "translation": "4. 총기 흔들림"
+    }
+  ],
+  "entries": [
+    {
+      "section": "1. General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Off = vanilla instant magnification change.",
+      "translation_display_name": "활성화",
+      "translation_description": "끄면 기본 게임처럼 조준경 배율이 즉시 변경됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Wait For Hand",
+      "source_display_name": "Wait For Hand",
+      "source_description": "On = magnification only changes once the hand reaches the scope. Off = changes instantly, the hand is only for looks.",
+      "translation_display_name": "손이 닿은 후 배율 변경",
+      "translation_description": "켜면 손이 조준경에 닿은 뒤에만 배율이 변경됩니다. 끄면 배율이 즉시 변경되고 손동작은 시각적 효과로만 재생됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Ignore Mode Key When Nothing Changes",
+      "source_display_name": "Ignore Mode Key When Nothing Changes",
+      "source_description": "On = the mode key does nothing at all (no button press animation, no gun wobble) on sights that have only one mode, so there is nothing to switch. Off = vanilla: the press animation still plays.",
+      "translation_display_name": "전환할 모드가 없으면 모드 키 무시",
+      "translation_description": "켜면 전환할 모드가 하나뿐인 조준경에서 모드 키를 눌러도 아무 동작도 하지 않습니다(버튼 누르기 동작과 총기 흔들림 없음). 끄면 기본 게임처럼 버튼 누르기 동작이 재생됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Mouse Wheel Zoom Only While Aiming",
+      "source_display_name": "Mouse Wheel Zoom Only While Aiming",
+      "source_description": "On = the mouse wheel changes magnification only while you aim down sights. Not aiming, the wheel does nothing to the scope and the hand stays on the handguard (useful when another mod, e.g. Stance Overhaul's Alt + mouse wheel, uses the wheel too). Off = as before.",
+      "translation_display_name": "조준 중에만 마우스 휠로 배율 변경",
+      "translation_description": "켜면 정조준 중에만 마우스 휠로 배율을 변경할 수 있습니다. 조준하지 않을 때는 휠로 조준경을 조작하지 않으며 손도 총열덮개에 그대로 둡니다. Stance Overhaul의 Alt + 마우스 휠처럼 휠을 사용하는 다른 모드와 함께 사용할 때 유용합니다. 끄면 기존 방식대로 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Zoom / Mode Key Only While Aiming",
+      "source_display_name": "Zoom / Mode Key Only While Aiming",
+      "source_description": "On = the zoom / mode key works only while you aim down sights. Not aiming, a press does nothing (no hand, no press animation). Off = as before.",
+      "translation_display_name": "조준 중에만 배율·모드 키 사용",
+      "translation_description": "켜면 정조준 중에만 배율·모드 키가 작동합니다. 조준하지 않고 누르면 손동작이나 버튼 누르기 동작 없이 무시합니다. 끄면 기존 방식대로 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Timing",
+      "key": "Reach Time",
+      "source_display_name": "Reach Time",
+      "source_description": "Seconds for the hand to travel to the scope.",
+      "translation_display_name": "손 뻗는 시간",
+      "translation_description": "손이 조준경까지 이동하는 데 걸리는 시간(초)입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Timing",
+      "key": "Return Time",
+      "source_display_name": "Return Time",
+      "source_description": "Seconds for the hand to travel back to its normal place.",
+      "translation_display_name": "손 복귀 시간",
+      "translation_description": "손이 원래 위치로 돌아오는 데 걸리는 시간(초)입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Timing",
+      "key": "Hold After Zoom",
+      "source_display_name": "Hold After Zoom",
+      "source_description": "Variable scopes: seconds the hand stays on the knob after the last scroll before going back.",
+      "translation_display_name": "배율 조절 후 손 유지 시간",
+      "translation_description": "가변 배율 조준경에서 마지막 휠 조작 후 손을 조절 링에 유지했다가 복귀하기까지의 시간(초)입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Timing",
+      "key": "Switch Time",
+      "source_display_name": "Switch Time",
+      "source_description": "Lever / flip magnifier: seconds the hand spends moving it. The magnification changes when it is done.",
+      "translation_display_name": "전환 동작 시간",
+      "translation_description": "배율 전환 레버 또는 접이식 확대경을 움직이는 데 손이 사용하는 시간(초)입니다. 움직임이 끝나면 배율이 변경됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Timing",
+      "key": "Regrip Time",
+      "source_display_name": "Regrip Time",
+      "source_description": "Knob (saved poses): seconds the hand takes to let go at a twist limit, go back and grip again.",
+      "translation_display_name": "조절 링 다시 잡는 시간",
+      "translation_description": "저장된 손 자세로 조절 링을 돌릴 때 회전 한계에 도달하면 손을 놓고 되돌아가 다시 잡는 데 걸리는 시간(초)입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Timing",
+      "key": "Fast Twist Time",
+      "source_display_name": "Fast Twist Time",
+      "source_description": "Knob (saved poses): seconds for the zoom-mode key's one quick twist from lowest to highest magnification (or back).",
+      "translation_display_name": "빠른 배율 회전 시간",
+      "translation_description": "저장된 손 자세의 조절 링에서 배율·모드 키로 최저 배율에서 최고 배율까지(또는 반대로) 한 번 빠르게 돌리는 데 걸리는 시간(초)입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Timing",
+      "key": "Lens Cover Speed",
+      "source_display_name": "Lens Cover Speed",
+      "source_description": "Flip-up lens covers only (e.g. Aimpoint CS): how fast the finger flicks the cover open / shut. 1 = Switch Time, 2 = twice as fast, 0.5 = half as fast. The hand reaching there and going back (Reach / Return Time) and other scopes are not affected. Default 2.5.",
+      "translation_display_name": "렌즈 덮개 조작 속도",
+      "translation_description": "접이식 렌즈 덮개(예: Aimpoint CS)에만 적용되며, 손가락으로 덮개를 열거나 닫는 속도입니다. 1 = 전환 동작 시간과 동일, 2 = 두 배 빠르게, 0.5 = 절반 속도로 움직입니다. 손을 뻗고 복귀하는 시간(Reach/Return Time)이나 다른 조준경에는 영향을 주지 않습니다. 기본값: 2.5.",
+      "values": []
+    },
+    {
+      "section": "3. Stance Overhaul",
+      "key": "Short Stock: Lower To Change Zoom",
+      "source_display_name": "Short Stock: Lower To Change Zoom",
+      "source_description": "Needs Stance Overhaul. In Short Stock while not aiming: On = changing magnification first lowers the gun to idle (zoom input during that animation is ignored and not kept), then the magnification changes, then Short Stock comes back. Off = magnification cannot be changed in Short Stock while not aiming (HHS-1 magnifier included).",
+      "translation_display_name": "단축 견착 시 총을 내려 배율 변경",
+      "translation_description": "Stance Overhaul이 필요합니다. 정조준하지 않은 단축 견착(Short Stock) 상태에서 켜면, 배율 변경 전에 총을 기본 대기 자세로 내리고(이 동작 중 입력한 배율 조절은 무시하며 예약하지 않음), 배율을 변경한 뒤 단축 견착 자세로 복귀합니다. 끄면 정조준하지 않은 단축 견착 상태에서는 HHS-1 확대경을 포함해 배율을 변경할 수 없습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Gun Shake",
+      "key": "Shake When Hand Moves (Mouse Wheel)",
+      "source_display_name": "Shake When Hand Moves (Mouse Wheel)",
+      "source_description": "Mouse-wheel zoom: the gun gives a small jolt, like pressing a button on it, at four moments: the hand leaves the handguard, touches the scope, leaves the scope, and is back on the handguard.",
+      "translation_display_name": "손 이동 시 총기 흔들림(마우스 휠)",
+      "translation_description": "마우스 휠로 배율을 조절할 때 손이 총열덮개에서 떨어질 때, 조준경에 닿을 때, 조준경에서 떨어질 때, 총열덮개로 돌아올 때 총기가 버튼을 누른 듯 작게 흔들립니다.",
+      "values": []
+    },
+    {
+      "section": "4. Gun Shake",
+      "key": "Shake When Hand Presses (Mode Key)",
+      "source_display_name": "Shake When Hand Presses (Mode Key)",
+      "source_description": "Mode key (button / lever / flip magnifier / quick knob twist): the gun jolts when the hand leaves the handguard, at every press (when the mode switches), and when the hand is back on the handguard.",
+      "translation_display_name": "손 조작 시 총기 흔들림(모드 키)",
+      "translation_description": "모드 키로 버튼·레버·접이식 확대경·조절 링의 빠른 회전을 조작할 때 손이 총열덮개에서 떨어지는 순간, 모드가 전환되는 각 조작 순간, 손이 총열덮개로 돌아온 순간에 총기가 흔들립니다.",
+      "values": []
+    },
+    {
+      "section": "4. Gun Shake",
+      "key": "Shake Strength",
+      "source_display_name": "Shake Strength",
+      "source_description": "How strong the jolt is, for the mouse wheel and the mode key alike. 0 = none, 3 = strongest. Default 1.",
+      "translation_display_name": "총기 흔들림 강도",
+      "translation_description": "마우스 휠과 모드 키를 통한 조작에 모두 적용되는 총기 흔들림의 강도입니다. 0 = 흔들림 없음, 3 = 최대 강도. 기본값: 1.",
+      "values": []
+    }
+  ]
+}

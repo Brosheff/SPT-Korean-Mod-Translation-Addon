@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.nicotine.client",
+  "plugin_name": "Nicotine",
+  "mod_version": "0.1.2",
+  "categories": [
+    {
+      "source": "General",
+      "translation": "일반"
+    }
+  ],
+  "entries": [
+    {
+      "section": "General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Track addiction and withdrawal. One cigarette per use always applies.",
+      "translation_display_name": "중독 추적 활성화",
+      "translation_description": "중독과 금단 증상을 추적합니다. 이 설정과 관계없이 사용할 때마다 담배 한 개비의 효과는 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "General",
+      "key": "Notifications",
+      "source_display_name": "Notifications",
+      "source_description": "Craving, withdrawal and milestone messages.",
+      "translation_display_name": "알림 표시",
+      "translation_description": "흡연 욕구, 금단 증상 및 중독 단계에 관한 알림을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "General",
+      "key": "Smoke info",
+      "source_display_name": "Smoke info",
+      "source_description": "After each cigarette, show what's left in the pack and your addiction.",
+      "translation_display_name": "흡연 정보 표시",
+      "translation_description": "담배를 한 개비 피울 때마다 팩에 남은 개비 수와 중독도를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "General",
+      "key": "Look down while smoking",
+      "source_display_name": "Look down while smoking",
+      "source_description": "The view dips to the lighter's flame while lighting up, and a little with each drag, whatever your Head Bobbing setting. The game scales these camera moves by Head Bobbing; at its lowest (0.2) the lighting happens at the bottom edge of the screen.",
+      "translation_display_name": "흡연 중 시선 내리기",
+      "translation_description": "불을 붙일 때 시선이 라이터 불꽃 쪽으로 내려가고, 담배를 한 모금 빨 때마다 조금씩 내려갑니다. 머리 흔들림(Head Bobbing) 설정값에 관계없이 동작하지만, 카메라 움직임의 크기는 이 설정값에 따라 조정됩니다. 최저값(0.2)에서는 화면 하단 가장자리에서 불을 붙이는 동작이 나타납니다.",
+      "values": []
+    }
+  ]
+}

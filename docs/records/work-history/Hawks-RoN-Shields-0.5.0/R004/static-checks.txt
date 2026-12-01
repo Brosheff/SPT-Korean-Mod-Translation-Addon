@@ -1,0 +1,95 @@
+=== python -B docs/tools/test_20261126_hawks_r001.py 
+OK: Hawks RoN Shields R001 — original IDs/sources, 12 profile rows, guarded adapter, version evidence, display expectations (static only)
+EXIT=0
+=== python -B docs/tools/test_20261126_hawks_r002.py 
+OK: Hawks R002 source labels 5/5, version/profile/registration/negative guards (static only)
+EXIT=0
+=== python -B docs/tools/test_20261126_hawks_r003.py 
+OK: Hawks R003 one direct notification, seven callback-only strings segregated; scoped GUID mapping; R001/R002 rows preserved (static only)
+EXIT=0
+=== python -B docs/tools/test_20261126_hawks_r004.py 
+OK: 94 original files, 362 candidate IDs, 340 source-based non-targets, 11 existing translated sources, 11 callback occurrences blocked, 2 presets separately pending (static only)
+EXIT=0
+=== python -B docs/tools/test_20261126_nicotine_r001.py 
+PASS: original 0.1.2 16 fixed + 1 numeric notification rule; GUID/loader path and negative inputs static checked
+EXIT=0
+=== python -B docs/tools/test_20261126_nicotine_r002.py 
+PASS: F12 4 exact source names/descriptions, category, version provenance, loader metadata, negative controls, R001 retained (static only)
+EXIT=0
+=== python -B docs/tools/test_20261126_nicotine_r003.py 
+PASS: Nicotine upstream R003 server grammar, transformer order, version/ID guard, Korean-only description scope, known conditional branches and R001/R002 preservation (STATIC; C# uncompiled)
+EXIT=0
+=== python -B docs/tools/test_20261126_nicotine_r004.py 
+PASS: original ZIP integrity / 23 files / 339 candidate-ID inventory with category matrix:  {'callback_unverified': 1, 'dynamic_item_description': 32, 'f12_description_fragment': 3, 'game_localized_value': 3, 'internal_api_or_diagnostic': 3, 'internal_asset_or_diagnostic': 81, 'internal_attribute': 2, 'internal_config': 77, 'internal_data_or_diagnostic': 17, 'internal_diagnostic': 50, 'internal_enum_or_animation': 16, 'internal_routing_data_or_diagnostic': 21, 'locale_key': 1, 'plugin_metadata_or_diagnostic': 4, 'translated_static': 28}
+PASS: R001/R002 notification + F12 static route; R003 server optional adapter; base-game localized attribute, No lighter callback distinguished
+LIMIT: original game/Spt SDK not executed; source-only validation
+EXIT=0
+=== python -B build/validate_translations.py 
+OK: 152 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 29892
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 308
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 46
+small_ui: 6126
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+EXIT=0
+=== python -B build/verify_release.py source
+OK: runtime source/F12 checks
+EXIT=0
+=== python -B docs/tools/verify_workflow.py documents
+OK: GPT document layout
+EXIT=0
+=== python -B docs/tools/verify_workflow.py handoff
+OK: GPT handoff evidence; NOT proof of build, runtime execution or human review quality
+EXIT=0
+=== python -B docs/tools/verify_workflow.py handoff --require-complete
+FAIL: f21c4ef523ad06bf6039943d741ec8cbe369da135bc545809d27cc62556fed8d: blocked target prevents completion
+FAIL: a450d8b95b63c5445b8c9f85f2f04b5d82f99b5ac3b785c717d12051895bc00d: blocked target prevents completion
+FAIL: 1fe147994375d428cc01f0caaaa87d086c35208fcdbba1560ea76a9892b9d8cb: blocked target prevents completion
+FAIL: 3fc9cd5c4a6783371d392dfe26cbda09d09bedd4f551419c0d0d79960968dd6b: blocked target prevents completion
+FAIL: ea0fd49e8f726a15f02aa1bdc8ca33571c92db61012a11d7f4ccbf93210e86ef: blocked target prevents completion
+FAIL: 122bc6a030e9f913963c84df54910aac77077ada9af5fd5b7e6745d6012c053e: blocked target prevents completion
+FAIL: 930ece6515f459db2ca22383f79d229f89dde8ea030937d961d437b0eecd6d52: blocked target prevents completion
+FAIL: 5c9f9c81f9afd139e832324338b35b5f4db362cdeee8aeb2ffe5d6c041777c8c: blocked target prevents completion
+FAIL: 1de433cb044244b271cf9cb88e41b3b56f8197e4e8e2ee353dd41b1017e7c355: blocked target prevents completion
+FAIL: bce14a9ec59ec694ee5748cc62c9ae73e2bca92a015ef691f744dd5a5d452d7a: blocked target prevents completion
+FAIL: ea5f3f15f33e49739a7457b41596b74866f684ba949ba47df7d335b4e5756802: blocked target prevents completion
+FAIL: Hawks-RoN-Shields-0.5.0/Client/ShieldMotion.bin: review incomplete
+FAIL: Hawks-RoN-Shields-0.5.0/Unity/Assets/Shields/HRT.bytes: review incomplete
+FAIL: Hawks-RoN-Shields-0.5.0/Unity/Assets/Shields/Patrol.bytes: review incomplete
+FAIL: stage survey: required stage incomplete
+FAIL: stage scope: required stage incomplete
+FAIL: stage workload: required stage incomplete
+FAIL: stage translation: required stage incomplete
+FAIL: stage connection: required stage incomplete
+FAIL: stage reverse: required stage incomplete
+FAIL: stage regression: required stage incomplete
+FAIL: stage delivery: required stage incomplete
+FAIL: stage handoff: required stage incomplete
+FAILED: 23 issue(s)
+EXIT=1

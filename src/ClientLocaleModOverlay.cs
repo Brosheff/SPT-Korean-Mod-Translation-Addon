@@ -381,7 +381,32 @@ namespace SPT.ModKoreanAddon
 #endif
                         continue;
                     }
+                    // Beretta 93R registers the Auto 9 preset name only in EN.
+                    // Without a live 93R item in the current server locale, creating
+                    // this missing KR key would leak a preset name when the optional
+                    // mod is not installed. WTT normally supplies item locales using
+                    // its EN fallback, so require that independent registration anchor.
+                    // This exception applies to this single audited preset key only.
+                    if (string.Equals(key, "65f6ebe432bcdc33bef6bc13", StringComparison.OrdinalIgnoreCase) &&
+                        candidates.Any(e => (string)e["mod_id"] == "source3.93r_migration" && (bool)e["seed_missing"]) &&
+                        !raw.ContainsKey("668c6ff6f33192aa270aa53a Name") &&
+                        !raw.ContainsKey("668c6ff6f33192aa270aa53a ShortName"))
+                        continue;
                     result.TryGetValue(key, out incoming);
+                    // Gambler Trader can register only an English item locale. Seeding is
+                    // permitted for these audited item keys ONLY when the English map
+                    // actually contains the item, and another Korean value is not present.
+                    // This prevents ghost item strings when the optional mod is absent.
+                    if (candidates.Any(e => (string)e["mod_id"] == "com.hood.gamblertrader" &&
+                            ((string)e["display_type"] == LocaleDisplayRules.ItemName ||
+                             (string)e["display_type"] == LocaleDisplayRules.ItemDescription ||
+                             key.EndsWith(" ShortName", StringComparison.OrdinalIgnoreCase))))
+                    {
+                        if (english == null || !english.TryGetValue(key, out var actualEnglish) ||
+                            (result.TryGetValue(key, out var otherTranslation) &&
+                             otherTranslation != key && otherTranslation != actualEnglish)) continue;
+                        incoming = actualEnglish;
+                    }
                 }
                 // MergeGlobal may already have localized this key through the parent
                 // Korean patch or another earlier translator. Compare the merged
@@ -448,6 +473,26 @@ namespace SPT.ModKoreanAddon
 #if LOCALE_DIAGNOSTICS
                         if (Translate(key, incoming, translation, translation, allowDecorations) != null) isAlreadyTranslated = true;
 #endif
+                    }
+                    // Gambler Trader's numeric odds are evaluated on the server after
+                    // LootBoxInfo.json is loaded. The ordinary exact source guard remains
+                    // authoritative unless only the per-line numeric odds changed.
+                    // Restrict this exception to the present mod's audited Description key.
+                    if (value == null && (string)e["mod_id"] == "com.hood.gamblertrader" &&
+                        (string)e["display_type"] == LocaleDisplayRules.ItemDescription &&
+                        key.EndsWith(" Description", StringComparison.OrdinalIgnoreCase))
+                    {
+                        var originalText = candidateIncoming;
+                        var originalPrefix = Price.Match(originalText ?? "");
+                        var body = originalPrefix.Success ? originalText.Substring(originalPrefix.Length) : originalText;
+                        if (GamblerTraderOddsLocale.TryRender(body, source, (string)e["translation"], out var koreanOdds))
+                        {
+                            // LocaleDisplayRules provides [original item name] and (mod_name),
+                            // exactly as it does for an ordinary item description.
+                            value = (originalPrefix.Success ? originalPrefix.Value : "") +
+                                LocaleDisplayRules.Select(body, koreanOdds, null,
+                                    (string)e["display_type"], (string)e["mod_name"], locale, nameSource);
+                        }
                     }
                     // Each audited alternative owns its separate Korean meaning.
                     // Reuse the SAME mandatory item formatter and the original

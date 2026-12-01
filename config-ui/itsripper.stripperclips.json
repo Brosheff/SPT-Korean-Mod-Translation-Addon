@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "itsripper.stripperclips",
+  "plugin_name": "StripperClips",
+  "mod_version": "1.0.0",
+  "categories": [
+    {
+      "source": "Reload",
+      "translation": "재장전"
+    },
+    {
+      "source": "Debug",
+      "translation": "디버그"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Reload",
+      "key": "PreferClips",
+      "source_display_name": "PreferClips",
+      "source_description": "Prefer stripper clips when reloading. Disable to retain native reload priority.",
+      "translation_display_name": "장전 클립 우선 사용",
+      "translation_description": "재장전할 때 장전 클립을 우선적으로 사용합니다. 이 옵션을 끄면 게임의 기본 재장전 우선순위를 유지합니다.",
+      "values": []
+    },
+    {
+      "section": "Debug",
+      "key": "TransitionTrace",
+      "source_display_name": "TransitionTrace",
+      "source_description": "Log FND_CLIP_TRANSITION lines (rendered weapon pose around the start and end of a reload).",
+      "translation_display_name": "재장전 전환 로그",
+      "translation_description": "재장전 시작과 종료 전후의 무기 표시 자세를 기록한 FND_CLIP_TRANSITION 로그를 출력합니다.",
+      "values": []
+    }
+  ]
+}

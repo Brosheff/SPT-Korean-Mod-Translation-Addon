@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.harmonyzt.winteroutbreak",
+  "mod_name": "Winter Outbreak",
+  "mod_version": "1.0.1",
+  "channels": {
+    "notifications": [
+      {
+        "id": "winteroutbreak.weather.normal",
+        "source": "Winter weather: Normal.",
+        "translation": "겨울 날씨: 보통.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.weather.snowstorm",
+        "source": "Winter weather: Snowstorm.",
+        "translation": "겨울 날씨: 눈보라.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.weather.blizzard",
+        "source": "Winter weather: Blizzard.",
+        "translation": "겨울 날씨: 강한 눈보라.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.bonfire.limit",
+        "source": "You can't place more than {count} bonfires in a raid.",
+        "translation": "한 번의 레이드에서 모닥불은 최대 {count}개까지만 설치할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "winteroutbreak.bonfire.missing.both",
+        "source": "To build a bonfire you need matches or a lighter, and dry fuel, toilet paper or a rag.",
+        "translation": "모닥불을 피우려면 성냥이나 라이터와 마른 연료, 화장지 또는 헝겊이 필요합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.bonfire.missing.starter",
+        "source": "To build a bonfire you need matches or a lighter.",
+        "translation": "모닥불을 피우려면 성냥이나 라이터가 필요합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.bonfire.missing.tinder",
+        "source": "To build a bonfire you need dry fuel, toilet paper or a rag.",
+        "translation": "모닥불을 피우려면 마른 연료, 화장지 또는 헝겊이 필요합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.bonfire.tinder.use.failed",
+        "source": "The tinder could not be used, so no bonfire was built.",
+        "translation": "불쏘시개를 사용하지 못해 모닥불을 설치하지 못했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.food.frozen",
+        "source": "This food or drink is frozen.",
+        "translation": "이 음식이나 음료는 얼어 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.exposure.test",
+        "source": "Exposure test: with {with}, hidden {hidden}, again {again}",
+        "translation": "노출도 검사: 모닥불 표시 {with}, 숨김 {hidden}, 다시 표시 {again}",
+        "match_mode": "template"
+      }
+    ],
+    "small_ui": [
+      {
+        "id": "winteroutbreak.effect.low_temperature",
+        "source": "Low Temperature",
+        "translation": "저체온",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.effect.frostbite",
+        "source": "Frostbite",
+        "translation": "동상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.effect.warming_up",
+        "source": "Warming Up",
+        "translation": "체온 회복 중",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.effect.snow_slowed",
+        "source": "Slowed by Snow",
+        "translation": "눈으로 인한 이동 속도 감소",
+        "match_mode": "exact"
+      },
+      {
+        "id": "winteroutbreak.effect.gear_warmth",
+        "source": "Dressed for the Cold",
+        "translation": "방한 장비 착용",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

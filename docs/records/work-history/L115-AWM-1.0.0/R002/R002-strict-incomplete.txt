@@ -1,0 +1,25 @@
+$ python -B docs/tools/verify_workflow.py handoff --original /mnt/data/L115-main.zip --inventory docs/records/work-history/L115-AWM-1.0.0/R001/inventory.json --manifest docs/records/work-history/L115-AWM-1.0.0/R002/handoff.json --require-complete
+EXIT: 1
+FAIL: L115-main/WTT-ServerCommonLib.dll: review incomplete
+FAIL: L115-main/bin/Release/net10.0/L115_AWM.dll: review incomplete
+FAIL: L115-main/bin/Release/net10.0/L115_AWM.pdb: review incomplete
+FAIL: L115-main/bin/Release/net10.0/bundles/mags/mag_l115_large_mag.bundle: review incomplete
+FAIL: L115-main/bin/Release/net10.0/bundles/mags/mag_l115_standard.bundle: review incomplete
+FAIL: L115-main/bin/Release/net10.0/bundles/weapons/l115_awm.bundle: review incomplete
+FAIL: L115-main/bundles/mags/mag_l115_large_mag.bundle: review incomplete
+FAIL: L115-main/bundles/mags/mag_l115_standard.bundle: review incomplete
+FAIL: L115-main/bundles/weapons/l115_awm.bundle: review incomplete
+FAIL: L115-main/obj/Release/net10.0/L115_AWM.dll: review incomplete
+FAIL: L115-main/obj/Release/net10.0/L115_AWM.pdb: review incomplete
+FAIL: L115-main/obj/Release/net10.0/ref/L115_AWM.dll: review incomplete
+FAIL: L115-main/obj/Release/net10.0/refint/L115_AWM.dll: review incomplete
+FAIL: stage survey: required stage incomplete
+FAIL: stage scope: required stage incomplete
+FAIL: stage workload: required stage incomplete
+FAIL: stage translation: required stage incomplete
+FAIL: stage connection: required stage incomplete
+FAIL: stage reverse: required stage incomplete
+FAIL: stage regression: required stage incomplete
+FAIL: stage delivery: required stage incomplete
+FAIL: stage handoff: required stage incomplete
+FAILED: 22 issue(s)

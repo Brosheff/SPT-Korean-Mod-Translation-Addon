@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.dmnv.bettertacticaldeviceshandling",
+  "plugin_name": "Dmnv-BetterTacticalDevicesHandling",
+  "mod_version": "1.0.0",
+  "categories": [
+    {
+      "source": "Wheel",
+      "translation": "전술 장비 휠"
+    },
+    {
+      "source": "Inspect window",
+      "translation": "무기 검사 창"
+    },
+    {
+      "source": "Debug",
+      "translation": "디버그"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Wheel",
+      "key": "Wheel key",
+      "source_display_name": "Wheel key",
+      "source_description": "Opens the device wheel while a weapon is in your hands; press again or Esc to close. Clear it to turn the wheel off. Middle mouse is also the game's free look key by default.",
+      "translation_display_name": "휠 단축키",
+      "translation_description": "무기를 손에 들고 있을 때 전술 장비 휠을 엽니다. 다시 누르거나 Esc 키를 누르면 닫습니다. 단축키를 해제하면 휠 기능이 꺼집니다. 마우스 가운데 버튼은 게임의 기본 자유 시점 조작에도 사용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Inspect window",
+      "key": "Show device panel",
+      "source_display_name": "Show device panel",
+      "source_description": "Show the device switches in the 3D preview of a weapon's inspect window.",
+      "translation_display_name": "장비 조작 패널 표시",
+      "translation_description": "무기 검사 창의 3D 미리보기에 전술 장비 전환 버튼을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "Debug",
+      "key": "Log device modes",
+      "source_display_name": "Log device modes",
+      "source_description": "Log the parts found in each device mode the first time a device type shows up in the wheel (to check modded devices).",
+      "translation_display_name": "장비 모드 로그 기록",
+      "translation_description": "장비 종류가 휠에 처음 나타날 때 각 작동 모드에서 감지된 구성 요소를 로그에 기록합니다(모드로 추가된 장비 확인용).",
+      "values": []
+    }
+  ]
+}

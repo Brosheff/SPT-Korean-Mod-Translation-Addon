@@ -1,0 +1,416 @@
+### R001
+PASS: R001 preserved source, 1713 candidates, 32 wiki entries, 8 overrides, protected code baseline
+NOTE: Does not validate generated quest DB, runtime locale, WTT registration or gameplay.
+EXIT CODE: 0
+### R002
+PASS: R002 all source keys retained, 8/8 addon overlaps classified (4 exact, 4 different).
+PASS: original fallback selector exercised for manual/live/native/English and negative mismatches.
+PASS: R001 protected code and translation files unchanged; no live Korean locale inferred.
+EXIT CODE: 0
+### R003
+OK: 32/32 wiki-to-CSV titles; 8 inactive objective drafts; no other-profile title keys; six negative controls
+LIMIT: static source verification only; no generated db, true game locale, WTT registration or C# runtime test
+EXIT CODE: 0
+### R004
+OK: 64 dialogue drafts / 32 quests / 1713-source reconciliation; R003 title profile unchanged; 6 negative controls
+LIMIT: R004 drafts are historical; later R006 active dialogue rows are checked separately
+EXIT CODE: 0
+### R005
+PASS: original interpolated mail and ForgeUrl match, exactly one anchored template
+PASS: R003 first 32 title rows preserved; unchanged R005 mail; 46 combined server rules unique
+PASS: 3 version pairs x Korean/bilingual/English/unknown culture replays and 6 non-targets
+PASS: 7 negative mutations rejected; native C# assembly/Harmony and SPT game NOT executed
+EXIT CODE: 0
+### R006
+OK: R006 30 quest trader mappings via external same-ID sources; 60 dialogue rows active; 4 held
+OK: 32 prior titles untouched, 1 server mail unchanged, 64 original drafts preserved, no cross-profile locale key collisions
+OK: 6 negative controls; source/writer static validation only, NOT SPT 0.4.0 generated trader DB or in-game proof
+EXIT CODE: 0
+### R007
+PASS R007: 32 titles, 64 descriptions/completion lines, 419 exact source-matched objectives, 1 system-message rule
+PASS: upstream 1713 unique keys; R001-R006 old content retained; no other profile collision; 6 negative controls
+LIMIT: no generated quest DB, Korean runtime, CommonLib registration, actual C# build or game UI verification
+EXIT CODE: 0
+### R008
+PASS R008: 443 release quests, 1937 locale keys, 1713 CSV candidate keys; 1206 finish objective IDs
+PASS R008: 113 verified same-source localized titles + 215 verified same-source localized objectives; profile 515 -> 843
+PASS: 515 prior rows and mail rule preserved, 32 actual traderId checked, 328 reference values match, 3 negative controls
+LIMIT: no C# build or SPT game UI check; 142 English-untranslated candidates and 728 existing-Korean semantic review remain
+EXIT CODE: 0
+### R009
+PASS R009: 142 candidate translations drafted; 138 registered (29 titles, 109 objectives); 4 condition conflicts held
+PASS R009: R008 original 843 rows and server mail retained; 728 original Korean values preserved
+PASS R009: 11 source/Korean discrepancies flagged; 717 existing Korean meanings not yet individually verified
+PASS R009: 3 optional-source divergences explicitly pending, 3 negative controls rejected
+LIMIT: static only; no SPT CommonLib registration, actual C# build, or in-game language display examined
+EXIT CODE: 0
+### R010
+PASS R010: 10 native Korean objective fixes source+condition verified against 0.4.0 release
+PASS R010: existing 981 locale rows kept, 728 native Korean inventoried, 1 contradictory condition held
+PASS R010: key-specific native/English guard and non-target preservation statically checked
+LIMIT: 717 native Korean rows pending individual semantic review; no C# compilation/server/in-game test
+EXIT CODE: 0
+### R011
+PASS R011: 214 individually compared source/translation/quest/condition rows; 10 exact native corrections
+PASS R011: 991 prior translations and server mail preserved; 200 native Korean retained, 4 naming contexts held
+PASS R011: 20 native Korean adapter guards match shipped 0.4.0, all 10 new keys without cross-profile collisions
+LIMIT: pending native Korean review and contradictory game conditions; C# build and game execution not run
+EXIT CODE: 0
+### R012
+PASS R012: 250 indexed native Korean candidates compared with shipped 0.4.0 source and actual quest IDs/conditions
+PASS R012: 27 exact-source corrections, 4 previous FIR fixes not duplicated, 2 newly held source/condition questions
+PASS R012: previous 1001 rows preserved, 47 original Korean guards, no new cross-profile collision, negative controls
+LIMIT: static review only, no .NET build, server CommonLib execution or SPT in-game confirmation
+EXIT CODE: 0
+### R013
+PASS R013: 264 actual indexed source+trader+quest+condition comparisons; 257 newly reviewed, 6 previously corrected and 1 held
+PASS R013: 25 new exact guarded Korean fixes (47->72), 231 retained, 1 existing same-source translation left unduplicated
+PASS R013: previous 1028 rows and system mail preserved; 1053 total; no new cross-profile collisions; negative controls
+LIMIT R013: source/structural/static only; true C# compile, WTT service, login, quest UI not run
+EXIT CODE: 0
+### R014
+PASS R014: 4 item-ID/name audits (3 exact guarded native corrections, 1 retained)
+PASS R014: 2 missing-in-mod condition IDs grounded in supplied parent en/kr (1 English source translated, 1 already Korean)
+PASS R014: 1053 prior rows retained, 4 new rows, 75 native guards, source and foreign-translation negative cases
+LIMIT R014: Static checks only. .NET compilation, WTT loader order and SPT UI unavailable.
+EXIT CODE: 0
+### R015
+PASS R015: 0.4.2 443 quests, 13 start-gate-only changes, en/kr 1,937 unchanged; all finish conditions unchanged
+PASS R015: R014 all 1,057 translation rows/mail preserved, 1,056 base exact matches + 1 parent-only, 75 original KR guards
+PASS R015: 3 optional Black Division differing values classified, 5 previously held conflicts unchanged
+PASS R015: version metadata, ledger, evidence, support list consistent; negative static simulations
+LIMIT: C# not compiled; WTT loader/merged locale/game UI not tested.
+EXIT CODE: 0
+### translation schema: build/validate_translations.py
+OK: 150 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 29880
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 290
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 46
+small_ui: 6121
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+EXIT CODE: 0
+### source lint: build/verify_release.py source
+OK: runtime source/F12 checks
+EXIT CODE: 0
+### C# delimiter: build/check_csharp_delimiters.py
+OK: C# source delimiter precheck (compiler validation still required)
+EXIT CODE: 0
+### document structure: docs/tools/verify_workflow.py documents
+OK: GPT document layout
+EXIT CODE: 0
+### version-aware handoff: docs/tools/verify_workflow.py handoff --original docs/reference-data/QuestBackport-0.4.2/1.0-QuestBackport-0.4.2.zip --inventory docs/records/work-history/QuestBackport-0.4.2/R015/inventory.json --manifest docs/records/work-history/QuestBackport-0.4.2/R015/handoff.json
+OK: GPT handoff evidence; NOT proof of build, runtime execution or human review quality
+EXIT CODE: 0
+### version-aware completion gate (expect FAIL)
+FAIL: ee3464d99b828c058f28e1c22946de414224fb9e1854a764f202614478fca30e: blocked target prevents completion
+FAIL: ed7071c8e85f10edb9d653f9ada31534947d6a6f7b03bdfe7354effff8142bf7: blocked target prevents completion
+FAIL: 5c5ec1d58c21943ff069c5609eba0c70455bf7c9d7bb4263d8e4bfb5dbed2995: blocked target prevents completion
+FAIL: 2588e524e00056b93e2899dac16373a882b0ccb36ee71e4abc91ce86a3c9d354: blocked target prevents completion
+FAIL: 290a9932c4635f11b8f530219fe8573b494fc984deb4c89e9c52808141ff9ab9: blocked target prevents completion
+FAIL: 3e44a6474ebe0bc19efb96be9b0bd4b4ad632b5b05a60129235a9eaa724d94f8: blocked target prevents completion
+FAIL: 946596e312f6eb4775e2b4e4da84e04fef377a4ff629b05544ed50fe3a7f2e71: blocked target prevents completion
+FAIL: b5aeb3dccfaf6379776143d3b88bfe8c5a9482f7803ad602a9f50c3aa289eb1a: blocked target prevents completion
+FAIL: 14a49c4a79f5a0e17f398aa6bfd7b43f8e14871354cec90b8f79d42138ea008f: blocked target prevents completion
+FAIL: c4353bbf3bd2a4d4a349e88187277c9f55d2309c7f269a649faec7634bfbff66: blocked target prevents completion
+FAIL: 247d9b366e7b1bc1907b1fe3bd3d88b5ee56df486f3cec8e406ff1ca70361f10: blocked target prevents completion
+FAIL: 115a071abd8161904616be05f163e898d562631bf2823e42c0329070fd569ffc: blocked target prevents completion
+FAIL: 37ec6dcea92117a63b6cbc13ec4dfdc3127718132986edf6d384da41979dd318: blocked target prevents completion
+FAIL: b37ce7e0aed6aa8bc3f50e50c5b5e4dbd62c3e00eb00cd6e7004b37d0b99c605: blocked target prevents completion
+FAIL: 62a84580814e47b5bc25327b330073edb95a6268fae97f588961c71434f49eea: blocked target prevents completion
+FAIL: d6184cb6f4714e11e0a185002b498b9c117184027a6ca5793ba748850c561d75: blocked target prevents completion
+FAIL: 5b7d8845fcbe6f5e8932877055222f1cae0587e71ad6e34a5c710e67fa325eb8: blocked target prevents completion
+FAIL: a9e61484515bef7955e1605dde9309a591cae4f221f239b6720fd857b52118ee: blocked target prevents completion
+FAIL: 308df500f6105adecc049559d9d78530fcf297433940ab3268567b9a8f5729f8: blocked target prevents completion
+FAIL: f79f62a4c703e9444143b8d6601fc42ab050845ffbdbc42e757b96835ace60e5: blocked target prevents completion
+FAIL: ce1f9a105e54991517ac39b4e5b54110cf22a5736b17bc33e159346196f2a937: blocked target prevents completion
+FAIL: 521f70d4566262c3b309f39e9bacad162e45e54b13981c3a0e864769a2ecd956: blocked target prevents completion
+FAIL: 09a786b2ce169322547742708ecdd1b9dd322ea6a50262971d501c304193a3ca: blocked target prevents completion
+FAIL: 8f3efdbe20d651d5841fc69a1d3a2e75a74f0167d810080150523e1a5ec6f6da: blocked target prevents completion
+FAIL: febe9a6b1005cb96c41cfa415ece55b13b0f3fdb1513f23fce51439e14a9fb73: blocked target prevents completion
+FAIL: e2c1e4878490cdbeaa89ac359941bc2b2e0cdce3c662aa37a1310dc9699ea33d: blocked target prevents completion
+FAIL: ad0eea246072e0a60c3e10ec538e72e3350699f9e453bd46cdafe82de6efd01c: blocked target prevents completion
+FAIL: 83c2d10d653252a59db1b6631922674f984f64ed97b6ceb167a0a87143032777: blocked target prevents completion
+FAIL: a1c9705f0b2e4d075a0bfe2c2ebe1c21a27a144efc10b35b6cff65fe9ebfc569: blocked target prevents completion
+FAIL: 51c414c5d3b22d35cbf943a0625f2a1c7a07eb01da4cd4076f8a3b658c538798: blocked target prevents completion
+FAIL: 11cd9eb1f7c9f869433c1e4c1989625ef58cdcd1690ac9d75d928d7cf38b51b1: blocked target prevents completion
+FAIL: cc6aa788ea6144aa583eba9a9baf67743c59a17d2372cad7bc4c41fbbee79582: blocked target prevents completion
+FAIL: 73298fe88dc5f05eac7b7b889bc2b69dffc22727c2b34a41fd9f99af45cb902a: blocked target prevents completion
+FAIL: 1d28112c735144156d57d619a11bb77c63b892d29a01772766ad8145c96b64e3: blocked target prevents completion
+FAIL: 1ee73a76eee58609df2b9a1bbd1721c46918f849619986d572915a1dd7e93618: blocked target prevents completion
+FAIL: 3408603c141e1eeec6ccec5b7a9dfdfa1f15d7c02a2130eca2e89e8aac59fb3e: blocked target prevents completion
+FAIL: 0f76d2c7fed63dc4e5312f9cd6f703dd9a0c521dffd006ea60f372bec3846ad7: blocked target prevents completion
+FAIL: 956c53a987a36aca96c586d4caad7108f53b257d195a5547c6e7934d3a805e20: blocked target prevents completion
+FAIL: 0b0ef1c7b15ea98d6813ac2742b65452bbf4dc2dd7aee561e5292d79bcb48c9e: blocked target prevents completion
+FAIL: 6086ec2808917748e846c2071161764c176e0807be59da28f4571bc2751e8852: blocked target prevents completion
+FAIL: fb03615d1faff7fe29b7e4afd7ca2879b2f1d4c4cb3e8dc41f42a78ee84fb521: blocked target prevents completion
+FAIL: 0b76e0fc46007b79838f09c189d42ed719fcdcafcd346febebb4a8c5145a81de: blocked target prevents completion
+FAIL: dc604429001a4f51022a5887800e97cd4dc6e552b3bd61e57f022c1a06916724: blocked target prevents completion
+FAIL: 84090d75f6c10c8a52b2644f3b17c17a35de571488fe6d980d6fe5d49b5ca6f3: blocked target prevents completion
+FAIL: bad3de52341e5ddf421cf70265891936faacc5f9c8ca0052039485de74defc41: blocked target prevents completion
+FAIL: 0df5b75c283c2cc8ac31feb778ec63658b612b5ba4c7087dc0fbb03e6e5c6d61: blocked target prevents completion
+FAIL: c1f0ac74b0a4d7d858029bf595a2b2ddaa9f1dc2beea78964d19b31749f06b54: blocked target prevents completion
+FAIL: b196fd88e69c1dd122099e1b1b4a2f2849a30b888dba32c8f60fcda9abebd27c: blocked target prevents completion
+FAIL: f5fcb6cbcd07582d3aca88488a2805f4cc2587cc3e175b455dce81a703b4a341: blocked target prevents completion
+FAIL: 67ff74c4d59e96c7e7c2bf32127bc96fcdf4ecba08c86c12b7fad89ac8bacfe3: blocked target prevents completion
+FAIL: 0825186a826a8807330dbbcdb3af02b34b672774038a5ea12f4dbdd8f920a005: blocked target prevents completion
+FAIL: d89e458f7981969a02609ec34aed2410f5eacbd2a0b84ac4486b903a507e1354: blocked target prevents completion
+FAIL: 8a06e2e6d4b69bb363d5045b7408a2eb52fb87f0c12404b9e997cc6c26140ac7: blocked target prevents completion
+FAIL: 58bb39c635307dcfb7a36963cc64e432ada7586190e75ef552272e7dfd2649a4: blocked target prevents completion
+FAIL: ed401e2d2de5625770fd8450e8cd32447e656720d857182507c1ff7d9c7861ea: blocked target prevents completion
+FAIL: 6eda02b8f35a4341eb724aa85b717ffe22fc54326790f943f229bf144c51eb51: blocked target prevents completion
+FAIL: a4f50ed443e604d26e874f179aebc7b9d50db17eaf46952aa5dfedeb54bd904b: blocked target prevents completion
+FAIL: 326a85b197fdebf2e5d7f29c5efc653c7a79d3202514f5860944520cd61b116f: blocked target prevents completion
+FAIL: c7c7687646ca4a913935cc8c15e6277ce385949dc2ea78464799575848ea7798: blocked target prevents completion
+FAIL: c465feabcac3c6921920d8d1dc06247c421be2b7eae115890dca816439db57a9: blocked target prevents completion
+FAIL: 96a79fd5d4d9a60183882f8fa26f2819397ab769bdd82aa0051e59162af90ad4: blocked target prevents completion
+FAIL: 8e8ec1aaaaec68f0b06c06984d6ff8bbccf5580887cf1d5f58b7b30abb941d75: blocked target prevents completion
+FAIL: e1f5cfd7c88311534aedc6203efb59ce42f3d29348fab210fb04250b1670bf62: blocked target prevents completion
+FAIL: 53faff3228565395bd065dc5a2f87935cd7b65d3b83ebe774eef965bc42cc6ce: blocked target prevents completion
+FAIL: aa52c3e002471ef68766b8c606b3904ba90f7a2aef1397facc65bfea53028b9e: blocked target prevents completion
+FAIL: 6a4988cbf8e23e660ca12df5502e3fbf097328e3fc9318a6945166ded0cc4e54: blocked target prevents completion
+FAIL: 5a107ce7c82c5a2afc7d3250d416e075461a3e1608790dc20e6a8d01b9126d86: blocked target prevents completion
+FAIL: ddc85446eaa96e8be3001439d2fbbe96ca52cc95dcf3bf9d8a8d65ce774bff83: blocked target prevents completion
+FAIL: 81dafae0dd2dbf7c9c799b4bd58e603d5e9a7edfcefeb3b37c824556811d6cd6: blocked target prevents completion
+FAIL: 54acc34ad1085e20b9ae5ee7de091b389de942952f225ebb857114a15f293db7: blocked target prevents completion
+FAIL: 7ad82419415cf369f7913aaf84742de8e3e6b84f368763a286d53d2fdb433a9f: blocked target prevents completion
+FAIL: f8ee4c0114e829a53804f1adfd08a176464fd0d209faa612cded3e31205dc007: blocked target prevents completion
+FAIL: 234266a212103edda4e070acb8295eaf5cc3249e217432ea6dfca8a065360f1f: blocked target prevents completion
+FAIL: 1cf907245852e70c4192a99ae69590795637b475bd853146cc152d172e594bfc: blocked target prevents completion
+FAIL: 79f7c06f7cc3e8c11bfef851eb84db507cccc521444948b8d43b4ad553919e36: blocked target prevents completion
+FAIL: 8df8289d5da86920088306ff80bff87daca7f884a2bbc6df7fa0339147a2b89f: blocked target prevents completion
+FAIL: 9f7c3bea1bf833102601c4f3d01e8c28acd4417eb0b1fb834f7c2cbb8df2913b: blocked target prevents completion
+FAIL: b41946ea85e66fd6f2482f8c109121aaf75a1f87c3a343d563391464eba78cd5: blocked target prevents completion
+FAIL: 2536489ff68cb86a9e5b04acdbe6f1d70a2b728416d4fa3d412c21f442c660de: blocked target prevents completion
+FAIL: 0a8a12179b440b8854dc1a158559efc5a2d0fa062f7e56945460b1cbde26551c: blocked target prevents completion
+FAIL: cab5a2be24de64718443d0c03ef5b319ba720089f690e403fe41676bee59f8d2: blocked target prevents completion
+FAIL: 91302bd38ce1307e8f7bd5b0c9a5ddc226f0024c57ca4612753768f1ab3af20d: blocked target prevents completion
+FAIL: 5b8bffe56a1fa09421b7505ed93f268d8600e9b25df9c661371f8859ddb0a46e: blocked target prevents completion
+FAIL: 174afdf1cc43f4fb7d4e38047906a8d05926e5d80724ece7f977bbc2d4df12e7: blocked target prevents completion
+FAIL: 589e80ab44499a0573412742f29b7bf8d310e0d943ba5c528d9eefb75ddf3fbc: blocked target prevents completion
+FAIL: 928af948dba90ab7807b366ef08449869879dea3d1738d8674339527c77d49dc: blocked target prevents completion
+FAIL: 8d94ec9bb41002f632a97430d897255814eed77457f15776411a4f8058d61016: blocked target prevents completion
+FAIL: a9ab30285f92312e74cdbabacceba67a1e90a240eb9e63662ef363a5b89d2eaa: blocked target prevents completion
+FAIL: f0ee247a949bfdff24ff5d66ac88f26ed022797c0026a991a48448cca3fa1df5: blocked target prevents completion
+FAIL: 9b8905b6ab8f777e81c1d39ae7894918264f519eb564a8c97087003f8c7ad43f: blocked target prevents completion
+FAIL: 9bbd143705250efd5828d0aa6aed2e647c7181bc5f9a2b7181cb6a909333bf0f: blocked target prevents completion
+FAIL: f95af2f1b080e1e69897cb07b016ff557859ab2b183ed3e87de2992f95f97623: blocked target prevents completion
+FAIL: 4082368495b651cedee0ebc37e16b8e5b0106a5067969667c575e1d79fc6ac29: blocked target prevents completion
+FAIL: b25971555d3dbd5e1dc45cc35ca0bf30f455db6c0246bf252cd6441e3af31892: blocked target prevents completion
+FAIL: 63549873f0148be27590ae658d0f69f84a3ac286c532e28daaf9405f67ff914d: blocked target prevents completion
+FAIL: e45ab931850feb915631d8955f187c53dec166c2f9b1610b469ab6e6eaf8a8be: blocked target prevents completion
+FAIL: d4478d5ece5f8362342cfa716de02b4187336f588087bb85197abeaf2617d952: blocked target prevents completion
+FAIL: 21d2c9ecafdd93cfefe3812f07fb16dadaef7e4e39d37c03cb61666cbd427b3a: blocked target prevents completion
+FAIL: 8f91412f655e4736d4041c788600bb0af56c06ef7b90d0e23cc1aea2fa40b8cd: blocked target prevents completion
+FAIL: c9735900905e2044706bdd5ab64f46d7f50783b126dd3c6d1d23c0a9cb314dae: blocked target prevents completion
+FAIL: 7357c9939982a836bc05c6239a789752f7dec58a631c02f6b3254261304213ea: blocked target prevents completion
+FAIL: b66f11648b7a1078883a34d699de29d75029c83d6135c4a473aa56ce128f7e65: blocked target prevents completion
+FAIL: 8fcd94f7157c337408668c3d84113d281442d804af9cb46f88fa1aea3134704f: blocked target prevents completion
+FAIL: d0fca332404df31b806f5974e2dbce869d7991986e101303ea34c9bf3f37da2f: blocked target prevents completion
+FAIL: 5cc888531cd3601337a0ea69f091a69afd424d2182ad9a83f5b97f2a7d8551c4: blocked target prevents completion
+FAIL: 965dba27976a4dad33cfcafe7e9f09a10b961321d6b67a0d45c457706721c495: blocked target prevents completion
+FAIL: 0cf128ff0eef8f8657d63c17b91b14a0f2b98c2dc253b5e0876aff4c50ff22e3: blocked target prevents completion
+FAIL: 7c8d86f8772cae8a723e3e93b7381d67201f6993e009f1e0685be9ceee4f149a: blocked target prevents completion
+FAIL: b94f82affac1a39ff55c4933f14ce5f10e09a79723850d8cf2854d441bc75895: blocked target prevents completion
+FAIL: 05c9fc494a7b764bea3ff58c298e98c2a0df89405ddd85cba64f163c8b709ebc: blocked target prevents completion
+FAIL: c6549a3f617aad483f330af96159ea402790f08607075ef47048fe707de24b17: blocked target prevents completion
+FAIL: aed6afa16d77fc43640e87b19a7500ca3e25ba22d3c192938e3726cda29ed775: blocked target prevents completion
+FAIL: 25928a52a9ffa7c10b6a7cfab85d9d1ba87b5a4600e1e164239b39e95d9f80d1: blocked target prevents completion
+FAIL: ce56c94e5054b25b1f24e8e025655c5585842c8d826f98a7f65c3a13b7d21692: blocked target prevents completion
+FAIL: eff29c4dbf2aaf378bc58d6509e3fc144b48cd68eeedb44e232414b92a7559e0: blocked target prevents completion
+FAIL: 0b0319af762b8470e3001292b7325efe3145015812829f55fef94a727ccceefa: blocked target prevents completion
+FAIL: 51864884799d61a0b9d1d6ed23ac386c1d677d9534bcd5bde5a713f70304ba43: blocked target prevents completion
+FAIL: 3a73a990e1756c244a226157ae8ec1c3377ba5e0ae6cdfe30c4c220bf10b93fc: blocked target prevents completion
+FAIL: d9dc04277b9f5da6ccddc5e3f6ea1a0787a1522bc727b15adae91439a96e595a: blocked target prevents completion
+FAIL: a8af84a7371b7cfc0da7d078b890bbf1ffbcec81f72b7e09bcb39f839a8b3acc: blocked target prevents completion
+FAIL: ce2864c2b1a9901186a298477c0febc833852695a479733eaa6dba5a2a324a6a: blocked target prevents completion
+FAIL: 7ec1f4e350e60dc8faa4ed559284c8823d71b56daac7681fd92b397a35011ce9: blocked target prevents completion
+FAIL: d37e04f8ee27cd4a4d7f6c121ad414ece2d18da21ce864c3f6eba4d6b0aeb965: blocked target prevents completion
+FAIL: 7b914ddb5ada4cc23b4a4eef1ed16c6e261418ee8637fde5e7c405ffce7bde7f: blocked target prevents completion
+FAIL: 7d5920f06498d4752f1309c6f63bfd1c3493511079e83257ccd3f44a8aeb46b3: blocked target prevents completion
+FAIL: 0d409156c6291190ce32d7f329450ea923a01722fe1c83df03353a8497ab26dd: blocked target prevents completion
+FAIL: 0c21f3a4a19358996de5cd3bceaac9b91eb0b938c81b3aa210e5f3caae926658: blocked target prevents completion
+FAIL: 3a5794600ce7ae2285bb98feacba71599dd42e28ec2d370ffe63317f2e912244: blocked target prevents completion
+FAIL: 3b391faa7dfe40413d602cc6f421eab7da826a6d54d1595099709cf749b6e10a: blocked target prevents completion
+FAIL: 5e13eac9c096eb57547ff8f93763ce19a42cc69bb6d236c6eeaef140de448467: blocked target prevents completion
+FAIL: 8913ed3898bc48d24256d2330c55372c85c09cdd367f7ab6ac38348453fdda1a: blocked target prevents completion
+FAIL: 290a2223ed95520ab8474318124a7ad73b8545c2fc9b22b81c9d7be45be9924b: blocked target prevents completion
+FAIL: 7ef756e48ead657386e7cf378f840091cacb6abffcdab283baa02ca7344b3aa3: blocked target prevents completion
+FAIL: 0bd421069564ed53a419d1a0ef17d15744d712f4ab520d9c5fba85b063f08b93: blocked target prevents completion
+FAIL: 7936b48d54a677b9dd6dddad39bed573dc843466425219bd0a3cd9fd318e35d2: blocked target prevents completion
+FAIL: 7c7b42301cbae73533c6dd5ef59d198d7c56196afb78a325955b84d782ae087b: blocked target prevents completion
+FAIL: 8283a34b0207a2ccc47da20543a231118c26d742b4238c7859f121b6c2eca164: blocked target prevents completion
+FAIL: 1730361ebb8ecc078ed8987bc87a5f18784aa8c373259b1c0d578e793fb953e6: blocked target prevents completion
+FAIL: 767e2c175dff9cfa709c50158006cca2b596ee0566cb44880a5fe5ce861e8d37: blocked target prevents completion
+FAIL: 1337363a5e648bfce89d845aa386f633a683f61a75f4d1beec6a490994b5d73b: blocked target prevents completion
+FAIL: 8963cb2e1100cb22ec6285693986d42b9edf6086c0dd6090593168601a5f8d21: blocked target prevents completion
+FAIL: dcf1d46929bdfb010060539938aa22242def3e119d9b80eef026d1556e23e3fb: blocked target prevents completion
+FAIL: 883c4739aeab1e955079edea469695bc50ba31be1cfe4d464e535cbd68461171: blocked target prevents completion
+FAIL: c12ce28adb05a7519a98df750555efecac5e5841fe1c5e7408d8f6eded34920c: blocked target prevents completion
+FAIL: 83626c89597b01099cbd37549a5d75c783d733f43fcceaf091b83b8581ef2432: blocked target prevents completion
+FAIL: c540a4e81bd2be89a35022872ed0a233139d9bb005d765b67c28ebd1d85c6455: blocked target prevents completion
+FAIL: e049ac9edcd6135f902f7e17cce79023b69a4701ee19f7f7ddbcb815c940272e: blocked target prevents completion
+FAIL: ac548efb35eea7d32f89ba8a8c8d3062c6749db363e4d186655666c32d58294a: blocked target prevents completion
+FAIL: 6d9652db8055868681bdeffa13ad7e11f890efa8a09acd2fe2cd1beb6525fc60: blocked target prevents completion
+FAIL: b9c2378dc031c86a8697ef2242e36d2cb0803612c17564a1e777c263886fa04b: blocked target prevents completion
+FAIL: bd197a74d859edeba77bd05ec0e3cb75b9313eb32243d33a8854861382fa4f3a: blocked target prevents completion
+FAIL: 5cb8f454530b78f76a386e57bface715961145bc169cd2dd1a78db4802364dbb: blocked target prevents completion
+FAIL: 291a200a0ef4e723f7f91f74671a8efbc18208850351470238de7e8da207f694: blocked target prevents completion
+FAIL: 55b883bd61fb5133ae86b6af7bee7a924ca628954c67d164d045acee5abd46d9: blocked target prevents completion
+FAIL: 56315bb2f4709892ecb2238d4aca17892f5d2b56a7a93becb444b117c64ab6cd: blocked target prevents completion
+FAIL: d80d51bc90040cd1d6bb92fc66904551a836c9d9ab1565c687907b98217b4a41: blocked target prevents completion
+FAIL: 336a3f50de375f6f99848113e1c38551a5fd8e2379c64396fba010c708d57a0b: blocked target prevents completion
+FAIL: f81b0537bba978118f50872bde8c67a5ccfebeffe6fbe517a7552331c69d7077: blocked target prevents completion
+FAIL: 0482970520434ff456623b52ae83d7f8ea970c3139ae7e93566a0cd43c87af23: blocked target prevents completion
+FAIL: 6bcd643ef1772eb47f936a448c88dbb674a04107c2a9eed4bc9015bf5450ecb9: blocked target prevents completion
+FAIL: f34bb883d4600d81fd90bc3d1f98c45b0f2c0161929a6420822da24a8d229c0e: blocked target prevents completion
+FAIL: 8867ed17f497851368543f07d876e169001098d7825cf9b7bb7f7491ac2c08aa: blocked target prevents completion
+FAIL: 460861e160897e84f4389363bf9439cf667886f0de411a5a7046bf4f548768de: blocked target prevents completion
+FAIL: 7488ecef9e237097843fa11043e9618d4aa3ef162138829f27c62e5a933f5088: blocked target prevents completion
+FAIL: 35d66a4b1acf79063817c0dac6721841dee09f081ea4d2851b29f16cd60cc770: blocked target prevents completion
+FAIL: 81f94d09dada223fe62c210c5ca972d4b2d1a13221fd3897381db9808c2c845a: blocked target prevents completion
+FAIL: bec3799d2a7ffff58b741f09944bf92586582ad7a23d4a35362c91959e752b46: blocked target prevents completion
+FAIL: dc47ff9e15eba5e8a9e31ce42fff314b7ed2a2d6a57a137ccb312620017ec9c4: blocked target prevents completion
+FAIL: b783195ec881582551667badccfefb28f34f65044664e318afdcb7beae4c9233: blocked target prevents completion
+FAIL: 937aa509f990353a9b5257fda64b6db91de7f397d06f4bc3d6a6fe307aafd7a8: blocked target prevents completion
+FAIL: a102ee5bdfc6c8c4c2b222524dac3161b5a2de0ef938da908d0006ac92f1201a: blocked target prevents completion
+FAIL: 797eeccb206d30138e68ecd0edb46cc9e60a6fa0ca98bc0e3e7a4de9b14d75e2: blocked target prevents completion
+FAIL: 097aeb968aea7c36a9ee8972614facb16c791d5a92e3d6b8d147792ba8cc3d70: blocked target prevents completion
+FAIL: 52425787498ba415b51837551f32603a83b111e51fb3b6bb167d33b737d8407e: blocked target prevents completion
+FAIL: 0c1cb091883bb76ff73dd31547319c1173d6486900db0dcaf5f085bf759c548f: blocked target prevents completion
+FAIL: e33b33e1b0edb6390a76dc2b1e830f04838352b1350312dff025731500c075f3: blocked target prevents completion
+FAIL: ecfbea3660ba2524ced72376dd83cd40b012c2be539501b8df63722a9a240d2e: blocked target prevents completion
+FAIL: dd65bbbc24bdf7d7fb6b3d0d23bebc1eb998db9b48492e634b9c02877983940f: blocked target prevents completion
+FAIL: 834a61966b3955570eaea81b3cd039c67252fbaa4b3f99a553b2f3366e0ea073: blocked target prevents completion
+FAIL: 0f129f0aee19d83886fa678af782cc26a042d10b48e16b283d7d85f24fd3d5c3: blocked target prevents completion
+FAIL: 8bf2a87eafce03ceffc38b9c273296d4bba029159f3e3b8e7f5b425377bc4b0e: blocked target prevents completion
+FAIL: 0d43f73e719a5c835f82a6ffd92dc919c7a58c4748aeeda770286e61f8efb31e: blocked target prevents completion
+FAIL: 2f6036fcd909ca853a7cac155ad134eec2411e38125aa7bfff84eaa4f4af1bdf: blocked target prevents completion
+FAIL: 6e78ed43439abec599733c5fb59310a68dc4c4ed5b7ba1c72536db9492135bbe: blocked target prevents completion
+FAIL: de848df97541d382e3e1b922769545b8d4b482dec1515e80a1182dc871f38810: blocked target prevents completion
+FAIL: 7cdfd34217cd957b226891b0ce5b5f1d95102c4cb853c887ff461417d5a11794: blocked target prevents completion
+FAIL: dfc0b85536e3ef8f57429d066f7232ddb38639f62b811afe5db09ea0334d1604: blocked target prevents completion
+FAIL: b120f65c6d0b80b9825a7dc0e25b8834b775bfefb49e82e93f2905cd5c858fd7: blocked target prevents completion
+FAIL: 4a08eb1b9c812cd7a37744dd08690ca9db4d48a23c54670011b062b3b8e02885: blocked target prevents completion
+FAIL: de353718ee24440f0ed01cf51f81a81066ec1bedded6fc4bbb30bcd1fbaaee49: blocked target prevents completion
+FAIL: 3513d25c196e39aa116bb2de7bdf19811b0947b50a0314bb8b31b81c64fa6c0d: blocked target prevents completion
+FAIL: 4ed16954680899deb5d08cfb822327a17d1eef609f37521fb621c2e83aa54411: blocked target prevents completion
+FAIL: a012a54b158a1fb762d5f97aa951515bb3b58d25d0c1e6611f0e8058dbc27205: blocked target prevents completion
+FAIL: a13e9b0836d1296e057a929413ba5c020128eaae9b3ae2c1b5fd0d69b1a00dc5: blocked target prevents completion
+FAIL: 71b33c31b0d3ba8f4644b7fba90d95171edd23717160c3b603aa1792a9172d43: blocked target prevents completion
+FAIL: 675b6e63b6574c10c7d7e177658dedeb8cdb915d820010b5cea5596ce8d355cd: blocked target prevents completion
+FAIL: 037304fee2cc220e9b09683779854a84b4c4018bef4a6ccca84eaf880a6a614e: blocked target prevents completion
+FAIL: 63003945c4bc139a986b8131c4a5a64441b08b25ec00b19ec5ef223cd647f2e9: blocked target prevents completion
+FAIL: cf814b1ba7abaab657dae95957924a6382ef9fb3bc7218fd2c32ae50d4059634: blocked target prevents completion
+FAIL: c79284e140fbbb04893fbbf2c832684bcbdf8888ea7366e7fbac1025b009c2e7: blocked target prevents completion
+FAIL: 7568cf12040e148a5eec4d46403bb69e6c01fe137d0d94255b649f7ad8d43296: blocked target prevents completion
+FAIL: 398ec88f2b07526d6b76b869325377a023858b1cf92cb949a0e3d4715ea6fa7c: blocked target prevents completion
+FAIL: edb3e702c3971b6eb4d7d20d0456423ee5572504f343c2589acd069d0893a708: blocked target prevents completion
+FAIL: 839323f6c48bac3890d31414c55cdda6a60aeda2c2154693b34defa988c7eee6: blocked target prevents completion
+FAIL: a89bc3ded575fad3cc1af5cefd20fdfc307398698f8afab2084242a45d509ad3: blocked target prevents completion
+FAIL: 337a131baa14a23f551eef038a233dccd4abb23866697115de6860b70f7cf89e: blocked target prevents completion
+FAIL: 51565293be1d753e485ac4cb6de2f03cf7e23c3f8837dbf2faa6a99db74d4d58: blocked target prevents completion
+FAIL: a65749786da5ddb994d3a6614a6eec261420212ed2be5e20fc3bd1c559431a22: blocked target prevents completion
+FAIL: 1.0-QuestBackport-0.4.2/.github/ISSUE_TEMPLATE/broken-quest.yml: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/.github/ISSUE_TEMPLATE/config.yml: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/.gitignore: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/CHANGELOG.md: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/CONTRIBUTING.md: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/LICENSE: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/README.md: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/61e6e60c5ca3b3783662be27.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6834287b7559f4e6d50bc0fa.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/68db9c7557bc51a8c804c14b.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/68ee1c18b4e5bc9a68018cd7.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6942b44f891369fc790e385a.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/697878057aa1273126030fb0.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69788d4e963f08d9140bce19.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6978907718bd6d7cbd0e8b8e.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/697895277d31587eab080266.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69789660b2187365e70bb94a.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69c26c07683c9831020018c7.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69c27158e350f01390049e77.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69c277f3ea6da9c23e07f8d2.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69c2a2d004de49c8f0055a3d.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69ce1cfb298a6529b30d712b.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69ce1de03e15cd80bd06f6c9.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69ce1f84ebbdbf36a200627c.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69ce204c8702b378f9091e4b.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69ce213a298a6529b30d7134.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69ce21e990144e437802b1e0.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/69e5583240c3e6c8ba0edbd5.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a45208043b8d7604d00b8d5.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a4532e48e82d8ffea0c3eae.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a5424ae135497b9df0c68be.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a5c1578f2689567c30eb0f3.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a5ccda873f06065630d61b0.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a5cd2178fd7c2b201032f3f.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a7ae35b2dbf91eb050af95a.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a7aef2360157cb5e3029a5f.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a7af2e48fddc3979d0510b8.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a7b0df31ea00c9a980e2742.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/icons/6a959d33b9b22567ed0d0a4e.jpg: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/data/wiki.json: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/LoginNoticePatch.cs: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/Mod.cs: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/ModConfig.cs: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/QuestBackport.csproj: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/QuestTierPatch.cs: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/QuestTiers.cs: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/UpdateCheck.cs: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/src/config.json: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/build.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/calibrate.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/checks.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/convert.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/fetch_data.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/fetch_icons.ps1: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/fetch_wiki.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/overrides.json: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/package.ps1: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/package.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/tools/translations.py: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/translations/en.csv: review incomplete
+FAIL: 1.0-QuestBackport-0.4.2/translations/ru.csv: review incomplete
+FAIL: stage documents: required stage incomplete
+FAIL: stage loader: required stage incomplete
+FAIL: stage survey: required stage incomplete
+FAIL: stage scope: required stage incomplete
+FAIL: stage workload: required stage incomplete
+FAIL: stage translation: required stage incomplete
+FAIL: stage connection: required stage incomplete
+FAIL: stage reverse: required stage incomplete
+FAIL: stage regression: required stage incomplete
+FAIL: stage delivery: required stage incomplete
+FAIL: stage handoff: required stage incomplete
+FAILED: 280 issue(s)
+EXIT CODE: 1
+### environment
+dotnet path: MISSING
+csc path: MISSING
+No server/game execution performed.

@@ -1,0 +1,89 @@
+# Russian SF Pack 2.0.2 R004 — 실제 실행한 정적 검증 로그
+
+사용자 제공 원본 ZIP: Russian-SF-Pack-2.0.2.zip; 이전 누적본: R003. 정적 검사로 실제 컴파일·서버 실행·게임 표시를 대체하지 않았습니다.
+
+$ python -B docs/tools/test_russian_sf_pack_r001.py
+exit=0
+OK: Russian SF R001; 5 sources, 20 items, 60 exact source matches, 15 intentional ShortName retains; static semantic anchors passed
+
+
+$ python -B docs/tools/test_russian_sf_pack_r002.py
+exit=0
+OK: Russian SF R002; 2 original JSON files, 21 items, 63 exact source matches, 10 intentional ShortName retains; manually selected meaning anchors passed
+
+
+$ python -B docs/tools/test_russian_sf_pack_r003.py
+exit=0
+OK: Russian SF R003; 19 items/57 fields; 52 exact, 2 source_variants, 3 conflicting ID fields; 14 source-kept; semantic anchors/loader guards verified
+
+
+$ python -B docs/tools/test_russian_sf_pack_r004.py
+exit=0
+OK: Russian SF Pack R004; 16 items, 48 exact source fields, 11 identifiers kept, 1 dust-cover Description harmonized; 365 other rows preserved
+
+
+$ python -B build/validate_translations.py
+exit=0
+OK: 160 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 30129
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 308
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 46
+small_ui: 6620
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+
+
+$ python -B build/check_csharp_delimiters.py
+exit=0
+OK: C# source delimiter precheck (compiler validation still required)
+
+
+$ python -B build/verify_release.py source
+exit=0
+OK: runtime source/F12 checks
+
+
+$ python -B docs/tools/verify_workflow.py documents
+exit=0
+OK: GPT document layout
+
+
+$ python -B docs/tools/verify_workflow.py handoff --original /mnt/data/Russian-SF-Pack-2.0.2.zip --inventory docs/records/work-history/Russian-SF-Pack-2.0.2/R001/inventory.json --manifest docs/records/work-history/Russian-SF-Pack-2.0.2/R004/handoff.json
+exit=0
+OK: GPT handoff evidence; NOT proof of build, runtime execution or human review quality
+
+
+$ python -B docs/tools/verify_workflow.py handoff --original /mnt/data/Russian-SF-Pack-2.0.2.zip --inventory docs/records/work-history/Russian-SF-Pack-2.0.2/R001/inventory.json --manifest docs/records/work-history/Russian-SF-Pack-2.0.2/R004/handoff.json --require-complete
+exit=1 (EXPECTED: 원본 후보·파일·실행 검증 미완료)
+sample= FAIL: ddcd59bc9c87d4bb1aae7d40cb48a5371840d695f721b5169ac87512077aee6e: blocked target prevents completion FAIL: f39787e9e7b78f44963379dae1cbf6d4d1b7f7d06bca92b1b2cd8cf47f89482e: blocked target prevents completion FAIL: 55c65588f8398dfb55004a35f32bb1786d3b34733e743ccf71be630ef376e383: blocked target
+
+Negative tests: test_russian_sf_pack_r004.py --profile <temporary modified Russian SF profile>
+1) PP-2000 설명 source 변조: 예상대로 실패 (English source mismatch)
+2) PP-2000 Description 행 제거: 예상대로 실패
+3) PP-2000 설명을 이전 노리쇠덮개 문구로 되돌림: 예상대로 실패 (dust-cover inconsistency returned)
+C# 실제 컴파일·SPT/WTT 서버 런타임·게임 출력 시험: 미실시 (런타임 의존 환경 없음).

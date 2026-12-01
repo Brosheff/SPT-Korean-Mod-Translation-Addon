@@ -1,0 +1,4675 @@
+{
+  "schema_version": 2,
+  "source_digest": "6b29d878ea701e83ee27dad7919f684d9abcf704bb8604e2005a701c6b1fc619",
+  "round": 3,
+  "previous": {
+    "file": "docs/records/work-history/WinterOutbreak-1.0.1/W002/handoff.json",
+    "sha256": "dd69f0f38720f07aba6f1da822fef2f5b8ce26cd470d78427fc67f246179e667"
+  },
+  "documents": {
+    "docs/AGENTS.md": "7130ac13fb124f92619f3c8b3bb47c660c4bd93e05f3e6512a0dc63388e8f0db",
+    "docs/모드번역_작업절차.md": "da2df02dafd7120e029676a953afbed9dd0922bd2dc26e38e778ea8c0ef504b0",
+    "docs/응답전_필수확인.md": "4af8d123d0522ee57a3781df033b72e15b3588e342c5ad3fd87a89ebc94090e5",
+    "docs/번역작업안내서.md": "0f68624e36ce4898930e5838a26e6668c99d29604934091e6a30c0b69cf7c6d2",
+    "docs/TRANSLATION_FORMAT.md": "22fe01b277dceb083d4af00ebdcce2a8af1b94c98b3ecb0ec9c34970adebc44a",
+    "docs/prompts/translate_prompt.txt": "54a0a9f0f9a988804844deb12c2b364cb8941e353f5c03bc4ad3d9d0b2157e77"
+  },
+  "baseline": {
+    "file": "docs/records/work-history/WinterOutbreak-1.0.1/W003/baseline.json",
+    "sha256": "0fed5218dd7684abbc305afd6ccffb396ebad55de64a9ddbf26499c86a7d6027"
+  },
+  "changes": {
+    "src/Plugin.cs": {
+      "before": "eee304b10803f7978fc99fdd5b33efd169bd1e337963c03f1608f69a6e3caf7f",
+      "after": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+      "evidence": {
+        "file": "docs/records/work-history/WinterOutbreak-1.0.1/W003/W003-Work.md",
+        "sha256": "46feeebe2eb200e9f028e81a73b0cd1c5a7ecc224d43f30bc10e9a3919602f6b",
+        "excerpt": "W003"
+      }
+    },
+    "src/WinterOutbreakEffectLabels.cs": {
+      "before": null,
+      "after": "e161d46b0478872a60c8ad3db2f289b1b1192e1ddfdd66d8cee7ed0074601a6d",
+      "evidence": {
+        "file": "docs/records/work-history/WinterOutbreak-1.0.1/W003/W003-Work.md",
+        "sha256": "46feeebe2eb200e9f028e81a73b0cd1c5a7ecc224d43f30bc10e9a3919602f6b",
+        "excerpt": "W003"
+      }
+    },
+    "translations/Winter Outbreak.json": {
+      "before": "caa39320ebc0b74ad1a06d6c5669ee5b94048faf39fdf34c9b1302f22472815d",
+      "after": "036720aa3063089e213e63f55e76e25c3f1247bfd43ba3ea352f08535a1239ba",
+      "evidence": {
+        "file": "docs/records/work-history/WinterOutbreak-1.0.1/W003/W003-Work.md",
+        "sha256": "46feeebe2eb200e9f028e81a73b0cd1c5a7ecc224d43f30bc10e9a3919602f6b",
+        "excerpt": "W003"
+      }
+    }
+  },
+  "versions": {
+    "review": {
+      "status": "reviewed",
+      "subject_sha256": "6b29d878ea701e83ee27dad7919f684d9abcf704bb8604e2005a701c6b1fc619",
+      "evidence": {
+        "file": "docs/records/work-history/WinterOutbreak-1.0.1/W003/W003-Work.md",
+        "sha256": "46feeebe2eb200e9f028e81a73b0cd1c5a7ecc224d43f30bc10e9a3919602f6b",
+        "excerpt": "원본: `WinterOutbreak-1.0.1.zip`"
+      }
+    },
+    "csv": {
+      "file": "docs/records/versioning/번역_원본모드_버전_근거목록_20261023.csv",
+      "sha256": "5876e1b367c24e97324af5028ee33b05daa62583471a6ff8adb8487329b0ae77"
+    },
+    "ledger": {
+      "file": "docs/records/versioning/번역_원본모드_버전관리대장_20261023.md",
+      "sha256": "ccfa374fade3a5aafd3a1ed472ec99a2125ed90f301f8807702fcfe879e9f929"
+    }
+  },
+  "targets": [
+    {
+      "id": "8787c13e6014f7f5f02af503f8a5b431d6a0ae6026c0b9916d7a8036272d63f4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2b5cdab72d973c266fe5e16a3048d70ad6a444cda6689f45fd0c4093dd5ff323",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e89312dac40a3c6c79510e11ab63c2a5718df52948b7957f88bcfde9c710612c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2fd9e23fff6a65e942a79ebe17f65b815b5fb90ebd8e7e8684b3cb8f27ada112",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "91da66e0f69cf41da7ef9e0a551ea338e4407e8a2157243a71478d640979c7e2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1f34dd4047cee7f7196f94cfe68cdca5e05a9c09022feaaa252aee7bab233336",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1603aaef7bd0e5b071ed1ac1fcde7b1c36bf93b59895efdf10e4c4247eba0af9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b40e1f92933a556efd732336e7e9c8c23c6ca8aa091fe6fe348d966eac322eee",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "92a56fd7309204e1867f3e6da2fdca94a4a2347375116ebf2083dce8b98b0630",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "def7399a64ec92a0bea3f13be66b879338372cac0d79ae982195d26ae8bbfb1b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a4727a158ba193ecdf67a924dcc766d2a4e652723557376dbc1c6e96b5903179",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5cb4eceee706147cc45480078ac21dff28780f89c26939052734dccc6cd9ff69",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0e2d8cf80e1916befba5efa5906ce1efb086b1af9fdf7e2c0a7ea7c74a0daa91",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "95858f5fdc344eb2646d306a6d99e8a0859e2d921b9ea4146fc44f4e32e257a1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2bda57b5dffb59a30a6788a510ff12cd339e6a8904818492153c3a2c06893775",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "86df731c0452cbbfc8967866829fa0b566190f11049d1957a2b6c56125c388c0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "99e7c20617760f2f08188a6a947e86dfc9f4134dc5a1ca3526980be99c90a9b5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fc812ceadffe835979c66038b30a222e6f48e5056533591561c5a828e16a1bfd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "eaf06e89af7c96e572c55d9e164741c7310802e63375c765b6e63a888335de51",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e0e1a5c5a9f79c061700a653792da73721799c9b4ca3df1b744d7422c69b6fd1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c96e6366a8ac59b601f8258141a3b680a9851974f14efb38d677e7bae34cea91",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "95e1fe9d35a8940f5f9ce18911eebfc2171b154463359f13540a3ef3946ead3e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f5b745d16f8307ccfb6fde2a53977926743df65ae4d4c707ae70102e944c6620",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9ab5bf65b26a85611788d439099db3f56cc3f4e36630b5885da5683ed1f747ad",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2af52a061511555d3a469c3dcff485bd6281def9ef38192ebc5e67bc750d15be",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a0a436a9c0386bca52f127c4fe325056b4652bab17c38f5f595c19479d7fa410",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "44ef2a85a36837ba75ac1bf6d012ecde00886d16a9ddc34f3ba3e0e6f9d9b30d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8122aaed5215f8ae1b6d04dea5f1782083cecdf5aa58af09b13b9134489718f7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b2389a07c808e39e8c15b187492ae75abd8add58c28a6f58cc3a319727459f8d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f783037a9cb0592c8bf77a2c6a860d43029bae11fbe0a6d9280ad68e420af97d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2db77e57125897d0936b7a10969c45c2f4122b174fa7c1a4a5561e7e798201d6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ea5f812844983a7a21a81cd59c3083a83f5fac02369c5545ef8adc8b5a69c263",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9fbd97fe599754688c164f71091dff601b613ce7e2819beb39cb8b3950c5b129",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b4d84e17eaba8f874fa560abafe637769c32c9c675fae9218bfb207fb14df0f9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5c11d27cf0fa4a9f3949754fc3321a12d7df577de1edec64040cb46d42bebf46",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "032d54ca6619c0e2373b028f25917bd481a9c64bbf926bc70cebd22709cbb5ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ce8ee6906c883174c2682a42be4a5bf8ec3f96a9e79e9e73db2d9c0d1ccd17d2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "57ad4e24e9952f9c2dfa82d23e91b09271d851c80a1f4fe947fa52b3b6737620",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a75add53620a34060e8dd0afe5f608dc8757258aa9095ee22ec2872c27e75bbe",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6f66c7bdecf06717091a3a211c49848f96cda14d5a6aa43a6130766996aa9bce",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3cf148ddbca1b3113251416a6ae0e63f7999f04c9fa4d3cf8d933dfb7884d4bf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8a973c9fa8e6cdd07a6892bbb5b9786dd3fb8d2db84f407036c12096143301f0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0713b1538ac496912abb1d001f1c83dbf459af4da095951cf60e89f7106fbe5a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ae11eb76b62b9d3f1c9fa44b46218c8ecef9a510bc68211ded66732a9d1769a9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5078fa01ffe7f121914d1d9c402c0566bcfa047a47b6d8c94cff84d5243d1127",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6549a6ec6844cd060155b158e7262d799cf1af6d941af2c81cf18abc597dd5f5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2d84e94a3e021f31344c677c99e1965b546424513e2bed6be04ce2d631656d01",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "74e94c99b0c0f6af62e5bf8e6cb8cb097b2f30582b148f0c5982e976e981ec8b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9dc9dd215997b2d274d11bf1b0018a3bc928bdf4ab44f1e3a1ffcd60979f1eec",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cbe53d8c1d6171582fa8882b854e04b1e2c528d897c05104395fb139fc66e83b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d2e4fdaf4a4464ee017ee70888eb5a1115d7a4d7f54fc338611488f41602e51d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e60d44e7d6e2bcbc98679240f5b213b5f4b1a5edf69430160c495b4cc9d7d1ef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1342510452330a75fab3d530f6ccc68e6170efdeb441098cb5e01e28ae3fbf06",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2b49a6e301c71b080b258e069571090920ee2d1ccfb8e91b1aad8217343174e6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d6319fd1ae41f0922aa74465e2a8412e37b275e862aded1a4fd99d937629507d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4365aac7e3ca91aa46615aa7985fa6329de55868d853999b89dbdaa5085588db",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c8cbff547911c879e7b727e06bff0f06efcc95742095e63d3bc8ba9ee8da51c6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9397a0ad0b9eea016fe1c1cea2a7d7749a2097a9f58f0218e0486eb6264bc465",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b8352e071a0b0e7b3ee6474a992ff00919f139a42f764ad999b844968e448df1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7f26f393cef3212dbde591370a4435414b2fe3b2b79562785feda585c3ca5566",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2f4a37974620609e0118d988f3ed56cc5dd28cc09a76b492052d15a84792e18f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "10e07da6c1a640c1d7fc5219430802f0a03b9150c95d2c47703d3d7d52e38105",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0e60c80f20bdb57542f59edd3be2561950912b0926d210bfaa2e9b15e40dec28",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e313b51c332635b69ce0ce72f7cd172867ae4046ece6e6c7d1cb66c43e51be87",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "45c11fbd75cb4b17db1d5ea7ad42edd5749a36a628a8c87ccd2bc19c6710caf5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4339e3013edfdb9e7adf88e95fdb9d70ea37564a58d0528404bbac5708f53cc4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "07950cc3094b754b0550aac211bf3a2a1d28641cd5ee8a6d85f81a08fd88fd0a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fc243158781984fe1f4ee46eda6e0e675fd1d3916f80b8ed0991e2675dd9245f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f8b8e72eb62fe5093f8c21cfca78b241fbc6d9d19463c4cc282b575245579699",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "49e6950db50900c88523b9689b54ad7c26549bf77bce5cbc7ebd223f5eef8427",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "083ebda2ad02cf5ce9e21a11ba7c8b52e2a08058c413272a3c475d7461d776ec",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3a27b9a61476af3c19ddbc26598bc19391ea48c839ac13b51190d79b3d55d3a2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3d72236f18ed174a3f3a58d3dfaed9b5fdcb5b0a53c2c6da78fbed3ebd2cd27c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "127378c9d5d14444b459b9c0a18a6299d046197cc937b6a737306745def87898",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c1d6a080bf3848ac30fd88a672fe3285d527fe4943eb26f47aee679442b543db",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a96143f1c1bb800324a9682d16120ed25691f685f25ab23f369a24d510f9225b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ff6be023473c026e832c3952281a43a91041c446c14cba78647d5ec73fd500e1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "204870eb2292f0b69d6209889bb7046432b7d08e809eb7b38fded5e7929ba406",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "125c24548eda50d2bb579825233c43ecd4e2579a28be0d8cd237f3dc27adfa10",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a929377539f037077d7a73c92665591fd2b9808b2cf9002154f48ae71b0c95ff",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "988f3d2f0f71a82bf48e9feab52ad7c9c7aaf02166f97c8b2d7014b7bfb38457",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bb8c61622dbf8bdfb49b63727e5a4c4367620f11425935fa6f904970681ceeea",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d1ba6812bc00af97b4ff6b0ffa59fa9c83c86484501234e8f56577953f030209",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7ee7bd7a350aca70da887135ca273eb8c12484068e6985c9f0191071f08d2fa5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a4d8b615f62bc3b7d0d0e4a3ea849bca29ece3e38122709cdebbfadc542abcf0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "852c2ea0e52825eccf060589bd35f2a96292fe990e96642c45bc628f4d0880d8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3a813a3e45db8f97477f176b45cc714b066641a1584769471c4f9f16da0abd0e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cd29e4fe35c792250e1c3d12ce9f98948572618d4327738bdbc63b8228e737e3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5ec0a9f48a1bcaef5d839a851be6b76b8b386ee20ba001209ef6bf569e96cb4d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c538b5c851bb4e22b7245e9e938f8976156da910869aa413342adbbf0b5b8965",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f27925ab493856d0d5611cf95b0907c8bfface0f4b76806ee525562ae0642c0e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c64cca765b848b68be0ed457475e5240824e8a8303be2cf753b5c25c48e15b50",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1111311c703897f884df73c71c322af16377082cdba81a5fa4a2624c610789ad",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "29d32a95d459f87e4e14d6ab32f5dcf1a07c27d1cdd905723a696685876b138e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "64a1884c14e29dbc044f1f80cb44a87d95b0e16fe5c0648680160e7c81832f4f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b795cbb3731b2265ff3553f2b0c8fcd350f6f2b28a682b80a779475434be5411",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "62f033f869e8d71d223dfd7d2a4d94e7fe0e0a3ba194af51ec967664f0f1ca11",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6b8ba717652da53380fdf1648644728df1d98fe61056c8b644daea257c3c800c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "10ec068af9f7178b0c1348d37dcdcc9c198087b7de7d6f49d4a670792c544656",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6d6187158ec2b547130f38bcb46283123faab68753fdd4684c7e35d9debabed3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3dd6c1485c887a3ec10925b24cbb870c1ae672a7d1b427da3ff5ea36d08b250b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "41fe0a58b1289dbca0a9828fc53dbbb87b2247bc49f3a7ec37245f7832751e5c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2883a423903463362ad03e2e115d4eba62536548609fae227299202fd2399e89",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e4ac46b38611a2438dba23984131d1a7b4f1d7bcff3e04e472fcde3d4fa72a4f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "89bfe9cffd9f60d1e42f678b2729c82d33c95ef9dafe7de0399d0fdcc9604fd6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "aa7df7833e05789990d1baaaa7a6c4a11b8941528e6a71a744be514a4b3ef833",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b4977a5bf0cc87975363950021dabf70769b5d546cf23df721d62c49efd66b21",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3417ed6a54a5f9fb324a53fcfee11f4c2994e240071617e7ccb926cd9370397a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "82f71435ddad37657b3e01c9d8c5d2895918da654f79c0a77d962e9c18d045df",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7ba411730aa7733dbeaf1a836269f328006effa6e72cdd991e977e19a33e7742",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "92cdd94b2586cae52c6c0d6056ade864d703a3177e6f7b874367a84d8cbd8683",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d3752482f73073abc26d63d4669ecd740ff5e4fa72bddd15d91ff6090710f873",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "15fb37b75afd91c4ef330070a497bc93d9479ed673c654f7c83b45523824360f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cf4c3f7a80d9ea0d8252f2cf753313d5f8d04c921fb499fc3c4b40a9ba9925fa",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "415ebecedfe49782aa9a50ef0e783cb18032594779a4374a3c0c1b058e68e5b0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a853caa73e8db0877962e042d7d2afa1e9962a8f97819ab1a3b1579c656310fd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7d42f827f9d0d12aed03d50912bd1a17e01010afeb733018bc905c6856ada8de",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "339ef5c93ea26465581cd5c160bd61ecf2e21e286dd3f989143b28ac6249e6ef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c58022beb361c5227bcd43b323e2a7da6774cd4658a805912bff9f0b71796ccb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0d3c6315d1862b21bda19df523a49967cf861cf49b82218b43e7f2a9ac534a0d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "128d4cf486bc04169d6b2f37b44569e488d9fc7d8f88aab1177e44b21c4fb05a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "94baf5148c7af6a6f37b8ff7dbdd23447290b9db5181cc4688f40e0ad48e14e0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8ddc9f145ceba6a8b64cb3ef3f1ea3aa094266775ab9024a09dee597748087a7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d72e6bc4a50074f30022e0feb5b0f2286ce33e9b05593c322c2f4bd82790bfff",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "873bdb9a1dcd8bd9a1f0a592e26087f49181fa2b8180cfd02a9e2630458b1d2c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9a9f3a505ed2d6f47ff42737785dfb76541035738f247350c97bf5ac52dcc397",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d0e29a2e9a0bbf15a7128381cbc8877c44e1c6088e82d17b5160a27c1575225a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "af54918e84f06be704826df9db2f83a9d4170d6ec4d3a33780ffae8d7d4d8c07",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f80ce667f8aaf44733ce1f888ac605a55e1cf2fd7d67fcaae43828691310224f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "dcae91ff190fd96872c1b4dc87c697b51da026a5be4f1dbb20bdb52857dc094c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ad69a74a11727abe782254a57b196ef9e7bd22aa8148896edd994ca71b47d9d9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "57a55c7bc872d86f297d7b7dd3855c34c3eee432704fc71e97f3dc4a8d6b45f9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a149b9baef902eb208c991de7eaec412c6115af755043413fddf28f391cdcb49",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "089bbb85dfd46ae80a269a2054da8cb227471ef4611c6247ef5ce75ce4f62c50",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b4bbaeb32ab860422b393b7504a2bcd91901a6c2bcd3756f7e8be891744ecccc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "99cde856aaae9464e4ed198a9b0e9813360d5f7b29647241284f07a84675dad9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "77aa422776d4ba12311caec20ff71a1db484ffdd8fa385ff29bbb6574ea1a12f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "87fed69a03089ff49cf50708d7852f3a8450e8f71c0ec00ee9309ebaf8a908bd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b9be01bf12314dbd5276bd757fd6f0b3cd7a60e71402780c38ade576c76395e4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e17cfb8fe84d692bf9c6ed8516861fbb4ba318eb98d3438c888de8efce80a68b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "702c339711e054c2028aff777a527b9eb66deb4341cc53e053f927bce880a28d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "41ccbe3056a147c771702e8def057eb45c4103dc6f784e8c41c41aed294267a4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0ee611e2e8583acfee0010cb1e51695f7b3015bf62aa5d8472f683fe0c3b83da",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c7ab8d46457bd39c49b03d0ebde59c704c2f0ce5ed7b2305ae1aa10483d37064",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "be46375400b1a489be310aa3d8e0e2b12949e8c017a5743ff034806ec89a2757",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cfbea503385719c6f77e2d91bdb28df5bdce149ba428401295bd918172727f42",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b17d06510b088970f86a916bc7f2a61dcd16d4466f1e7db3520897214d22f7c5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8089f64f0900b10aba441917df22a7adb70d625ae0fc8a7eb73097b92c3abda3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a5b622fafa76c92984a6a4dfcc82e0e1c40f1bb7862d88f78696177cf312d3e8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d089b1c4be8219e696dcce3e01a3da08d13d1c585f820ac475366c9d80ecc460",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7f9f494814a7dac1a070224aa2e95859de9c34608dddcffdbffaf13eae4efef9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d79b23175e4c667e2e14a84d01ea115de00371019d5e9978fa28e36d84d962cd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7405aab4a68e20d69b452b6792a84eaa7b7e4e958cda63e1f734cf2502bb4c16",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6141daa05631a9f67542564b06e908a60779f9cac4367fd42641ae69b62ecf5f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "16211b3ab56e15460bd105b98b69edccd6b8555c0c35850d684cb63bc2ce9752",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1c1cea3fb0474320392b622351e67c58b2be70c5ae6494b39c81f8ea78ece5c3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3ed16671d5231f4682a68ad327ed4846a35e10e28333a02eb1926fafdbe1d2d6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5d94233e778666bf7e619d6f1996f6af13aa277d12ba74c6d52e2eba455f411a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "30bafb4f0ba7c3dd3330f4eac425f4be99e5497db011b79c39a063e7fb4f4e1b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "401072c1f827d0633c2ed000fba7ab3f4d3c48565d5de40f42c6734fa6941b9c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a80026502231d1fb271c7577c9662116e201e4dc0be83e9cb5b6b2d05c02a852",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "92606196f6b4bc5d80a48d49e8d6ec6ef8bf89aa8b58fae301d4e1fdb0d9dd8e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5c9418243cc28271f4d27d3dd62d61aec1ba511db1ee228d16c5845effe3837a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "853e7f34f42415a04cf23ecfe4d8b5a98c74620af1a4e597df55828fc6bc7c3a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f67ba0382ab03b01c7e771cc551ce121ab08ab501b2af3bc147e4881e1326289",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2a73175223c557cd81e7785027dacf7b6768f9f2cac0a388541a44bc8f884497",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "32801cb2e9d64bedb78e81ac1283ab6802a167497884758638cec60b4a7628f7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5f872d5371b0d19d6015a170a6085bb7e53359f86606e6ecad03ea2573c2171e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "869e65ebd0726ba553f8243ec33a67e1ff7de934c0b6db00a1aae097e7ca4942",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9eff14ff6e47550700ae8f9b5040ebfd7027ff882231f946fb769cbeb4647d08",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "85b446a03bf30ebdc061730cdbba59e334f04b5b4d9c9beda66771d5411fe7a3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b95b7de66d233be1d9f57d46b3211d69e85681dcf0f519bfeb175beb13d8821b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cfbe84affd26689a3a2c1cbfafff35a34eaf500b1dad9885e0ae8766564bc87e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fc866a867c335fd275feee804c4df5fa5e89770b6575f5f7361e840e864cdd10",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fc2bca1628449156e19cec55e04a1c9c24638e958a251a23f5d7408b3aa9a3a3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d88f090416c30fc9033604c585880ef3fc5fa70674c6ef8c8a2e67f5bd1686e4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a1a8335719120a1d7d5077eba0bac5332cc51596eb4a8db56b2443c7a3a97d3f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c5969445c90ebb32a7497da4916b917cc170fd6c0cef3398e4da069c03c7f18a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3974245d79e8ce67cb6f6a242c1105743675c323a4ed1479ad58a5e1d9b3cd57",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3153b7afc0503237a9238fa35aee87ac448517e8d7da9a652f8b5c8227392a27",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "61c2148ad1909ea02a163faef2ca5460dae20d98287a9dc16c53420f43b73368",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "13f1c5f4537954d684dbe36285d20cce9e3c764f58993ff992ba2c085b31e3a3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0a512579dca4a9051afaa10dcacb27bedc7d8f27f9668ad536a58a53a1fc6764",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1dd7cfb9f896c3e686a9b62a3ab71047798ba97b5cb09f8cad431f87c7f30d1d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "42eb271654924b5045db770cec31250b2347e67a16a1df95687da403ea2cd942",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7505a62dae3f40bc3ffb779ad64abcc7758809f954db26f4fb58c1cd2762048d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "255bd4099b78729c2c5da0c0b37f2452aadc078b9bd76029bcf2c5eb624f766a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "02901553ac477c51b146ae95fad2d5ec8b7f65f0f4b2b3aecc7d7d862f9ec6d8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e0c177918f2c5477b895b91371ce81f900f65da67d7bc367c05865a149ffb3bf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b74e15f8e1d6e4af395150a94afe0893866cfbc3eff4ba70ac4dd6828385a94a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "78f8ee79829c5945aea70c751329ca2cbd1f8dd4027fcc9dab764515e67f9ff0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "39f1ce01efe2f8194e8d6b95c0a41625582134fe59107a086fe6274bf64b6156",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7642b7de688fc2103f4699d79fd7db9f5fbe3d6ac311658ad7939dbcb315a3eb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "651bf02a836710f6a31acc67f1c24847f572f338fc67742756a636a0b5cdd636",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5d427dae103871a1aafa5006ef793e93707c66f6f92acac1f84a1f69f8b3687d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ce6ad5b482074f310e4f95cc1d1a6fef4bb76a1103088d29ca9c3c0f10b493b7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e77d5cc7e3403cd6c01dc5fd93fda07478ca7e04b7f4e72880fa8082c309f743",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f867e07d88b9ee4c256a7684af07d6357a723c6140cba154035728ff107e6b6a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8b626738d919b0eba693d332258cc56f08b140feb454b8b3ec80daa3a609373c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "889134bd45881c0985e10019f7947dbd76388b15432cdeffe88597ae3bc00fe0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fdabd11172d6a168862d13861440e71d33859fe249d2d0f3a2a3f47b34332dcb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7273c3ef7d4e9fd9b805b3c7f437c9372bbd5dc7ed722a6e1e0fcb92077e500c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1a3be961aafa1634f7dd034735cd7a110f0e32bf2f7be7258f5b62db2913407c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0037283f569e7994d9b673d1fa943b281e052ee2ec4413cad98fee765af08eea",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9b2556864ff72321d5f09be1443c622a1423e418b476d1c753b40ec6fba1b649",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8fb77f0d35066d748b8e08f5dffca9253d15e03bc447d8d8d4e57464560a89d7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ab492baf73eacd59c363beec4341e2c42c715dc140b2bf00b0c43c116ee6975d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3b732675ec7473683bfe10fbac1d3f5c94b360e235ac2b26c38f4b35bcaede7b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "64fa399f6a31e3d574418e06dacedc213f8c2db3201f0ea685a52b0e5961a286",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d848700f311cf13b91e7b9e705f97d5b040b7de6fbbb293597769b51c22e85ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5bd3f17c0c84cc882043965f14532418abafc23eb0acac956d526f78dfe458f8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "37fa58fb51989366816e81bc4c853fe24425a680e999fe009729abe85fd2f463",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "67ed5020bb992d2c113f161cb90cd1f6f6e7a9a73f4f7fd4fd94e7c1268b90b6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "12ff5d110aa5521b4a50f7d43fe25c8f3d9d7fc672af3e56f4e5ab4a1c197cb8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "eca59f3854b0d59608ac8d623c99abff50744779ebfbd3466f9627207d26d29d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0f806a8cbd4816916f07555cb5de4f398e0592e7c3d3a0172f35c9f718e7f1b6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f0240ac9ad56fc2ab72e443d3ce9a154657e01b97d7b9e79eea7dac3c8e962fa",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "765c9f77b2f08062191f002b8c397914ec7c150beab8d0fd654897d362bda189",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6c1f6a3b7a7f54ac2c8c025ddda594e47af69e5e95e0e35dacc9496362bd2979",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "086827d84e385fcfc0ee7dfca9dd0be8f30312eeb4187c4d9d8442791609471d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "076bff9abcf0a2ea740fe20cd0e153793d65fa336b0e8a7d8a5073e7ceb4d188",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2ceb6bcdcf5b4405c2aac4d7d63f0e2d610b9e4c855aa8e65e2f30a8786c4745",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5c86b4e02bcc1fa200ed044f712dd32d487566e792f5d6fed43b264f763dcd32",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5e2cdbb3b53b735e6fef99ce0aa8b42d2deb0b4e60c157c3efa67e0ad86a097f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "17f0bbbd7714ca90db4d88cb34d0d046e611f45d849f187e523d222ab5fb139d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1feae754782dce3ef86ca66da14600b9ee2ec4bfbc3df7a567678e3ed7b97b9f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3464d8858a80c176f248f2deb9b0e4bec9c930c7dda55c2428c6ca2346b64e21",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "563ff58c43329579d1e26662577df4afc9b5c25a16a777d755834751e9363730",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6870fc862cde5ff25b696a4fcd6ec2a57c1563cd42ad39f34e8ab430a5ace8e2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bee9b045ce4fe2ebb258989959ded7bbccf0bebec6c283ebbf67fadb916c1252",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6ce877a02cb5f03008464373b04f7c191d148da915f19cc7ed48221bfdffe98b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b964c242b4ae62131cc9eb6b20d2ad591f00de33aeff884e3d2e6ba991e3e105",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5d6f3a79a407ba5c88aa970d44245f410c760349828dd8c1b744fd6e3e5fb47a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1c37da85dfdaf02a3024fe0b484640cd8a6474c317ab89973d6d5a58d76f3bca",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "699137c4400ef2187f3dc0426c0e61aab9cb27de81b87b9990c4805de9fb66f0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a1a50e76c3c43a04076bb2e37853c093312d04b56c4f8146ff31ab2def99a435",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "178b381a79b440bf89f0a8cb7deae787272c9843785c915bdda052bc10fcb1e6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5367c707aa3d9af891dfb2f675e01e9613142384ebf06b1e8328dd4fc31ce52d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b2b5226d6e361da5a9d7e99e1c6211d29305ea94b4d080d3d5343c6706420b85",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "073fe2cec5e334a616c15aedce04b6625975ba1f89ac1065090723b9f09c45e8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2536a2beff0a6b7caba6dccff46696c8c58e4147189de741d96ac975b0e64dac",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "315ca7ac82a22a3fbfe9a89a82ca94fb9949967669fa2b040d812fa03f19b5a4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "11ad08e7bbe355d37331120e80370042e7e782b3986bf1fef3bcc586c4c8bd3a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "544ab3bd2396fd2a24807ccd7d688106fb8763b5ab8ad5c43ae0ca4b82460bd1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "dbd343d504db45f0cf17d4f7089a26459d499afe573753b5cdb4c80a00cd0b7c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f2b2f3375b6221c54335923ff48c7a33e891e5ffc6af737590f073d11788a3e9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8d84b202e30aa2b49a8ceb393a0047af6520930d754e1801bf219905bade0978",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c6ae51e45eaa4d00575993c7c9f82811858fb209520a2c074b0a4c3e204b0268",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fc594cfa278ba14df98d35529f1c3f072180a604763b20571e866904668704e1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7f6f77b0151b54d42991355128d77c6c6bbd9c1dde3e1def2ce11eab1dfc943b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "eb4898ef75b18e463646d1d6c2494eedf3387147768e898ba3575d90f2f5f0e3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3ac95abb8993b0f0d9a4eee6c796a43c738e2e86798e3f26b05d8cc76864e0a9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a0816804d00cf09ca6891accce22980d53d1b0d614b860cfc60b72d62af17759",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2f795fba1c2ca6411d157783f3bccb9aede7b1fa148d375b8940bd8a9fb60f6a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6f14131dec0d12db8e080c0416de44f13c2d07c4a83347772567ac4b6880ab0a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "186dea922ea6b94947596cea51f1b55ea7a9b3fd47a3a37caa3cc581ef0f6bff",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2c87e74b5b3ce8ac1bc5c36c6b0d7bc0e37a1e54042aae8eef4f0b7af50a37c7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8462d246b384cd4ba3d460d13097dc99e9cb9ab95003bba140c9a6d7758c89e3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5f89230423aa616ddef1159a0f84cca6d6de09de02492472c623a33af29d62c2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6428625891de246fc378152e9687b68a0015b112e82cd665d94e6998fe9c302b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "be86180f76eda49007ee1874edbaa2a9facdc0cee50cd96e65a0b0dbe4fff2a9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "02f1835a5bcce22219cf17953b9788a7c66a6c52d0c0d3d03bec4a0a3f9798cb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6eecf3fd46368af26464edf9731c932f9bb85e1c19d24a936f5433184910ecf0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "518b5c274a58855bc4385da23e52aaa5c0dc50c80b73b9015210bb91434fe4ed",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7c9a76375484fa2d1ab9187bd0a84db84448e1b5f1d4d1f165cbda007574d5ff",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8daf783c7f8fabc74fdf3a8bda2c02d37e5b854255cb010c7c8088b7fa1e1a58",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5f5acf06219faa43e203c31098564cbf07c631361207fc503a7e25afb90a583c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4a4f12e78f35df14a987460d654a13a735e8c3803425b2559d32ca2cecdd493c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9685003936583ad3b4fe1fafdccad1f91ab5d678c0fddd1083358cb04f891b2b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f475a1d6e12a23a01951071e6a5577dbd1876bd7708fe7e0ec47ac14ab84f47b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "86c11e3c23d796fbc9b14c7ce4f6c7ea2b2f48ea68d7ba84f6eebe344747f718",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d99fd253b55b66142c8121b37b66ab9f31f5e9c35e7ee428e127e7554ee36022",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6d7fdca7960ebcbee23de752f499c07ce4b293e4ccc8a0e1cd0df2c0dd786f7c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "386bdeec76c21f62ca9cb07cfbe568f9420dbec4f3c041d2597e07174855653b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "80c3ef4e4192d081816b983a85878feb5bea0b320901f466db713d1bef385348",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b8f8436fb80bb5455f54d7c789dcf33ef39a33480bc6d9d0b7fcaf1289276820",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2c7f1be4f0c3df7273c2fa58cb3f17356ed9d219a6e79f2d6c48487ee3c00b97",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "10c66d2ba775099fc7b56c8ff9dda106776088c9155168224967e4482002db67",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "79839920066757fc3867b8b518508fb145da8c9e0da840975d9cb0caf7038ef3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "92c9984c3cf9e7656427685460354811e52ecc4a8c79cf68a3fb8d5e8d3f12a7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ef308bd6d29c0f7ed4d8dcf9e58706931393182c1c6a966d65f4f4798f8f44d3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4a62f8dde3862175a9044593b4ff5d18985afb3006b18fde8f0aa5810acb8e8d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "726b2b217a9f98fa55abf41daa032b503c958311cb2b910a39449d6613d2919e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "eb00538dd87820a857efb6bcd301c260741a5952b132256a68da5735861a95ed",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "662f172772b0582b0dd67c6eb724eddb186f355f47cebca23cd96dc500eca514",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "66813593dd0d142d0286e504474cc8147e4e926f762ee3079d57ba5819f6667a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "417e4353ade838fe3696ea1bae62722f28b0bcf410e198f8a464b72f1462c12a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7f324d21065c3da4608001a47a1f42b279a762264a7f4af25bb40ef2a7c7f77b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fb96ae372383c669fd1b7aed0d41f86f754207e924dde07c1929b86cc9fe73ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b94eea6beae9e996dd1e8bd4f5117bc09d9505e9c6c35f7605e0eb5b58741590",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7563b64068b6c0515a71d38d67aa7c3f7c48f22cb62df191de19249693cb0e43",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0adb9e7e98a6a6c5f4e5c8ea35ed59fb6a61294f8b0d07b04f750fe39d6f5b2e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c0b532f90784044559995abb1b5751cfeecdd5fc973f79e0d8558c7af6b36b3e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8a2f66f0417f92e5d96cc9401a4f3b2dc94d4374170a022049aeed6129c9b77d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "08b204f9e54bf94eb7538625e961d409a6e7669e292fb78559b23aa595090725",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "40c03e7533bb331ea70b0a30f85abce074c6e38888038bfb4aa630853b4774e8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c05fbc36130cac8c80bdc23283ffa9e839372da94369e8dac904ff7d3552abf1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "07a73be48736c2366bc15c6066bfc7f23ae83b1223c48bb25cca3d050f4d3f30",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7bb7d1e52c383259c8e63aa88ad0201a02c410f90af6b87440ed1e3462b93795",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8a26452a0e89c17500a64bedd039b48483ac9d01304d45795d93ab6a7b927b06",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "608fc0641c33bdc2ea5605ce9c9539464706f03c6fbe0fbd1fce609e399cf60a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2d9f6c9c3e7779bc6459e07a7e09d981d045eb12b937265c69e3a18ad643b421",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8a3cae9e2377d8201e5254aff9af0f159ad82e75b8e879178683ae701625bc80",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "28c074d0368761a8cb3a76a1ea43060354ea6158e8129eafcd5370a32483b334",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4cc5ad923b4f6fa21ac21abde30654469879a222287ede2454a8af460e3d7bdc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e23f2261cc9ea278a19324a1d0262abb02fed505bb04a1ee55679600c55c67e2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "240c251d4f6b0813aa888865fd2b09c053e16368c7e6649a1b199339ee45829a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3ee9facd5ce11872b43c2e3ec20c329c84eb755f56b27dbec4a0d34de5df4583",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4c640fa1097d8f5b0a60aa2ea130363bfcfe06787c669677b1730c68ce8957ef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f674549ecc5fd5d06173c34bd69e6a3b2727e2ac3a5568a17783622e59431deb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "74484148b82462bdc2d8933ea29212c40d8a953167f8524c8f7a9eeb23bd70ef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6cae9ed1c77b15bd6247ead3f7636f74d5348911b5afa5799819729e09ee6ab0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1b5745dcc88222f9bda7495aefcdf72e6c6bc6e1e96474c94916cd1635424fd7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f6888fdf2a9a50ad561984caf3bd89e7f46747f71517996185d7e242a5c8c831",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b500254652f5a294687f06d4a562e3a2104c72b16a00b4052af9e493435bb219",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c69675621572a15d6876a8b9368cfb69c691fd04cf4b3b10e75c3b6de113683d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3537e0ded58e029f852d19ae917f476b2d8b15d8ab57c3eca19c10815694fe78",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4a37e1b5f6b3689e3c764c1faf4dbfbf5b3d1f08adc2137b4af62de94f7e7434",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9ee26865444a3b64690798bf147387947cc48f35244392b4ee5c16a49aedeed7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e1f0b792488f9ecee656ce08f0c3305b8de935d8bfa84e552d80205eaa99de8d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "68cd8ef703e150c3c78db8c7207274c191730a9a24c4b9015875c88926f20235",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3f813825a4619ed9f67f6ae36a703b729f630e613266b9801971c76607c0d281",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "73af7d1b27ec07a96abed8c50719e973f1f0f4f4f2eaa522ee8023472dc88290",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ec5245f5d299ef062f7967702189fc5dd28dc87f0eaa57c563f1dcc7384147ee",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "741e90ed66d83d2471a9ef23bf4780a4c9a548cdfe223544f7ae83b8c8186905",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e79d3cbb12c2ae477dba82d3ecce9970b9f9303787669e0d87225a1e32176c18",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "83c75a1af44429865b4abbcfa09427801f64bf5cffa55a210a0b1354e998f31a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "74a668d2b17c65bae7b3a93d31cf13f8da12c961a8cc668fea13531909da0dec",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "61d3d4f0a3f7a85f132338debd97e6d3b01db989c07f396c79200949887afa28",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c951ab943d2600276e449cc239fd64137baa9ea3d508cff2915857d025169691",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bb59dba2dea4cb45b0893a5a4d061c699f098d3d199b5ec0881a7cbead2e4cc1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "dad7f0d52df39333bc7030e101989db2d9c3071b9e53f35a695cfd23e8b0d122",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a74453020f9fb670eabe98c77ec7ae2ba885220ae5e340c1d81cba71efd36b07",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "541e2c263059a00a37f65c79acccfe7e8981e01688d399f68d75f0c9cd7653a3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1084d7a873796ee45305d123172eaf0619e678caafad7b95f4c287b40f454de0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8bdc6351a8271975226b8289706cb9fbdba94a268037aca6bdc827a00258f31a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f2f4f961a46f7b5dfc4e4a31073eefa8d27ca3bd412b870f6912562f95d0593f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fd0235c4a99a5f9e4d753ce7a27a9f06bbb8e9a520b31a32ef7d604d41faebe2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "57e368d5c33a8166569c53c922f578473ee40c5090f5e84b88c39574c41de951",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7e1029716afc471b176c1aad12b148589d85eed06dcd3eb2ea58d33b484653e9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "91dd97709b63b795a4c89e5e6d524d78c305540cd37f177fc860c045f00d6044",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "78d134c31f6f185575f13ddc0cb291d37f5064ddbc5690e9ce9f61bdaa52f4dd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4087b444b5eb713ffc00bf9b41ca52795cb1e1b0bba8938e5bbe10c6b79859eb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "87baccda9a3af7b0af2460af12ec63ed8447ac69c3cf35248cb483a3bd24bc20",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7bed6779c83601ee6b504f8d3fbed0b4bd4ca80087ec1e9766f6173656fc9838",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0c6d8c85ad9985b59fa3994bd794d6495d382b8f1e7063b61e89478b0404532d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5e7fc8565afa124b29ee4ae9bded799967ceb30255beb52548bed8aa8d2e527c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c5f661f596bc60d3c609592a8f058540e6c18fa48be3667d4939f5d7f5a2c325",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1a44b9f5933e21e3ae4b1c4f53148b3746595123d0e9d9e7be71a1bf556c50f5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cb817788d13458c722aacbf644b68f78fa4b5d5ee257a5f4eb03b944fff3e82e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cb367770ff18d0954fa4208bf098105b0d81674a96cf45f5f4129c4c6a1b63c9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8c31c1f66249815145220618ab4cb96f3aacb3235b0a3773c317e7391b213abc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "aa7b0c479d50aeb0939390f37fe91ba6c6cb124e522411a4b09453c20134e92c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "28c2cad2dea9ea55343afd5c82c8230b813ab9f63b83a45d642b0742180e29b6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8b0e31c7c30112c414508438de2132df05223abcb405be03c56787fc311371bb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3e7a9d6d09e0cc1f20e98ce810aa4e0430ba5ed33ea8675e8612439164f59471",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "09d963b467f70fd21104a7ac67b5b974f6282ce557d624bc1e9e27f2f49d3728",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2564469edadece3b2bf6bbfb1cef085b9c326e3ceec1d941aee2ec9816dffcb1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1d975d699d1612f6a45deae8d27806dc868bd54bc1d0b55a2720c6c47c344c4d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ad7d0fd5064c3a5e5193e256886018f5fd115a3b7cd42b099875a952ee596e1d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "296a268742e486b5632e92d1d9d77a74f3f8c1cd154e8f42167113e632150269",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6e01622879edc9284b32c8b798b33c0c0c866beeb5a35bbb63577ba1bf096f54",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c09134000fbeb61f47ba40e615c111d832351aa5e59657f79eaf8d2f6775f530",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ec72c143868d77b33096b38f023530beb1dc0ae5f59a9d3693d548463edeb3c3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "316835830565fe89140805ff7f7851ae0fef49d00c7055cd97c52ab4692f8e93",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bc5031edf6b55d9e4255e22b177b28179c88ea705197cef975c70e02e9dbae4f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "beb65b90639b5b5b87965ca49180590caf8c00e32f219c1832908489617bdfc1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a05c0bb5d9e9c5eee478108eaff74e7a37ac464b1f9da5ffbc964db5ce42737c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3ae1f33b90329994ed79a02a78a21821d57154beb2579863a90a1b658f9d7115",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b7d1cc376aa8c3c59b74ea1b0c192131920ae90647924c1d18521cfa0dc46f89",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7cf0d35116054bfb087bd73f5f2370cc54585da5e2bae1c126b79c3b4124c176",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f5868a45b67627c26a4ff7d8179441f561e33f5f504e048fbdd497d3ee3b884b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9404b89ccc50f1d4476c27bf0a1c968bfc61a0c6b7ec4da25a24c4da4a5ac6f2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7715e7d38e4741ee5a29143351f4633dfadc55756b44691c0c2061db6430bca2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "34cddf5ab75d576ea83c7066db70ce452d0e2bc3ac2a5c8afe82b10f49d33bc0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0b3613f6d0ee74adbdb8b230eed52889fd731a0135acba0d4b7cbfcd3761fe83",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "218dbddbbfaa2b2746f9ae1d029caa97e1b3ad061cf47cb7958ee7cc87dcaa68",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7fe931f08dab525dd3905d5eaaa0e4c2003affb02fc1ff4ac0ba97b6f5986310",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "691a888a31bdb4aa7e3bdcde56d9c2d02b594b2449d89cbd332c75eefc534198",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "973fa4e8569e0db9f8033b6eadd3d7f668f52fc958eb395bcf3000f099431645",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "199b318a4511db908afa64b5c77261a9df65c1b2a11a1f32c5a07916dcc973a5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7db16702a32a8f38c0755bb6339319a1833ca46576b924e44ee7cc58b8c01131",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "704707ec7375142da5043de7020e70e4ef5aef9dead9f9186753904854799408",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5b45c545e011c66dcfdc515595a9c8389f379a6790d130d466ed5be776717192",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "519707d25a86387a55fbc3fd21ed81549a2d7c7021169f1b973b53f17824aaa2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a48eacc56de5917c65a5dff3f4e1edbcdcfe7605139ff6c45bf8b4c7dc8c04ab",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8a0009491df59c783cb46b9b86dd75551c6e0fa15da71437717f8725d93328a7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6595d86942e8974001466c539aae44afd046517768d3b793f69bce0bc17f8a60",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4afd942e4bda9889745f37b7f70779818bdcfb885397a248698f642efedf02c9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b2a2f0305354fd9f3ebed2a9c7878e470381dc7b075506e1cfb4088c2e67a4d5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6638c36521773ca54182125a974f0201a54cea940824a6f2e5722eba0435d753",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "177d0e4198d151be46bc21757559aef84748c1ccbc50bcf5b5aefc011d510a2e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e35e84db42e6c153e6232a61108f6d12a5389dbf076e78de9f8788d2c13989f1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f3463263deacff9d045cda3ab28cd79d91229aabb98288ec51b6ea8f5586ada9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "68ef4f228f2af4dda3cb4b3b44062a4f8ef34c121c3cc2d0980b61ed4dc537fc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0fce08272a7b21341522a967dc9fae3bedc9fc87b98603e5eee777ee1abbee03",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "167924b9c39edca4bd987a89ea3a4e85a017d570becb4f988d370a1636b706f4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ea8e6c43e25746b1ea70c967f0b1f93b3b3aa1a6270c754c4a85592d938339ff",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ebb967ab6b4bbbd9db0c302715842efcb00d97a3fc27753bee81c4c461e36c0d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8cac9a7a2f14a07267e1e0a25296ca3542fef289a6c837c8adb8d2d8f40e0b46",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9f7ba9488f4fb50393371f1444e743865e0d6356ecd75f1e31c9f8d0ab6d0e29",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "27c36cd748f1f1cbb8358bbd9ca9a508245391bd96fe767c8903c17ae530d789",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cb9ed6fe8fb0d8f0df90c3de46acb8f78c79cc3aae0916bfdb66352071e3859a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "283dcf53fe7db5fdbe009eb6af245afdb4762c7706426e42f5c2d1d00528f4fe",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fdbf56d64430ce3267dc5b3c091fc7eef7059c1f05f39bd0870e7117d8dbefc6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "53f36067c0dafda4382d3c2775fbeb7a52d5d97ec2c57300158688f402c8c7bc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fa7ad78fb90d669012108422bd1953da357f413953bddabde5f4374522495e0e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "92acd702fe148aa054d0c0017ad18538483ad274e03df553ae3e58af7d17955f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6c57d275b384efc9814bdd528a9516eff978f733e3c2a3732ecc61e720aea65d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d3c6fe585cf2b779975715577e252990a0acb7d4883575035070657907a17c2b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "34e36416be7761d5d5a8b4c8d3d3a97004d4500d1cb42664741a01ca3f8b5ece",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "310fdebce80ce8e8d354e957925ee64ff94297cfd13b90fdb793029a3b16926e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e9a4dc7aabdddb821f524412de0d3950952f812b74ebbbcba71a347829de3fd9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8f2718167b4e72be970fc843a48436dca4f4b6d5e06fce66b69ee0ece550a526",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1dd3468137e1e42e169e4e99d74131ffa6bbf9236dd162eb770c3d75575cc309",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fe238773b38e039dd3d7053332c39f69df87b5af546a7fbaf64720b7aabfd32e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f71fbb2cc395f7d167c552966dd4f3c1e1e0541d4c6739b37daa67a84739d451",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "00c71c5957ccd1b29942fae871b0c9edaa59675c24fd3e119aa361e5e9c96729",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "eca2272c4336bd37398e38de1d08b308c40443ebcef200fe569e73d0358ab6df",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5166c067de536dd414230b1a53bad4cc988d31a96fb42dcfcee4d91f7839a298",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7682c6eff8e83e55d7ef54cc112d9fa12ed1a634a70e16d992004f000ea1c605",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "404f6a2d024e689a48f4b6f5c3b51262431991765d59993bf4bb9fc8c051633a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a9b05a1761338d0371783c9156aabffa68e1e7c9eeb21900a5e61ac570462ec7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a2d955492db27ba6b575a90e63c1d5397a7724d211dead4e0da19a0592bee479",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "45698084b723bc8afaf12873df0c5eac778aa1a4cd8a1b6c10f91032c80f8602",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6dbceb942a2e010d001ad7d65b3a83fb6032a343ebc476f3ea955942775a83da",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "699e91ad9ff16ecd75149741c9b2cdc9a640a8cd99e200656c64ad30844e4b41",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d492dcc0183084d1b2e7bf3cd77d0bcd4c84092bb34e78e39b9506615623f297",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "02a4a045ad94513684c5d9032f571cbd2a2e23e5322a31146af98105cd70d3ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5317eeaef6725e157616f96506ae7aa57fff1869675f95fe392fdea3e1a3c7b7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "92ad4c028c82b53460a476f9056980c832c423f2ffae18976cfb8e37dee2c6fb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b9f198c2bfb852bb66d061c8ca663163caceadfe9dd2ee7e113ef473da54ffbd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5a56e9a495650f65dc14c72dea495023370613ab55820014383247133043fb3a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1031583b4836cf2058916aea0ef4b12ac6513fe18eea4ff055abfc01d4421a26",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0ae35233f4dd2ab02411b4ef31252493ed07c27304a89d74ce46c543093a0049",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "77013a6eb0b14bc395f63326c69f8e256c5be6fecf7ab9d541367a9b216daaa4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b8aab08a88c10598c4317e74bccef9389bce6e8f7092e8851db831f6c778f958",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "89ef4067562482837958afcb39677a33b45c72afcc9a5919692b86774ed360b3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e1d6555c1467c2a605f1981cc0659ef1776e31a2060418dc8aab6d556d283fc1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cbd41580faf6ba782527f3fe6d430d1363ff3d923a92aa03cda7a3b9c6056de5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e49dd22adfbccd1094f1ef89eed2340db130d7f8210d2e2a7ec6de44cdf8befb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2e2fa132957556261820dc3ca9322b80d467ed872e644f93655bc002b98205ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1c8aed580de6550056614ba71e06b74a5b54bb2157971bdf0f686ccab7f7f258",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e3b50962342933d96fdf99154d0e6a3b248e990271c9712092ec46cd784a3bd8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5534656e60f557e4c9e823de971bc71bbe1f2e405fe51c5e62722d9e4d98d140",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c948f9932df971883a13408112b6c76a91c746b120c57f2500216cbf104038d9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2c273577d5491100261584541c6a83ddb17e9d3eff7b0f4e04714a8eff3ada96",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "21a57797f5adac3d230af0a79cae85eb4cf59254c85aa55a3ad7dccb1e768bc5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bb438d4a795b17a9913d9a8114f8dcf86e5896f1e3a3690d364f4b37a30a41ba",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3bc8b41e03aeb803b620ef1d234ae46c92b4c055702cde2a7240badef2073348",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f38638c2e14c6fc25275010a952f9d721775b618e2556726b781ddca2c1bc0d8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3ead67098b03eb7916ae2bdf0dee8048c79c49467d4bd3cf509ff649f5d94a01",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e218e85ece71e9bc4866d4d18d33bfd56a40092e57bab547a68f320f467497fc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2d195bca2f5835ba715d6ea308793b09d37baac89d3de12dc1d171020dd65fc3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0a93dc75bffe0ce3a98f64427ee3fbcbe3df47e036e952da173d201ef2828bc8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bba4d1de7c17de0d4ff4ea5816a8f03ed8626fd49df40ac91d1273cac7d618b3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d37e9fd9d426fa4c81a7a729a6640d1cd159c5b40a232ecf01982391da8aa100",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a122a66009a4efb7473803739409659b1b6c66aa1ebc257e8cabce7bf92194fa",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8a7bb6688abf0a0aaaa6f50cba7b5a1da2cc29f817c25ad60ccf64c03f9d4d69",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4c9c1ab543dc2cce69013d52ab95a221d89d22d0daea44a664d782505bec3d22",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2527703fc8c9b11e3bcf6099ed17bff2fd76e076bc467b8cb9c9bf7c2304843b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1a8eabcefca1b5d0af8e0aad0e0786e722601f45c7395b276fb6f556d960ba0c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bfb1028e2ea457ffe06aaf0b1b9cbd02420dbda57a57dc06bc4e2a8eb2cce1c2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f5dc464a95bb39d1c7c71558613a1b1c53c91b3581ee2e3cd6df6d32f1298268",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d31464add3517c26bc4728ab827295687e6e27eb9a363603a4b355bc70e4cc2d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "24b5f9e6fff7bbc195344c9ded3be59cae0ff5c07730e71dfef7a075d0a1d635",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fce963f1d1febcac90a9c43819d8c91125340090070cb7417415925bb6b2b508",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e6fe2aaccf97f6bdaedd676b2768ea869fa7f3178d33661723dadc5e988993d8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3e80333e451ab9a099d4f16404c10bf2060218ab919404dd700a6073da2cc8dc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0a20839c40ff3de004ddbefa7ff10f4f1470b495b540b580aba2a04ce8bec5ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "32c6ed72b8869a15936a958665a61219516af3ed40cf5bd79dab18f5fce15870",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "02f7466e07df952a5dc450c47331e995d01c7c689c3253d5c32540515e5c2116",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fb5b6b58d245d2fcd2cde45af4006fc0e030a8817c93bf13a012dde9ee138c72",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "47a2ac355c8b3b2645e31aebcbc9bb167495fb868705dd23e0b7ed4e55424ec5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b860fee2304b2082fe5febfec5fabe59179c3f71f292d829d8e8998fa6757cae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4bd9fe791e4467ae0bb7104d65f909daf9848427548e2878f73de03ffd76655e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9c27f3d6cdf02031ad8bf3651a101896205f6a834a6c2a797789d712f14cc51c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5b69d6962528dcdc58a87ddc66178e3278637ea6476e867e5788aecf7bab6231",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9bd4355dccdceebd23f6b2516bb3ce8d079ab57657e8ba585b67a1ebc8d28c5c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "39b21d4c3acf5deb5fc95e4041f3e97e9fc1408d527b17efa5cded65d5fb95c1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "436f1dda3d968c873482552a7be69a1f9513bb2a4198a1a5ec7cdab9237084c8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fa250b8753e5a8572aa5f2bd0dbc839ca8ebebe404171de9dfdcae0d996c7888",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "edf0842ce3a4abf646cb0300ea7adf371a9e10c9963b675d4890feec71ad9f80",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e9aeaa11860bcef3001b462d71d0afc70aaa69e9704e71feb6bf477ca6be8f24",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fc4e43aa8ff054282378ac400acdae94ecdc7fdcaf9a58dbcd5e0d4ef990615e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "10abf9a9163f1f499e347474dadcaf2afb2bfc57d1d80cc72f142464f9dbc847",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0c6c013cf485e198dc495a76263a98058bbffd0a92887e206008543a1a22559c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5821e245141b981dab3685bdf57b2bd1ad8774a7ff91fd6cab101f8ed8517499",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4e63e038cc8ab09768245008726b7130833ad7c29360c93861ab82cc6135303a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "afc7a2a07fcbac3f0a10eb249ddaa79607c46903237952243146c58eb10051de",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "063ed16e4fc28263f26e711efa7570006ec0495f40961a1c78f232645b06420a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0a6f0044cf47a3fc185adefb5a13e7d07ad7b94b90d79fc0f9bd1e3247662a4f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "af1bf67ee7adbc72a1a98a6904c5da698b8a72ca2966ada8f67e5d672e3edcd4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d605de99b31bc49e8118a1339659a797e62bd226c3f79cf25593cd9f2b33fd40",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b2f798bee69e82d044eb260692883e65399b9bc46a4d70dbcd4d263796204da5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9dcaf723115393df55dc79338ba8ebc2d02bd4b77530cdc39cb6198af5c4c85f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "19bb60a19e9f01413f1474ce1ee023fd00e3c3ae7e16aa217556f20a9a22eede",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "438ffc8e72d5cdab3241b4b5618a04fa76dea97ec3d239e76fba3c2269f229ed",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1ec3f9bbea3febc4fabac251e51d1a5f3ba7c64cbdf3d37794f41b9d8e36c1ba",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9cc15f6c27f6249cb9cc3e5decc5fa7411ab3dfa22794b9ee9d4a43b6efadd33",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c47d9404bd99329d045d71220e3c26b7d740f6d0c652144abeabc23d434033a8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2e35c7a335c99f5047bcac8f3d8cc9c45e47a436ad621f4e512ed088f0588b31",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "aefeba04714d9e8f10d3c3448d60364cca39abb3a3e128f651e691a9f04cea0c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8d36f3e3f45a6ad39dd2ef28f55f806f2f0242c63d7c3d192359d724c2c84345",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bea672178321c8f79d80b7a4ab6408077cd9e6660823e39c9749f4390e69eb47",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b7933cdc987392cde06de07354e0f84bbfa433fdda8c23c548b4a2887b93c1f2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "aed613e38c0275c1427e8a09e8c1ebcbada028fe58b087f882ae273eb0e4893a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "08fa4d9edc4817e6fc7943ae73754c68ff1fa39cf5243d0b199e73c48b1dc1a8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4f8ead96ae5c2ff35515e7ddbbe6a4236aae64f9441981d06a0fdd28000842f4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "067de8cc27b6bd49fa42f535237857334ca6c59c8afe1a4e078284bbef1d8fe0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e9f8973e6ce025c31c46a4afea8b4ea8f96bb7a121c9287c2307de7cc859e17a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9f2f422350a5c792c5a587ad53b0d0cdb934fedbfd4f15016ba3b76319050384",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ff75102b893e27f407fe3172b763d2997d6f42a9e0dc904c54e659e9dfef671f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "404280862ed963c277ffbec51041608c34b8eeaaa089cac8e2568ca41c2beb0e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d0f64c5cb406893c8b9bcec46338e360c9e15f576a0cd668f5b674de86c18ae5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "67343907fd372dd1d8ceee97bf82f12b79636a948c4ae78e817f296ad00d1597",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2c8da1a10bfdfa156987c31ece428e80d757fa9244596c1a35f598f1c6586b5b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "67c2a48cb16be1f2abfdb66cac4e3facdbe1f2a59ae54eacbcf38bc081f78d6e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "602c51181df8738050f61fba0dcd6265150687a02087e3dbd2b6afcd44895500",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c1a79b749e6fdf404212476fc3d384283e30fe59a15646652ebecc19ad8ba344",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "39707a09147ccea0c2612a461ee6a705e2a823139367bc4229710cefea5ebdc0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d4466fcd4d3282e52dd991a0ede0f58b0f91621d42c47341ac7a60c76186b2d2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "122dbef121eb2da68c148973ff6997c7f27ee94cba9e09497602a35e39cd9f7c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d4bbc20eb4f2cfc3e09044688d7962b06c44c5d57e208c9a44271add840b7a7f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "88200283d24df650cc90b26aba2a3f902cbd674cb50162fbd476554f0fe6656c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "58fa65bacfcd81b3d28c7b2d734a79857660524455667137711b8a7bae4a94b2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "19494e00c40e7fe8a4bda3a2c94eba777d8485d69ba62b8de2d12599d99ee50f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4a330f3b03d2dd70dcae7873e99f319b2feaf4b69efbf3dc8bffbeccd237b7e8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f8cef18df1b96dd0ffdaedf8d363518fa2ece0283b623dbac5eeac54fda4a2a5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fe8771e4f7a3d5fabd0964c3aa32be17bbed517407f49f28e4cafbbefc1c8d80",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c1fabbf7fdb7482b657b438c763f7a4993f42b888978420a1505996e2b15deab",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a11af0e56646a46492e8a3b64d943fc404c1ace68130e26a4411c2d84f85f4b4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "604e63a711b3bf1367547a9cf0ee20f20b0f232630a8610771a5ad866204dc58",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "abe236b85cfaf5a75dcb41f4e9da4ba5d37f090bf2814506d1d5ee919908e25c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "653e50c07d8d4d3b77994e3488b5fdfb9ae81946ce69a29fa7e6c01ba4d9b8b2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4407e06a928dda4fe9f094b9146199f587f6eb8a9b5b97808870ad00759a69c4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e5eac0538d9e9a7eb89cb0332f56aaea5b5b308d96fe561ca88048fbfea8be83",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8f6860599c7f335fa3868787b5dfcea1ecf26122c1360770f82b112027778e74",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3032601f4bc857499ff7b0b33652c5b8eece0ded4759e0bfb2be58d8fa497f50",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "038a2693f5550168f0300faf5a89e6f6aa7d1f25aa72a0843aa968fbe31f6e4e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "da4c091283e2f35295387fddfe8639b5426f66002c2ba64a4b89b6b4ed79074a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a56d10681d57bd7831a038fc0a9f0c0d5c87cc373b75dd467ec6c1a6db143610",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b250db2b91255091d5da2c702c410d43d9c508bf112d71a52b1f4db7e4550218",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fd84c6061bcb2c9713727852a52d0ba2fadc171eaa13a5de09f279ffb05f9317",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3f0bfc55a689a4651171408da1f37d2ec27e5323f7ed4f671631c94362fc0f22",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "67d26ed57d1e5ca43c3cd25f955c3ea94407145e5e615befbe9d559ba750deac",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5fac49bd6344118ecce27ce4f7392206a1d8c1dc6c5b4845a8ad5ea58ee7b018",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cf7946799d977072667cdade3deec1997caf096dfdf4aed1c966af3d9eee4f39",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ef2138e1573f701e383744c32ce914aea201753d4d7319edcf42dc341fe34c06",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d3395318ff0ce9aa4ab379a111856ac895ea309ab05a0e2b4c5eaf0cdf0abcf9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5f097cd9fbd304c9efb8950a59b40306a1db7b1a1cd53afa02549f895b3c79f2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5538488a518cc1bfbad45ebd940de263ac1e6edd9d4460adb05bc4470ab870d6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "07edc6114f6b1a0fdab18770c0902b35849cd7d0d29614881d5d320fdc0b24cc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "06a71ca5efff2e43cce347c1f1b4302c4139d5be88c41267e326e531821a8a41",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "17d735780edb8994654ff9c9bdfbc121f92680a384826f993d0328c9850741ce",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d823693708f1f2b7e2ad572db54fc33f7f9d566de4ebf5a3073c1ecd8a67fa2b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b1beda3dfa2ee5f68947acdb52d0ad981402990efe7c9150367ab0a547b96b32",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f7385cf52be64812498126255bf794bc7468302bccc389a65a0b7f78148d7458",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "698c7a80f03fc50188e644f6df55af5212bcfa45ed40b5a423ddf843a24c1f51",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0eb5b9a3f82e039abcf93515431b813923f21d30054c1165fdead532176cfa86",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3a61395a33c9ea18590605279f48bba46b84737b1933392a062562d2f2f9890e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e4066009cf3f7d4d28a9a501301c95fc9a6eca8883a4e774d9866d27fbceb06d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0d1062b4a44059c4a34c0a57472a2e158276b51504dbcf3a8732c097f7bbaafc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9ef9bb8140d09839e78b407078e80b398a153e6e17a667dc8994c2556173200a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c69ade0d9557fd9210cf95b974b31b62faba74c1e9f1169246c306eea8c97f72",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4c2478cf00b124eab47b6a1989edd3e0ee52fd14cac814da00b8cc1d956c57e8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9965f3cb75bd9ae4622a3092cddbadc56312d77f43b8c2a2d9c01c681d6908d0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b5bc741a9256cc1fda8ace1b3dfdb3cf3996ec673591831ad582eaf82e42a493",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4923d8fd253f9ff24430c8f9854c77c8cc449952010683314ffb7aa24d5c2f85",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1c1a5e6be823e81ab2888e7ed9652cb21f28841eb5c4c87f010f518e74dbd32c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ce9c9a10246cdb3a800e50a9ab8ef9b892c046c96f6ed73cb82367b185b781ce",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8993817343f6e19ace9b23b02a46001024157df7a16dd6ae9c14e23f5000c019",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5b468ce88a57c7bd7dbf56952e5425d6b65202ea22bad6e05f9f69c61a1158a5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4660f495d48bee800dd8db3824ecef919e761eea87367868e1c70e64495470fa",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "629ee8abff2d7912599860d40d332edd9cf06b7be95edbf18918092084d208c2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "22ee4715747bfa09433165df053554f87cd2536c09c412814dc67c64d541550e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "61b1f2b8f626e183461e0a59fe8f6caad618696565d3ae2f3cc6d31d3fe0bfe9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0412723352014f6acfd1c1526a18172900ae8c7917eb4205037309443f8b24ef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "baa294f1f08fe048501bf85f965d7e73ba66f775a7be9f6f6ad85f2be8b5fb0e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "36dba8e09e3f401b43f4b397994be1b63042fa53d3e950c8c498750ab38052c7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4cb9bd0778f442589d6e088025fc4944817d92dab8dff5e37b149a980aa09b54",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4c0273bf249ef46aa5031b7870f397740153e7625e32ccd5d1a39594da8edcc2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "54377b50b24c5abce3df1176a5f94134ccbf1e2ef0789f1e9427bc95138fb544",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9bf207a4303f50d69a33e4cf05ded0f6fdcc4ea036de850840fddb419d4b85f9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ff40b92f6bf27a1d1f22ebd6174803d7315438f097e2036de3553a02e1e34f54",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7bf24c3b5ea144e04014cef68235c5ec3b0433412ba58673bfba2dc19c64efb1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "291cff069808c5110dba68e276677f208cd518d5b67bd089894bb142813a00ef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "929e2c977f9ad30625c08a063ac710ced66cfd21b71e91a86529dfa337451539",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "71aa4958072cfac8da206c0604b70af5a209a45f22ab791f180930d501bd3ae1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3e2b12f62fd1eb97fc3dfb72ac7444cf3f92ee3cbbfdc260ee75db677d9b66d3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f4ca9d9e7f2bf60c69f2b2bb353d2b20704ebf3aedf124e03f884dae4dd0ad5b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2e10db9417c31a51a631d9f72b072956a7e6785d6394ca5dfab433bf0e445f51",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f4bffc3ba565f3623226e7039d4a2ccdf2255f3847e2700799fae79991a8d214",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "04a02c06a5cee0c220e450a7a606b0642e5e8c72d76eddd93a1e76d83d6d66ed",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5a35fe0467744b6161fa5b0597b74282b0c79327cc8f93bb03345fb7c7adfc6c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9be09640db011b54316ca118d28184859292267dc4f28cda9369169727e4c6e2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a02dbd13ad6d21f8280262516763688937e6cf393f84161d5283f8b4391b1de6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "32963ba3e53a9562a676d42fd50fdc4d03603ad8babadb07e283d5b9e02b03b5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "48ea57d5cadf2cfe8716d9ec582973a70749ba6e430c21d7e1a92753876d9b27",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d95d556ae10a03a51f8addaf36c99ef48c6490718ecee831937006d61ad7adad",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9b9f12be40d7f3102c2284fab0bc16b574e22850f8f159e619742df2b78b91a0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7cee8fbfd6f86f01f521005757157d395a666bc9e9311b9d6b166674c8dca920",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "24611d1646ecf1330155f219c94ae8505ddf24e0b205ff187bae2b4d85f8b794",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5cb180b9d36385a77e14cfd9fc5cbca6d87de2fdbbcf03ec561a650e49f28ecd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ab7ebdef839b1cfb9c88704a4bbea9b788f7a912f0102634ca5b7b0dfa96d9ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "60b8f5739bf83da00be5d802a46b1b16433444b7aaf388095affc0940aa834d3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d7da729eff431654bb4fa34cbc29cdb792a2ec9d777ae15405e38a9c8d7ae6bf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "146a88003186e82f21c193e6e26069c19545a185c20324e1ae02218365b5e8a6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "efc78196e805e533ad37abf7df79aaacca56a5da1cf9d5b6e0f993b86af09286",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e4f97acb5ff9d30db2825df55585f61b6609362fcd2e08f28275e7d7ae46b8d0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "448bfe905590c60ee92231da17cbaace048334bc0067a6d3c0ed4c104b19fb05",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a0a3102445de9c099e471173c9a453df32b46d46eb25143d4abcfc616a0bf28d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "264a1f5c5f9635dcc32513fc416028c12955f5e7881e6436af4ed28a7365367b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3c29ca6d592317a0acff9d12706f7ee707f3e521cdd24134623334612d4ec42f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "249fcad95391bb55a074d019b7afb3c553fa775f55de7facac5d650a9267037b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "204d61e8aba87dec689941c69d816ddea5418bf744e3db315e65511289536870",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bd548fedcab3692e6306e91067f94df848d6e6570c3a9ab134f7cf827e6e9c33",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "31e03bd4e06f6e3ee68fb0e55947e000d6667251ec5307acaf1f95765f27add6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ab9aa4e929a8debbba5cbfeaaacd1281ad2553062573d403c69e457f8df33bec",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3d3feb6ff858bc4da8f497b231fdf640e35db0ff81b6ac56a91bd0de4698fbff",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7e2ef23950c5d370bcc0d4f3fed62694fe67b46fafb3b59c99148015acb1cfd3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e21e7977f96cd3f93580ca033de62c76f3ae42fdac3b815a1f5e33528e253727",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3a0036c635c806360abbf8001f6f6709d15ec4df1935fe5934444f0b40cec568",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "026e3ca0be3c5c3cdcd019905dbdc9f52ea9db484c612e969fc43c6a34b04950",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2c178ce211fc7b22dc903e2f32759c557ecadbab13cc0ad6228d86660b994d30",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a6e4229300948aa59c60cf007d193b4fd0f8265159b08c24a51532ebbe20c647",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "110dcf93e67da91cdaae517fde602f66884920a39053124da4850a50efb3753d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0df2db2dc974e2e0bf2de0ff44d4a969fae9ea420e16bdde6a14d7457a270e50",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f410a80a0ebb7b9416963e98a9386b8548b0301667966f052821382dec110fa2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f20134a672645c40a4bb47a4d450c4931172620af766acdac27f279a8062c8a3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5d707aaadaac44ebf32432bf31863fce9b9f47fac4aced31fef29be27cc5e1f7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4e3965f0386ee72813e3626c3c1cecd00874b420112f386ffb9e5bbe20924ee9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3c796bba1ef7b2b11fa03f3d6093147be1eedb17b83a3e1bcd9b28de29d33c40",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ce6693ca1c71b696fe9a4135835c6be66820522d593fad21d2209998feee836b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "71d7aed6f186a8729f30c08fd757ae472f1592c693dd5fc67056501be1ef6b6f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f1706e421dd008c7baf61a0506a75f672f72393d15e765ddfb6494b97d11cb05",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "74476a660fb0bdecc150c9f915e646eb31e1ab89e6ac7766c1e961da04a34b34",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5225e76f49b40f45b53864de3febb255c595a7745e8a72c8db8404247de93e95",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d7adf6df95f2094b71653c26f4e745057dc2cf550450568704578b50e5820fef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "82aae37e6c717525480c66fb9bf2c5b9f679248179560965979f77e69e2c34f2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "597bb486dcd0265d115ea5cd94259ecc066eff44f84977ab53c077734ee508d2",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ee3413e30d917808ffacf81090b4740b998336d0542681cd940f78d1122548ae",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "dc07f6c09ad6900446b0e762e50465a2effda5556ec39b655439126c1eb1b9cf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b10ed4742f96f2ea72bcb07fdf50d57492ce64409bb3618cab7454c227b91314",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4ab983db9da1609933271221eaada3a4302ead316c32b305eab9efb6724614a3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "549de64d2fe97636b5526473cba5476ac8774bc2a42de07bbe382d2988699951",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8f9696d818e5dad6befe2e979e4b80a143007c47b7973d204b0d0f9eaa2b4c92",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "49bed41b609806d5845b746b4f7428ace549de38764cd394c601c1a9664e77d9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e4fa93da4b7d5a2ba7fae80a6df28bb149700b0a250ab7df0773297079f44445",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f6b309a02773ddff6503341918f355dedd5e4216832ad5273dc12bac9aae3e9f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cd587cfc028513e739d527026c7b0aeb0d1c6879ff43923c14b8aacce2785364",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fb3690dc134214a579ef6a9d3adbb55c541a8efb83610e7a251888284880c03d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5c6b14f37fa0c046139821879a4b9e415312335a1c4eacba16d3372b683e4555",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a09aba9404d5d13c47286653454ebc0a9d78d709774a184cf618ad0e2ed58c63",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4623da247c35f7c4900705acf2ee68ade020463469880727cbc69741f75f2b0f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "84da5c93c73184f74c296a2146e2cf345a96c3c1924a778f7e112177a501dcb3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f5bb6a5a2577619fa7679c99e3bb8c1b8983aeed5e734a5d8bd0ae9d39a5abb6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "abda6f193cda35740e210b883d8671b98a084ebb4e75ade420c0c21c1e5c86aa",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4b738c4e5e5305120145767d2eb50469c62961761a70e8e3b665632a60b67454",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "96e163c1834001d5fae8973131dca8a57ed30f6f19f1d9f5dc8af756f88eae1f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cf32788d38bb997254bee1da3066eba50fff9d88ae3dfa62763e85fb77cefc46",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "18ee13a5b43fa2578291f07ede6f80b5f14f8e626df94eb5749d567ce4e167da",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "858f8e59b5e2622d818c9c1931265b945af57a9716573da12d7177ca952a3ef7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "205720fb2d1580f4cd22f677c67f8523b0cc334924288e90104d295f3af1b781",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9b47029eb044bf8b79f9ccbbc2b77575d4268de2db21694d152ac0bb5259c080",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cf3be2de8348dcd308905209b420bc1a23c49630ff052d6f0f2af7679bfd0ba8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ff75dc22d2492ab1aed743ebfccf5ae742002eb0cbab1e2082f15cac40d9415e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "32e42e1813f2a6681af038318b4840c133e03f5d5660d35a1a5e3e1bb1b2b925",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d014104517122cfc2194da5dea589795b25fb780926c8dfc6e4999f8d305b85c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b15fe79b4c1a0d85986a57183c3f3654e28e567db398ee112b79d84b930eaab5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "648d06e51488dd32e0f41c0aea1470b1a08369cda581dff157d901bb90d93a76",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b373a34545b5659baf247eb0a3a2a81fca9c47f2643f952500b2ff7feda709ca",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c406791be4e0cf86a7700f29112f0496f1678c2874918a01f101e86981cdf979",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c7584757a11affa80c78d883ec33fb9524b0f0988eff009d80e4e977478d8850",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7877c0ea7ecb4a42fda90f4b7201ed40b20ffc331df4fd1efe7f086aef120d65",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2e3778b7cd6993207d69c4af10d56ecf5d0c3cdded8ca29e3a0334a792baade0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "749c1973a902a4c8dc92820cded1f525dfbdf95cbb8c8b942d434b0e8632836f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8f48de3d23743c9c719d5bb232aea1dd584705b775235b7d3f2b90ff2782d083",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5075e6a585dd8fe5b92a6522e98eef38e36faab1ec3a1d4e6eb7ff136b990838",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fd9a93f55468e99bd071b555de88f106714738f4895a677818a1d051d8c8788a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "04e90dfbf9121904ab5d7d72363031259ceaa970d21a8c94b5668c2cff4db171",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "46a183cd05f6c830f97b75a9e9fa2969aca24948442014c57eac34d2792413ab",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5ec4d353e862b8099856f5a682ceb3f263ea6df5ed554aa3ec5a12c3aaf49501",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "84a8ed7009ae6c8d58d933cd5ff438aa395e8361575f509545336c639fc6dbf4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3fa6558f54c2d2b100e18ce681b4d69b5dc9e65a6226c367f1c9bd2a00dccd17",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "98ae0c1ad1e4a3ce56344dd134671ff44f8348872a520663c3bf9cfaedb2e5f1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "16e6de7c5890b292eb43ef45e112260eb3d9b359de7e16f365c08203665fb0a0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "af15b81d423f6350e4286f187e7354fc98ade2b18181e733133769407997b92c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "78adbd8e2499800e1b990b1dec44816e2d8edb9a0a5cb734d703dd0d38a29727",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9078dfea960da0d6b1c238bcfea0816fab831b0ac78225d6f411bd23ca887898",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f058c1ebec9863605ad29e65273d19d55fbb51acebb596e932fcdb4a3eed6577",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f09b969dc631a68a9829364dc91cd2c5fc8f2c306d7ad85c306ef69d8d33d7b3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2be9fa78cd65464df798d7551065f69dbc1f69be14f662ae42b97099a4b39d0e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d570d0da732aeeacbc601b79d3a36c113d382c545d690a16c9ecc70dd5969baf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "25a58078b350fc658165f4bd9c7372f488df8372fcdcb9348c936fa567a29a9f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ecd47aa10564cf6297e146510b74d96f6481284e526eb665631bf08fc4cc2cbc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "92e6c748f0da49c6b405a87981ef85b711c1392fdef81a7909f9de760f357c74",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "648ab3b4751cd5bdabf3f271c9982167162059b10b10262186f1419bf5486fd6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2df578531ffb72ed8f7e1bd834b32d260ae4a60040a8815979d676a5def7f941",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "414f84e636351281fc7907ae48870f2188175c9a9b6beed1ed44fa2e589bdee6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "78f4244479f443e5a2d58eb90d24ebbefea884e8b78ee92a36463b2eac1f8d4e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "829a56f15453f4fd39fa9a5d3935b52a3825f04e370a984e1b6f422c024d5d1c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5c1a9496fb9eed535ce46da0e179e00d8858ab885dcbaa5c2f0ffc4f6b5c1325",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "59ed21d8f92829485afd72cf2d7853b4ff71d68356e525bcf6db4136cb693362",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5bf163ed01812c97a6618b4b4ace2ab58283a0de8d798edef509206efe24399a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "aea31742dc75ad73a60d152e0152a658850f2e0f18feba8a29d5cb2e7d0e363d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "54f1586431341747da02156aae0c8456d384528c2f670fbe097bfb7042ed29c8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5466a554fea942f7318be4f3d025c34436869a6b21ea067e4f4199b3db3b7f22",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b52db709aecf780078dd0d1a57583fcf4c6e120f63b4f18429f2dbbe730329e9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8d4ec7f6dd888e15f1ea3afa267bebcd8656bbeaade24001b9b5544de18f50a5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f1d387b4eadc007b33fe7511c207820b425a64123edd7fbb16fecee895ff9eee",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "561613adbe91b3767a55309e6f12379616a285c1d17c573ccba32506cd8da3aa",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b3be749851c19bfca5f4048dff4801a1c14e7ebacc55189a867f601f5590e5ba",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "aab70af3eca6be4956f78e6eb2371e2a13b3dbb36dab7d42b78be3a529cd2396",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fd56f39af6066e52b9ad9d13c62d7ed34f2a360573e382173cb606b3338103f0",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "18a7bc040f1d3ac7c18771c7ed7a91061295ab3976dd6165690e7815c44f0fdc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7d856dfaaede29d1b96ce58b6be7c6d1d2314052d0dfa93e6c673ff0694fe91d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a7ee451a1dda502adfbf2cd227beacaea45a51984f572e7b20be83b0ba96039e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "96a83156e9c081abbd1c3f474883f2ce23b6d55c48e267b9c3644a59b2116803",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6604205a7442d19f0dd8683005edc1a3d966e0c83692ef269f10aef6516cc8b7",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d83a9c7f8c59672a23e86651775ace1482197bf60771a8e17b55af7cda120a03",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "24ac46d9287e98e59c633dd73a2e53b8402e1cd11dfb21a354ccc3f453baac9a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f006a8e411730a8c74fb44f2365998915d76a0b0a03e11780f320d6f07ae125b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "156fced2939b84d5e3d14bd5c3c5732d67e0b94f3d10328a4ab949fa8ae7cc57",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "96d504ea202643448ab1ab5d1727f281cb0c6af6110bc2951fec040a2f738df8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8b213358624d0524b473cd4514bd8b529eefc1bc3a6fb1722add780348f937b1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f90aba21f333aa8ed0eb1add566f6faed0d9da97083a23308d74cee66cf4afd3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "af1b6f863bf1c8b7481c0b962fa6818e8b99138361721bb781184da2420141f6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "63ba3141abe78cf0c02a829dc1e8836ad0a233640317b539d42bc7c92b6ec133",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5c6f4def092340d7ea334b689e5a35594889e15d2879d0cc8e45fd1ed568aa11",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5b3f0ecca6e95be55cae1d7bc79bde0667399c199733ac6d9048315408559627",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d9cb319fe7894f31ffe97532ae0cfe6e5609f5969160d06d30ac001dc31d7501",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2a2419740e16865853cf4463f378857f9d1938d188c5e42f083e9e3e893962f8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e75356d213fef8e9cf1dbc45bd2c0de89aa1874c40d10cbc540c9fd209531dff",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f9dca6d9907861dddf0926a7162cbf49d883f488a79451f7d56c7c5e9fedcc72",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c56108af7af8a659e44aadb20d574000301400a5b6aceaeb4cb57fce76728d18",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "09ae4d7b54c37ea963ca327a17212a127ef328e72ae0e78f09aab19d206c398f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5ebc2c6f907d326e7135c5429286453c4f91b21fa452b44185f6c5ca6f41cdbc",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "81266d8784f983b48d9644f64c9e8fca151fc534e74dcacc66e6033fdc3608af",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c38996843ab0c3bedcb934ef4c1a8057f797a83c557f14a7265fe389aadc6796",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "26004d280835cd6c278165989134a76ae4eac8fbbf65747891f8793ae6131f8b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a24acc8091cad06f466647052edbdc3604323d8ebbb3ab116dac953c4ff68fbe",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "db11e393c71bb6e043cc7ec2aa168776aaf1a9a07473dced3545a532afeb91f1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0ee12d3194c9d2c451f490c73605aae204f6c10807ec691e0bb70723d5b6b188",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "119e70d8a8b18a6091f0bd3a22f2bf0bba804b303d589d2c8ccae63dbdb213fe",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9b7b5a1507128680179fa945a7d0dff8de9d71e7ea20838fbe643a0a5979ccdb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a6f3b5060427983955d4cb34fae4d8c5e06da27807e086af7e0b12f651ad8303",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c40c53da222c1d5e9a5588f1492c01e152aff7a81fba805243a7be40c652d538",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e37ea89a57103748983df5491336c06221a5ae986a5a70842da17e9d3a8b3cdf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7dd5ae163a2997391fabfc7127b5c7dc7b212fb4525141b4382008ca4eadd89c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1aa6053b08ede74a2ebf3329dbadc072ceffce0c668e46f3d54b1d037ab98d76",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cc83d803cdcb9d9a3a0cb1f89f340d88c6bbc63232ef8df8f558e8630aa3cf96",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6a7813549084b4c0897f748cca3cd9600f743363927af92897b9a4f71060d19d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c7f69c681dddecc8068eacf1c6a33b269303c0af18e26fb1d793d312ab25b41d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "62a645fe62d01632b3e3fe86bfa7150f078f18951fbcfd74b4f68b6802c3152b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "beaa92c3016f22bb669c80a3b9fb067d127afb178a70295abceb76fca52d77e5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7c699a06e37fc42180bda61349935c961df4b3efe00a1f48e3f52fec767e0e4c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5940dc76d932b745cfe93bf7bae945fd84eb37e7358dafed6afebe04fc40ec9c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e18f756ed1db852ac0586ce92a487aaf2c1c131ef162b886f6cd5db329e4b634",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "73b23336f73aae2d4437bf31865be499039c2b075f805e4b59290403d4d74ec6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "04a32895c57047176c24fcce3ba554f3530faff37c2d34b79a53c2747202dfa4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7542abe400d2d395a090015192042a110427bd09cdf62a3c5a32429d2cc928d9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "38ec85ab9b18db9fdef441b7f65e65476834c36f691a7e1cae23e3c117870b14",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "14a2bf29980134fa06bb0b1c742822889d5da02049a4ce7b07334fbcc7d16263",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7c935d9830dcb8b57f04a57693b80bb6fffbf3ff64d32c9d9732d3c14519378c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0b68cfbe70499c3fcd575f98bf450f4db4919562591e793b7c1311a2bff009bf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8574cd1dacc88af6346c7e0a5aed5fd8d86683bad5422cee0ca188beebcdaffe",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c2338b7341a2a18d84fed5ca2d54869370dd5a19e85f1932fa133fcbb5056d12",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fd7157a0bd515d59d27b9a2ac255223aeea5548474712babd9c9c110bf7066ee",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d3cda5bf6fd0300391bacf8702f739110caccebd1ecd65121ccfe185740b719c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6f26f9d8fc3a55e10d9e7fa54a753119bcb3210a70fc2c5967ea176b4757254b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "469ca1afc9cd893d8d052fdcdb507769a04f82afca7f4baae10a7bc24de34697",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e50ae7465c81d3da6af1fbb1d7374f181cc47869723d90afb71279c71c739a7b",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c03d691ee322a35682e01f785a7fb283bd0feb4383ab746587e4e53f90c0bff4",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3faa961bad51e376e0f2509e631da1d228b5679f3b62c574cf95daaa50035ce1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7d9755da4590e380db1dd49676391f7c21aacd89f67fb06c279bc93996d5b74a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d4e784f2a3c2e44d867d86254de5ddc8dc4ae9fbc3af8a75495ee06d5735115c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "6166aa05f848c04e56d58e2b031924c5f989dcdbc10c84af6669039ddf4e4d4f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f14ba442eded9e5a33a6e0cca5b76bc0af3ad861dc4fe1814c13c8227bfa3bbe",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f514e3c3e13f3af0cedd3c346b0047916f413c67459a19e653e58ea98bf4c674",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "14a8c6ac20015dc5efc6df3481caa4752e5e9af9b0b2b7f6691141624caf2e06",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5829ae9a635547b38d37074c393ddb770b3ee2165c5777cf814adbbc086e4c06",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "796b0faf19817e9abf36183703b7f4118f3ee68ba75c111b16de29c5ae80f7ef",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "48632b30b75e64f8fbe6f97480643248f251016b1c39164854833401b8aee985",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "47c003e4a736a5fa17cc4ac04eeacbd8d7bd4fbc8efed7253f10713721f1c500",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a7d5477ea905efe0d77117b25d9d2d0e053a673307d2501ab1220aa55af857a5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ecd0bf1143954d2ecd736638d22130ede47e08bb19baa0b4663b4795f16b47bf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4f6e5285d2e2acaaf4666fab4c5c68f90a863582064267033b0ca23317defced",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8483554f0bba958e3a1b778ebb5294fd1713809c36139962a188a85629f4629e",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e71428d489ce2d7f15ba8eaa9b08fa4e4d817dc54586a1bf16ab5fdc06975e51",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "11af3898e1a8e64ebf922b3effecbf078e5ca0684bb6364d0e276d613ff4473a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a8448b4d584c3210a4e15c6980c3fed490aca5355c86bda70fb4527ffe28b5eb",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2c6eb627f33f83f3764a8492030f496370ab38dfcfb7a22febbb8fb814a151d3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "48d2827c95dbb27a3fbfec7e956090ff6f64e51a24c32374290efe26a815492d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "a8969aa3d6e84bbe1d7118c9e1bb8d98d0e1a358387d26c940481733424023c9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "88e4f1bb9f1373de189b0b504d6a5181647d17869d87ab2547ef8d0b73e47ccd",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "d96982a93c1208e4557a24557ee65b08906def98051fc8720dded59ee3e2d826",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1dee0969dfe3355a3c57533f0f148910ccd9fb9e93d844b2c28c515ac5a506c3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "439aaadaae3269b9b0bcc9782c923318afc76b9b44511c8a00804182abb6dd65",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9748fcdbd27b5f89fd16406235c3c06990a514d98703f0be948fde0056c12ed1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fb933a470c33f102ad924a59e67103a09b7a0d3bb764bc42e7111dcc4bb3aaaa",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "cd769d259b3ee6710eae81fe8655bc93aee91bab78f62fef6f9e3a0017195679",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "63c894813f3d511147b30c836aa65f8ad1d1feac7fe52c1bcf470182e54cad64",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b68eca1525cf41fe89586e706747a5d252dcc48b1bbc563b37ab90672006d326",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7587abe5c744e9461e845b25d4417cb2b6d0e2131ea2c8f5f78e0433a9996f80",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "9767d8c0a239e733bee03310ef739de8de5be39a22e2f764751a2cc1a5777593",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "4c070b622c1f650f41cbf69339d458edbb116d98865f3afea0627ccb319f408a",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2c5bc812b7c152f75e3d9c34c0a55691e0af764de8e3674e47d7d253e4df8d2d",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "34f7e3659b09f51872e753fb73531389a7d09dd8bab9b94861409d64c01dec00",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "28e21871eb3f46b32583c0489664971d381b9c6be4596379162b911e23a78e3f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "77dcaceae0447b9b30ab0a0fe10e8b51e6472219db4f82813b8e0b904f74658c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1bed91cd94591fb369a2cc1f7808f458e14383a9a25c746f437b51a56af1ed25",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e65875c8ea19c954b89b0ed9cdf67ebc26b23ad6d531d9f5bb4b5c261be74f68",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "692aa69aa72447ee1d877257fd92ea66101635553186dc70ff9d48e2c21b7da5",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2b5ea35402ed3295ecd92ecea83438d56a602c432694b0c0a10a97fdaadce139",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "dbfa6cd7ba2709f9cfc530033c74f0958e01a672971d64fe36c221cc44b02518",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b070e280fec022fa650d8f9336762602a488cdb8d3bf0d8e1cfca3bbad3f57c3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "39090a4d829340d1902609f2f9970d3ad953c5f012d2efb2a2d30e106b1c9c99",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "c6f59c4d65b21001c743f46535dad2db6038ca5964cdfcce639bd360ba909f84",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "034f18fd729350393bb4935ab2ef55fbfaf9a85f11191979f6a8a7755b52f1f6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "f7a838afacee99fb83f3741db6f58989d5a70d77b08b5d2a72d75cdff7b16af9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "103d942da1b0fdc44392016914c749eaf5a4bbe1aac062c8bc15ea5b786219b8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "da82f993f9f95399ea9f109d08fbca11dd865ce90395eb994de2d3d91bb16825",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "fefb51c5af3392b7fff5402bd0ce6c35eef511066387cc0087b9a0cc862e68c8",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8c01e54f64a7d3e7f3562eb50cf424be8a1cd105035a26c711491ed3d4a122ab",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "656d6b00e7fc20687ea4c6d773c8df305e42c0c9d7a5e308fb8c5fb5663509d9",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0ff514b9598ea1652db131bd7925d1987bcdcbb8611a36eba59925f74deaedaf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "724d213f368331d0eabf21be4aba9ec201ad17879bab326f805d84c9eedef7b1",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "b6aa5f665324545ae4c58e8de6c51abc7d13c3f4289577baa563e02df4cbd706",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "ccfab9d1d10cdff3825ed1c6745589a2154e0344609abe9c3d70e8dd7984ec85",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "2727139a11c7a7cba54070f1f3dfce79a1e28ce278f4c34227ebead0a5477fad",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "5009fc3d6fc6c45007a1fa62ec9c232ddc65385fc8c778ac3e56adcb6783533c",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "bec8dccceb3074b9d011054eba0e1de10957c6ce88eaaf2389168ef278bdbcde",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "1c8840d87e6cdf5fb9e76a11beb716d47e67f96c45aded4a98471e651cb34ef3",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7cb79550a14d334767281f297ef65b326dd2ef5f0520b05f649657bacf1f9143",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3bc6a12b12e3a98882098983d6b1bae57643f94d95fba084c24fb35cefffcf64",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "7cf3ecc5d739531ecaff5dd02bf36db22ae29fe17ec5947924e0109b0a548773",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "97832b8edcdcea3e6745de8cd4d2078a71dd43e72fc882990312a9c1433c4caf",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "3a7c3de035c1c3012b78b6f621dbfc27f83fd416ae16c5afd243d497422bbe0f",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "0275ab3ce9ddd78cf9886cafaf1ee6a5c5bbf8bee927ef77848f508266c1e999",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "e274ed703bd76079cc5a4abd05f858dbb0ff1d0e4d430e24dd08226681a205f6",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    },
+    {
+      "id": "8102fbef5de23ea6c628dc78dfe73ebb84d508040f84868d3bc11dec3a960992",
+      "status": "blocked",
+      "reason": "Not investigated; classify against original source"
+    }
+  ],
+  "file_reviews": {
+    "WinterOutbreak-1.0.1/.gitignore": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/AiSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/AnimatedSnowFoot.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/Aurora.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BarrelHealing/BarrelDiscovery.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BarrelHealing/BarrelSettings.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BarrelHealing/LICENSE": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BarrelHealing/LimbPriority.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BarrelHealing/RaidFires.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BarrelHealing/TransformNameMatch.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BlizzardWindAudio.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BlowingSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BonfireExposure.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BonfirePrefab.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BonfireVisuals.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/Bonfires.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BreathSmoke.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BtrSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/BulletSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/CoopIce.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/CoopSupport.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/CoopWeather.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/CorpseSnowCover.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/CorpseSurfaceSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FarSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FikaAddon/WinterOutbreak.Fika.csproj": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FikaAddon/WinterOutbreakFikaPlugin.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FikaAddon/WinterPacket.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FixedSetting.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/Folder.DotSettings.user": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FrozenFood.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FrozenLake.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FrozenLakeNavMesh.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/FrozenSea.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/GrenadeSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/GrenadeSnowBurst.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/GroundSnowDrift.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/InventoryEffects.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/InventoryTemperature.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/LICENSE.md": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/NativeFrostbite.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/PropSnowSurface.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SettingsLayout.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowBlood.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowCoats.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowCoverSample.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowDecals.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowDepth.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowHaze.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowInteraction.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowPlumes.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowPowder.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowPrintTexture.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowSources.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowStepAudio.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowSurfaceShading.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/SnowTextures.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/StormExposure.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/StormRendering.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/StormVision.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/StormWeatherCurve.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/StormWind.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/StormWindAudio.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/TextFormat.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/TrackedBootSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/TreeSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelBunkerTrench.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelFireMelt.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelFootprints.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelGroundPreview.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelGroundTransition.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelRaisedSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelSnowDrift.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelSnowEdges.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelSnowRuntime.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelSnowStairs.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelStairCache.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelStairFlights.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/VoxelStairSnow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/WindFlow.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/WinterOutbreak.csproj": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "WinterOutbreak-1.0.1/WinterOutbreakPlugin.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    }
+  },
+  "stages": {
+    "documents": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "loader": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "survey": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "scope": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "workload": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "translation": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "connection": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "reverse": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "regression": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "delivery": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    },
+    "handoff": {
+      "status": "pending",
+      "reason": "W003 효과 표시명 5건의 원본-코드 정적 검사까지만 확인. W004 역대조, 외부 EFTEffectManager DLL 및 인게임 실행 미검증, 선행 자동후보 검토 보류"
+    }
+  },
+  "outcomes": {
+    "build": {
+      "status": "not_run",
+      "reason": "dotnet/csc/mcs/mono 및 EFT/EFTEffectManager DLL 없음: 컴파일 미실시"
+    },
+    "package": {
+      "status": "not_run",
+      "reason": "누적 소스 ZIP만 생성 예정; 게임 배포 패키지 설치/덮어쓰기 시험 미실시"
+    },
+    "game": {
+      "status": "not_run",
+      "reason": "SPT 4.1.6/Fika 실행 미실시; 상태 표시명/동결 콜백 실제 화면 미검증"
+    }
+  }
+}

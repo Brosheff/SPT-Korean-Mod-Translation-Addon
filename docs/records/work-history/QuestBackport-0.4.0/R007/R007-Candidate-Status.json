@@ -1,0 +1,30 @@
+{
+  "source_count": 1713,
+  "source_hash_sha256": "86f29b6befe6450aab02803ad87ff2cc75d8c7d7743dcaebff87327ea713d42e",
+  "counts": {
+    "quest_title_active": 32,
+    "quest_title_pending_existing_native_reuse_unknown": 411,
+    "quest_objective_active_exact_source_only": 419,
+    "quest_objective_pending_requires_context_or_generated_db": 787,
+    "quest_description_active": 32,
+    "quest_success_active": 32,
+    "server_message_active_outside_source_csv": 1
+  },
+  "active_locale_rows": 515,
+  "missing_keys": 1198,
+  "runtime_verification": "not_run",
+  "external_trader_limit": "Public quest guides only, not QuestBackport 0.4.0 build input",
+  "new_this_round": {
+    "previous_locale": 92,
+    "dialogues": 4,
+    "objectives": 419,
+    "current_locale": 515
+  },
+  "critical_limits": [
+    "Actual tasks_pve.json/created DB/kr.json missing from original source ZIP",
+    "R002 four non-identical same-ID clashes with Black and Blue; no arbitrary override",
+    "Existing 411 quest names may already be Korean in native/old SPT sources, not known",
+    "All 419 objective entries are candidate exact-source bindings; actual English fallback and overlay selection unobserved",
+    "Dotnet/SPT game environment unavailable, no C# or in-game tests"
+  ]
+}

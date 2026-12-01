@@ -1,0 +1,3579 @@
+{
+  "schema_version": 2,
+  "source_digest": "78fa04c48aefd2897f96731c3b9f9f009f09632f34f6beb510a71485b3f2d330",
+  "round": 2,
+  "previous": {
+    "file": "docs/records/work-history/Nicotine-0.1.2/R001/handoff.json",
+    "sha256": "e5f41ca76f2659ccda599e8d7faad4c0a63a3d91fa9ca0c0a4d88f11a27735df"
+  },
+  "documents": {
+    "docs/AGENTS.md": "7130ac13fb124f92619f3c8b3bb47c660c4bd93e05f3e6512a0dc63388e8f0db",
+    "docs/모드번역_작업절차.md": "da2df02dafd7120e029676a953afbed9dd0922bd2dc26e38e778ea8c0ef504b0",
+    "docs/응답전_필수확인.md": "4af8d123d0522ee57a3781df033b72e15b3588e342c5ad3fd87a89ebc94090e5",
+    "docs/번역작업안내서.md": "0f68624e36ce4898930e5838a26e6668c99d29604934091e6a30c0b69cf7c6d2",
+    "docs/TRANSLATION_FORMAT.md": "22fe01b277dceb083d4af00ebdcce2a8af1b94c98b3ecb0ec9c34970adebc44a",
+    "docs/prompts/translate_prompt.txt": "54a0a9f0f9a988804844deb12c2b364cb8941e353f5c03bc4ad3d9d0b2157e77"
+  },
+  "baseline": {
+    "file": "docs/records/work-history/Nicotine-0.1.2/R002/baseline.json",
+    "sha256": "fecfb557165eb03ac792efb1e482a9687b06174f9135ac1d5451e2fa072b0735"
+  },
+  "changes": {
+    "build/build_supported_mods.py": {
+      "before": "ce7583799be4d7c34cbcf128a2ff27d8d4c70b31ab3d925d7d689141a7628f16",
+      "after": "68309194cc83582f50f86b81282df8d6c5fe5b35086dfba24fcb61ac6d8bade3",
+      "evidence": {
+        "file": "docs/records/work-history/Nicotine-0.1.2/R002/analysis-and-edit-plan.md",
+        "sha256": "4d2ca04a722d449ea4e6703af1e12eb51c6d00b0eaec94418379d7355f88e69c",
+        "excerpt": "config-ui/com.nicotine.client.json"
+      }
+    },
+    "config-ui/README.md": {
+      "before": "b68289be10809561ec55d126afbcaa46f0be80ddc8bbc01058705a530d76b67c",
+      "after": "570486d59fbdbd92d64a98d516892a3c3d21806059bac332897366801e97af5c",
+      "evidence": {
+        "file": "docs/records/work-history/Nicotine-0.1.2/R002/analysis-and-edit-plan.md",
+        "sha256": "4d2ca04a722d449ea4e6703af1e12eb51c6d00b0eaec94418379d7355f88e69c",
+        "excerpt": "config-ui/com.nicotine.client.json"
+      }
+    },
+    "config-ui/com.nicotine.client.json": {
+      "before": null,
+      "after": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+      "evidence": {
+        "file": "docs/records/work-history/Nicotine-0.1.2/R002/analysis-and-edit-plan.md",
+        "sha256": "4d2ca04a722d449ea4e6703af1e12eb51c6d00b0eaec94418379d7355f88e69c",
+        "excerpt": "config-ui/com.nicotine.client.json"
+      }
+    }
+  },
+  "versions": {
+    "review": {
+      "status": "reviewed",
+      "subject_sha256": "78fa04c48aefd2897f96731c3b9f9f009f09632f34f6beb510a71485b3f2d330",
+      "evidence": {
+        "file": "docs/records/work-history/Nicotine-0.1.2/R002/analysis-and-edit-plan.md",
+        "sha256": "4d2ca04a722d449ea4e6703af1e12eb51c6d00b0eaec94418379d7355f88e69c",
+        "excerpt": "원본 ZIP"
+      }
+    },
+    "csv": {
+      "file": "docs/records/versioning/번역_원본모드_버전_근거목록_20261023.csv",
+      "sha256": "01286ae8cdcbcb605f3f78160357104a7688f9a4e44cbd3692a68d7f567575db"
+    },
+    "ledger": {
+      "file": "docs/records/versioning/번역_원본모드_버전관리대장_20261023.md",
+      "sha256": "6f91bb3c1b8924d384cd696a4d19f0178a3a001b63ad1d686c6cbdf8ce9acb29"
+    }
+  },
+  "targets": [
+    {
+      "id": "e8ab57291e2cd101e1f4dfeb1cca12c3fc5aa6ade5138b8462e4f9000c1af2c1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "47d4e9ed6ad3b00897aed06c2e99f8231c0db6bf00de8601408cb478b2448279",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "51c15fdffc5328d044d55123e04e2f88c18b72de3245b96c2fdb62f564799e86",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9e424bd60456b4d456d169d4dc617e6c14a19348c720fd3d823d09ad2df7b01c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "785282e2b893b4cbc8fe79b7bdaa9483edcc1347d283f11353699925a61e2f6e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "42ba816d73b3b82ad2730fcfa830db41c7bf7b4c90ad2849d98e93cce46e5142",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "acc14bf5538e6dc36439eb01e60c691199bffab43c585bc53778c3d844709f6b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ddb05b07bc8ee1ff7f61a6cfe61185c737f711c87b2142d9c1d138bda0e396fc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "86e1fc311a45df5358a0dd4a29c034cf9b24b212a55443c0baf7bede98eaed25",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "25ebc09c490f44136775bb35d2a64f71c799076ccf7a63fdfb7f5fe0441e64cf",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c9392aeb4f0c8f6d63ab5df75be30d0a794057f6f59e82aa4c855fe1fe4cae4e",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/12"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "cc3cd2283a1867df5ebd189802d758d3c3bde53c411b3ea14b68e7608ae2237c",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You can't go long without a smoke any more."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "cc3cd2283a1867df5ebd189802d758d3c3bde53c411b3ea14b68e7608ae2237c",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "You can't go long without a smoke any more."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "cc3cd2283a1867df5ebd189802d758d3c3bde53c411b3ea14b68e7608ae2237c",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You can't go long without a smoke any more."
+          }
+        }
+      }
+    },
+    {
+      "id": "a4f65f1c2bcf8abbf4389566817ae101b01e04360202a5239ca9fe2535fcb630",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/11"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "508dde9d6dd2bdc093edccfc868253cc0003f9a7f0cf60380c4d260356dc8e70",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're hooked."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "508dde9d6dd2bdc093edccfc868253cc0003f9a7f0cf60380c4d260356dc8e70",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "You're hooked."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "508dde9d6dd2bdc093edccfc868253cc0003f9a7f0cf60380c4d260356dc8e70",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're hooked."
+          }
+        }
+      }
+    },
+    {
+      "id": "c2b33f14046a84abb10fb34ab0d346c2637988a0738d25eec2b221206f45921d",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/10"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "e8e3968ddda4c4e746319735a74c63b4335bed88605297d1a28a40cb5d3c0bca",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Smoking is becoming a habit."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "e8e3968ddda4c4e746319735a74c63b4335bed88605297d1a28a40cb5d3c0bca",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "Smoking is becoming a habit."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "e8e3968ddda4c4e746319735a74c63b4335bed88605297d1a28a40cb5d3c0bca",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Smoking is becoming a habit."
+          }
+        }
+      }
+    },
+    {
+      "id": "87de0adb369b150ae08ee5b69ea04c4c4997130bedf5dbf004916345e663ceef",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/14"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "0dfa6a5769a01d142cba673d6d65a142461557e515601f2263367748909be7f6",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "That hits the spot."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "0dfa6a5769a01d142cba673d6d65a142461557e515601f2263367748909be7f6",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "That hits the spot."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "0dfa6a5769a01d142cba673d6d65a142461557e515601f2263367748909be7f6",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "That hits the spot."
+          }
+        }
+      }
+    },
+    {
+      "id": "b9d4d25ae474729049129e842a894b826d4c327f8b7596f06e888b164ee39886",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c36b1cc023c0beb4d92dd7dea900825571260a732f4c39030b846220ba709026",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/13"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "ad8982769d2fbf1f118dcc00457df2af5c294a78794111c9527240afeb63761c",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're craving a cigarette."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "ad8982769d2fbf1f118dcc00457df2af5c294a78794111c9527240afeb63761c",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "You're craving a cigarette."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "ad8982769d2fbf1f118dcc00457df2af5c294a78794111c9527240afeb63761c",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're craving a cigarette."
+          }
+        }
+      }
+    },
+    {
+      "id": "b6c928d9e3d34d9ee894f729f1253732d226fd73c00f6cf538f5e4bdf77b7f6c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "577ed846661736acd3020f746270efde28618fd703651178a629405a0132bb18",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "52ca397fa294c7f84081ca9677cea11b9179bfdfdecbdc6134c5ab0f3841e01f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "165e831358eaf9e51aa18d994e5c2b7bc2d5ee9fe95e4f318ebdfc9b47b3adac",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "24047db17c8fc913f2e8af61bfee7fdd77e36f9b1c0d9289ba8c73a6f0786778",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f67d5db94e15dd5a4ff0704d9e1d1ae5bb86f3729786094dc9bc04f8dfd47079",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "38ce9fa2ada1e4d878453061924f34cc8a2d128a01e0c02470ce8374811a4d00",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ab4a60b858b11a22bfa9e83fe9c6673ff3c61bd27b12fc69672df77d72fa012b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "4b4a4d3d25798db62e608059626849aefaf4ff54587782af9db9daa46dfd1f71",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5cf1acc4b8d93566d01ab964afcd7e3994cd8d17c5c3ac54b13fdb215b146825",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b14d7692f7b04793c6ec6be69b06097d2eb11088fe6fe8d6407a15a283c1df7b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5af16aaa7415d6e3e9451bab4f003eac858be3c33c4a71c1e8e32c438eca8c02",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "0b80abb8fb32f657cd4fe9d6d781034a702171ce1dc613a70ed549ea73e74157",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "989aa4b62c5fa1a29f3c46c42793ac0696389e851ca4610c904a314ae73901bb",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "bcaf640f69aff9391ddec1016f660eb53989e3224075347d100e0f386efdb2d2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "27c11109b40836b01ddf78762e8cc8d5b97148624a887ea062ffd53ca8b9677c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e628e982bc6e93e5ce6d5b80615d3c499fd2472445fbbe9118505df28e4ed971",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7024f259428c3cba45d8e13d4988590d588f75bdf8ac156d594daf84554b918f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "01b6af8d8ea95c9561b6d53af76e944a49ce7b26c46de2fca0f77f1755b95cca",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "422ae400bad730f38d005610945b1be2c43dc5910944b639bc1fc4a550d0a7ee",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "27613e66957b1eb1b66d9bf1a1f512443ca8f06012d25839a43db88e16e758b2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "fc0d6c03702ef81024a73b672c1ee4d3e6b149f294499296e4215f57728d8115",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5073a03faa7d949239b29f08e490c6167c6a635f52c3bf7f6125561de9159871",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "38b07644cbab39b34f0c2a60e446bd69e56224fa24287906884076c353e5b06e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "890f9c5869a96e852ed86f3dac5bcbfa4e570a033966547a9d05ff4737d812bd",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "502cdd64f89843e4a13a3bc415f7d0f5e9456299cd625d0017cdf0036fa7ae0d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "47438810a4346fe469b77444b1d7fb3b57265a752f95db1886d0ecea79f955b6",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b20621c8d09c998a7f61b1c848664880f54024081e2ea4c2e1019829ddaaa60d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e9803ad8b01d84f1c90d1a2a427e3e4cc8cf5d652593cb433a6a46e77bf65f40",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b3ac55ec7dde22e900abfd6b9fe6dbc1fb606ee1af614355766af00091f81aa2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "990c1a0f143c5a0b1336a2d1847dce9373d54a97ba9f48a619145a44172d4abd",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "944c78cc2dfb77362e6d1aba0357c310eb845bb229d120fab557ce67a8974f11",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "98e1e4bcfc4286aefdcc5b3aa81b8a99e219edcaf3caf28f854df9209093ef94",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "25d60204199742857c866d0b3c95dc5c6084f9e086b290d9c307fafc102478cc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c298141238b0e6c123517a0066436df9ced2f8fd495b0dcbd11d78159fc109cd",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "236ce2bb040fb9869ba50d163ff2932f7fad01643341756608dee2d954f39c32",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a2bf462d3382c087b54752f401683a3fe34afb35574195fa76fca7367c39e7e6",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "2cca24fbf5e23c06faa48c386da1264c423bb430e8b60858af8f52f1abf0a721",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "93f3000046bd5feaf9c6e18ee3413726c6c4b4a48b9b21009ecbf194474359cd",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a9c40f37ed8f5b6fbcfa86ed113e9c98da4b15088e6a4e4c86bc0c74ec2e37fe",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c6c34427f65de6ca3f4b2f98a61860c85c425e53ec14abeadd888c49a067b2e9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "326200e51dbe30174e867b82ebe0baf37fa4f5d342caedcf7d4739d3730997b3",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ca0e47d5c8f2a0bd40492d4e4cef3a03ce37a501c01bab29b20cae158ed091dc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "2d99d9931deaed6fcecc00f972a11958e4c0433ca3587a704898be16f7a26398",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "729940452c38567bd0971c2af07541299d0ab8f99b8b3f0ae5b601ce086e0435",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "74bac19cb35a9a031c52dfda39432f9afcf8f7cb6f589234938a7e0725a5090b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b974658033845b00502a93f0837f9e0bc4fb283aab390ec489b0441a3c49f6eb",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "71cfddfee9206692ef65b9df242d1819ef6dabeb6c95959480b9731461a96d47",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c4bf4010930a7f65b2e13884046ef5765f7cf2c6012d17aa62d9c8ae5b0ba9b6",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "8f1709233208e374e9e96d1e730925cf68844f653642a22c6cbab7cd87989a28",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5c6b5d725dd6aedcc74253f412b008976e9d5098de9978a01924dbcabd3baad3",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "657a384592e38cec822e03f108a2eddf825fcb3a7b6062dc44108bf0a76a46b5",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "2005e544f91fa8a3d74bdfbcaaa683f9233550ebbe970881493a23729833cdef",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9e291a699a10cd3e3f84d284a94ebef2354d67e47b613826d06cca390b3e70da",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "866b2eda2bef76a51cef32f8ee1df64c0c3f0e33b18492d768d82d91335ffdb2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7e81578d60a1ec097a4b1d34468b3fa1e8fc0614cbd18ef586de504bebbb7f3b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7375997a98ba3f9ef4abdb6e6c3177855ee942e3193a166fc27544728dbfb521",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3553c3eb33313eb20e1cfde527739f70a8ebc000b845c6a9f75856ecd0bb2911",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "70dc4d591b0fbeee54cd54cba64184ca21124da25aeb69f962349a4aed8bac44",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1b1ecec46f0de8fdc35b0fcc835460507acf863263398f26de9db81b3528340e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5be93387a95f4a46824c19db31e864f40b4c7eea835cf0715f8d26f60e346ea8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b0bdd89cbe216528bfd2998dacf79892281597f248041d95f24414f6fc5f9429",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ad820b435a3716788e319191d590d519a54549629c26b10e4521244098925df8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "2a7efecbf3c30fad59bf5a83c7f40fc9164d6b5c84b3980ce698274055b7972c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "aa4a7e56b9f88f40e163eeb43ce638b38722a0a365b0012e91c5aa2af4ce430a",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1cbd0597ff05a2332a0bc95d8b4e3ea646ca4c92e45c2fd68f43f278147a7a9e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7c4cee7308a19bcdfe1f8da85577aa88f4c4888c104f3a5b73a666aff34a292f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "066afb69d4ed3a5edf63bbe16979e25f9d7840af12cdc92f6c9e67ae7eebc211",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a7faff1bcefae842266df11db525f32fcb9866280e35989b210b42ad0984f6d1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9a4f6892b67a4686f43a8ac17a72a0ba8ed9930d079d7a5b7a265c370d246ffc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6fbe4fc7d1c71794f301beb9a4994e34f19baa772214d0f4030092e10e95be77",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d0c84196e5a8c4583f0876eb69a0e6c22dbbf84fb873174a1893ed062cbf48fc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "cb09d4ecd973002067bc6940947601d0dcc818b581bda322d4a61d96f09d1177",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6e27c1c0f11fb3d777f0268bfaab1c046705db7dbbd670e89b16b969f7b56dc5",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a4d8a798d1ecc9307f9178afc6520ab309427930f058c574b3c38cab5a4fbb9e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "af5abfb7fa6fe90835d447e422f91fd97f4c0a639390408a31fdc60c71706679",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "001222a11b811fd7ecedc55674d4027878ea6b51079bb7e0b4eb440880898465",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b0549688dfd3b522b2e46e36132baa4b432e6d89142831d67a42a195558621de",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "8dc1b17f802a519563ff58402465f2cb39c23d4cebaaba35d112c3cba367ba1f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ab6e133c73005372ffe60f489237d7882d274d63aa187e6b138098386b0870e1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "eb621fcc0b4a6d8ab9e48c12f1298ee071e4230f49c830f97190732ba24245ca",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "2185d7bf0fe83fb28ce4c74f82c4b87e159ab41faaa455577cb1264c262b2a89",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3be3f61f2bd5f549833815418dd75cd8016692ce6d4d806a4d5cadec77ed1102",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c18152ada9d2045fe8bf7a3aa774381398bd9e7eb4993271c7c3e29e5d2a90bd",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7a54a0df6728d09364b764746ad2944a22ce34ed3bf3c1a261f7876c134e1ab1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "0d943f696742257fcfa5d4d98964097907390324151d96e3442006a6e888531c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e7fc0bec9f3f4720440b8cd836f1cd3df3b03f62240260ced4b40493587da0c0",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6c9c63238a02fab94f8ea21d30464b403b9e74d6f58e10e5416f47779a332c65",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d30487ae563998c43526d34e80120dfce02d328fa05e3e8c9f0361b14b686f3f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "37174961332836dbef41b54868f07298bb15a7c6c107a4738177505a03da60a5",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/15"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "6ceb9d2bc1b2274648b8282e2f21ad1a7b1204432b86e613bade2f45b64b8a39",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You need a lighter or matches to smoke."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "6ceb9d2bc1b2274648b8282e2f21ad1a7b1204432b86e613bade2f45b64b8a39",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "You need a lighter or matches to smoke."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/LighterRule.cs",
+          "sha256": "262ff2b4324095dba7dce5e06985e8d788c4bdc09aed6664612a2360050cbb1e",
+          "excerpt": "NotificationManager.DisplayMessageNotification(\"You need a lighter or matches to smoke.\", ENotificationDurationType.Default,",
+          "symbol": "Prefix"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "6ceb9d2bc1b2274648b8282e2f21ad1a7b1204432b86e613bade2f45b64b8a39",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You need a lighter or matches to smoke."
+          }
+        }
+      }
+    },
+    {
+      "id": "ea9f639b41e4852d4407ce6f44b5b54d7d480ba42316acb6779b404c2fa5fa10",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a2901c961fa5cdb44c19efffd92a55b772ae2c1691a54226bfea355b2402baf4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ca2bc00c06ebc9e94cbe6d62b91b2dcacc7d6ebf33386b8222d03adbf2371fe4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f810c26c693a08c0f706be4d9c721e08ac554d6348e790a90708a5349dbef5d7",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f2cc1c8c31d5827ccaaa32e734f868bed4c20f451e31e40decfd30687295e791",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a67b478fb1d1b0ae9f0d102b999b3a2898b43e79f19ba6b3b102b91db34334e7",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c51aae4e8d9d54b099a757c5dbafff7c5585676bb30c3b8dabfdf748021ea40a",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/9"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "b8d10d62244cee1837ac517bd54fc2493e05973acc1187590f6ad8cae3527f3c",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Too many, too fast. You can't stop coughing."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "b8d10d62244cee1837ac517bd54fc2493e05973acc1187590f6ad8cae3527f3c",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "Too many, too fast. You can't stop coughing."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "b8d10d62244cee1837ac517bd54fc2493e05973acc1187590f6ad8cae3527f3c",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Too many, too fast. You can't stop coughing."
+          }
+        }
+      }
+    },
+    {
+      "id": "aacbff0892da379ebcb4465e7d0feb768825b279a554bcdf70e2143e150189d7",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "0c5d7779650d992fda85b144e5cb699f729b4650669b11ec440c7d1cbd37dc5a",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1253cec3a09f68ed14342ffa9e0f0704199080444cc90a1baa878fa9851954f2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "14a08ffa58b7d0bfb1464ffb9aad8c43e5d11f24e369fc0f9fe6def76da15d69",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "07944ac88ed6b0765b6b2ef2d7a82e85e0bc67911ac82e8c960df09d53d62226",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "17f05d7c1ec17db4422b605fd85d4d7e179edd5e6abe29c57a14e06a15ddd9cc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "15f07b863b39312c0ea3c506f1c6d7e98d52ad559a1026910d3bd42b7eb1183a",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "33b1775fad0c5ff527a1c97389b8b59906185e3e2ee4f4718c3d940920b56196",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f150d742d2e99e1419cb4bac670d4ffc60eba7556c7e6baa5bf20d04aca5b7b0",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "0d05cbab597f5488b3a7b2e272ea62664c8c8c59b720df404cde87f2e2d1edaa",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a3b6e777ca4c00a0bdec2e1eb9eb2cb09124b0255cc34ca026b19cfb497ec1d3",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "2504a84cf77b58ea64198694287810dbad7c131543f64d8749699d4a20c80582",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "376b16862fe2d5afe175f8f72c972c3f86e4a2e93cea41789bf32fd10b8a801a",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "943bceca8e5008a58eef11d618c4e796488b37db92fce3eb3dd868179af29f16",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/categories/0",
+        "translation_field": "translation",
+        "source_field": "source"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "8ecd6fc048a78857368c7d975c624f352ed63e86ec37b14df8010071d5bc7e56",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "8ecd6fc048a78857368c7d975c624f352ed63e86ec37b14df8010071d5bc7e56",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "General"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "8ecd6fc048a78857368c7d975c624f352ed63e86ec37b14df8010071d5bc7e56",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      }
+    },
+    {
+      "id": "c915756c3321d5b1357570e3f52dc49a9b0a9af6a822e0b5f36668405ce04ff6",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/entries/0",
+        "translation_field": "translation_display_name",
+        "source_field": "source_display_name"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "8eeaf14c0cdbeab6284045ae22a2679343d3621bdb0b3100847fdc52cf4d8f8d",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Enabled"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "8eeaf14c0cdbeab6284045ae22a2679343d3621bdb0b3100847fdc52cf4d8f8d",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "Enabled"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "8eeaf14c0cdbeab6284045ae22a2679343d3621bdb0b3100847fdc52cf4d8f8d",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Enabled"
+          }
+        }
+      },
+      "section": "General",
+      "key": "Enabled"
+    },
+    {
+      "id": "3a22f70bafac8054a5556abe923f43d0c4ecc6d1006c512a16547cb7d7026d1e",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/entries/0",
+        "translation_field": "translation_description",
+        "source_field": "source_description"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "84158b3f2567f53af3a377b64b31eb9230512ece7732cad84964ba45e99172ec",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Track addiction and withdrawal. One cigarette per use always applies."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "84158b3f2567f53af3a377b64b31eb9230512ece7732cad84964ba45e99172ec",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "Track addiction and withdrawal. One cigarette per use always applies."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "84158b3f2567f53af3a377b64b31eb9230512ece7732cad84964ba45e99172ec",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Track addiction and withdrawal. One cigarette per use always applies."
+          }
+        }
+      },
+      "section": "General",
+      "key": "Enabled"
+    },
+    {
+      "id": "a3de3b630a0631b02204824a26477852c7ed62a2e145ceaf8dcc0b1b6e7b69ad",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/categories/0",
+        "translation_field": "translation",
+        "source_field": "source"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "3aec71e0185c6717dc9a6fd9ae3d4ad3d5a45671d18e1913a54a7b124821e01f",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "3aec71e0185c6717dc9a6fd9ae3d4ad3d5a45671d18e1913a54a7b124821e01f",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "General"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "3aec71e0185c6717dc9a6fd9ae3d4ad3d5a45671d18e1913a54a7b124821e01f",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      }
+    },
+    {
+      "id": "3d74afebec295946317c8fcede49286801497d169c86e38a8f65a060f9c38419",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/entries/1",
+        "translation_field": "translation_display_name",
+        "source_field": "source_display_name"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "6e3f6c8f99a07923cff19cfb559475dd283900b86722769b0ee6dfe6330d3c06",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Notifications"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "6e3f6c8f99a07923cff19cfb559475dd283900b86722769b0ee6dfe6330d3c06",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "Notifications"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "6e3f6c8f99a07923cff19cfb559475dd283900b86722769b0ee6dfe6330d3c06",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Notifications"
+          }
+        }
+      },
+      "section": "General",
+      "key": "Notifications"
+    },
+    {
+      "id": "f9eddea625dd0f6d930f782dfa396d850d1c7efb186d49e0f01cc164059d983d",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/entries/1",
+        "translation_field": "translation_description",
+        "source_field": "source_description"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "8c750e45656ccfc6012b2b6792ad0d724d7deab9bc2c77ad08f48c8fa625e0a9",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Craving, withdrawal and milestone messages."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "8c750e45656ccfc6012b2b6792ad0d724d7deab9bc2c77ad08f48c8fa625e0a9",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "Craving, withdrawal and milestone messages."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "8c750e45656ccfc6012b2b6792ad0d724d7deab9bc2c77ad08f48c8fa625e0a9",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Craving, withdrawal and milestone messages."
+          }
+        }
+      },
+      "section": "General",
+      "key": "Notifications"
+    },
+    {
+      "id": "f0f1e55475e613905d136b17a771b385561e64926c0e4c9d4a7c221118df6e09",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/categories/0",
+        "translation_field": "translation",
+        "source_field": "source"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "2fd65505ae0fcaf5b070092ba937f92766ef012a4260bc1ac33279f73bfa0039",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "2fd65505ae0fcaf5b070092ba937f92766ef012a4260bc1ac33279f73bfa0039",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "General"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "2fd65505ae0fcaf5b070092ba937f92766ef012a4260bc1ac33279f73bfa0039",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      }
+    },
+    {
+      "id": "0a35193046195474db7ecd2765010178757f740fb4a489bb086d9e1ac0658023",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/entries/2",
+        "translation_field": "translation_display_name",
+        "source_field": "source_display_name"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "0355b42bc26096de2d77aa915c69d0975fdd5d7250a8057bf31ef619e54dec3e",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Smoke info"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "0355b42bc26096de2d77aa915c69d0975fdd5d7250a8057bf31ef619e54dec3e",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "Smoke info"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "0355b42bc26096de2d77aa915c69d0975fdd5d7250a8057bf31ef619e54dec3e",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Smoke info"
+          }
+        }
+      },
+      "section": "General",
+      "key": "Smoke info"
+    },
+    {
+      "id": "8e30045eea7dc8283c3044f3d6f3fb1350d28f84269fb79f45b04e42e53be5c5",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/entries/2",
+        "translation_field": "translation_description",
+        "source_field": "source_description"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "7fafb8c1f42e3aefaf06abfd779840c40b5384084d67cb1b447e634ddfd52ef3",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "After each cigarette, show what's left in the pack and your addiction."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "7fafb8c1f42e3aefaf06abfd779840c40b5384084d67cb1b447e634ddfd52ef3",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "After each cigarette, show what's left in the pack and your addiction."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "7fafb8c1f42e3aefaf06abfd779840c40b5384084d67cb1b447e634ddfd52ef3",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "After each cigarette, show what's left in the pack and your addiction."
+          }
+        }
+      },
+      "section": "General",
+      "key": "Smoke info"
+    },
+    {
+      "id": "22d518e95ed1dd79980a88dc0c2150942b7193f643e1a750d81ce98e46f30fab",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/categories/0",
+        "translation_field": "translation",
+        "source_field": "source"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "af0a8b86cc02b168ce62821d20650d4d8a0b88ccd778228fe988d650298db678",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "af0a8b86cc02b168ce62821d20650d4d8a0b88ccd778228fe988d650298db678",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "General"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "af0a8b86cc02b168ce62821d20650d4d8a0b88ccd778228fe988d650298db678",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "General"
+          }
+        }
+      }
+    },
+    {
+      "id": "ea1f448a4eab4e488374cff4f44c01a23dd62f1cf99cccc7d4165f3f9fa52dd0",
+      "status": "translated",
+      "kind": "f12",
+      "evidence": {
+        "file": "config-ui/com.nicotine.client.json",
+        "sha256": "1f97d78ff2a15b613bbedc5641426b0c507d2b65d2230268ce1691f5594f590e",
+        "pointer": "/entries/3",
+        "translation_field": "translation_display_name",
+        "source_field": "source_display_name"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "c9cc4f69c8f712c2bd78f7070813b157f4ab5722e1286ce1163d5435eeac1e85",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Look down while smoking"
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "c9cc4f69c8f712c2bd78f7070813b157f4ab5722e1286ce1163d5435eeac1e85",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+          "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+          "excerpt": "Look down while smoking"
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "com.nicotine.client",
+        "channel": "f12",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/NicotinePlugin.cs",
+          "sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+          "excerpt": "Config.Bind(\"General\"",
+          "symbol": "Awake"
+        },
+        "registration": {
+          "file": "src/Plugin.cs",
+          "sha256": "db4cf1da71ed4b19fdecd591f6370336a5fb45e5da1c4b59c0042906e4d69955",
+          "excerpt": "ConfigurationManagerHooks.Enable(configManagerHarmony, assemblies, configUi)",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/ConfigManagerProfiles.cs",
+          "sha256": "3df47ce232ad6d1301935779064a5c96b410d3fb542a6dc1d23d72f952b14e62",
+          "excerpt": "var entry = profile.entries.FirstOrDefault(x =>",
+          "symbol": "Resolve"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "c9cc4f69c8f712c2bd78f7070813b157f4ab5722e1286ce1163d5435eeac1e85",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R002/translation-review.md",
+            "sha256": "03485e3a84626552a844ae9473536e4b919b6bafc6d2fd2411b13f1ba8e2553e",
+            "excerpt": "Look down while smoking"
+          }
+        }
+      },
+      "section": "General",
+      "key": "Look down while smoking"
+    },
+    {
+      "id": "8d9da61007437a6c452e42b82a009f24f157e4b235ee953524e3c2438cd9006c",
+      "status": "blocked",
+      "reason": "F12 description is compiled from three C# literal fragments into a single source_description. Composite source is matched and tested separately in R002; the three lexer fragments must not be claimed as standalone rows."
+    },
+    {
+      "id": "b359fdd6dc487edccf45bcc99fef572a3a484cfeffedc2b2dd2034b0a5c4032e",
+      "status": "blocked",
+      "reason": "F12 description is compiled from three C# literal fragments into a single source_description. Composite source is matched and tested separately in R002; the three lexer fragments must not be claimed as standalone rows."
+    },
+    {
+      "id": "cb507921ab07803ce25823664223b8ef5fa6d95b43fb9d2fa1e0c0463ae728fd",
+      "status": "blocked",
+      "reason": "F12 description is compiled from three C# literal fragments into a single source_description. Composite source is matched and tested separately in R002; the three lexer fragments must not be claimed as standalone rows."
+    },
+    {
+      "id": "57d0293c3efc19e81a804a6027af49538a475910d9b909831f4be04d66fceb1e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e11f8e44ecb6d62b67e3b22f823520ab431a9036ba8143ab6ac5bca898e24b56",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "afe4bd22e58ad04fad7ba94512da7ef1f384f897f1676ed83848541747d4ac5c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "48495bd4044f390926d02c7ab43513a37bbb405809f3ef40ed72be3c4a4ab76d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "66a7d93614b28a174249bc9c9e419de079e09d7208562a0485b35f04643d57ee",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "dd79ed842ec50b8e1486b835bf9eceb98faa5d012e62addbcd0663e2ffdf11c1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "13590c158e3b5faac824e4c34c031ee403989a761631bdbc33e98d820dae26d7",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f4d3f132c592cc3943fc9d8061e102ee75e2605c23f417befdacfb8d5a7843a8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3d6af45686770311214942bc16346189629b6383c8c2f0853097fb9831d113e4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "24a4cd9d171ee513a8de9d4712611a04b96d748bad33118694bf835b050f33ed",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "52a135cab5cda6049e83bc4f25bacb81a958998931cea90a20316572c7123cc8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "56cf7c19dd0243d89c7ff00202254a93e705f5425857738a620532d3544ea306",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1d3d0471db98be73369dad25d507494a3a5f177e0dad2d8e5f0ca7b487e3c418",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e99ff142a177805f149edc64495ac324ca37f47de70104f3af92ac636a1c07e2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ce08140ddcaee3797e132d5bc631ef9f001fc6bac414ebf70cdbe589fc5d8e02",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d3bce5ea5682923d8461fc0aab313caf64ef7cb9ab7e0a2c414725dc172af151",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "78674b10760a084f5c5323cc655c9279d762727e0a3d57cebe1cd6f02640c772",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a082157416dd7c49a9fb8736c07a6ee853968d5e9f2811a188cff606234ab6fe",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b8b5b91ee51a6d253d5cc27bbe1898842826abe7458a3d1bc9ea214d68a9117b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a35b4088124416a4e753e05970151f4b547acbce4c9aa5e661269564d36810b2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9ad8fc4eea08301ed2f8add8b21e89fa5a72848523ebceb4da98fb169d282832",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "012582814a098befe4d1e78e5e115ddb6d4f673166fb5ce9a6d1afa92e38e7c5",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "24010d61d181ab3feca2fb73079e213992251c6df754ed31da9865efcecd6ddf",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e61cb520d05d7d46e805ecd2122ec544447d5fb6efa5f89523f78e1ba7bae419",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f96358411c950ded5e2a1a8e980f0509cf94e4ef65b70772b684a14cc3ded638",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d8397c193db9bdb536dfddd0bdb75ec8399b9a3d38778f6c63f6c4d970de7105",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "fe24a16332c61885dd286d107ad20bf2faf9a84cdb7d492d33e819d64bfff1ee",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "530d71be61ae4d466e59623aad79e8464c6bf8d24ac2570eab5d067d8788e045",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b4331028c595e2a8aa2f101870b5674beeea6d83a52e8d1ba91524c6f24833a9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1e723089a9e6b4ad3851261df3dc1e7cd566e8ed6a377039695d3ecbeb316b7b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "aa875ed39568e2ea8ac3ba8dbaaecd967a0818c469e57627c2e27ed1dcab5a74",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "85706511a5a7dfb2476b973a068875ae8c3fa5234a21bdb754321ad2d7c5d1fa",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d7c84f2bc5c39741c60b43608c8a9d56264cf1ae8860e269137ed9aac33f8885",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "cc4df114719a78cc7853bca075d18be50f75b7a5627143457362e6001c1c1888",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b0634fc37a17c3ef6089c7d0cb58740a6d669cdd600d1961e22660ef6f69b273",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "bfc5bfdd1d3c2904112f5e56db8d2e71b6e1b6838ba3d0142ba244e325860993",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9dcc5852e22f8f2b45fa27e3e6b45ee9503aac5bd4225c8138361213ec928eca",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "cd11f29d8a91a3765e96c493b8e0b670d941e448a6a867660bb1f594c4061093",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "8b53d605e32c78a64fab146e41994a6faa7c7a3ef3fc578361ef29958ede88fb",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "0dd7c5a9cf3979736263909e12928c5dad006853fc6142a4a534eaf36d2e38b9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1472e37ddabde45dd5db0f27990b75be10dd1126dda1c9e9143a1b17a07b7ca9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5c2af324bf2b9f65d899d2aadd440bc33112552580b69dfd475542b15bbfbcb1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3f05479ecd9db24f903fae541b8f2b7e06575da428f2dafdf84891af650abe00",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c8a7d90f2ee9eb196e331f29703b103e8a518debee431d2d57a90d485a97bb48",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "cad131d37f7a8439c330bacd94a24fe97ed97159c302027d1e342bf6e14d56d0",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "23ed828dadd531b385c438929ea853798f9844fa16e65bc1e371efe0c956b5e2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "85918c61bc6fc0c957e1d5c914d8ddbd91d4fc8111b16bd35dcc0825dc1e8c7e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "dc4112a346a18490b5a67737e52b5b1f32c343744d8145535772eda3aaa83b4b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9dfc9da0da0fd48a2dd8dbbd5aad234f36b32aadd2265cdae42ad5bdbc0df5b2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3072c346ba7b353ad8c40a0bf1a90d12a704f606166e440f962f8ca1d932b2b8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "92d0dbbcf5801ae8ffa24eb6bd011cbbb30c7a8a1268ba5a1893f140d6c1ad88",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f948db31ea64df6c76083b5411e6a0c7d2fcec22499f42416ac28ebced464db1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "41372cf1ae8a3647a22891ea8a00aea52f57debdf056be17e424f850896f2331",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "548cadb1c31b8fc0e8b124375b6f0af3cfa55a8c49f3a61c5f23579cfd2b8bd3",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3799fd496f6819ae682a7f601fc4f740f52cc04f6304cfe8256df7eea97bb4d1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "41e900778f95023cbb9e8f22354c1bb472b9317ce07a38be4c3559f5147f9a0f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b3afaeeff09abcd2615206cf421429907810f8f761a8f2836ca2703a9c9aab98",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "09efed0cbeeb48396cec7578b245a563cfdff8c4dc8feeeb400c31d95b7faef4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "13fc406a2df1c8b142c629260169a23d75e5c1e177a1369eb3c42d267b8d1076",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ce78c176ae7e5483e8560b656561bf9438e77174cdc829ca2e7bbfc8e5750b3d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "16ace5ea4dbb18ed65c40572be3f789f494385d8f2319435366729917bbf9902",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "58175d837a19c9ae013a623a2755f1c45f5f8d637931412d1976f331cf888a7b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "23fe5e2211a8ba31fdf1bc1a435e83f5464ea2c38616a003645e6dca8769033c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a92e96015b76a536e64ffc43e47f3f0c9d44cedcb73032918afb0eed0de33767",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "dfe7b177dffd7ac5452e37bb91acd6f0be2b2558535f7ba563bcb15074414804",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c68ea17180f02aa151bc87eb05d0851be8d5ff36d8656ba6f153e10ea6c3399e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3b1334cd2a1a88e095ff2a096caf40d3aa2d78114d3e2079125981b02abe18b2",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7db679c6bfa05c820772033515ef3883f2325dea2711a9f58800f901adc9e5c4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "684eb6e4c538c56fac15232e7ab381e44050532fc2d3c1a904a7cf56a6cb5411",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6511c806f45028848c241c12882c20eaf0647822d4ac578df39dbdfad125ea6a",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a60e8d1866e90379d85a6b25107e82dbc9f145d96dc77072b81a76b3c0d962b8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1af347a60142845657833c0b26dc9b144a2fae650d95bda17bed8ebf2e6f32c0",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "463dbf8cfef66b72ce14600986ea814eb98cded532783549ee54d9dc2b58d51c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "8f01f94d9b94119490d115663a58ab1051ee8d0a93ef31a85250831df2fcf386",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9993d63d538e6378ab785b5f17d047fd08a593d1a03ff8f1eebcdeff2b6d1640",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d916240f39d79f3aaa87dedd36cf51bc9e334931529c6f3b1f92d6a3e32d8496",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5268d027e93c608a5795fb6ed43b71ea51c3af5d66e6de550e6c72f3e5ffafb9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6a483fb5c873d382dbb81851f7f9e11daf88d257f341ea64ea05b40ace4f663e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b90941ca3fb99bfd0b296e23cf4ab4cc6635f662d524971c3e4f0fb12154428d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "239783b3557bbad0321fc9bc27e5641c460ddf168d9935dd185518492ddad71b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "4e095848a75e22fc79e414865676120b77ced09ee669f4900bd50d3e8777f300",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "51b4fbf0739083a2f218e109d9a757eea6cccefa505d2013f3e4913a83ff311d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "37099130c35bc6a63e7d5460a4f9b6fa36a1e76842eb6cdb0c4f2209a447227c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "349fe35d6e9d84d759f432df01c8fe753ca48919862ddfb41dc93a2c3b767a39",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9a4ade70e226900d53b95cdcc8609805a5ff8d88c15199b44a4c63cea9f2846b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "06f5570f639b7a7bbc1de9696e24b65886c3129c06cacdfe7a265d830a189046",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a3fae953fc02e82d243c5a7c5187d58180b099d2a06332d12a2c6c09f90c92fc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9527f142572b2bc8dad8b1ddefc20cb75d65ba09ff47aca46373cdb11436568e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "30091e77643214ee12ef68c0406fb6fe0e74646f33bb73af6244ff348a99b623",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c15c3cf02d9c41646ccfa3a9ce97aab35ac460bd1148e84efa8848918ca6a026",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1fc420ec3b8e645cb26d72d49082d1c560610648e8482967ffd9e8dded109474",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "05510115ea96e9dfa57c358e75ddc80c5f62e260b5c064d5afbe0f6e415cd24a",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "714cc49cb15b45dd485030786db72d07e3cd1c5cbdde655aa1672090f98732aa",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a1f08c3df1983a53ddf6dfc59d47e8ae60961917d008dad37220ae110d24a1ca",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7a6bc1417e7e1beb08d5ca2a071269d177c7db04d1f904c98345f4388e2a3f81",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e8bdd553e1ab4518bbdf4b2701f2b30ecae36f194ff0bbebc971b125bb55c184",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e655be7a23d29073c8340e927934929adb8a74eab3c507053293f838bb18fa7d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "71326fe255cb9ed69b0250bda3648340dacfe14a5302ef9ed4c6efc3670f3085",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "76671e361a59bfbeba540347f21d8247555b14c91f57634b64488a6b63d08015",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c8185cab91d8d4056ad3262e99210095f140b6fe8b4152d97eb252f86f64b383",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9afc1b3b34db9fd49257e83f74a9320cf20ff8c0208a646ea2288f7191453524",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "be5cbf6dd572e11bce5011abc90391e43520467ff977b896c970ab2b66720aa0",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "72860943889ada1c65f80a7fe497d168d77f0078222033689c2095108c3042e5",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "bb0c631bbd2ac5a300ee92dde5fd32ddc2c280f817027e20bb6968cbcabb1240",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "4fa368c51db67f83693ac9818094e2774cfe52170ef9db405e2f09c93c2ee3c4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ba8ebb6c0514389772c0db23a7107882f0d978fe850a6025b0aa5e3b2629420b",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/0"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "941bbd862085f762d87ca83ed614111889625cbb19b452ad196dbbeea27e5db6",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're getting restless. You need a smoke."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "941bbd862085f762d87ca83ed614111889625cbb19b452ad196dbbeea27e5db6",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "You're getting restless. You need a smoke."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "941bbd862085f762d87ca83ed614111889625cbb19b452ad196dbbeea27e5db6",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're getting restless. You need a smoke."
+          }
+        }
+      }
+    },
+    {
+      "id": "e0bdad732f496251ac8f6bc3ce030c274c5ed2e166ad9ecc77722be34c49ce99",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "4fc94f1114d0b3a9556d3e21c0f71eca4e87b5d92d43e99e85d0ee172ab8f174",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/1"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "70042f96e7ac48c5bc96b45e00620bd5fb0c9c906639fe8f1edcffc9e0b81c19",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Your stomach churns."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "70042f96e7ac48c5bc96b45e00620bd5fb0c9c906639fe8f1edcffc9e0b81c19",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "Your stomach churns."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "70042f96e7ac48c5bc96b45e00620bd5fb0c9c906639fe8f1edcffc9e0b81c19",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Your stomach churns."
+          }
+        }
+      }
+    },
+    {
+      "id": "87a9167317a118e8c661927e5c3647a2debfa70e27cf33f864ad38cc2324ea81",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "8301b9611073935e0c535e5afedd7759f5fe5aae14480d8184ae53e6dd92a063",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/2"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "989cb1009192ac15f6fcf49c7a00765d17b5d8e1abaa7e3fe814858479279b0d",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Your hands won't stop shaking."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "989cb1009192ac15f6fcf49c7a00765d17b5d8e1abaa7e3fe814858479279b0d",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "Your hands won't stop shaking."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "989cb1009192ac15f6fcf49c7a00765d17b5d8e1abaa7e3fe814858479279b0d",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Your hands won't stop shaking."
+          }
+        }
+      }
+    },
+    {
+      "id": "859edbe5780c987ea4994cd7f479d4df2136c3e49b72bf31ba404163c41cd8eb",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "fbd9a94c118dbbd4efb545ca48ded768cda676e4be9c9aa852b179f327a3ca7c",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/3"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "354e2755dfa97bc67893308092c104428167306141caa7c11842285249fb4698",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're short of breath."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "354e2755dfa97bc67893308092c104428167306141caa7c11842285249fb4698",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "You're short of breath."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "354e2755dfa97bc67893308092c104428167306141caa7c11842285249fb4698",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You're short of breath."
+          }
+        }
+      }
+    },
+    {
+      "id": "0a52568454870334e6e81c27ca443679492c064173cd7385a0c60d5eb5b874e4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a5732b726be06a8bb87942aed842115bebb3d987179c52f605fb04b1ad0f9d9a",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/4"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "bdfc77b9f2b2caed9066d682c7c442fa760ee1758dd835faf1effa34e4659186",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "A pounding headache sets in."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "bdfc77b9f2b2caed9066d682c7c442fa760ee1758dd835faf1effa34e4659186",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "A pounding headache sets in."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "bdfc77b9f2b2caed9066d682c7c442fa760ee1758dd835faf1effa34e4659186",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "A pounding headache sets in."
+          }
+        }
+      }
+    },
+    {
+      "id": "b23964edbec6607336c78e96b974db70a4e26b6fee4e4f8423318daec56e0b3b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "234537f2dbee21325295427cda3e7cbe80ab0db79875d07f7f182572cee7b2f2",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/5"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "a5e3062b7cd216db155ebdd3228e8014ae3cbc584e4b1ab1a9eed1f19e4dcaaf",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "The shakes are getting worse."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "a5e3062b7cd216db155ebdd3228e8014ae3cbc584e4b1ab1a9eed1f19e4dcaaf",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "The shakes are getting worse."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "a5e3062b7cd216db155ebdd3228e8014ae3cbc584e4b1ab1a9eed1f19e4dcaaf",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "The shakes are getting worse."
+          }
+        }
+      }
+    },
+    {
+      "id": "459a4562291bbbfb45839575eed20a7698455629f09a796955949ff5c9162fd6",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7bc7ff938e4d1f73cbf6ebac42eface5f5bb569defc97d5aa67279e3d18a7059",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/6"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "12b9e6db58b13c36147df060c905c0f62824318c32193e98e844163995777cc0",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Your vision narrows."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "12b9e6db58b13c36147df060c905c0f62824318c32193e98e844163995777cc0",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "Your vision narrows."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "12b9e6db58b13c36147df060c905c0f62824318c32193e98e844163995777cc0",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Your vision narrows."
+          }
+        }
+      }
+    },
+    {
+      "id": "86e10fd2e8aab3b545829aae77103dd956f397a02b43037129f787f5c17b89c5",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "34dacc88ed04758946fdea4173d5be5ab715584a124ce1d35eba2904a28e3493",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/7"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "30a263577686906c925708c31bc44baf7dd3c74dd176095ff6913e799d08e473",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "A wave of dizziness hits you."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "30a263577686906c925708c31bc44baf7dd3c74dd176095ff6913e799d08e473",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "A wave of dizziness hits you."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "30a263577686906c925708c31bc44baf7dd3c74dd176095ff6913e799d08e473",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "A wave of dizziness hits you."
+          }
+        }
+      }
+    },
+    {
+      "id": "da88b42ac1255da3e0cb18ab75d47d7b95bb85f346db1032e4f39f541f64f2e1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a777b6f322988fd4964a8e50d575a6f03f3494103df7c7b42bec94e989510132",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/8"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "4fb631f399e5cb51e882fecbb863bb8e0aba564abd935f7f7ad4d0305ff9eeae",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You feel sick to your core."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "4fb631f399e5cb51e882fecbb863bb8e0aba564abd935f7f7ad4d0305ff9eeae",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "You feel sick to your core."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "4fb631f399e5cb51e882fecbb863bb8e0aba564abd935f7f7ad4d0305ff9eeae",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "You feel sick to your core."
+          }
+        }
+      }
+    },
+    {
+      "id": "a8f28e0c5364bc4365a6a8d17b481b292e68bbfa3a287e79ac8a3a63be7eb8e6",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "dac20bba63731b0a9ae985a53968784e93982676c904afc0bcfa73d26e09c4a3",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c4361c94ecd5f39a1e1ea8c37f3c44ae5ea0b302db52e01f3dba78a8edc3e159",
+      "status": "translated",
+      "kind": "channel_row",
+      "evidence": {
+        "file": "translations/Nicotine.json",
+        "sha256": "b0eb47bd28f8f3d0c889d00c7a08dd791703bde650f76516077172e9551135a2",
+        "pointer": "/channels/notifications/9"
+      },
+      "classification": {
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "3abcc504785fdc272d9a2b68ea94fc628aea8a315812d6341173d8f5d977b839",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Too many, too fast. You can't stop coughing."
+          }
+        }
+      },
+      "meaning_review": {
+        "status": "reviewed",
+        "subject_sha256": "3abcc504785fdc272d9a2b68ea94fc628aea8a315812d6341173d8f5d977b839",
+        "evidence": {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+          "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+          "excerpt": "Too many, too fast. You can't stop coughing."
+        }
+      },
+      "route": {
+        "status": "static_reviewed",
+        "profile_id": "Nicotine",
+        "channel": "notifications",
+        "output": {
+          "file": "docs/reference-data/Nicotine-0.1.2/Addiction.cs",
+          "sha256": "14c5c12357ae3eda1c1eef52aae29cec276cfb88ff72fa64101b415f85a356fb",
+          "excerpt": "NotificationManager.DisplayMessageNotification(message, important ? ENotificationDurationType.Long : ENotificationDurationType.Default,",
+          "symbol": "Notify"
+        },
+        "registration": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "[\"com.nicotine.client\"] = \"Nicotine\"",
+          "symbol": "Enable"
+        },
+        "loader": {
+          "file": "src/DisplayHooks.cs",
+          "sha256": "8961530fb7cac914ab25e2b470455f53ddcc0477783af649f4f7509e2a77d996",
+          "excerpt": "profiles.Translate(profile, \"notifications\", input, culture)",
+          "symbol": "BeforeNotification"
+        },
+        "review": {
+          "status": "reviewed",
+          "subject_sha256": "3abcc504785fdc272d9a2b68ea94fc628aea8a315812d6341173d8f5d977b839",
+          "evidence": {
+            "file": "docs/records/work-history/Nicotine-0.1.2/R001/translation-review.md",
+            "sha256": "8445057d964b2a028e51b6cff4ebb410f8049bf9634ad87132ac193dc9103568",
+            "excerpt": "Too many, too fast. You can't stop coughing."
+          }
+        }
+      }
+    },
+    {
+      "id": "1eab7d3862978d9cdffc57a194077822807d5e40cbb2e5a9ecee1fa0572220da",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "fb4fc544ca5861eca2e4d08c252afa50f33a560c5b0a8fbe032377877716a034",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9ef8e58dd5623cbcba13fcf0c440eb292800b03585c2e9a534843212adcf94fb",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "073fdc16481ea062b7199747933d522a71b2a7548e86af321a7c716e2cf9f1cc",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "964c57b558c2f72c680da573a8b0a5212fc258073628da85e34ccbc0e4242d92",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "42b9030a64265c31c5ce9dd9c8e5a20072c4fb0ea5b3466f17d9aa6af4a9dfe6",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9e8c8a77802b6f85eb70e5c3120f18519f0d0a61249d08b60e71a75adb623e57",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6d8b9284247a196f782e69ca47920922a8f967fb1195857cce304d23e027aab9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5f18ee1b9591fde6ff280aedb03cbbe0ee8b81e9c67a6d2ded5be0abb4ee1094",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e7ee78e9c04bed05a001952a80584ea76484e393f45e4e0bba009ff13a4cd82d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "db66aa08b919ef69c6db7aad8714221e57e374d5516ea2eaf13e74376396f17e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d965ae79b44fc2ebd81a97a328d63592fe4bcf4a75b266113437d242c869f695",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "82d1f4b23dd66031f3cd50ef625aea5eada3c20d1852795abf3e7937039c1271",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "fc3c8c775be52bc0f396b6585ddc9411874ee3c5e92a28bf58133ce15b22502d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "0beddcd0b3f492e5136ba8af335fed62c5ca5a36262b4bac46721d5f4c219328",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "051f19798fff1ae4b8190bb058c24dfd01c2e6a727600992b0ad2d4809cf50f0",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6b074505144d3401639d29926fa8f02d92038930c1cb22250d061df2228dbc2f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ff745d7b02ae8b64edb665e533e99d19c1561ce6166f0e433d89fe2eddc95568",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7452cbf9ee18ed1364dbfd194f602281e9faa0dedbdefed553910b6f9b5716af",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9782bc14bf136af93ba811f199aca0e5388a3bcff6237bd9eef3830313c39f3c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9c6f1c5ec16884d5f8fc207ee0fd8a447686752ae06dcb471eade58df2d93338",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "010dd02cdce75eca4be7d12fb319b375a7a2cfc59760add9689bb333c53fbcf9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "d275f5ae9514d18d60a06fc7a8e781f1bb409f379ea8dd0d313d4e9ac1039895",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "63a58db58199c4a963a781e705eaa0ecd6330a0ae671ff9dfa20af0a912648ce",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1419dfdae14ee23786dc510e797253b527510c33b1d70b892b93602e4aeab1b8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "8ac9e0cf2107cd432120233260d967346dac19bfe6eed414e3584399f023584b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "0019e40a09a34d24c930b79e5b811823f3f03de4d4903909e45838cb7c300da3",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1db8b20392986017c362627fa24ddd68ace2d029a5421fbbd320b2a418a6bac1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5f0abe27628f10f24831cae3acd91d64cd5d94ca65da2213785ddb60d23509a8",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "8959389a07f00c80c854f71719a793eb8a3457883c90983c90b2b779ff389ef4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "61e6a04fe79f93ad891359ed80ab3c138b331ed2ac7b732ae9fd483860658c72",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ced095d1835b0669f0220dc13e4371f36f38f32ea68ab031a3811fb9e34cfa80",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7f9b9bd39d3fff4d1562e4fc6effc19cd35ebc44117fe1acb0ff4839f191e27f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "df1b67d74d2642f055b3980fb33b48b0a7e71668c1ca6ba9162826a47ecdc95b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "cbfbb3eb8a8f8f9df62822dfa8636a24df85707456b2abcb2f93e68e3139931f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f61478c48490658682aaa604eb32a75157edaf0bc4a753124625ead5f1ef9011",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "1e2b207389bc6c1a1837e0b9c7e570322c032e68bcc6e139e4dfe337da6c8d42",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "64086fb0b0543085932f28d65f02b2b178704e1a6c0941529dbedaad96ded7f7",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5dbe41bb6876157d636beb0daefbb8fc0c5f259d34b60540bd71093af312519f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9fe5725663c3c0dc55581ac3e584a33cc0a46cacbcffd07809a4aac31108921c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "fb055c4931b381a82c20f53375e4649d284e41b730961f4ac6370603c33bac0d",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "f9077cedabb0c5be0e0e169ecf125651e58cb5714e31f09b2b18ad3492e93cd0",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "4253562ead7407e01408ebaacbc613003406bbeed0396cab53d61a9a7bfc63c4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "3f4978b7126302b1a13685bdbe49cf0dcd8ce0f3df2d3c2207fc758f43c990ba",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b7fd42b9f876fa3956772cf55b81e53088d138c632910aacdf79874580c1db25",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "5c60a6aad06c7b8cb763b2cbae7e1f4fc8600dd5bea5f57972a3f9fba164ef9c",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "52635e09bfea2ee6abbe10fdbc94c198d61081861095e4c81874e21d2509c155",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7a675fbe8d64b647c67398aadee24f6fb390b47db1e1dc650fad72da2dd8152f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e38976ae0887cdb48060f0fe2f829e6811317fa16739314cfcee6beb62e7d6d4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7486d113beff051ea97ece9125fb7305c254b773efb28a27ae068fa553894b04",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "309b4dd9cb03cda1a6089f803abde9965d53d940c70b5dc7caa3cbfb98aa11a3",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "343791955decf6d6ae17f77fa3a8ff045673196ee5c23b8ec880f0c3f8dff15e",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "7b3791628666b76f89ff3841f9c8acc07d0e203ad165e76ffac44dda4c613344",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6430e169d230dd687cf8712366ed51dcde1013e17cc490eaaec2b8d710ff55f5",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "569cf49dfb4035341797599a116c80ee2ea61209a509212124248bc7998e6a60",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "9656d5cb33eeab50c43ce81ffad8f7c714c76cfb5ef27563e453e84bae5f5519",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "091a30a48b1131b5c34a533a35716063f26a524648043cb11c33a3e4ad8e7317",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "60cafd2e4091d2cb0b506804c942ae38ad01073e69e654d1a9dc5271c5995ba4",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "65a3dd405fd6847a039c33a743a70cc9204a36dc130b85920e93e04a991c80cf",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "a5f2cb656295ddf3351e19b394701aa6701fea0485ca102e806c0e0051fb5b83",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "87a783651cd9d1cebffe13e61519c0450e14770ad58d3b3dec11f55c9fa8fd05",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "261ab8b280d52dc635e906ee55caa27d6530f06ae9acf7a6c96c786b06b56559",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "55ed45b215649e267ef910abb07f89fd288f2aabb36c21635a70d525ecdc5fa9",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "6eb1f4a72b77d59fbbb915a886d0adf915530206ea09b51deaa3deed437aa65b",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c6ba4385e500976cfedd1169111004c37d99cf812cb75e0c19e44e86b92f9762",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "c92689b3720fc97bb71cf9e9168ff04ec016d0bdf94b9e62a77b6cdbab08d466",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "939c90f9f52b37f3a6004bd3f627ca39b2653be08625ebfc71d0779815bd271a",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "b281c09d21ec90774d2441d795056f8ec1633d9e6586034cc8ffb065f8e1f46f",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "e13cedc1b95a2b20ced59daf6bd3e53ec2512752a5accc0b7c2e407bcc97b847",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ded2569b01088657f39014d2d0c14762aba2abd8901cb8a18534ee585c0010fe",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "2026100a38618081005072291ad9f54957996e14fe829a0646f40f32678a93ca",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "609cc978fcb3bfb2a2ef6807d8fe494c64bd7b2e780b998555ab346b271c1532",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "236bc3edda763828a2246e224c3545ac13885f09bb6524f382df70b35e4cc2ae",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    },
+    {
+      "id": "ca63be6a0e4cbf623f6f82b212eeff0baca9d3d79947aa8358339e39014907e1",
+      "status": "blocked",
+      "reason": "Not in the R001 fixed notification subset; pending later F12/server/candidate review or dynamic expression evidence"
+    }
+  ],
+  "file_reviews": {
+    "nicotine_spt-0.1.2/.gitignore": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/Directory.Build.props": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/Nicotine.sln": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/README.md": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/Addiction.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/Backend.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/CigaretteVisuals.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/LighterRule.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/Models.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/Nicotine.Client.csproj": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/NicotinePlugin.cs": {
+      "status": "reviewed",
+      "subject_sha256": "b168b30bb9245793630f4c204b5a6d54c367c9830011678c47cafaa0c4bb4474",
+      "evidence": {
+        "file": "docs/records/work-history/Nicotine-0.1.2/R002/analysis-and-edit-plan.md",
+        "sha256": "4d2ca04a722d449ea4e6703af1e12eb51c6d00b0eaec94418379d7355f88e69c",
+        "excerpt": "F12 공급 문구"
+      }
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/ObservedSmoke.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/PackEffects.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/Relief.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/SmokeEvents.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Client/SmokePatch.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Server/Nicotine.Server.csproj": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Server/NicotineConfig.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Server/NicotineContext.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Server/NicotineDatabase.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Server/NicotineMetadata.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Server/NicotineRouter.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    },
+    "nicotine_spt-0.1.2/src/Nicotine.Server/NicotineStore.cs": {
+      "status": "pending",
+      "reason": "Source coverage not reviewed"
+    }
+  },
+  "stages": {
+    "documents": {
+      "status": "passed",
+      "evidence": [
+        {
+          "file": "docs/AGENTS.md",
+          "sha256": "7130ac13fb124f92619f3c8b3bb47c660c4bd93e05f3e6512a0dc63388e8f0db",
+          "excerpt": "## 문서 읽기 순서와 역할 — 단일 진입점"
+        },
+        {
+          "file": "docs/모드번역_작업절차.md",
+          "sha256": "da2df02dafd7120e029676a953afbed9dd0922bd2dc26e38e778ea8c0ef504b0",
+          "excerpt": "## 0-A. 매 답변 전 문서 재확인"
+        }
+      ]
+    },
+    "loader": {
+      "status": "passed",
+      "evidence": [
+        {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/analysis-and-edit-plan.md",
+          "sha256": "4d2ca04a722d449ea4e6703af1e12eb51c6d00b0eaec94418379d7355f88e69c",
+          "excerpt": "src/ConfigManagerProfiles.cs"
+        },
+        {
+          "file": "docs/records/work-history/Nicotine-0.1.2/R002/analysis-and-edit-plan.md",
+          "sha256": "4d2ca04a722d449ea4e6703af1e12eb51c6d00b0eaec94418379d7355f88e69c",
+          "excerpt": "Config.Bind(\"General\""
+        }
+      ]
+    },
+    "survey": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "scope": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "workload": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "translation": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "connection": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "reverse": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "regression": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "delivery": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    },
+    "handoff": {
+      "status": "pending",
+      "reason": "R002 F12-only implementation is static; R003 server description, R004 audit and runtime verification remain incomplete."
+    }
+  },
+  "outcomes": {
+    "build": {
+      "status": "not_run",
+      "reason": "dotnet/pwsh/MSBuild unavailable in container; actual C# compilation not performed"
+    },
+    "package": {
+      "status": "not_run",
+      "reason": "Only source ZIP prepared; no installable DLL built"
+    },
+    "game": {
+      "status": "not_run",
+      "reason": "SPT/EFT game environment and required nicotine.bundle not provided; F12 and alerts not rendered in game"
+    }
+  }
+}

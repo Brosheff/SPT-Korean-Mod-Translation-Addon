@@ -1,0 +1,15 @@
+R003 test commands and observed results (Linux; 2026-11-28)
+
+PASS: python -B docs/tools/test_russian_sf_pack_r001.py
+PASS: python -B docs/tools/test_russian_sf_pack_r002.py
+PASS: python -B docs/tools/test_russian_sf_pack_r003.py
+PASS: python -B build/validate_translations.py — 160 profiles, locale 30129
+PASS: python -B build/verify_release.py source — runtime source/F12 checks
+PASS: python -B build/check_csharp_delimiters.py — C# delimiter precheck, not compiler
+PASS: python -B docs/tools/verify_workflow.py documents
+PASS: python -B docs/tools/verify_workflow.py handoff --manifest docs/records/work-history/Russian-SF-Pack-2.0.2/R003/handoff.json --inventory docs/records/work-history/Russian-SF-Pack-2.0.2/R001/inventory.json --original Russian-SF-Pack-2.0.2.zip
+EXPECTED FAIL: same handoff with --require-complete, blocked 20974 and remaining source reviews
+NEGATIVE CHECKS PASS: remove VKS variant / delete ammo technical content / falsely convert SVCh ID source to ORSIS. All deliberately failed the R003 checker using temporary files outside project.
+NOT RUN: dotnet C# actual build (dotnet unavailable); SPT server, WTT actual registration, game UI and feature behavior (runtime unavailable)
+
+Source/profile translated data unchanged. Note: these are static checks; no in-game application claim.

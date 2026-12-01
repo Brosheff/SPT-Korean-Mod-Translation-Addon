@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.hj.improvedtabui",
+  "plugin_name": "Hj's Improved Tab UI",
+  "mod_version": "1.0.0",
+  "categories": [
+    {
+      "source": "1. General",
+      "translation": "1. 일반 설정"
+    },
+    {
+      "source": "2. Tab Visibility",
+      "translation": "2. 탭 표시"
+    },
+    {
+      "source": "3. Tab Keys",
+      "translation": "3. 탭 단축키"
+    },
+    {
+      "source": "4. Radial Menu",
+      "translation": "4. 원형 메뉴"
+    }
+  ],
+  "entries": [
+    {
+      "section": "1. General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Turns the mod on or off. Needs a game restart.",
+      "translation_display_name": "활성화",
+      "translation_description": "모드를 켜거나 끕니다. 변경 사항을 적용하려면 게임을 다시 시작해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Open Tab Navigator",
+      "source_display_name": "Open Tab Navigator",
+      "source_description": "Opens the Tab Navigator window on the inventory screen.",
+      "translation_display_name": "탭 탐색 창 열기",
+      "translation_description": "인벤토리 화면에서 탭 탐색 창을 엽니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Previous Tab",
+      "source_display_name": "Previous Tab",
+      "source_description": "Goes to the tab on the left. Clear it to turn it off.",
+      "translation_display_name": "이전 탭",
+      "translation_description": "왼쪽 탭으로 이동합니다. 단축키를 해제하면 이 기능이 꺼집니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Next Tab",
+      "source_display_name": "Next Tab",
+      "source_description": "Goes to the tab on the right. Clear it to turn it off.",
+      "translation_display_name": "다음 탭",
+      "translation_description": "오른쪽 탭으로 이동합니다. 단축키를 해제하면 이 기능이 꺼집니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Show Key Buttons",
+      "source_display_name": "Show Key Buttons",
+      "source_description": "Shows the Previous / Next Tab keys as buttons at the ends of the tab bar.",
+      "translation_display_name": "탭 이동 단축키 버튼 표시",
+      "translation_description": "탭 바의 양쪽 끝에 이전 탭 및 다음 탭 단축키를 버튼으로 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Show Keys On Tabs",
+      "source_display_name": "Show Keys On Tabs",
+      "source_description": "Shows each tab's key in front of its icon.",
+      "translation_display_name": "탭에 단축키 표시",
+      "translation_description": "각 탭의 아이콘 앞에 해당 탭의 단축키를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Fit Names Next To Keys",
+      "source_display_name": "Fit Names Next To Keys",
+      "source_description": "Makes the tabs a bit wider so every name fits next to its key.",
+      "translation_display_name": "단축키 옆에 탭 이름 맞춤",
+      "translation_description": "단축키 옆에 이름 전체가 들어가도록 탭의 너비를 조금 늘립니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Scroll Long Names",
+      "source_display_name": "Scroll Long Names",
+      "source_description": "Names that don't fit keep scrolling back and forth.",
+      "translation_display_name": "긴 탭 이름 자동 스크롤",
+      "translation_description": "공간에 다 들어가지 않는 탭 이름이 좌우로 계속 스크롤됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Scroll Long Names On Hover",
+      "source_display_name": "Scroll Long Names On Hover",
+      "source_description": "Names that don't fit scroll while you hover the tab.",
+      "translation_display_name": "마우스를 올리면 긴 이름 스크롤",
+      "translation_description": "공간에 다 들어가지 않는 탭 이름은 마우스를 해당 탭에 올려 두면 스크롤됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Scroll Speed",
+      "source_display_name": "Scroll Speed",
+      "source_description": "How far one mouse wheel notch scrolls the tab bar. 30 = Trader Scrolling.",
+      "translation_display_name": "탭 바 스크롤 거리",
+      "translation_description": "마우스 휠을 한 칸 돌릴 때 탭 바가 이동하는 거리입니다. 30은 Trader Scrolling의 설정값과 같습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Tab Visibility",
+      "key": "Tab Order",
+      "source_display_name": "Tab Order",
+      "source_description": "The tab order. Set it in the Tab Navigator window. Empty = the game's order.",
+      "translation_display_name": "탭 순서",
+      "translation_description": "탭 순서를 지정합니다. 탭 탐색 창에서 설정하세요. 비워 두면 게임의 기본 순서를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Tab Keys",
+      "key": "Tab Keys Work In Raid",
+      "source_display_name": "Tab Keys Work In Raid",
+      "source_description": "Lets the tab keys open the inventory in raid. They always work while it is open.",
+      "translation_display_name": "레이드 중 탭 단축키 사용",
+      "translation_description": "레이드 중에도 탭 단축키로 인벤토리를 열 수 있습니다. 인벤토리가 열려 있는 동안에는 항상 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Radial Menu",
+      "key": "Enable Radial Menu",
+      "source_display_name": "Enable Radial Menu",
+      "source_description": "Hold a key to pick a tab from a wheel.",
+      "translation_display_name": "원형 메뉴 활성화",
+      "translation_description": "키를 누르고 있는 동안 원형 메뉴에서 탭을 선택할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Radial Menu",
+      "key": "Hold Key",
+      "source_display_name": "Hold Key",
+      "source_description": "Hold to show the wheel, let go to open the tab you point at. Mouse3 = back side button.",
+      "translation_display_name": "원형 메뉴 호출 키",
+      "translation_description": "키를 누르고 있으면 원형 메뉴가 나타나고, 놓으면 가리키는 탭이 열립니다. Mouse3는 마우스 뒤쪽 측면 버튼입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Radial Menu",
+      "key": "Slots Per Wheel",
+      "source_display_name": "Slots Per Wheel",
+      "source_description": "How many tabs fit on one wheel.",
+      "translation_display_name": "원형 메뉴당 슬롯 수",
+      "translation_description": "원형 메뉴 하나에 배치할 수 있는 탭 수입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Radial Menu",
+      "key": "Wheel Layout",
+      "source_display_name": "Wheel Layout",
+      "source_description": "The wheel layout. Set it in the WHEEL page of the window. Empty = every tab in bar order.",
+      "translation_display_name": "원형 메뉴 구성",
+      "translation_description": "원형 메뉴의 탭 구성을 지정합니다. 탭 탐색 창의 휠 페이지에서 설정하세요. 비워 두면 탭 바에 표시된 모든 탭을 순서대로 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Radial Menu",
+      "key": "Mouse Sensitivity",
+      "source_display_name": "Mouse Sensitivity",
+      "source_description": "How far the mouse has to move to pick a tab.",
+      "translation_display_name": "마우스 감도",
+      "translation_description": "탭을 선택하기 위해 마우스를 움직여야 하는 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Radial Menu",
+      "key": "Smoothing",
+      "source_display_name": "Smoothing",
+      "source_description": "How fast the highlight follows the mouse.",
+      "translation_display_name": "선택 강조 표시 반응 속도",
+      "translation_description": "선택한 탭의 강조 표시가 마우스 움직임을 따라가는 속도입니다.",
+      "values": []
+    }
+  ],
+  "dynamic_tab_rules": [
+    {
+      "section": "2. Tab Visibility",
+      "source_description": "Shows this tab on the tab bar.",
+      "translation_description": "탭 바에 이 탭을 표시합니다.",
+      "source_mod_suffix": " (mod)",
+      "translation_mod_suffix": " (모드)"
+    },
+    {
+      "section": "3. Tab Keys",
+      "source_description": "Opens this tab. Empty = no key.",
+      "translation_description": "이 탭을 엽니다. 비워 두면 단축키를 사용하지 않습니다.",
+      "source_mod_suffix": " (mod)",
+      "translation_mod_suffix": " (모드)"
+    }
+  ]
+}

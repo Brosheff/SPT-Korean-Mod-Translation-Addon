@@ -1,0 +1,27 @@
+{
+  "archive_input": "SPT-Korean-Mod-Translation-Addon-v1.0.7-SankeseArms-R004-Source.zip",
+  "original_source": "SankeseArms-main.zip",
+  "source_F12_rows_checked": 7,
+  "enum_choice_display_values_checked": 3,
+  "source_English_lemma_guards_checked": 7,
+  "source_descriptions_checked": 7,
+  "existing_Sankese_item_source_rows": 384,
+  "existing_Sankese_quest_source_rows": 20,
+  "existing_translation_profiles_unchanged": 8,
+  "F12_profile_count_total": 162,
+  "tests": {
+    "build/validate_translations.py": "passed",
+    "build/verify_release.py source": "passed",
+    "build/audit_locale_integrity.py": "passed",
+    "docs/tools/verify_workflow.py documents": "passed",
+    "docs/tools/verify_workflow.py handoff (schema 2)": "passed, ongoing candidates remain",
+    "docs/tools/verify_workflow.py handoff --require-complete": "failed as expected: 5500+ pending/blocked source candidate or file reviews",
+    "archive_base_content_comparison": "passed: no missing, only 4 expected changed existing files"
+  },
+  "runtime": {
+    "dotnet_compile": "not_run, .NET CLI unavailable",
+    "game_F12": "not_run, SPT game not available",
+    "real_installed_distribution": "not_run, source ZIP only"
+  },
+  "limits": "Static verification does not assert F12 visual output or runtime persistence."
+}

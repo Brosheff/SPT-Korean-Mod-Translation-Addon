@@ -18,6 +18,8 @@ namespace SPT.ModKoreanAddon
     internal static class SmallUiLiteralHooks
     {
         private const string Channel = "small_ui";
+        private const string WttCagProfileId = "com.wtt.cag";
+        private const string WttCagAssemblyName = "WTT-CAG";
         private const string ArenaProfileId = "com.maschine.ArenaMode";
         private const string ArenaAssemblyName = "maschine-ArenaMode.Client";
         private const string CotiProfileId = "mod_3b2b877cc80c";
@@ -294,6 +296,14 @@ namespace SPT.ModKoreanAddon
             // The variant count is concatenated by LateUpdate; translate its trailing caption only.
             new Target(AishiWardrobeProfileId, AishiWardrobeAssemblyName, "AishiKeys.AishiWardrobeView", "LateUpdate", 0),
             new Target(AishiWardrobeProfileId, AishiWardrobeAssemblyName, "AishiKeys.AishiWardrobeView", "CreateBack", 3),
+            // Aishi 2.0.7: exact original Harmony postfix owners. Only displayed literals:
+            // charged helmet name suffix and stash-only tape context menu caption.
+            // Never alter item state, the "aishi_change_tape" action ID, or the EFT getters.
+            new Target(AishiWardrobeProfileId, AishiWardrobeAssemblyName, "AishiKeys.AishiHammerheadStatus", "Postfix", 2),
+            new Target(AishiWardrobeProfileId, AishiWardrobeAssemblyName, "AishiKeys.AishiTapeConversion", "Postfix", 2),
+            // Aishi 2.0.7 context-menu action: translate its display literal only.
+            // Do not translate the `aishi_reveal_properties` interaction ID or click callback.
+            new Target(AishiWardrobeProfileId, AishiWardrobeAssemblyName, "AishiKeys.AishiRevealPropertiesMenu", "Postfix", 2),
             // ISB SOF 2.0.2: Portuguese tooltip fallbacks in the exact Labs selector update.
             new Target(IsbSfProfileId, IsbSubtitleAssemblyName, "ISBSSOFExtra.LabsVariantMenu", "UpdateButton", 0),
             // ISB SOF 2.0.2 Fika mismatch warning: exact visible notification literal.
@@ -487,9 +497,18 @@ namespace SPT.ModKoreanAddon
                 .ToDictionary(g => g.Key, g => g.First(), StringComparer.OrdinalIgnoreCase);
 
             var total = 0;
+            if (profiles.HasRules(WttCagProfileId, Channel) &&
+                assemblies.TryGetValue(WttCagAssemblyName, out var cagAssembly))
+                total += PatchWttCagHud(cagAssembly);
+
             if (profiles.HasRules(AishiWardrobeProfileId, Channel) &&
                 assemblies.TryGetValue(AishiWardrobeAssemblyName, out var aishiAssembly))
+            {
                 total += PatchAishiWardrobeLabels(aishiAssembly);
+                total += PatchAishiTapeOptions(aishiAssembly);
+                total += PatchAishiPlaylistErrorLabel(aishiAssembly);
+                total += PatchAishiAnomalyWarning(aishiAssembly);
+            }
 
             if (profiles.HasRules(BackpackSlotProfileId, Channel) &&
                 assemblies.TryGetValue(BackpackSlotAssemblyName, out var backpackAssembly))
@@ -595,6 +614,7 @@ namespace SPT.ModKoreanAddon
 
         internal static void Disable()
         {
+            WttCagHudText.RestoreAll();
             ArenaModeUiHooks.Disable();
             ManimalTerminalUiHooks.Disable();
             lock (Gate)
@@ -867,7 +887,8 @@ namespace SPT.ModKoreanAddon
                 // Skipper can load after our initial scan; keep its hooks eligible
                 // for the same exact-target late-load registration.
                 var isSkipper = string.Equals(assemblyName, "terkoiz-skipper", StringComparison.OrdinalIgnoreCase);
-                if (!isSkipper && !isDoomArcade && !isQuartermaster && !isArmorExpert && !isIsbNotifier && !isIsbSubtitle && !isAishiWardrobe && !isUnderFire && !isArenaMode && !isManimalTerminal && !isBackpackSlot && !isRippersCasino && !isTransmog && !isFiveModPlate && !isFiveModForecast) return;
+                var isWttCag = string.Equals(assemblyName, WttCagAssemblyName, StringComparison.OrdinalIgnoreCase);
+                if (!isWttCag && !isSkipper && !isDoomArcade && !isQuartermaster && !isArmorExpert && !isIsbNotifier && !isIsbSubtitle && !isAishiWardrobe && !isUnderFire && !isArenaMode && !isManimalTerminal && !isBackpackSlot && !isRippersCasino && !isTransmog && !isFiveModPlate && !isFiveModForecast) return;
 
                 EditableProfiles data;
                 lock (Gate)
@@ -875,6 +896,12 @@ namespace SPT.ModKoreanAddon
                     if (!enabled || harmony == null || profiles == null) return;
                     if (earlyUnderFireOnly && !isUnderFire) return;
                     data = profiles;
+                }
+
+                if (isWttCag)
+                {
+                    if (data.HasRules(WttCagProfileId, Channel)) PatchWttCagHud(assembly);
+                    return;
                 }
 
                 if (isManimalTerminal)
@@ -909,7 +936,12 @@ namespace SPT.ModKoreanAddon
                     PatchFiveModRadar(assembly);
                 }
                 if (isAishiWardrobe && data.HasRules(AishiWardrobeProfileId, Channel))
+                {
                     PatchAishiWardrobeLabels(assembly);
+                    PatchAishiTapeOptions(assembly);
+                    PatchAishiPlaylistErrorLabel(assembly);
+                    PatchAishiAnomalyWarning(assembly);
+                }
 
                 // PatchTarget and PatchedMethods share the same duplicate guard as
                 // startup registration, so an assembly seen twice is not repatched.
@@ -1253,9 +1285,237 @@ namespace SPT.ModKoreanAddon
             }
         }
 
+        // Aishi 2.0.7: playlist creation catches AishiMusicLibrary.Create's four
+        // fixed exception messages, appends them to the already-localized status
+        // prefix and AishiMusicPanel.Update writes the completed text to _status.
+        // Localize only that final TMP label. Never modify the exception object,
+        // folder validation, path, return value, or source-owned cached status.
+        private static readonly string[] AishiPlaylistCreationErrors =
+        {
+            "Use a folder name of 1–64 characters without path separators or reserved names.",
+            "Invalid playlist folder.",
+            "A file or playlist with this name already exists.",
+            "Limit of 200 playlist folders reached."
+        };
+
+        private static int PatchAishiPlaylistErrorLabel(Assembly assembly)
+        {
+            var type = assembly?.GetType("AishiKeys.AishiMusicPanel", false);
+            var method = type?.GetMethod("Update", BindingFlags.Instance | BindingFlags.NonPublic,
+                null, Type.EmptyTypes, null);
+            var statusField = type?.GetField("_status", BindingFlags.Instance | BindingFlags.NonPublic);
+            if (method == null || method.ReturnType != typeof(void) ||
+                statusField == null || !typeof(TMP_Text).IsAssignableFrom(statusField.FieldType))
+                return 0;
+            return PatchAdditionalDisplayMethod(method, nameof(AfterAishiPlaylistErrorLabel), false);
+        }
+
+        private static void AfterAishiPlaylistErrorLabel(object __instance)
+        {
+            if (__instance == null || profiles == null || !LocaleMode.IsKoreanMode()) return;
+            try
+            {
+                var statusField = __instance.GetType().GetField("_status",
+                    BindingFlags.Instance | BindingFlags.NonPublic);
+                var statusLabel = statusField?.GetValue(__instance) as TMP_Text;
+                if (statusLabel == null) return;
+                var visible = statusLabel.text;
+                if (string.IsNullOrEmpty(visible)) return;
+                const string originalPrefix = "Cannot create playlist: ";
+                const string koreanPrefix = "재생 목록을 만들 수 없습니다: ";
+                var prefix = visible.StartsWith(koreanPrefix, StringComparison.Ordinal)
+                    ? koreanPrefix : visible.StartsWith(originalPrefix, StringComparison.Ordinal)
+                    ? originalPrefix : null;
+                if (prefix == null) return;
+                var error = visible.Substring(prefix.Length);
+                if (!AishiPlaylistCreationErrors.Contains(error, StringComparer.Ordinal) ||
+                    !profiles.CanTranslate(AishiWardrobeProfileId, Channel, error)) return;
+                var translated = profiles.Translate(AishiWardrobeProfileId, Channel, error,
+                    LocaleMode.CurrentCulture());
+                if (!string.Equals(error, translated, StringComparison.Ordinal))
+                    statusLabel.text = prefix + translated;
+            }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("aishi-music-playlist-status", () =>
+                    "Aishi playlist status label preserved: " + ex.Message);
+            }
+        }
+
+        // Aishi 2.0.7: Reveal(Item) is async void: the actual warning display calls
+        // are in its compiler-generated IAsyncStateMachine.MoveNext, not in Reveal's
+        // wrapper. Patch only the verified state machine for that exact method.
+        // This wraps the string immediately before Aishi's TWO notification calls,
+        // preserving all exceptions, server responses, logs, validation and callbacks.
+        private static readonly HashSet<string> AishiAnalysisErrors = new HashSet<string>(StringComparer.Ordinal)
+        {
+            "The inventory session is not ready. Try again.",
+            "Equip the analyser in a special slot.",
+            "The analyser has no charges remaining.",
+            "The server rejected the analysis.",
+            "Invalid analysis response.",
+            "Invalid anomaly.",
+            "Invalid analyser charges.",
+            "The active inventory is unavailable.",
+            "The active profile changed. Try again.",
+            "The anomaly is no longer in your inventory.",
+            "Profile saving failed; analysis was not charged."
+        };
+
+        private static int PatchAishiAnomalyWarning(Assembly assembly)
+        {
+            var type = assembly?.GetType("AishiKeys.AnomalyRevealClient", false);
+            if (type == null) return 0;
+            var candidates = type.GetMethods(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic)
+                .Where(method => method.Name == "Reveal" && method.ReturnType == typeof(void) &&
+                    method.GetParameters().Length == 1 &&
+                    method.GetParameters()[0].ParameterType.FullName == "EFT.InventoryLogic.Item").ToArray();
+            if (candidates.Length != 1) return 0;
+            var stateMachine = candidates[0].GetCustomAttribute<AsyncStateMachineAttribute>()?.StateMachineType;
+            if (stateMachine == null || !typeof(IAsyncStateMachine).IsAssignableFrom(stateMachine)) return 0;
+            var moveNextCandidates = stateMachine.GetMethods(BindingFlags.Instance | BindingFlags.Public |
+                BindingFlags.NonPublic | BindingFlags.DeclaredOnly)
+                .Where(method => method.Name == "MoveNext" && method.ReturnType == typeof(void) &&
+                    method.GetParameters().Length == 0).ToArray();
+            if (moveNextCandidates.Length != 1) return 0;
+            var moveNext = moveNextCandidates[0];
+            lock (Gate)
+            {
+                if (!enabled || harmony == null || !PatchedMethods.Add(moveNext)) return 0;
+            }
+            try
+            {
+                harmony.Patch(moveNext, transpiler: new HarmonyMethod(typeof(SmallUiLiteralHooks)
+                    .GetMethod(nameof(TranslateAishiAnomalyWarningCalls),
+                        BindingFlags.Static | BindingFlags.NonPublic)));
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                lock (Gate) PatchedMethods.Remove(moveNext);
+                SPT.EditableTranslations.MinimalLog.WarnOnce("aishi-analysis-warning-hook", () =>
+                    "Aishi analysis notification translation skipped: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static bool IsAishiWarningCall(CodeInstruction instruction)
+        {
+            if (instruction.opcode != OpCodes.Call || !(instruction.operand is MethodInfo method) ||
+                !method.IsStatic || method.Name != "DisplayWarningNotification" ||
+                method.DeclaringType?.FullName != "EFT.Communications.NotificationManager" ||
+                method.ReturnType != typeof(void)) return false;
+            var parameters = method.GetParameters();
+            return parameters.Length == 1 && parameters[0].ParameterType == typeof(string);
+        }
+
+        private static IEnumerable<CodeInstruction> TranslateAishiAnomalyWarningCalls(
+            IEnumerable<CodeInstruction> instructions)
+        {
+            var codes = instructions.ToList();
+            // Aishi's original Reveal state machine has one success notification
+            // and one error notification; refuse a changed or ambiguous IL contract.
+            if (codes.Count(IsAishiWarningCall) != 2)
+                throw new InvalidOperationException("Aishi Reveal notification call shape changed.");
+            var displayOnly = typeof(SmallUiLiteralHooks).GetMethod(
+                nameof(TranslateAishiAnomalyWarningForDisplay), BindingFlags.Static | BindingFlags.NonPublic);
+            foreach (var code in codes)
+            {
+                if (IsAishiWarningCall(code))
+                    yield return new CodeInstruction(OpCodes.Call, displayOnly)
+                        .MoveLabelsFrom(code).MoveBlocksFrom(code);
+                yield return code;
+            }
+        }
+
+        private static string TranslateAishiAnomalyWarningForDisplay(string message)
+        {
+            if (string.IsNullOrEmpty(message) || profiles == null || !LocaleMode.IsKoreanMode() ||
+                !AishiAnalysisErrors.Contains(message)) return message;
+            try
+            {
+                if (!profiles.CanTranslate(AishiWardrobeProfileId, Channel, message)) return message;
+                return profiles.Translate(AishiWardrobeProfileId, Channel, message,
+                    LocaleMode.CurrentCulture());
+            }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("aishi-analysis-warning-translate", () =>
+                    "Aishi analysis error message kept unchanged: " + ex.Message);
+                return message;
+            }
+        }
+
         // Aishi 2.0.5: source-audited AishiWardrobeView.LateUpdate only.
         // Its Row objects retain the original strings while LateUpdate replaces visible
         // names with cached row.Name / row.Family, so patch AFTER that method writes TMP.
+        // Aishi 2.0.7 tape picker: AishiTapeConversion.Open creates fresh display-only
+        // TapeOption objects from MagazineVariants.json and passes them to this method.
+        // Translate only the Label field used for the context menu's visible option text;
+        // do not touch option.Select, Color, Selected, index/TagColor or source JSON.
+        private static int PatchAishiTapeOptions(Assembly assembly)
+        {
+            var type = assembly?.GetType("AishiKeys.AishiTapeMenu", false);
+            var optionType = assembly?.GetType("AishiKeys.TapeOption", false);
+            if (type == null || optionType == null) return 0;
+            var method = type.GetMethods(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
+                .FirstOrDefault(m => m.Name == "Open" && m.ReturnType == typeof(void) &&
+                    m.GetParameters().Length == 3 &&
+                    m.GetParameters()[0].ParameterType == typeof(string) &&
+                    m.GetParameters()[1].ParameterType == optionType.MakeArrayType() &&
+                    m.GetParameters()[2].ParameterType == typeof(TMP_FontAsset));
+            if (method == null || optionType.GetField("Label", BindingFlags.Public | BindingFlags.NonPublic |
+                    BindingFlags.Instance)?.FieldType != typeof(string)) return 0;
+            lock (Gate)
+            {
+                if (!enabled || harmony == null || !PatchedMethods.Add(method)) return 0;
+            }
+            try
+            {
+                harmony.Patch(method, prefix: new HarmonyMethod(typeof(SmallUiLiteralHooks).GetMethod(
+                    nameof(BeforeAishiTapeOptions), BindingFlags.Static | BindingFlags.NonPublic)));
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                lock (Gate) PatchedMethods.Remove(method);
+                SPT.EditableTranslations.MinimalLog.WarnOnce("aishi-tape-option-hook", () =>
+                    "Aishi tape option display hook skipped: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static void BeforeAishiTapeOptions(object[] __args)
+        {
+            if (profiles == null || !LocaleMode.IsKoreanMode() || __args == null || __args.Length != 3)
+                return;
+            var options = __args[1] as Array;
+            if (options == null || options.Length == 0) return;
+            try
+            {
+                var labelField = options.GetType().GetElementType()?.GetField("Label",
+                    BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+                if (labelField == null || labelField.FieldType != typeof(string)) return;
+                foreach (var option in options)
+                {
+                    if (option == null) continue;
+                    var source = labelField.GetValue(option) as string;
+                    if (string.IsNullOrEmpty(source) ||
+                        !profiles.CanTranslate(AishiWardrobeProfileId, Channel, source)) continue;
+                    var translated = profiles.Translate(AishiWardrobeProfileId, Channel, source,
+                        LocaleMode.CurrentCulture());
+                    if (!string.Equals(source, translated, StringComparison.Ordinal))
+                        labelField.SetValue(option, translated);
+                }
+            }
+            catch (Exception ex)
+            {
+                // Translation must not prevent the original picker/click callbacks from running.
+                SPT.EditableTranslations.MinimalLog.WarnOnce("aishi-tape-option-translate", () =>
+                    "Aishi tape option labels kept where translation failed: " + ex.Message);
+            }
+        }
+
         private static int PatchAishiWardrobeLabels(Assembly assembly)
         {
             var type = assembly?.GetType("AishiKeys.AishiWardrobeView", false);
@@ -2664,6 +2924,47 @@ namespace SPT.ModKoreanAddon
             patched += PatchExactPrefix(assembly, type, pads[0], nameof(BeforeCotiDpadPad));
             patched += PatchExactPrefix(assembly, type, pairs[0], nameof(BeforeCotiDpadPair));
             return patched;
+        }
+
+        // WTT-CAG 1.1.0: only the final legacy Text writer, not the thermal mode state or log.
+        private static int PatchWttCagHud(Assembly assembly)
+        {
+            try
+            {
+                var version = assembly.GetName().Version;
+                if (version == null || version.Major != 1 || version.Minor != 1 || version.Build != 0) return 0;
+                var type = assembly.GetType("WTT_CAG.Client.Content.Thermals.Fusion.FusionThermalHud", false);
+                if (type == null) return 0;
+                var method = type.GetMethod("SetText", BindingFlags.Static | BindingFlags.NonPublic,
+                    null, new[] { typeof(UnityEngine.UI.Text), typeof(string) }, null);
+                if (method == null || method.ReturnType != typeof(void)) return 0;
+                return PatchExactPrefix(assembly, type, method, nameof(BeforeWttCagHudText));
+            }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("wtt-cag:hud-install", () => "CAG HUD hook skipped: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static void BeforeWttCagHudText(UnityEngine.UI.Text __0, ref string __1)
+        {
+            if (profiles == null || __0 == null || string.IsNullOrEmpty(__1)) return;
+            try
+            {
+                var name = __0.gameObject.name;
+                // Restrict each fixed source to the label that receives it in the original Update.
+                bool isMode = name == "Mode" && (__1 == "WHITE HOT" || __1 == "BLACK HOT" ||
+                    __1 == "OUTLINE" || __1 == "TRACE" || __1 == "EDGE DETECT" || __1 == "I2 ONLY");
+                bool isRta = name == "RtaStatus" && (__1 == "RTA LINKED" || __1 == "RTA NO LINK");
+                if (!isMode && !isRta) return;
+                var translated = profiles.Translate(WttCagProfileId, Channel, __1);
+                __1 = WttCagHudText.Prepare(__0, __1, translated);
+            }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("wtt-cag:hud-text", () => "CAG HUD translation skipped: " + ex.Message);
+            }
         }
 
         private static int PatchExactPrefix(Assembly assembly, Type type, MethodInfo method, string prefixName)

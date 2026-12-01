@@ -1,0 +1,83 @@
+{
+  "source_archive": "93R-Migration-r4-1-6.zip",
+  "source_archive_sha256": "8e536ca998d29ddfcf7fb5e67ad94d17261b6f8ba853749ca3b939531b1613ba",
+  "confirmed_mod_guid": "com.zincropes.beretta93r",
+  "release_version": "1.1.3",
+  "previous_profile_version": "1.1.2",
+  "baseline_locale_rows": 24,
+  "new_rows": 6,
+  "rows": [
+    {
+      "id": "3293f0a8287d4ab48682b517",
+      "field": "Name",
+      "key": "3293f0a8287d4ab48682b517 Name",
+      "source": "93R SM M9 Optic Plate",
+      "translation": "93R SM M9 조준경 장착판",
+      "status": "translated",
+      "source_file": "93r-migration/db/CustomItems/templates.json",
+      "service": "WTTServerCommonLib.CustomItemServiceExtended.CreateCustomItems",
+      "display": "SPT global locale",
+      "game_verified": false
+    },
+    {
+      "id": "3293f0a8287d4ab48682b517",
+      "field": "ShortName",
+      "key": "3293f0a8287d4ab48682b517 ShortName",
+      "source": "93R SM M9",
+      "translation": "93R SM M9",
+      "status": "source_kept",
+      "source_file": "93r-migration/db/CustomItems/templates.json",
+      "service": "WTTServerCommonLib.CustomItemServiceExtended.CreateCustomItems",
+      "display": "SPT global locale",
+      "game_verified": false
+    },
+    {
+      "id": "3293f0a8287d4ab48682b517",
+      "field": "Description",
+      "key": "3293f0a8287d4ab48682b517 Description",
+      "source": "A Beretta 93R optic plate supporting the proven SM M9 mount family.",
+      "translation": "베레타 93R에 사용하는 조준경 장착판으로, 검증된 SM M9 마운트 계열을 지원합니다.",
+      "status": "translated",
+      "source_file": "93r-migration/db/CustomItems/templates.json",
+      "service": "WTTServerCommonLib.CustomItemServiceExtended.CreateCustomItems",
+      "display": "SPT global locale",
+      "game_verified": false
+    },
+    {
+      "id": "727645411b11fbde71515ecb",
+      "field": "Name",
+      "key": "727645411b11fbde71515ecb Name",
+      "source": "93R SM 220-239 Optic Plate",
+      "translation": "93R SM 220-239 조준경 장착판",
+      "status": "translated",
+      "source_file": "93r-migration/db/CustomItems/templates.json",
+      "service": "WTTServerCommonLib.CustomItemServiceExtended.CreateCustomItems",
+      "display": "SPT global locale",
+      "game_verified": false
+    },
+    {
+      "id": "727645411b11fbde71515ecb",
+      "field": "ShortName",
+      "key": "727645411b11fbde71515ecb ShortName",
+      "source": "93R SM220",
+      "translation": "93R SM220",
+      "status": "source_kept",
+      "source_file": "93r-migration/db/CustomItems/templates.json",
+      "service": "WTTServerCommonLib.CustomItemServiceExtended.CreateCustomItems",
+      "display": "SPT global locale",
+      "game_verified": false
+    },
+    {
+      "id": "727645411b11fbde71515ecb",
+      "field": "Description",
+      "key": "727645411b11fbde71515ecb Description",
+      "source": "A Beretta 93R optic plate supporting the proven SM 220-239 mount family and ACRO.",
+      "translation": "베레타 93R에 사용하는 조준경 장착판으로, 검증된 SM 220-239 마운트 계열과 ACRO를 지원합니다.",
+      "status": "translated",
+      "source_file": "93r-migration/db/CustomItems/templates.json",
+      "service": "WTTServerCommonLib.CustomItemServiceExtended.CreateCustomItems",
+      "display": "SPT global locale",
+      "game_verified": false
+    }
+  ]
+}

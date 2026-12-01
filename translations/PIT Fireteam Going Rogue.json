@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "xyz.pit.fireteam.goingrogue",
+  "mod_name": "PitFireTeam Going Rogue",
+  "mod_version": "1.0.1",
+  "channels": {
+    "locale": [
+      {
+        "key": "67768ec3fa281ca31708b190",
+        "source": "Eliminate 5 targets on Woods while teamed up with Knight",
+        "translation": "나이트와 함께 삼림에서 적 5명 처치",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67768f38fa281ca31708b194",
+        "source": "Eliminate 5 targets on Shoreline while teamed up with Knight",
+        "translation": "나이트와 함께 해안선에서 적 5명 처치",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6776900dfa281ca31708b198",
+        "source": "Eliminate 5 targets on Lighthouse while teamed up with Knight",
+        "translation": "나이트와 함께 등대에서 적 5명 처치",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67769052fa281ca31708b19c",
+        "source": "When Knight accompanies you on Woods, Shoreline or Lighthouse, both of you must survive. KIA, Left the Action or MIA fails this task only in raids with Knight.",
+        "translation": "나이트가 삼림, 해안선 또는 등대에서 동행하는 경우 두 사람 모두 생존해야 합니다. 나이트가 동행한 레이드에서만 사망(KIA), 레이드 이탈 또는 실종(MIA) 시 이 임무가 실패합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6776926bfa281ca31708b1a2",
+        "source": "Help Knight eliminate 8 targets at the Scav Base on Customs",
+        "translation": "나이트를 도와 세관의 스캐브 기지에서 적 8명 처치",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "677fea2ff539f6d923006705",
+        "source": "Knight must survive. KIA, Left the Action or MIA on Customs fails this task.",
+        "translation": "나이트가 생존해야 합니다. 세관에서 사망(KIA), 레이드 이탈 또는 실종(MIA) 시 이 임무가 실패합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "friendlypmc-knight-competition description",
+        "source": "What's up, fish? I see you working your way to the top, shooting, looting, reaping and tearing. But do you actually have what it takes to run with the big dogs? Let's find out. How about you and me team up and do a couple of runs? A little competition, see who can stack the most. You in?\n\nYou must personally eliminate 5 targets on each of Woods, Shoreline and Lighthouse while teamed up with Knight. He must be alive and within 80 metres of you when you make each kill. You cannot leave him in one spot while you go hunting elsewhere; only your own kills with Knight nearby count.\n\nKnight automatically joins you only when you enter one of these maps alone as a PMC, with this quest active and that map's objective unfinished. Once you complete a map's objective, he no longer automatically joins you there for this quest.\n\nIf Knight accompanies you on one of these quest maps, both of you must survive. If either of you dies, the quest fails. Dying in a raid without Knight does not fail this quest.",
+        "translation": "잘 지내냐, 신참? 총도 쏘고, 물건도 털고, 사방을 휩쓸면서 차근차근 올라오는 건 봤다. 그런데 진짜 거물들과 어울릴 실력도 있나? 한번 확인해 보자고. 나랑 한 팀이 돼서 레이드 몇 번 뛰는 건 어때? 누가 더 많이 해치우나 가볍게 겨뤄 보자. 할 거냐?\n\n나이트와 한 팀을 이뤄 삼림, 해안선, 등대에서 각각 적 5명을 직접 처치해야 합니다. 처치 순간 나이트는 살아 있어야 하며 플레이어와의 거리가 80m 이내여야 합니다. 나이트를 한곳에 남겨 두고 멀리 가서 적을 사냥할 수는 없습니다. 나이트가 가까이 있을 때 플레이어가 직접 처치한 적만 집계됩니다.\n\n이 퀘스트가 진행 중이고 해당 지역의 목표가 미완료인 상태에서 PMC로 혼자 해당 지역에 진입할 때에만 나이트가 자동으로 합류합니다. 특정 지역의 목표를 완료하면, 이후 그 지역에는 이 퀘스트를 위해 자동으로 동행하지 않습니다.\n\n나이트가 퀘스트 대상 지역에 동행했다면 두 사람 모두 생존해야 합니다. 둘 중 하나라도 사망하면 퀘스트가 실패합니다. 나이트 없이 진행한 레이드에서 사망한 경우에는 이 퀘스트가 실패하지 않습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "friendlypmc-knight-competition failMessageText",
+        "source": "Come on man, I have faith in you. Let's do this, let's show them what you are made of.",
+        "translation": "이봐, 난 널 믿는다고. 자, 가서 네 실력이 어떤지 보여 주자.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-competition name",
+        "source": "Who let the dogs out?",
+        "translation": "누가 개들을 풀었나?",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "friendlypmc-knight-competition note",
+        "source": "Only your kills count, with Knight alive within 80 m. When he accompanies you on a quest map, both of you must survive.",
+        "translation": "나이트가 살아 있고 80m 이내에 있을 때 플레이어가 직접 처치한 적만 집계됩니다. 나이트가 퀘스트 지역에 동행한 경우 두 사람 모두 생존해야 합니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-competition successMessageText",
+        "source": "You the man!... Neah, you are right, I am the man. But you did good rookie. Listen, from now on - give me a shout when you wanna teamup and let these tourists know what's what. The boys are still sketchy about you, but you and I will make them love you!\n\nKnight is now part of your roster, you can invite him to join raids with you. Continue his quests to unlock the rest of the Goon squad and be able to recruit Rogues as part of your team.",
+        "translation": "제법인데!... 아니, 잠깐. 역시 최고는 나지. 그래도 잘했다, 신참. 이제부터 함께 나가서 저 관광객들에게 이 동네가 어떻게 돌아가는지 보여 주고 싶으면 나한테 연락해. 다른 녀석들은 아직 널 못 미더워하지만, 너랑 나랑 제대로 보여 주면 마음이 바뀔 거야!\n\n이제 나이트가 분대원 명단에 등록되어 함께 레이드에 참가하도록 초대할 수 있습니다. 나이트의 퀘스트를 계속 완료하면 군즈의 나머지 대원들을 해금하고 로그 대원들도 분대에 영입할 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-my-land description",
+        "source": "Yo! That stronghold on Customs would make a solid base for us. Good cover, plenty of room, and a clear view of anyone coming our way. Problem is, the place is crawling with roaches. Come with me, help clear them out, and we'll make it ours.",
+        "translation": "어이! 세관에 있는 그 요새 말이야. 우리 거점으로 딱이겠더군. 엄폐하기도 좋고 공간도 넉넉한 데다 접근하는 놈들이 한눈에 보여. 문제는 그 안에 벌레 같은 놈들이 바글거린다는 거지. 같이 가서 싹 쓸어 버리자. 그러면 그곳은 우리 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "friendlypmc-knight-my-land failMessageText",
+        "source": "What are you doing man? Is the job too much for you?",
+        "translation": "뭐 하는 거냐? 이 일은 네겐 너무 벅찬 거야?",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-my-land name",
+        "source": "My land",
+        "translation": "내 구역",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "friendlypmc-knight-my-land successMessageText",
+        "source": "Now that's a cleanup!",
+        "translation": "이거야말로 제대로 청소한 거지!",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-thieves name",
+        "source": "They robbed us!",
+        "translation": "놈들이 우리 걸 훔쳤어!",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "friendlypmc-knight-thieves description",
+        "source": "While we were busy squashing bugs, the fellas told me someone had stolen Big Pipe’s grenade launcher. They’d been staying at the chalet on Lighthouse, and Pipe had left some of his gear there. They left a few men to guard the place, but someone took them out and stole the launcher. Everything else was untouched, so whoever did this knew exactly what they wanted and waited for their chance.\n\nI’ve asked around and tracked down where the launcher got dropped off—the Hive hookah lounge on Streets of Tarkov. Be a pal and get it back for us. Then we’ll find out who’s behind this.",
+        "translation": "우리가 벌레들을 쓸어버리는 동안, 녀석들에게서 빅 파이프의 유탄발사기를 누가 훔쳐 갔다는 연락이 왔어. 등대의 샬레에 머물던 중 파이프가 장비 일부를 거기에 두고 왔다더군. 경비로 몇 명을 남겨 뒀는데, 누군가 그들을 해치우고 유탄발사기를 가져갔어. 다른 물건은 손도 안 댄 걸 보면 범인은 정확히 뭘 노리는지 알고 기회를 기다렸던 거야.\n\n여기저기 수소문해 보니 유탄발사기가 옮겨진 장소를 알아냈어. 타르코프 시내에 있는 하이브 물담배 라운지야. 우리를 위해 그걸 되찾아 와 줘. 그다음에 배후가 누군지 알아보자고.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "friendlypmc-knight-thieves successMessageText",
+        "source": "Thanks brother! We will have to have a chat with this guy about taking another man's property. Come back later and I will give you the details.",
+        "translation": "고맙다, 형제! 남의 물건을 훔치면 어떻게 되는지 그놈과 이야기를 좀 나눠 봐야겠군. 나중에 다시 와. 자세히 알려 줄게.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-thieves failMessageText",
+        "source": "Come on man, don't let me down!",
+        "translation": "이봐, 날 실망시키지 마!",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6776942bfa281ca31708b1a8",
+        "source": "Look for BigPipe's grenade launcher in the Hive hookah lounge, in Streets of Tarkov.",
+        "translation": "타르코프 시내의 하이브 물담배 라운지에서 빅 파이프의 유탄발사기 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67769441fa281ca31708b1a9",
+        "source": "Hand over the weapon.",
+        "translation": "유탄발사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "64e3b0f4e3b6f5a4a37e8c1d Name",
+        "source": "Big Pipe's M32A1 grenade launcher",
+        "translation": "빅 파이프의 M32A1 유탄발사기",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "64e3b0f4e3b6f5a4a37e8c1d ShortName",
+        "source": "Pipe's M32A1",
+        "translation": "파이프의 M32A1",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "64e3b0f4e3b6f5a4a37e8c1d Description",
+        "source": "Big Pipe's stolen M32A1 grenade launcher. Recover it on Streets of Tarkov and return it to Knight.",
+        "translation": "빅 파이프에게서 도난당한 M32A1 유탄발사기입니다. 타르코프 시내에서 회수해 나이트에게 돌려주십시오.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "friendlypmc-knight-payback01 name",
+        "source": "Badge Bandit",
+        "translation": "배지 도적",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "friendlypmc-knight-payback01 description",
+        "source": "Kollontay was the one paying for Pipe’s launcher. That’s why they left everything else behind. They knew what they were looking for.\n\nWe’ve got the launcher back, but I’m not leaving this unfinished. The fellas and I are heading into Streets to find Kollontay. Come with us. Let’s make sure he doesn’t try this again.",
+        "translation": "파이프의 유탄발사기에 돈을 댄 건 콜론타이였어. 그래서 다른 물건은 손도 대지 않은 거지. 놈들은 자기가 뭘 찾는지 정확히 알고 있었어.\n\n유탄발사기는 되찾았지만 이대로 끝낼 생각은 없어. 나랑 우리 녀석들이 콜론타이를 찾아 타르코프 시내로 갈 거야. 너도 함께 와. 다시는 이런 짓을 못 하게 만들어 주자.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "friendlypmc-knight-payback01 successMessageText",
+        "source": "Justice served! Nice work man, this will go a long way with Pipe.\n\nYou now have BigPipe in your team roster.",
+        "translation": "응징했군! 잘했다, 친구. 파이프도 네 활약을 높이 살 거야.\n\n이제 빅 파이프가 분대원 명단에 등록되었습니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-payback01 failMessageText",
+        "source": "So we are just going to let him get away with it? Come on man, let's do this!",
+        "translation": "그냥 그놈을 놓아주자는 거냐? 이봐, 같이 끝장을 보자고!",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "677fe6a9f539f6d9230066e7",
+        "source": "Eliminate Kollontay on Streets of Tarkov while teamed up the Goons",
+        "translation": "군즈와 함께 타르코프 시내에서 콜론타이 처치",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "677fe755f539f6d9230066e8",
+        "source": "You and Goons must not die or leave the raid while the task is active (Status: KIA, Left the Action, MIA, Ran Through)",
+        "translation": "임무 진행 중 플레이어와 군즈는 사망하거나 레이드에서 이탈해서는 안 됩니다(상태: 전사, 레이드 이탈, 실종, 조기 탈출).",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "friendlypmc-knight-enemyspotted name",
+        "source": "Enemy spotted",
+        "translation": "적 발견",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "friendlypmc-knight-enemyspotted description",
+        "source": "BirdEye here, looks like you are getting the fellas to be all gaga over you. I wonder though, how good of a team player are you? Be my spotter and help me take out some targets. Now, I don't like small fries, if you run with me, we go for the big game. So, shall we?",
+        "translation": "버드아이야. 듣자 하니 녀석들이 널 꽤 마음에 들어 하기 시작했다더군. 그런데 팀으로 움직일 때도 그만큼 잘할 수 있을까? 내 관측수가 돼서 목표물 몇 놈을 처리하는 걸 도와줘. 난 잔챙이엔 관심 없어. 나와 함께라면 큰 사냥감을 노리는 거야. 어때, 해 보겠어?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "friendlypmc-knight-enemyspotted successMessageText",
+        "source": "Nice work man, BirdEye is impressed.",
+        "translation": "잘했어, 친구. 버드아이도 감탄했어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-enemyspotted failMessageText",
+        "source": "Come on man, don't disappoint BirdEye. I know you have it in you.",
+        "translation": "이봐, 버드아이를 실망시키지 마. 넌 해낼 수 있잖아.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-enemyspotted note",
+        "source": "Both you and BirdEye will have to survive the raid. BirdEye must be the one to eliminate the targets",
+        "translation": "플레이어와 버드아이는 모두 레이드에서 생존해야 합니다. 적은 반드시 버드아이가 직접 처치해야 합니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "677fe7a6f539f6d9230066ec",
+        "source": "Assist BirdEye in eliminating 5 PMCs on Woods",
+        "translation": "버드아이가 삼림에서 PMC 5명을 처치하도록 지원",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "677fe7a6f539f6d9230066ed",
+        "source": "You and BirdEye must not die or leave the raid while the task is active (Status: KIA, Left the Action, MIA, Ran Through)",
+        "translation": "임무 진행 중 플레이어와 버드아이는 사망하거나 레이드에서 이탈해서는 안 됩니다(상태: 전사, 레이드 이탈, 실종, 조기 탈출).",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "friendlypmc-knight-coverme name",
+        "source": "Off Limits",
+        "translation": "출입 금지",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "friendlypmc-knight-coverme description",
+        "source": "We have a situation where we need to secure the Pier in Shoreline and BirdEye suggested for you to tag along. He called it 'part of the test'. Go with him and BigPipe and make sure no one thinks of approaching that Pier.\n\nBirdEye and BigPipe must survive. The quest fails only if either of them dies.",
+        "translation": "해안선의 선착장을 확보해야 하는 일이 생겼어. 버드아이가 네가 따라오면 좋겠다고 하더군. 그 녀석 말로는 '시험의 일부'라나. 버드아이, 빅 파이프와 함께 가서 그 선착장엔 누구도 접근할 엄두를 못 내게 해.\n\n버드아이와 빅 파이프는 반드시 생존해야 합니다. 둘 중 한 명이라도 사망한 경우에만 퀘스트가 실패합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "friendlypmc-knight-coverme successMessageText",
+        "source": "Good job man, here is your reward.",
+        "translation": "잘했다, 친구. 보상은 여기 있어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-coverme failMessageText",
+        "source": "Come on man, you want to be part of The Goons? You need to strike fear into these bastards so they stay away.",
+        "translation": "이봐, 군즈의 일원이 되고 싶다며? 저 개자식들이 겁을 먹고 얼씬도 못 하게 만들어야지.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-coverme note",
+        "source": "BirdEye and BigPipe must survive. The quest fails only if either of them dies.",
+        "translation": "버드아이와 빅 파이프가 생존해야 합니다. 둘 중 한 명이라도 사망한 경우에만 퀘스트가 실패합니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "677fe82bf539f6d9230066f2",
+        "source": "Eliminate 8 targets around the Pier in Shoreline while teamed up with BirdEye and BigPipe",
+        "translation": "버드아이, 빅 파이프와 함께 해안선 선착장 주변에서 적 8명 처치",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "677fe82bf539f6d9230066f3",
+        "source": "BirdEye and BigPipe must survive. The quest fails only if either of them dies.",
+        "translation": "버드아이와 빅 파이프가 생존해야 합니다. 둘 중 한 명이라도 사망한 경우에만 퀘스트가 실패합니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-afavor name",
+        "source": "Tripwire",
+        "translation": "인계철선",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "friendlypmc-knight-afavor description",
+        "source": "Heard of Partizan?\nOld bastard's been giving our boys hell on Lighthouse. Every time someone leaves the water treatment plant, there's a chance he's waiting. Tripwires, ambushes, bodies in the bushes. Then he disappears.\n\nWord is he's got some twisted code of honor. Thinks going rogue makes you some kind of traitor. Guess that puts us pretty high on his shit list.\n\nAnyway, Knight wants him gone. Can't have some lunatic picking off our guys whenever they step outside.\n\nMe? I'm interested. They say he's a ghost. Knows how to hide, how to stalk his prey. Sounds like my kind of game.\n\nSo, what do you say? Let's go hunting. You help me put that bastard down, and maybe I'll have a place for you on my next run.",
+        "translation": "파르티잔이라고 들어 봤나?\n그 늙은 개자식이 등대에서 우리 녀석들을 끈질기게 괴롭히고 있어. 누가 수처리 시설에서 나올 때마다 놈이 기다리고 있을지도 몰라. 인계철선, 매복, 덤불 속 시체들. 그러고는 흔적도 없이 사라지지.\n\n듣자 하니 놈은 뒤틀린 명예 규율 같은 걸 믿는 모양이야. 독자적으로 활동하는 놈들을 배신자 취급한다나. 그럼 우리가 놈의 살생부 맨 위에 있겠지.\n\n어쨌든 나이트는 그놈이 사라지길 바라. 밖에 나서는 우리 녀석들을 미친놈 하나가 계속 잡아 죽이게 둘 수는 없으니까.\n\n나는? 흥미가 생겼어. 놈은 유령 같다고들 하더군. 숨을 줄 알고 먹잇감을 추적하는 법도 알아. 딱 내가 좋아하는 사냥이지.\n\n어때? 같이 사냥하자. 네가 그 개자식을 쓰러뜨리는 걸 도와준다면 다음 작전에도 널 데려갈지 모르지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "friendlypmc-knight-afavor successMessageText",
+        "source": "Lovely, just lovely! That will teach him to mess with us.\n\nBirdEye has now join your team roster and you can now recruit rogues as part of your team.\nRogue teammates can be commanded by Knight, but you need to keep your Knight trader standing high (min. 1.0) to be able to do raids with a rogue member.",
+        "translation": "좋아, 아주 좋아! 이제 놈도 우리를 건드리면 어떻게 되는지 알겠지.\n\n이제 버드아이가 분대원 명단에 등록되었으며, 로그 대원들도 분대에 영입할 수 있습니다.\n로그 대원은 나이트가 지휘할 수 있지만, 로그 대원과 함께 레이드에 참가하려면 나이트와의 평판을 최소 1.0 이상으로 유지해야 합니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-afavor failMessageText",
+        "source": "Just when I got my hopes up, you go ahead and let me down. Not cool man, not cool",
+        "translation": "기대 좀 했더니 이렇게 날 실망시키는군. 이건 아니지, 친구. 정말 아니야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "friendlypmc-knight-afavor note",
+        "source": "Both you and BirdEye will have to survive the raid",
+        "translation": "플레이어와 버드아이는 모두 레이드에서 생존해야 합니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "677fe999f539f6d9230066fb",
+        "source": "Join BirdEye in hunting down Partisan on Lighthouse.",
+        "translation": "버드아이와 함께 등대에서 파르티잔 추적 및 처치",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      }
+    ]
+  }
+}

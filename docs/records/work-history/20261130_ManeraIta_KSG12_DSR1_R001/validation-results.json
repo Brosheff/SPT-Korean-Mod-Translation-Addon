@@ -1,0 +1,39 @@
+{
+  "ManeraIta KSG-12.json": {
+    "total_rows": 8,
+    "item_keys": 6,
+    "display_types": {
+      "item_name": 2,
+      "default": 4,
+      "item_description": 2
+    },
+    "exact_sources_match": true,
+    "profile_sha256": "9a345dd287a1f8cc7a5fdaa2f40511bb1df98299da65b78ade24a38982323a16"
+  },
+  "ManeraIta DSR-1.json": {
+    "total_rows": 12,
+    "item_keys": 12,
+    "display_types": {
+      "item_name": 4,
+      "default": 4,
+      "item_description": 4
+    },
+    "exact_sources_match": true,
+    "profile_sha256": "be07ad54bc839eacd72678fe8a3f56c24188519c3c11460e0708e96950195ba5"
+  },
+  "baseline": {
+    "retained_files": 1606,
+    "missing_files": 0,
+    "modified_files": [
+      "docs/records/versioning/번역_원본모드_버전_근거목록_20261023.csv",
+      "docs/records/versioning/번역_원본모드_버전관리대장_20261023.md",
+      "note/번역지원모드목록.md"
+    ],
+    "new_profiles": [
+      "ManeraIta KSG-12.json",
+      "ManeraIta DSR-1.json"
+    ]
+  },
+  "version_record_matches": 2,
+  "issues": []
+}

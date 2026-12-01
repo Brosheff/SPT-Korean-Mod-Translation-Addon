@@ -1,0 +1,8 @@
+route_id,source_file,consumer,expected_rules,static_status,runtime_status
+weather,WinterOutbreakPlugin.cs,NotificationManager.DisplayMessageNotification,3,profile-linked,unverified
+bonfire_limit,Bonfires.cs,NotificationManager.DisplayWarningNotification,1,profile-linked,unverified
+bonfire_materials,Bonfires.cs,NotificationManager.DisplayWarningNotification,3,profile-linked,unverified
+bonfire_tinder,Bonfires.cs,NotificationManager.DisplayWarningNotification,1,profile-linked,unverified
+food_notice,FrozenFood.cs,NotificationManager.DisplayWarningNotification,1,profile-linked,unverified
+exposure,BonfireExposure.cs,NotificationManager.DisplayMessageNotification,1,profile-linked,unverified
+food_error_callback,FrozenFood.cs,Result<IMedsController>,0,not-connected,unverified

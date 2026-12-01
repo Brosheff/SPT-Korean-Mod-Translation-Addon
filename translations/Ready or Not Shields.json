@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.hawks.ronshields",
+  "mod_name": "Ready or Not Shields",
+  "mod_version": "0.5.0",
+  "channels": {
+    "locale": [
+      {
+        "key": "692340510000000000000001 Name",
+        "source": "Ballistic shield",
+        "translation": "방탄 방패",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "692340510000000000000001 ShortName",
+        "source": "Ballistic shield",
+        "translation": "방탄 방패",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "692340510000000000000001 Description",
+        "source": "When equipped, the NIJ Level IV-rated shield will block or deflect most projectiles that encounter it. The shield is therefore best used by the pointman of a team, who can form a mobile wall of cover.",
+        "translation": "장착하면 NIJ 레벨 IV 방호 등급의 방패가 대부분의 발사체를 막거나 튕겨 냅니다. 따라서 분대의 선두에서 이동식 엄폐물을 형성하는 선두 대원이 사용하기에 적합합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "692340510000000000000002 Name",
+        "source": "HRT ballistic shield",
+        "translation": "HRT 방탄 방패",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "692340510000000000000002 ShortName",
+        "source": "HRT ballistic shield",
+        "translation": "HRT 방탄 방패",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "692340510000000000000002 Description",
+        "source": "When equipped, the NIJ Level IV-rated shield will block or deflect most projectiles that encounter it. The shield is therefore best used by the pointman of a team, who can form a mobile wall of cover.",
+        "translation": "장착하면 NIJ 레벨 IV 방호 등급의 방패가 대부분의 발사체를 막거나 튕겨 냅니다. 따라서 분대의 선두에서 이동식 엄폐물을 형성하는 선두 대원이 사용하기에 적합합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "692340510000000000000011 Name",
+        "source": "Shield body",
+        "translation": "방패 본체",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "692340510000000000000011 ShortName",
+        "source": "Shield body",
+        "translation": "방패 본체",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "692340510000000000000011 Description",
+        "source": "Shield body",
+        "translation": "방패 본체",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "692340510000000000000012 Name",
+        "source": "Shield viewport",
+        "translation": "방패 관측창",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "692340510000000000000012 ShortName",
+        "source": "Shield viewport",
+        "translation": "방패 관측창",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "692340510000000000000012 Description",
+        "source": "Shield viewport",
+        "translation": "방패 관측창",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      }
+    ],
+    "small_ui": [
+      {
+        "id": "ronshields.preview.armor-points",
+        "source": "Armor points",
+        "translation": "방어력",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ronshields.preview.armor-areas",
+        "source": "Armor areas",
+        "translation": "방호 부위",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ronshields.preview.armor-class",
+        "source": "Armor class",
+        "translation": "방호 등급",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ronshields.preview.body-viewport",
+        "source": "Shield body / Viewport",
+        "translation": "방패 본체 / 관측창",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ronshields.preview.gear-shields",
+        "source": "Gear > Shields",
+        "translation": "장비 > 방패",
+        "match_mode": "exact"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "ronshields.unload-ammo-shield-warning",
+        "source": "Stow the shield or remove the magazine before unloading its ammunition.",
+        "translation": "탄창에서 탄약을 꺼내려면 먼저 방패를 수납하거나 탄창을 분리하세요.",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

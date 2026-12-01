@@ -21,6 +21,20 @@
         "seed_missing": true
       },
       {
+        "key": "FactionSelect",
+        "source": "FACTION SELECTION",
+        "translation": "세력 선택",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "FactionSelectDescription",
+        "source": "Welcome to Tushonka Territories.\nSelect a faction below to determine your starting reputation with the various factions for your PMC and scav.\nReputation determines if factions shoot on sight, warn the player, or are friendly.",
+        "translation": "Tushonka Territories에 오신 것을 환영합니다.\n아래에서 세력을 선택하면 PMC와 스캐브의 각 세력에 대한 초기 평판이 결정됩니다.\n평판에 따라 각 세력은 플레이어를 발견하는 즉시 공격하거나, 경고하거나, 우호적으로 대합니다.",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
         "key": "TerritoryControlled",
         "source": "Controlled By {0}",
         "translation": "점령 세력: {0}",
@@ -108,6 +122,34 @@
         "key": "FactionName untar",
         "source": "UNTAR",
         "translation": "UNTAR",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "PresetName none",
+        "source": "Classic",
+        "translation": "클래식",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "PresetName scav",
+        "source": "Scavenger",
+        "translation": "스캐브",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "PresetName rogue",
+        "source": "Rogue",
+        "translation": "로그",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "PresetName raider",
+        "source": "Raider",
+        "translation": "레이더",
         "match_mode": "exact",
         "seed_missing": true
       }

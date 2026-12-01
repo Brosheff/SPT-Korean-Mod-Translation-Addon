@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.socom.expansion.msga.gen12",
+  "mod_name": "SOCOM x MSGA GEN-12 Expansion",
+  "mod_version": "1.1.1",
+  "channels": {
+    "locale": [
+      {
+        "key": "a1568593681c8f8b8ea61d2a Name",
+        "source": "TTI JW4 Dracarys GEN-12 12ga select-fire shotgun SOCOM",
+        "translation": "SOCOM 개량형 TTI JW4 드라카리스 GEN-12 12게이지 선택사격식 산탄총",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a1568593681c8f8b8ea61d2a ShortName",
+        "source": "Dracarys",
+        "translation": "드라카리스"
+      },
+      {
+        "key": "a1568593681c8f8b8ea61d2a Description",
+        "source": "SOCOM-configured Genesis Arms GEN-12 shotgun with selectable semi-automatic and fully automatic fire. Built around the Dracarys platform for flexible 12-gauge setups.",
+        "translation": "SOCOM 사양으로 구성한 제네시스 암스 GEN-12 산탄총으로, 반자동과 완전자동 사격을 선택할 수 있습니다. 드라카리스 플랫폼을 기반으로 제작되어 다양한 12게이지 무장 구성을 지원합니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "69a3fcb7d52cb670bd1a9d80 Name",
+        "source": "Dracarys GEN-12 12ga 12-round magazine SOCOM",
+        "translation": "12발, SOCOM 개량형 드라카리스 GEN-12 12게이지 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "69a3fcb7d52cb670bd1a9d80 ShortName",
+        "source": "GEN-12 12",
+        "translation": "GEN-12 12"
+      },
+      {
+        "key": "69a3fcb7d52cb670bd1a9d80 Description",
+        "source": "SOCOM-configured 12-round magazine for the Genesis Arms GEN-12 and Dracarys shotgun platform.",
+        "translation": "제네시스 암스 GEN-12 및 드라카리스 산탄총 플랫폼용으로 SOCOM 사양에 맞춰 제작한 12발 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "ecb2420b6aef87a42c2407b6 Name",
+        "source": "Dracarys GEN-12 12ga 17-round magazine SOCOM",
+        "translation": "17발, SOCOM 개량형 드라카리스 GEN-12 12게이지 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "ecb2420b6aef87a42c2407b6 ShortName",
+        "source": "GEN-12 17",
+        "translation": "GEN-12 17"
+      },
+      {
+        "key": "ecb2420b6aef87a42c2407b6 Description",
+        "source": "SOCOM-configured extended 17-round magazine for the Genesis Arms GEN-12 and Dracarys shotgun platform.",
+        "translation": "제네시스 암스 GEN-12 및 드라카리스 산탄총 플랫폼용으로 SOCOM 사양에 맞춰 제작한 확장형 17발 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "bc8c344e8db10854c135ad32 Name",
+        "source": "TTI Dracarys GEN-12 12ga receiver (JW4 Grey) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 12게이지 상·하부 총몸 세트 (JW4 회색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "bc8c344e8db10854c135ad32 ShortName",
+        "source": "GEN-12 Grey",
+        "translation": "GEN-12 회색"
+      },
+      {
+        "key": "bc8c344e8db10854c135ad32 Description",
+        "source": "SOCOM-configured Dracarys GEN-12 receiver set in JW4 Grey. Combines a 12-gauge short-recoil upper with an AR-10-pattern lower and a full-length optics rail.",
+        "translation": "JW4 회색 마감의 SOCOM 사양 드라카리스 GEN-12 상·하부 총몸 세트입니다. 제네시스 암스의 12게이지 단주퇴식 상부 총몸과 AR-10 규격 하부 총몸을 결합했으며, 전장 길이의 광학장비용 레일을 갖췄습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6dae3ad9a9830c64a232db73 Name",
+        "source": "TTI Dracarys GEN-12 12ga receiver (Black) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 12게이지 상·하부 총몸 세트 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6dae3ad9a9830c64a232db73 ShortName",
+        "source": "GEN-12 Black",
+        "translation": "GEN-12 검은색"
+      },
+      {
+        "key": "6dae3ad9a9830c64a232db73 Description",
+        "source": "SOCOM-configured Dracarys GEN-12 receiver set in Black. Combines a 12-gauge short-recoil upper with an AR-10-pattern lower and a full-length optics rail.",
+        "translation": "검은색 마감의 SOCOM 사양 드라카리스 GEN-12 상·하부 총몸 세트입니다. 제네시스 암스의 12게이지 단주퇴식 상부 총몸과 AR-10 규격 하부 총몸을 결합했으며, 전장 길이의 광학장비용 레일을 갖췄습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "1bfe0554c7f480ed95016e8d Name",
+        "source": "TTI Dracarys GEN-12 12ga receiver (FDE) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 12게이지 상·하부 총몸 세트 (사막색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "1bfe0554c7f480ed95016e8d ShortName",
+        "source": "GEN-12 FDE",
+        "translation": "GEN-12 FDE"
+      },
+      {
+        "key": "1bfe0554c7f480ed95016e8d Description",
+        "source": "SOCOM-configured Dracarys GEN-12 receiver set in FDE. Combines a 12-gauge short-recoil upper with an AR-10-pattern lower and a full-length optics rail.",
+        "translation": "사막색(FDE) 마감의 SOCOM 사양 드라카리스 GEN-12 상·하부 총몸 세트입니다. 제네시스 암스의 12게이지 단주퇴식 상부 총몸과 AR-10 규격 하부 총몸을 결합했으며, 전장 길이의 광학장비용 레일을 갖췄습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "bb7adcd5a60801219d5b8f8d Name",
+        "source": "TTI Dracarys GEN-12 handguard (JW4 Grey) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 총열덮개 (JW4 회색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "bb7adcd5a60801219d5b8f8d ShortName",
+        "source": "GEN-12 Grey",
+        "translation": "GEN-12 회색"
+      },
+      {
+        "key": "bb7adcd5a60801219d5b8f8d Description",
+        "source": "SOCOM-tuned Dracarys GEN-12 KeyMod-style handguard in JW4 Grey, with a continuous top rail and mounting positions for sights, optics, tactical devices, and accessories.",
+        "translation": "JW4 회색 마감의 SOCOM 조정형 드라카리스 GEN-12 키모드 방식 총열덮개입니다. 연속된 상부 레일과 가늠기·광학장비·전술 장치·기타 부착물을 장착할 수 있는 지점을 갖췄습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "daf70de9cf9cf900b3a4d2de Name",
+        "source": "TTI Dracarys GEN-12 handguard (Black) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 총열덮개 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "daf70de9cf9cf900b3a4d2de ShortName",
+        "source": "GEN-12 Black",
+        "translation": "GEN-12 검은색"
+      },
+      {
+        "key": "daf70de9cf9cf900b3a4d2de Description",
+        "source": "SOCOM-tuned Dracarys GEN-12 KeyMod-style handguard in Black, with a continuous top rail and mounting positions for sights, optics, tactical devices, and accessories.",
+        "translation": "검은색 마감의 SOCOM 조정형 드라카리스 GEN-12 키모드 방식 총열덮개입니다. 연속된 상부 레일과 가늠기·광학장비·전술 장치·기타 부착물을 장착할 수 있는 지점을 갖췄습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "8afbcab186d9ca43b539c927 Name",
+        "source": "TTI Dracarys GEN-12 handguard (FDE) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 총열덮개 (사막색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "8afbcab186d9ca43b539c927 ShortName",
+        "source": "GEN-12 FDE",
+        "translation": "GEN-12 FDE"
+      },
+      {
+        "key": "8afbcab186d9ca43b539c927 Description",
+        "source": "SOCOM-tuned Dracarys GEN-12 KeyMod-style handguard in FDE, with a continuous top rail and mounting positions for sights, optics, tactical devices, and accessories.",
+        "translation": "사막색(FDE) 마감의 SOCOM 조정형 드라카리스 GEN-12 키모드 방식 총열덮개입니다. 연속된 상부 레일과 가늠기·광학장비·전술 장치·기타 부착물을 장착할 수 있는 지점을 갖췄습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "a0a326559def9021291f4885 Name",
+        "source": "Dracarys GEN-12 12ga 267mm barrel SOCOM",
+        "translation": "SOCOM 개량형 드라카리스 GEN-12 12게이지 267mm 총열",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a0a326559def9021291f4885 ShortName",
+        "source": "GEN-12 267mm",
+        "translation": "GEN-12 267mm"
+      },
+      {
+        "key": "a0a326559def9021291f4885 Description",
+        "source": "SOCOM-tuned 267mm (10.5-inch) barrel for the Dracarys GEN-12, with Saiga-12-pattern muzzle-device compatibility and a compact shotgun profile.",
+        "translation": "드라카리스 GEN-12용으로 SOCOM 사양에 맞춰 조정한 267mm(10.5인치) 총열입니다. 사이가-12 규격 총구장치와 호환되며, 산탄총의 전체 길이를 짧게 구성할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "02448fdc92bfa64185d93054 Name",
+        "source": "Dracarys GEN-12 12ga 457mm barrel SOCOM",
+        "translation": "SOCOM 개량형 드라카리스 GEN-12 12게이지 457mm 총열",
+        "display_type": "item_name"
+      },
+      {
+        "key": "02448fdc92bfa64185d93054 ShortName",
+        "source": "GEN-12 457mm",
+        "translation": "GEN-12 457mm"
+      },
+      {
+        "key": "02448fdc92bfa64185d93054 Description",
+        "source": "SOCOM-tuned 457mm (18-inch) barrel for the Dracarys GEN-12, with Saiga-12-pattern muzzle-device compatibility and an extended profile for improved velocity and precision.",
+        "translation": "드라카리스 GEN-12용으로 SOCOM 사양에 맞춰 조정한 457mm(18인치) 총열입니다. 사이가-12 규격 총구장치와 호환되며, 길어진 총열 구성으로 탄속과 정밀도를 높이도록 설계됐습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "8851489678b78ad575a33564 Name",
+        "source": "TTI Dracarys 12ga compensator SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 12게이지 보정기",
+        "display_type": "item_name"
+      },
+      {
+        "key": "8851489678b78ad575a33564 ShortName",
+        "source": "TTI comp",
+        "translation": "TTI 보정기"
+      },
+      {
+        "key": "8851489678b78ad575a33564 Description",
+        "source": "SOCOM-tuned Taran Tactical Innovations compensator for the Dracarys GEN-12, designed for compatible 12-gauge muzzle threads.",
+        "translation": "드라카리스 GEN-12용 타란 택티컬 이노베이션스 보정기를 SOCOM 사양에 맞춰 조정한 제품입니다. 호환되는 12게이지 총구 나사산에 장착하도록 설계됐습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "b0a3beb8efa526e440bcfeee Name",
+        "source": "AR-15 BCM GUNFIGHTER Mod 0 stock SOCOM",
+        "translation": "SOCOM 개량형 AR-15 BCM GUNFIGHTER Mod 0 개머리판",
+        "display_type": "item_name"
+      },
+      {
+        "key": "b0a3beb8efa526e440bcfeee ShortName",
+        "source": "GF Mod 0",
+        "translation": "GF Mod 0"
+      },
+      {
+        "key": "b0a3beb8efa526e440bcfeee Description",
+        "source": "SOCOM-tuned BCM GUNFIGHTER Mod 0 buttstock for AR-15-pattern buffer tubes, based on the Dracarys GEN-12 factory stock.",
+        "translation": "AR-15 규격 완충관용 SOCOM 조정형 BCM GUNFIGHTER Mod 0 개머리판입니다. 드라카리스 GEN-12의 기본 개머리판을 기반으로 합니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "44636d326e4368099a6fc24c Name",
+        "source": "AR-15 BCM GUNFIGHTER Mod 3 pistol grip SOCOM",
+        "translation": "SOCOM 개량형 AR-15 BCM GUNFIGHTER Mod 3 권총손잡이",
+        "display_type": "item_name"
+      },
+      {
+        "key": "44636d326e4368099a6fc24c ShortName",
+        "source": "GF Mod 3",
+        "translation": "GF Mod 3"
+      },
+      {
+        "key": "44636d326e4368099a6fc24c Description",
+        "source": "SOCOM-tuned BCM GUNFIGHTER Mod 3 pistol grip for AR-pattern platforms, based on the Dracarys GEN-12 factory grip.",
+        "translation": "AR 계열 플랫폼용 SOCOM 조정형 BCM GUNFIGHTER Mod 3 권총손잡이입니다. 드라카리스 GEN-12의 기본 권총손잡이를 기반으로 합니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "c6de977280d041e5844209c1 Name",
+        "source": "Hexagon 12K 12ga sound suppressor SOCOM",
+        "translation": "SOCOM 사양 헥사곤 12K 12게이지 소음기",
+        "display_type": "item_name"
+      },
+      {
+        "key": "c6de977280d041e5844209c1 ShortName",
+        "source": "Hexagon 12K",
+        "translation": "헥사곤 12K"
+      },
+      {
+        "key": "c6de977280d041e5844209c1 Description",
+        "source": "SOCOM-configured Hexagon 12K sound suppressor for compatible 12-gauge GEN-12 muzzle setups.",
+        "translation": "호환되는 12게이지 GEN-12 총구 구성에 장착할 수 있도록 SOCOM 사양으로 제작한 헥사곤 12K 소음기입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa25 Name",
+        "source": "Dracarys GEN-12 12ga 178mm barrel SOCOM",
+        "translation": "SOCOM 개량형 드라카리스 GEN-12 12게이지 178mm 총열",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa25 ShortName",
+        "source": "GEN-12 178mm",
+        "translation": "GEN-12 178mm"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa25 Description",
+        "source": "A 178mm (7\") barrel for the Dracarys GEN-12, threaded for Saiga-12 pattern muzzle devices. Shorter and handier than the 10.5\" barrel, at the cost of velocity and a wider pattern. Only fits handguards that leave the muzzle threads uncovered.",
+        "translation": "드라카리스 GEN-12용 178mm(7인치) 총열입니다. 사이가-12 규격 총구장치를 장착할 수 있도록 나사산이 가공되어 있습니다. 10.5인치 총열보다 짧아 다루기 편하지만, 탄속이 낮아지고 산탄의 퍼짐이 커집니다. 총구 나사산을 가리지 않는 총열덮개에만 장착할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa27 Name",
+        "source": "TTI Dracarys GEN-12 6.5\" M-LOK handguard (Black) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 6.5인치 엠락 총열덮개 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa27 ShortName",
+        "source": "GEN-12 6.5\" Black",
+        "translation": "GEN-12 6.5인치 검은색"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa27 Description",
+        "source": "SOCOM-enhanced 6.5-inch black SBS M-LOK handguard for the Dracarys GEN-12. In-game accessory positions include a shared front-sight or tactical-device slot.",
+        "translation": "드라카리스 GEN-12용으로 SOCOM 사양에 맞춰 개량한 검은색 6.5인치 SBS 엠락 총열덮개입니다. 게임 내 부착 위치에는 가늠쇠와 전술 장비가 공유하는 슬롯이 포함됩니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa2c Name",
+        "source": "TTI Dracarys GEN-12 6.5\" M-LOK handguard (Black)",
+        "translation": "TTI 드라카리스 GEN-12 6.5인치 엠락 총열덮개 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa2c ShortName",
+        "source": "GEN-12 6.5\" Black",
+        "translation": "GEN-12 6.5인치 검은색"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa2c Description",
+        "source": "6.5-inch black SBS M-LOK handguard for the Dracarys GEN-12. In-game accessory positions include a shared front-sight or tactical-device slot.",
+        "translation": "드라카리스 GEN-12용 검은색 6.5인치 SBS 엠락 총열덮개입니다. 게임 내 부착 위치에는 가늠쇠와 전술 장비가 공유하는 슬롯이 포함됩니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa31 Name",
+        "source": "Dracarys GEN-12 12ga sound suppressor SOCOM",
+        "translation": "SOCOM 개량형 드라카리스 GEN-12 12게이지 소음기",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa31 ShortName",
+        "source": "GEN-12 Supp.",
+        "translation": "GEN-12 소음기"
+      },
+      {
+        "key": "6a18f1e04e75b912c237aa31 Description",
+        "source": "GEN-12-compatible sound suppressor based on the SureFire SOCOM556-MONSTER housing. SOCOM configuration mounts directly to supported GEN-12 barrel muzzle slots.",
+        "translation": "슈어파이어 SOCOM556-MONSTER의 하우징을 기반으로 제작한 GEN-12 호환 소음기입니다. SOCOM 사양으로 구성되어 지원되는 GEN-12 총열의 총구 장착 슬롯에 직접 장착됩니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "c68b5bd980784d108b6e1fae Name",
+        "source": "TTI Dracarys GEN-12 6.5\" Chevron M-LOK handguard (Black) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 6.5인치 셰브런 엠락 총열덮개 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "c68b5bd980784d108b6e1fae ShortName",
+        "source": "GEN-12 6.5\" Chevron",
+        "translation": "GEN-12 6.5인치 셰브런"
+      },
+      {
+        "key": "c68b5bd980784d108b6e1fae Description",
+        "source": "SOCOM-enhanced 6.5-inch black Chevron M-LOK handguard for the Dracarys GEN-12. In-game accessory positions include a shared front-sight or tactical-device slot.",
+        "translation": "드라카리스 GEN-12용으로 SOCOM 사양에 맞춰 개량한 검은색 6.5인치 셰브런 엠락 총열덮개입니다. 게임 내 부착 위치에는 가늠쇠와 전술 장비가 공유하는 슬롯이 포함됩니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "9ceef09b3f1c4faa8b410214 Name",
+        "source": "TTI Dracarys GEN-12 6.5\" Chevron M-LOK handguard (Black)",
+        "translation": "TTI 드라카리스 GEN-12 6.5인치 셰브런 엠락 총열덮개 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "9ceef09b3f1c4faa8b410214 ShortName",
+        "source": "GEN-12 6.5\" Chevron",
+        "translation": "GEN-12 6.5인치 셰브런"
+      },
+      {
+        "key": "9ceef09b3f1c4faa8b410214 Description",
+        "source": "6.5-inch black Chevron M-LOK handguard for the Dracarys GEN-12. In-game accessory positions include a shared front-sight or tactical-device slot.",
+        "translation": "드라카리스 GEN-12용 검은색 6.5인치 셰브런 엠락 총열덮개입니다. 게임 내 부착 위치에는 가늠쇠와 전술 장비가 공유하는 슬롯이 포함됩니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "690411b8cfd2f75fd4ffb662 Name",
+        "source": "Dracarys GEN-12 12ga 114mm barrel SOCOM",
+        "translation": "SOCOM 개량형 드라카리스 GEN-12 12게이지 114mm 총열",
+        "display_type": "item_name"
+      },
+      {
+        "key": "690411b8cfd2f75fd4ffb662 ShortName",
+        "source": "GEN-12 114mm",
+        "translation": "GEN-12 114mm"
+      },
+      {
+        "key": "690411b8cfd2f75fd4ffb662 Description",
+        "source": "A 114mm (4.5\") barrel for the Dracarys GEN-12, threaded for Saiga-12 pattern muzzle devices. Shorter and handier than the 10.5\" barrel, at the cost of velocity and a wider pattern. Only fits handguards that leave the muzzle threads uncovered.",
+        "translation": "드라카리스 GEN-12용 114mm(4.5인치) 총열입니다. 사이가-12 규격 총구장치를 장착할 수 있도록 나사산이 가공되어 있습니다. 10.5인치 총열보다 짧아 다루기 편하지만, 탄속이 낮아지고 산탄의 퍼짐이 커집니다. 총구 나사산을 가리지 않는 총열덮개에만 장착할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "d50097f8c272f4b85cc6c428 Name",
+        "source": "TTI Dracarys GEN-12 4\" M-LOK handguard (JW4 Grey) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 4인치 엠락 총열덮개 (JW4 회색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "d50097f8c272f4b85cc6c428 ShortName",
+        "source": "GEN-12 4\" Grey",
+        "translation": "GEN-12 4인치 회색"
+      },
+      {
+        "key": "d50097f8c272f4b85cc6c428 Description",
+        "source": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in JW4 Grey, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads.",
+        "translation": "JW4 회색 마감의 드라카리스 GEN-12용 짧은 4인치 엠락 총열덮개입니다. 상부 레일과 양 측면 및 하부의 엠락 슬롯을 갖추고 있습니다. 4.5인치 총열용으로 제작되어 총구 나사산을 덮지 않습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "f42b7a4a53bb849fe384765d Name",
+        "source": "TTI Dracarys GEN-12 4\" M-LOK handguard (Black) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 4인치 엠락 총열덮개 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "f42b7a4a53bb849fe384765d ShortName",
+        "source": "GEN-12 4\" Black",
+        "translation": "GEN-12 4인치 검은색"
+      },
+      {
+        "key": "f42b7a4a53bb849fe384765d Description",
+        "source": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in Black, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads.",
+        "translation": "검은색 마감의 드라카리스 GEN-12용 짧은 4인치 엠락 총열덮개입니다. 상부 레일과 양 측면 및 하부의 엠락 슬롯을 갖추고 있습니다. 4.5인치 총열용으로 제작되어 총구 나사산을 덮지 않습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "c8bcc1a2d50af34a50bb62ff Name",
+        "source": "TTI Dracarys GEN-12 4\" M-LOK handguard (FDE) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 4인치 엠락 총열덮개 (사막색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "c8bcc1a2d50af34a50bb62ff ShortName",
+        "source": "GEN-12 4\" FDE",
+        "translation": "GEN-12 4인치 FDE"
+      },
+      {
+        "key": "c8bcc1a2d50af34a50bb62ff Description",
+        "source": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in FDE, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads.",
+        "translation": "사막색 마감의 드라카리스 GEN-12용 짧은 4인치 엠락 총열덮개입니다. 상부 레일과 양 측면 및 하부의 엠락 슬롯을 갖추고 있습니다. 4.5인치 총열용으로 제작되어 총구 나사산을 덮지 않습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "f38d5937249f29902167fedf Name",
+        "source": "TTI Dracarys GEN-12 6\" M-LOK handguard (JW4 Grey) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 6인치 엠락 총열덮개 (JW4 회색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "f38d5937249f29902167fedf ShortName",
+        "source": "GEN-12 6\" Grey",
+        "translation": "GEN-12 6인치 회색"
+      },
+      {
+        "key": "f38d5937249f29902167fedf Description",
+        "source": "A 6\" M-LOK handguard for the Dracarys GEN-12 in JW4 Grey, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels.",
+        "translation": "JW4 회색 마감의 드라카리스 GEN-12용 6인치 엠락 총열덮개입니다. 상부 전체 길이에 걸친 레일과 양 측면 및 하부의 엠락 슬롯을 갖추고 있습니다. 7인치 총열용으로 제작됐으며, 더 긴 총열에도 장착할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "7719f7e0a50e442a03951479 Name",
+        "source": "TTI Dracarys GEN-12 6\" M-LOK handguard (Black) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 6인치 엠락 총열덮개 (검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "7719f7e0a50e442a03951479 ShortName",
+        "source": "GEN-12 6\" Black",
+        "translation": "GEN-12 6인치 검은색"
+      },
+      {
+        "key": "7719f7e0a50e442a03951479 Description",
+        "source": "A 6\" M-LOK handguard for the Dracarys GEN-12 in Black, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels.",
+        "translation": "검은색 마감의 드라카리스 GEN-12용 6인치 엠락 총열덮개입니다. 상부 전체 길이에 걸친 레일과 양 측면 및 하부의 엠락 슬롯을 갖추고 있습니다. 7인치 총열용으로 제작됐으며, 더 긴 총열에도 장착할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "83001fb99f91f4e8f0977cec Name",
+        "source": "TTI Dracarys GEN-12 6\" M-LOK handguard (FDE) SOCOM",
+        "translation": "SOCOM 개량형 TTI 드라카리스 GEN-12 6인치 엠락 총열덮개 (사막색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "83001fb99f91f4e8f0977cec ShortName",
+        "source": "GEN-12 6\" FDE",
+        "translation": "GEN-12 6인치 FDE"
+      },
+      {
+        "key": "83001fb99f91f4e8f0977cec Description",
+        "source": "A 6\" M-LOK handguard for the Dracarys GEN-12 in FDE, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels.",
+        "translation": "사막색 마감의 드라카리스 GEN-12용 6인치 엠락 총열덮개입니다. 상부 전체 길이에 걸친 레일과 양 측면 및 하부의 엠락 슬롯을 갖추고 있습니다. 7인치 총열용으로 제작됐으며, 더 긴 총열에도 장착할 수 있습니다.",
+        "display_type": "item_description"
+      }
+    ]
+  }
+}

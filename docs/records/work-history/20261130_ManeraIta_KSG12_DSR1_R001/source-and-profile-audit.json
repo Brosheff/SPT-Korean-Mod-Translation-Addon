@@ -1,0 +1,50 @@
+{
+  "baseline": "SPT-Korean-Mod-Translation-Addon-v1.0.7-93R-M1873-Steyr-R002-Source.zip",
+  "sources": {
+    "ksg": {
+      "archive": "ManeraIta-KSG12-1.0.zip",
+      "sha256": "84e86ab34c2f256f693d5f7d4f93a58392e6191f4de11251e63d1f79d7d12e5f",
+      "server_guid": "com.choccy.ksg12",
+      "version": "1.0.0",
+      "locales": "SPT_Runtime/user/mods/ManeraIta-KSG12/db/CustomItems/KSG12.json"
+    },
+    "dsr": {
+      "archive": "ManeraIta-DSR1-1.0.0.zip",
+      "sha256": "fe263b5bbefd4b47ee91202f730430e54c7ba0a781b692e9275dd26605c94e31",
+      "server_guid": "com.maneraita.dsr1",
+      "version": "1.0.0",
+      "locales": "SPT_Runtime/user/mods/ManeraIta-DSR1/db/CustomItems/DSR1.json"
+    }
+  },
+  "profiles": {
+    "KSG-12": {
+      "path": "translations/ManeraIta KSG-12.json",
+      "entries": 8,
+      "sha256": "9a345dd287a1f8cc7a5fdaa2f40511bb1df98299da65b78ade24a38982323a16"
+    },
+    "DSR-1": {
+      "path": "translations/ManeraIta DSR-1.json",
+      "entries": 12,
+      "sha256": "be07ad54bc839eacd72678fe8a3f56c24188519c3c11460e0708e96950195ba5"
+    }
+  },
+  "unresolved": [
+    {
+      "id": "KSG-12-Stock",
+      "source": "db/CustomItems/KSG12.json weaponPresets[0]._name",
+      "reason": "No CustomLocales key registered for stock preset; _name UI localization not statically established"
+    },
+    {
+      "id": "KSG-12-mastery",
+      "source": "db/CustomItems/KSG12.json masterySections[].Name",
+      "reason": "Mastery name output may be independent of global locale; no verified key"
+    },
+    {
+      "id": "DSR-1-preset",
+      "source": "db/CustomItems/DSR1.json weaponPresets[0]._name",
+      "reason": "Original DSR-1 acronym kept; independent UI key and translation necessity not confirmed"
+    }
+  ],
+  "runtime_verification": "not_run",
+  "compilation": "not_run"
+}

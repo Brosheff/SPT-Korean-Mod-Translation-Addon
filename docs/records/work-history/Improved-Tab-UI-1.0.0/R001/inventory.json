@@ -1,0 +1,4149 @@
+{
+  "schema_version": 2,
+  "extractor": "conservative-strings-v1",
+  "source_digest": "b646f979201ea6036c12f0dfac66a33bcccfacde35c911419fbacd8c149a9f1a",
+  "files": {
+    "Improved-Tab-UI-1.0.0/.gitignore": {
+      "sha256": "e60d7ebb4bc24168e3aa75a7090bc996556c11de201013ab7ee63248170128c2",
+      "mode": "unparsed"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Config/ConfigurationManagerAttributes.cs": {
+      "sha256": "7415618915fee17b667bfecf4dd86ad0648741329479138a0886f5b2eab3b01f",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Config/TabSettings.cs": {
+      "sha256": "6a54c355a090b05688965397d55e01ed0af91ef8c23a2da081e47635c8df24cd",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Eft/InventoryOpener.cs": {
+      "sha256": "e7ce9ac5c8ce1673732ba9674c8148e15851f65ca92d95e52b795c5b1c408603",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTab.cs": {
+      "sha256": "5a287b243e7eb1bc73f1c84b7158bd7353f81574f13c0b8708eff76f5cf2bc13",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs": {
+      "sha256": "9d18a5c43165ca8c64890cfe55ecfd144ba8012a43196799aec7c2f993bd6092",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Eft/TabOwners.cs": {
+      "sha256": "cdf70661f9e5bbf39829410335f3a49613113f1185caac2558135e76b93ab1b5",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Eft/TabRegistry.cs": {
+      "sha256": "475b2c9af6faf2e53ba4add3bec3d6e49ebdb4ed2062b9096b042c5c03ffb425",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Eft/WheelLayout.cs": {
+      "sha256": "22e102c2df2900aade8b251169301725d798d763e0b857be2de9033554cc107c",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/ImprovedTabUI.csproj": {
+      "sha256": "2b850826a82d1fe83d84b489fbf7273a222063ac3f6b0752f64ffabd4c51cdd0",
+      "mode": "unparsed"
+    },
+    "Improved-Tab-UI-1.0.0/Client/ImprovedTabUI.slnx": {
+      "sha256": "8c40db767c31222da35e2fbe5139d2ec023b7729a316d06c189ccfd97e3589b5",
+      "mode": "unparsed"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Logging/TabLog.cs": {
+      "sha256": "55fcaa92cdc0af89ab186146df5c3a3724cad6abfc82f124b779b61948baab31",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/CursorVisibilityPatch.cs": {
+      "sha256": "4f61a06736ab0dfcdeb211c2f8a8b7fd5ae9bbe0ba817c1512d303b75effac7c",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/ForeignTabPatch.cs": {
+      "sha256": "bf2e41d8042d2ad716f8764e40073fcce24e92de09a0b881c9f55ca5bea52ba3",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/InputTreeTranslatePatch.cs": {
+      "sha256": "87419d10c333fac2dcd41ba6d3d045d1a06e36c62bd22d23dead62b821fee257",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/InventoryScreenShowMapPatch.cs": {
+      "sha256": "b50d986ced8ef5ca965316c6e2627cbcdaab2eab0ccd86b6adb6636329436587",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/InventoryScreenShowPatch.cs": {
+      "sha256": "af9d16940dd4d06f1bedad687f048c7c338bb5ed3992a74d6a06f41e92e93fd3",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/TabGroupSelectTabPatch.cs": {
+      "sha256": "d8015117782f3e356952581611cc3ecd469128e800657afec99cd3ca9ba5184d",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/TabGroupShowPatch.cs": {
+      "sha256": "2b818152fd019a77d4f91bda4dfa32890729c46cb428fa4893d38870b5be1ac2",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Patches/TabSizeControllerUpdateLayoutPatch.cs": {
+      "sha256": "ca75641021faef140e368e7bd872b4f75aa544490911ab8b3e6a522109aba136",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/Plugin.cs": {
+      "sha256": "eb888c0b5129da52c97f111866af24c07ecedba4824091e333e4506f6bc776fe",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/IconNudge.cs": {
+      "sha256": "0e3587e78651d068b8f8c7c86ac4060ef5485f9c8ed8da8e6bc0795bae3eb862",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs": {
+      "sha256": "7c1a7d0b026a1c9f71bff8558678a2ad2b0396e8e30dcf9da6b07b4b26399da3",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs": {
+      "sha256": "247c1f0c3b66fc1c16550a0fedb2fc964d2cd013152349509d869ae0cf6d2812",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/OptionToggle.cs": {
+      "sha256": "0f20a9c69eb58c15c3daf3f60af03cf2548cf6937e6fa5540ccf8817524807b9",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/QuickAccess.cs": {
+      "sha256": "0435824776ba7abff60b65a57596f291c17b1481b3e74588621219b0a89f99dd",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs": {
+      "sha256": "58c26561349fdffc9ecf9c26165eb862c6c96e89bc0d4c14498f9f289d912f1f",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/TabBar.cs": {
+      "sha256": "a251638fc7caf688a6483ec72cc620a312be6e6ba49e03ccd6ddd665023bb1ee",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/TabBarScrollCatcher.cs": {
+      "sha256": "bb71e21ddd7bbc70520e8cb3a5b83107a9d0cc7adb518dd9ac22d58f7a0e4903",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/TabKeyButton.cs": {
+      "sha256": "2b4d153cc56f870f3a68cceae9c6e0fad9f291f474816849b5f08d9cc67212da",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/TabLabel.cs": {
+      "sha256": "3c65494994d101694d776826e41eb3857957b1b10cbd6808fa17e222c4a022b8",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/UiButton.cs": {
+      "sha256": "0451265018c04b06f8cf052ec195d1f280ec2eb000c5a7c8bd90d04b0634d0f7",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/UiHelpers.cs": {
+      "sha256": "ca1acbcc9fadd452045cce287c3bb22773584f69a048f0e0f8278b101bba21e1",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs": {
+      "sha256": "b3781ce07639c73a9afc37fcde9f4bbcbb2cccd5fcd087ff75aca72363f74baf",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/UiSounds.cs": {
+      "sha256": "a40dd3c36f024891e7018cfec0ca26e2e03ba8d099d0b6e5f3d3860620f9d8fc",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs": {
+      "sha256": "e8b28f8d1b26785cbe029d5cab517471d9256dfd8e7b4a15e375ba03a6207072",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs": {
+      "sha256": "0b09f5bf964c822164dc37d44c32e7a4fd995ea009bfdf25bc8bf327a98d83cc",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/Client/UI/WindowDragHandle.cs": {
+      "sha256": "1406b3bc685780d6fbd0e0768b82c5092281e33a53050443ff5c7cc8b7ffeff6",
+      "mode": "code_review"
+    },
+    "Improved-Tab-UI-1.0.0/LICENSE.md": {
+      "sha256": "a7b82b28f200868a3affab6ee81031b92f4de874860f6fa44bd73d334444643d",
+      "mode": "unparsed"
+    }
+  },
+  "candidates": [
+    {
+      "id": "2eb4bcea0130790df779a06333c0316fa1aeab98edf31ebe9529d0a814a4315f",
+      "file": "Improved-Tab-UI-1.0.0/Client/Config/TabSettings.cs",
+      "locator": "offset:1237",
+      "source": "Shows this tab on the tab bar.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0218282241fd5888021fa72559118cca8e0573d9dc5f614e2aa1e764052b40b1",
+      "file": "Improved-Tab-UI-1.0.0/Client/Config/TabSettings.cs",
+      "locator": "offset:1760",
+      "source": "Opens this tab. Empty = no key.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f495511e0fa5b1511de9832be9a04e71143e29a5441ea6f0eb69628444e3932d",
+      "file": "Improved-Tab-UI-1.0.0/Client/Config/TabSettings.cs",
+      "locator": "offset:3350",
+      "source": " (mod)",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ab6f6a58f8be1b95d19ecda1a597257b5baf7224828b28c5bb4c7b18fc5bdc33",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryOpener.cs",
+      "locator": "offset:3161",
+      "source": "End",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "340e45c4544e4a7c3ddeaaa2d9597306fa74d4909ccd00fad0cc25e94552ca4a",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryOpener.cs",
+      "locator": "offset:3187",
+      "source": "Stop",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "aecbf263e470c4a9f8272945e291ba4f15092b71d981225cf1029859acbd5ed8",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryOpener.cs",
+      "locator": "offset:3214",
+      "source": "Release",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3eb81ec0db443966774897b43571633fe0bee0690027cba9bbbcd7b0d0690278",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryOpener.cs",
+      "locator": "offset:3242",
+      "source": "Release",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "57e60faaa554c23c0e3a1c27c53a48a3686649dbc1f935936be7735635bb4fc5",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryOpener.cs",
+      "locator": "offset:3294",
+      "source": "Up",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "dc7141b2c6898e730d489b95746bb4734e6caac7b337cb45d5df8817955b2bad",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryOpener.cs",
+      "locator": "offset:3317",
+      "source": "Off",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6aff812bce2452d5cf75eb3fd86f5a112f927347d981ddf51f0887b14c1c359c",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:286",
+      "source": "Mod: ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2b7e85efd6f2f8add633d883fd1a8b1d4f95f4af4b8bc51b54602d261f3f42bb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:353",
+      "source": "<[^>]*>",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "408479c52cf80500734e90b12189b3a13a15ed4e11e5e01eb032b54e1815f6c2",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:549",
+      "source": "_tabs",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "612e5ffb6922302b7b2f468a1df307c045f0a86171c2452850bd5f7af3861919",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:983",
+      "source": "Tasks",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "549d2acf546caf4a0697f303ab2b4df150a14acc61093e039ac36232cf3cdd84",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1222",
+      "source": "Overall",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e1b9d367fc203bab4a789a89a4ba3de7cefbd756fc8b81558d6d92ac0e8461db",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1254",
+      "source": "Gear",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2166fb2a1b76099b3aa2d75f806366fdc8b3d07a7cfce1451732b9b03090a770",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1283",
+      "source": "Health",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5d3a376dd8f83b89c49c2f53c2aff28048fd1266946e508f8d9ed5bd28315ea0",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1314",
+      "source": "Skills",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0a1f0f10fd9b4d59a7e7896ad5df9f6f70d51a62f736f84d5620980925557340",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1345",
+      "source": "Map",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2b518bde772ad98a00524da68f6c768fcfdb8b09ad9523ce1accd5cb2fece744",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1373",
+      "source": "Tasks",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9460b263cf3557a6c0deda62b55ef7f3ae06563294f86acfddc14bc50e2298da",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1403",
+      "source": "Achievements",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4080e46d7212ca70c2b8f74f1889bcc106c71a7e9c2384bd8fedfa8c503270b6",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:1440",
+      "source": "Prestige",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8a9179da881bde42585a72d5bfbfdbe5c08ad1c100b6acbc08a4546cc86d5294",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:2829",
+      "source": "▾",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cb40526822934d890095ad3c2fcffd02012e7bfe4e8315efa007d2c16cfce8f8",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:2861",
+      "source": "▼",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "967bdf38fab1dfb941159090c89aa5b88e8e8db1b15a61453b3a5bdc334f2624",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:3338",
+      "source": "Icon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7eff1bdb6e01d88dd9dc32b483a8215a375e8a0d3a15f28b04afda9a189748c6",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:3478",
+      "source": "Filling",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6a314f4218ee08ffaec7aa59d4e92f6b447ad3a1b87cbe4c4a1d7aef1f82cb81",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:3505",
+      "source": "FillingMask",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cfe68b0dd78712b1eba07fa3f51359eafc4a387480d7eebe407beefcfa7e304f",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:3536",
+      "source": "Outline",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e307d50a27af5c49be81a37a6f615b73729298291c26e395b8ef4f1af3798e92",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:3563",
+      "source": "Shadow",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "fa031e198b3f57c15beb1bb6ee070878b0ca6c005cae20e289b433ad302e368e",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/InventoryTabs.cs",
+      "locator": "offset:4089",
+      "source": "Unnamed",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ff66d40f36e38af87b99751c31aaca4769c686b315845bb8bc9b1a37e713baea",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/TabOwners.cs",
+      "locator": "offset:399",
+      "source": "Controller",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "71ce2f784b4e7aace494aee8cc38fcf31d7684063f43583c116346af92c8e10d",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/TabRegistry.cs",
+      "locator": "offset:5495",
+      "source": " #",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "77a45da9e2de3a44acf278d11f504f5e2739a654628651b20e4e8c73ab64254c",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/TabRegistry.cs",
+      "locator": "offset:6932",
+      "source": ",",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a1d2d1bced9beb3b03bfaf0cea96fda0344470c66788fedac042180acf9143c9",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/WheelLayout.cs",
+      "locator": "offset:150",
+      "source": "-",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5eddf2c1170e8e2ce5c83967bb27a98e3e55a3a01b865fe419a0cdd5232843b6",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/WheelLayout.cs",
+      "locator": "offset:4072",
+      "source": "!",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4d9efebc62449788270ca43b1cbe4ba7eec8eced14bba9effa990878d61e59d3",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/WheelLayout.cs",
+      "locator": "offset:5738",
+      "source": "!",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e624178385a53db3d62e5c34f3dc9bac03d0244ef84d77738f3a2526900ef827",
+      "file": "Improved-Tab-UI-1.0.0/Client/Eft/WheelLayout.cs",
+      "locator": "offset:5815",
+      "source": ",",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "17bae7771bf73cbef036ee2f9d6714e0ff1560feafecd47322836758a1d40bf0",
+      "file": "Improved-Tab-UI-1.0.0/Client/Logging/TabLog.cs",
+      "locator": "offset:726",
+      "source": ": ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "45ae8e481278c7cf112b96d48cd15545ce9fac34bfdcbf7b2b495c87351dde45",
+      "file": "Improved-Tab-UI-1.0.0/Client/Patches/InputTreeTranslatePatch.cs",
+      "locator": "offset:911",
+      "source": "InputTree.TranslateInput prefix failed",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f3d26917622eb45e991295f651bfe37f78eedd9dd0600e6c70fb3e816fae40b3",
+      "file": "Improved-Tab-UI-1.0.0/Client/Patches/InventoryScreenShowPatch.cs",
+      "locator": "offset:774",
+      "source": "InventoryScreen.Show postfix failed",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f97d2782da69dcd795358a51d6cc103ed6350e60b7a04bb48d8f7210c5361a3c",
+      "file": "Improved-Tab-UI-1.0.0/Client/Patches/TabGroupSelectTabPatch.cs",
+      "locator": "offset:698",
+      "source": "TabGroup.SelectTab postfix failed",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e9fb015d11e25dc0844214c0e29559c22d09e43802638f9d490ef054c89becbb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Patches/TabGroupShowPatch.cs",
+      "locator": "offset:693",
+      "source": "TabGroup.Show prefix failed",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f362f0ce3799d816dbb0c8199db5b8d018cba9e2a229ece358a67e30a160d051",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:301",
+      "source": "EscapeFromTarkov.exe",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "651da28d2cacac233ffe50c444fd362842b63d86522cfc0827d67c4eca2e46a0",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:415",
+      "source": "com.hj.improvedtabui",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3752e7f90242f7efd0100385064b196991b197e886e3f8338c938a60d92b6ceb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:480",
+      "source": "Hj's Improved Tab UI",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5c4c450c7ba4c4e8177a9ab8a32f4450d319e181184c95fe6f7bf2ad6e2982b9",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:548",
+      "source": "1.0.0",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5f2c22a1f0719a48bc92dddb9d041069a58f720f29b92708e2aa02e47bcf1d1c",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:741",
+      "source": "1. General",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d46646dc118e9131f2f132880da5541c8784ec2c256a017a429f50e777c66bd4",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:805",
+      "source": "2. Tab Visibility",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5f9d377bfa4ec2cfb4dc6b1d9e1d767b93ecf3cd0e71767314b394d91a5c9420",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:870",
+      "source": "3. Tab Keys",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "120c4e889a9b49e1b8c3d8e8e857805563846e9a2e19f2fd97fd526d3d988161",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:931",
+      "source": "4. Radial Menu",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ba1b769e6fbcf5648660dfaf789bf4fb91d79a2546a66a33d90ae03e714c0edb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2092",
+      "source": "Enabled",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "80082c571e04238fa4f882853b14cd6ca04e54e08fb64542db71d344fedd23dd",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2135",
+      "source": "Turns the mod on or off. Needs a game restart.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2616f33c8846dbe4b79b6931c43a00072531f2243c8fdf17b7b1000fca6826a9",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2245",
+      "source": "Open Tab Navigator",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "71e4670f1a5e04654623354a8608074f7c17ea960b43a5a0282104086974642f",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2326",
+      "source": "Opens the Tab Navigator window on the inventory screen.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "203a3a1657930b3a75e950aef34cbea60bd5ebfad93d3eb9d2cdf5949c09e8f9",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2450",
+      "source": "Previous Tab",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "bbbf344da6f367a930d5790eb9b3e510eee6628dd4ca473b4b8914669a2d1070",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2525",
+      "source": "Goes to the tab on the left. Clear it to turn it off.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d01f21df9954a08426d12054d4e3ee2d85419df3e3849f4e24dad5f340c1feaa",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2643",
+      "source": "Next Tab",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2e7dab256327ca6c4c1c934755eb74c5e0bce4875c0c0c6c3bab8ade0b4c63c6",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2714",
+      "source": "Goes to the tab on the right. Clear it to turn it off.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "80603b2512d558a3be6457a97005c79a2c9cc078637ab37b821a32b091de9154",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2837",
+      "source": "Show Key Buttons",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d59ec0f4eb3948cb95129344ec847d5ce58eb15870abd9924090506463eeb3db",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:2889",
+      "source": "Shows the Previous / Next Tab keys as buttons at the ends of the tab bar.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c9a10b0bc5de186b0a4c844bea59b0250e8e4272299500711dad3b36b8ec9aa2",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3028",
+      "source": "Show Keys On Tabs",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "17c1014f0a4b2d8c5954829b38b5536156a4029b14db24717fe2feffe090a900",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3081",
+      "source": "Shows each tab's key in front of its icon.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f44e5de6695e24c9746841bc047019492be880002475263190575971a30c7f28",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3186",
+      "source": "Fit Names Next To Keys",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1bf2afb4f1c93531ecab23c07c767c3305f55f426ca87c43580e24adbaf31276",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3244",
+      "source": "Makes the tabs a bit wider so every name fits next to its key.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e9f70f95b7ec25a815ecddfe6148f67ead52fe9b8cf4684b1ec7e55a751a1779",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3378",
+      "source": "Scroll Long Names",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d162a7b8a319760cc47488c8a7d50b40d340cb7f6785a989ece9751f9e51f844",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3432",
+      "source": "Names that don't fit keep scrolling back and forth.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e05b5ed1f504cdce698f7cac36d424b767797855b40b587a8f3ea1ff2d1ffd85",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3556",
+      "source": "Scroll Long Names On Hover",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2177fe51306ce28e0ad690c81c3a3e3f0521344aa77ab991a36fbad4c30cf8fb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3618",
+      "source": "Names that don't fit scroll while you hover the tab.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a9ccdf0334f26309e343f0765bf1dfdc6cf10bc0af10749a05c6e60d9c17483c",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3736",
+      "source": "Scroll Speed",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b95306f44de53ea6809f2ea501bac6137413b21ab4537254cc1f634bead31cfb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3783",
+      "source": "How far one mouse wheel notch scrolls the tab bar. 30 = Trader Scrolling.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5071a2064a715585750adbdda1a3f8853a7abc396e9aae6ac35de17f9eb12e34",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:3965",
+      "source": "Tab Order",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0d8d16240b61ed6c2c332da7ebe590f0c9752ee87aa16598672b55fc026bd938",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4018",
+      "source": "The tab order. Set it in the Tab Navigator window. Empty = the game's order.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c0a199a7f6a1e39e64e550bc5648b3012da60756b7c8add9cbce53c0700eebd5",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4158",
+      "source": "Tab Keys Work In Raid",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1100e88bb018420aebee9b09775e683a31db7a9cc663e872f22fafe940c7b5c7",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4216",
+      "source": "Lets the tab keys open the inventory in raid. They always work while it is open.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "506876485ac733e9cfcde3956110f985dc844b9532b28c109e496da61ccea33f",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4365",
+      "source": "Enable Radial Menu",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8d0127cbb2b0a4c762352b7117e52fb426613dfe097a7b3c6d0f4169ad5c4392",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4420",
+      "source": "Hold a key to pick a tab from a wheel.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2c73b18abf3666f3f73ad002e369d5e3fd9e52faacbea5beb07efbd812c3be4c",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4521",
+      "source": "Hold Key",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "145497a6eab50e92e8a1c5fe7c1b77b95ef240bf75c323c385c68886a3a8a9a2",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4597",
+      "source": "Hold to show the wheel, let go to open the tab you point at. Mouse3 = back side button.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2680a374cd730fa4d3fe763405a97418069d0e113543ebcf268dc956a966c065",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4748",
+      "source": "Slots Per Wheel",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "27217b3716dab508b6c2fb239d47e5ca12c59a3ac083e820a98ec4e7fbecd294",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4796",
+      "source": "How many tabs fit on one wheel.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a7666ee65f699293ac31a8ad0d6637ba6431790f5439148e71a8ea2953648191",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:4953",
+      "source": "Wheel Layout",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8fa8c3db5fd21c9abc1d77d842abb958817631128162185a27500e4f9a8efd03",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5009",
+      "source": "The wheel layout. Set it in the WHEEL page of the window. Empty = every tab in bar order.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8e535eb5e682340c2e8111aa061897373af627b61cdad234d8bca6e9976b7d44",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5169",
+      "source": "Mouse Sensitivity",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2dc7f3622ec5a0f159a8b2a9985276eb0ceb89debd61b792d1813f47d6666fcf",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5220",
+      "source": "How far the mouse has to move to pick a tab.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4c567d92b828334be623d4a927f00e4f68d7f06a82b5fa820b13ba901c59f251",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5376",
+      "source": "Smoothing",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cdf085a6e49c30377948898dc8d64f19d201970adbd6343787e2cff3fba4bef3",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5420",
+      "source": "How fast the highlight follows the mouse.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5376a940534eb4c589194568970ef15f8e469025dac957eefe22aa20e4f5b029",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5667",
+      "source": "[ImprovedTabUI] Switched off in the config",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a18c9c77c4eaf8fb96eb986aa792a78dfbed27eb3855adc5936e6c8211c19cd4",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5775",
+      "source": "tab bar",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f622d43bbcdd3ab2af8d96ce8300b0cd21d09d2c86dab96b098843450b29a0bb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5864",
+      "source": "map tab",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8bc27f678046a3098fbd3d76616f0d39a996400dbc7b2966c91bde1181ce72a6",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:5956",
+      "source": "opening tab",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9c6d19b1797d6925654637184795b9d8202cfd7bfff516e3bfc2ae55bd6d86ba",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6042",
+      "source": "selected tab",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "527a4e418fa652367f673942010367b5b38495081b95cdc3a4c77e241e1302c3",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6134",
+      "source": "tab sizes",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3f04cec88322935fc215905aefb29f6b66c772d62636ed396b3c91f24ac80c8d",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6235",
+      "source": "tab keys",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2aff3829c073e0ef6da32b1bddefa4d9318b8d4dd322c71c309525b8ff18be66",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6324",
+      "source": "radial cursor",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0fc449612de98c092ac51ee8c16443c96e324fbbbae96b498712eb4cdea79153",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6484",
+      "source": " is ready (SPT 4.1)",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7ee53a821df3faae778b63280f1031250208226c5e87998fbca5c59b2d45088d",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6671",
+      "source": "WristAccessories.AccessoriesTab+Host",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c9d5fc12715c0ab44d541d73e63f7f257c583cd668444fae8c874a989bec83d4",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6711",
+      "source": "Arrange",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4f33e53a7ae53deb229fbc64c7aefa72a19642899da11cab3a590f65b9081fe8",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6722",
+      "source": "KeepPlace",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "19f2c64a45f4dbb898151106ddd96de2ae9e37525040f279df6ecbc5a19f91bf",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6764",
+      "source": "FemReshapeEverything.ReshapeTab+TabPin",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4b87170dafeb064103ea6b845fd42b987159df457f554a79f9a3448468d8ff23",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:6806",
+      "source": "Place",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c355d33f964ff8cf62b2c2e89bd18daaf9dec94af954b41b5f37d509e458957f",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:7442",
+      "source": ".",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9bb5aaad787dde7ffb9577505c76261077ab17caaed944e2e756e8e5a4c9eebb",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:7494",
+      "source": ":",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "92efa269fd75177cf4a4c6dbd00e31780d9375fd1eafd0b9739d887482c69694",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:7767",
+      "source": "[ImprovedTabUI] '",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "60a2309172af2098868a58566b6cbf3d7f8c732a90813e862022242e0dc00124",
+      "file": "Improved-Tab-UI-1.0.0/Client/Plugin.cs",
+      "locator": "offset:7796",
+      "source": "' patch failed, that part is off: ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "be21282b72477e852095ba1890e4e982b20f5f79d587ead44f0e49800efd3ab9",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:1878",
+      "source": "Row",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7b32f0e09055d5b59029f9c9f507d24133b93d4e7dc9c7261abae2b865696b54",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:2681",
+      "source": "Box",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "bc44af76ec93df46dcbf517e5523a8ddbb0724a1b7d651280b7d263964a59632",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:2909",
+      "source": "Inner",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "63adde24b81b3315ad04d3b077be0dd590b322a968646c945a8772084d26f1a3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:3087",
+      "source": "Check",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f284db401cf72dc412cff06606ccaf152222b20c42ce293fe4badc92a05edb41",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:3276",
+      "source": "Name",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4fbaf9ed380173560bd54062e1cda8024c4f4001d9c6cdb23dbe049bdfffd340",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:3579",
+      "source": "ModIcon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9c15f220e3e886c82bc189d599bafb00b56ddc121b3cca3ee4eca4fa8185e81b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:3947",
+      "source": "Key",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e06dcf09d28171f8b4110f87abb44ef93671afaa9659af3d60db6031f85b66b7",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:4200",
+      "source": "Text",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f7a20017d340c5dd5c409b6f7d72ff7d28f631d5f8ad57dfd37084e67292b56f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:4554",
+      "source": "MoveRight",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d03e8d7740f31c73a1399183b024e42105f72d1dde51d018f4fa06abc490973e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:4647",
+      "source": "MoveLeft",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f098735326fa572384b2cd9ee38d5bb97c2d6ec99a2552d8e0d36d6a2d1c4073",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:6347",
+      "source": "?",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "757d33b3b04415ac15135050529197f291550a98d7d8e97cff72847f70e2eb02",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorRow.cs",
+      "locator": "offset:6458",
+      "source": "+",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1f7055424295aaa9511e7c2c5f36d1f9d39034e6529dbb8420f42c5b77c212b1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:969",
+      "source": "<color=#D9C98F80>",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "42e90b830fe205dd2c125cb3cf0a2f5e727dc6b14711b6c7de5c2c3fce29a3fb",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:3574",
+      "source": "TabNavigatorWindow",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b3d48840204b6b9118421ca9af5619d8ff26068d90460d6fe8df9807fad94d63",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:3785",
+      "source": "Body",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ea0cdc135968d94119c0644630ae8392bd9d2b8a05fd0eac53f5f652e0624a19",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:17170",
+      "source": " / ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0cd70d5a87cecda095d3399d4098a93a554322018b9ecd00404b806d26e09eb2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:17186",
+      "source": "</color>",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e1761f5dc8c2ee8b4125d3af927f43f331b0910915f9728892f4ffb5eae6b492",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:17322",
+      "source": "Header",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "21fabb66f4428d93845ca9092117365987ae5e44c37f91132d5f3d816a79e12d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:17586",
+      "source": "Separator",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2f4ce938d7fa84c3c8650bc231d1ece94b4ca77e55ddc2bc10d0c07029b29ca0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:17929",
+      "source": "Title",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c6a521ecabec64f0ddeda85c95a12c1ed8572ab38c71b447d220b51cbf44f1f1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:18082",
+      "source": "TAB NAVIGATOR",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "639304f8c9e7fd014fe7e2b98e7d72f77a8df8fdc0cb6a0881eceb5a6aa6e6c1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:18201",
+      "source": "Bar",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7155031ee799e85bbca1ca28f61f1516af643dfa1a6369d1a1e69253a609e3a0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:18451",
+      "source": "Wheel",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f00b8e2d639e638a4ff16dfa1400c7f4613f4cc45b0468efc225ab1a6b9d2c86",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:18792",
+      "source": "Count",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "046f52dd91ecb62b1d7690b9488cc3cfaaa7c929a2bd2daf1f99edc69af92aca",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:19110",
+      "source": "Close",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c5e54703b97fce9ba7a403adc29637de01b3f067aff2696ad4d3b7e8a9e2124d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:19380",
+      "source": "X",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "733fc6f5edc960ac90817d23b13b2ef650d5542029f4e4f5bb81cd2395c83e93",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:19518",
+      "source": "X",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "bac703cb81648353c936b64c24d36e1ed89064499f4765c513c5bf26f7e4a470",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:19916",
+      "source": "Viewport",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c92cbe027d74b8c665198a30592962a888ca120942cc7eb5a7c2fa1b1f33edff",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:20205",
+      "source": "Content",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "898adb99b0bc9ec94d9acefa082eabb0527d40f520c7eaeee5dca357c61f770e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:20811",
+      "source": "DropMarker",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6ba1ce63c41f72449bdb4b236bdd9646dbce83360745e86676e475f774ad82a4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:21330",
+      "source": "Scrollbar",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "42302328dd432115c86c4b74a035ad116162c845da3f55e8b175c3bea9b2fe1f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:21775",
+      "source": "Area",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "90bf58bb811ad9b413c9031cbca24c576a2ec6cc1d61d544e733ed097dc04576",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:21895",
+      "source": "Handle",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9864649877f09cfae085fd83a03c3ee55b75f78cb9c57898b4e8044f859c1037",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:23106",
+      "source": "ResetToDefault",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "12c2ee6bb4c0e6673252a422d2ca7aafd52b406e1587f32663af2eb80d35aa11",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:23363",
+      "source": "Text",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "144b9242e9148bcbfb4696249f99e3534ff8bd9e34924a468369d0514313938f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:24047",
+      "source": "ResetKeybinds",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cd7866d89a91e70871b99a380441a8b26ecb3715d7f5c4b69f8c5da9b5b2c2db",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:24299",
+      "source": "Slots",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "dc32f37b5de42105291ddbc633f37f98d613924fa3ef34ccf2dadba6908d1e72",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:24512",
+      "source": "More",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "517c2f73fc853d0e8799dd13d544fb03feaa343cd80019056689279082cbd93e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:24573",
+      "source": "+",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0df4ba3fd34347d29fe6184a2546a3f1bf3532a903ec6d7f62ed6bf48cd27675",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:24696",
+      "source": "Value",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a1aebaa9145a5703ec4ce4a90c65636ed7538f184850724a345bde132a91828c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:24991",
+      "source": "Less",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "73a89e34691daeb210b470e3290186b2ba25c438364064fd047f34870c899664",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:25077",
+      "source": "-",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "fe91103a0f951b08c04bee2eb52b3b7e394820ea460f3734e8ef8ac67bda8304",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:25219",
+      "source": "Caption",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3fc22adcf6ac43d633642085a5d6c752b1c1497b9038a9c4dcb0aab514c8416e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/NavigatorWindow.cs",
+      "locator": "offset:26012",
+      "source": "Text",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b7b3d13d547fbdc5bc7cfa3b8f24444cd45ae24c96c0c6eb0cbe4f1105e45901",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/OptionToggle.cs",
+      "locator": "offset:1088",
+      "source": "Option",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7b4cda0c374f4a61bb2644251feb916140095c89ede66a6725089c1cfbb4d630",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/OptionToggle.cs",
+      "locator": "offset:1684",
+      "source": "Line",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9a01feebc158998a7aa09475113eff3523c21ab81e8ecffb41c09b8dd201c2d6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/OptionToggle.cs",
+      "locator": "offset:2074",
+      "source": "Box",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "caa2e622d27af1be1259a4fd2b9f7cb2f8c4fc6917d1005b64745fa8ea84f117",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/OptionToggle.cs",
+      "locator": "offset:2302",
+      "source": "Inner",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0e223b21428ba3be658a1989df98a240886909f2149a734b2d651cf439943fa4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/OptionToggle.cs",
+      "locator": "offset:2480",
+      "source": "Check",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f85d34ac3201c8628993a6b10d3b6b5b1cf9c25c4aea9e3cbfc00380315830af",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/OptionToggle.cs",
+      "locator": "offset:2673",
+      "source": "Label",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5d2f14d23fa5f953f4ac573326b5d40b6cf08aa68d0c5dbc16fd2a3f6c9437c4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/QuickAccess.cs",
+      "locator": "offset:4164",
+      "source": "radial-bar",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "87f81de70832f84819f27dca3dd9f0f16f424ab57bd901e6f328320ec2c03939",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/QuickAccess.cs",
+      "locator": "offset:4178",
+      "source": "The radial menu can't open yet, the inventory tab bar isn't ready.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "132c4949104c8e6ea5a0a238e814e6d0f57cf7a54f4a8ffd25d1539b6a507f5f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/QuickAccess.cs",
+      "locator": "offset:5396",
+      "source": "radial-empty",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "11433124bbdf98faf0ba4341a2087b3efb6d8cd92e47b54d27d3d4a7d9ff131f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/QuickAccess.cs",
+      "locator": "offset:5412",
+      "source": "The radial menu has no tab it can open right now.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5deea361481c9479461bf24f758fa1e665c962b955d19a290266380eb382777e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:1057",
+      "source": "ABCDEFGHJKLMNPRSTUVWXYZ0123456789#/<>",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3730615af55ebc105131783fcd9010e9c04f252fe45a580d22a6c711322944d4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:3233",
+      "source": "EFT.ClientApplicationInitOperation:CursorVisibilityChangedHandler",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cc11a5af6413554ca4af0ea728a62e5c67c166a477140c1a872e9e6840640e17",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:3868",
+      "source": "ImprovedTabUIRadial",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8a27e857f462ffb699c916cdf262a11c111ea46a306454dffa0566aa5bab7505",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:3965",
+      "source": "UI",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9b47ae06c10697db54a39d99267b7cf917a0bd460e3d0d52bd31c64808fc3c81",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:4000",
+      "source": "UI",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e4f3c94e9f51a48b4ef457b31cdecae3d3a0d4650ed550c5abd7eb2c13373d2b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:4585",
+      "source": "Content",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3c6c9a13d9b9236b8df6a8a7f20cf62a8107e7a0913734fa00419f5d0e83eeef",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:4792",
+      "source": "Wheel",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "86b02474f7ab20323df36cf6593b259e06afcb818e11d05aa51be24e791c434f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:6684",
+      "source": "Mouse X",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4583567772f171e1d9973dd068077e33106c93e5bdf0c5ecb8e916a32ff93011",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:6713",
+      "source": "Mouse Y",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5631a9cecd865ed8aa30f26e8386eb9a445147c0115ee2c4e89d0b8d9c8ec27a",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:15103",
+      "source": "?",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a18a0654b7ae5e53c9a4984af457354d10986e7a3d00a47f4511665cbc477f4c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:17119",
+      "source": "Segment",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2abe0880563f2da04484be665bb47332060e85c06189cc849ffd43572831ef64",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:17198",
+      "source": "Highlight",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7c1d4e8660f65b040836b339b88a5a593892a4a62ea35e6c0907941edab80b39",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:17367",
+      "source": "Icon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a5d55b05013b77cfbf787f20c403b867985b592d1cb50a30f1c0a4ecb5b3c432",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:17645",
+      "source": "Letter",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e8cc14ab5ae252729c314a8abcebe25a617cd434f063900f95b487ebec4ceef6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:17994",
+      "source": "Center",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f883d12d428ab4a7fd1f41e1119540f68384fbb3d6283bd8ea719be04278ffd1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:18272",
+      "source": "Hairline",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0e90ccc17f58691cbc44bb7aaedf1cbbf6297548f11982fd977532fc9e2b2103",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:18572",
+      "source": "Pointer",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "50386c33811281417598861d5478bb0b42820cb444792065ee1de32bdfaa7ae2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:18713",
+      "source": "Tip",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c458f0a882cdb055ba3213907ca6fb51680db221bbcdedea6ec4e96e587fa460",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:19021",
+      "source": "Name",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0913d68d8680955ee72015dc7e98dc377357b3288198a3f59318cf46ae0ebb85",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:19294",
+      "source": "Mod",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c9a54cb26f71955ba079c2f2d52f1e399e9763ddda37d5c8ec47b73db95e0137",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:19559",
+      "source": "Dots",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9058f7515887e7a54c5ca1917a1837364cd84b7310463124066fac24b2c7c9f2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/RadialMenu.cs",
+      "locator": "offset:19865",
+      "source": "Dot",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "30a158eea9f0c1cb4199324f1c84cb9235613215acfa9b3b1501306a0bc81f04",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabBar.cs",
+      "locator": "offset:2533",
+      "source": "no-container",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3db829ed841731dcfc1895a8ba6fd9b3e29ff63bfd203ce67006f961d574595b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabBar.cs",
+      "locator": "offset:2549",
+      "source": "The inventory tab bar was not found, so it is left as it is.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c097a9c44c21298c478e6d4660eb4879992e1ef442954ae75703a7007e2c6816",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabBar.cs",
+      "locator": "offset:9232",
+      "source": "ImprovedTabUI Keys",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "21360cd9d186c3bdf9bed73d7f8b2ec5982681c95c9cd0464e92c22908bc4358",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabBar.cs",
+      "locator": "offset:27719",
+      "source": "Previous Tab Key",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "097ebeb39b7dee3ad97c30587ab8175160f2a7e0f5a34833e5feb51308121248",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabBar.cs",
+      "locator": "offset:27835",
+      "source": "Next Tab Key",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "181a68c162d5a086c487f21bce1fc87940beed1fb9486cb79763bdee8a70e9af",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabKeyButton.cs",
+      "locator": "offset:1266",
+      "source": "Label",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b5ed0a5baebdc15c0a908c13220aa7c33439bcaa3f890d1fe26c3a6997388cf9",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabLabel.cs",
+      "locator": "offset:4469",
+      "source": "Icon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6dee0a4f4484aace0e83b9d7521fbfbd09dfb0b80ddda80fcbbd4cb0eca2d17e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabLabel.cs",
+      "locator": "offset:4551",
+      "source": "Text",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8ea7cfe0c2480a2f5dca2820276d50c56b723021e12ee1b214757f510cf76207",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabLabel.cs",
+      "locator": "offset:5311",
+      "source": "Key ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4184b281307e7d0e436722b25064754e179a1488449954c082c9c36c5cde9873",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/TabLabel.cs",
+      "locator": "offset:5619",
+      "source": "Label",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "63d55c39c7556edf2b2fae74dc4be5d86fb3c052085c70e3222aa51472a25432",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiButton.cs",
+      "locator": "offset:2050",
+      "source": "The game's button style was not found, using plain buttons.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0211482e7b87594f9f9f8820377cb9d2d11864143c82182e330fe718a965a1c1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiHelpers.cs",
+      "locator": "offset:6918",
+      "source": "Icon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "209004fcc9330aad51365e48f9997928e1a8a37a0af0ecd7aaf75788c4a0e0f9",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:873",
+      "source": "user32.dll",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d4e48c70f510d81887197592b8baf7b88b8cad1e8c557787457d41f5f68d3944",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:978",
+      "source": "user32.dll",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8c1d3a4552f8e65ff3dbb2ced8c1d96f5d8208d03bda44bfff3903722d58e133",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:1085",
+      "source": "user32.dll",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3bb58e132f0c8561237926329658d3d29fd398edf428ae7e1e0d8f6b2a1d2fad",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:5912",
+      "source": "+",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b377647c40b3223dd02745b26cde9251e18e5ea3267440cae1828da93c1a669b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6202",
+      "source": "Ctrl",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "30c1ab8bcaec89e655c8f6dadba278adbdd9eb2515165aedbd9c2e5a933f8558",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6314",
+      "source": "Alt",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "65645618fa4ea6e3608a1c667ed63d086fcbf35e235d233b719d0162f42276d6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6429",
+      "source": "Shift",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1983dc54783644a4195ba5b912e335bae07781cbb9ae20c80b26e16e2b3566aa",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6502",
+      "source": "MMB",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3f7a761417f9b74889e411edd44187e0a9a6c18721931ba968cd6d6023330cf0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6573",
+      "source": "M4",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "400dcef9076c56927d38b1892520abc5f1114f2a7534e2c8077f3a2f3949bbba",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6643",
+      "source": "M5",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cd14996477c12d2c3fdc565cd35927212957a4353def435d37f98e98293244cd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6724",
+      "source": "Alpha",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5f495cafde602e253fd7ef19d5131045d01fc6afcd71227e9ff792c37bcae90d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6755",
+      "source": "Keypad",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a726178710801b24769aaa001acdcef880e7185d1bd609d6d01a6bf77897c2e8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiInput.cs",
+      "locator": "offset:6765",
+      "source": "Num",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1a353845b87b5ebb3fb9c6b7678e911ebb19d959affbed196c54c2c4d85fe8fd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:927",
+      "source": "en",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "59f9291f746f7842cb801b8533d30241abc85fc3c0c2150db319d46c197bab6c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:941",
+      "source": "RESET TO DEFAULT",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "76c530336eed730149e3646e12d339168e0b9ce66dd1b0f2e7c63fac57a336da",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:961",
+      "source": "KEEP ONE VISIBLE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "aac0642e87e978010401d04080822bfd09988464961dedf0c4c09346d97f184c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:981",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e6f01f2c774248bd854cb8f1b4ebdda7823901a881b37f5abbe8d5011e37e2cd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:988",
+      "source": "BAR",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e7055e56d84accb897785aa2780b61934532616e800ad2df11ca1735e5e46e9b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:995",
+      "source": "WHEEL",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7f00ab7be6083f532a607298bb7fa7e7b604e5cd90a4a868c021c61847bc1972",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1004",
+      "source": "SLOTS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "94e7556483ebfd867a2039d17e8ffc31c4edb6993ca3233c29c33e5d9ed87d85",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1013",
+      "source": "NOT ON THE WHEEL",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3ffbc5faa27a4f2099be7440ea686760933f80b8bf50973245bf5f240e6ff54e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1033",
+      "source": "RESET KEYBINDS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ce713699c7adc26479566c4955b59d15fcbebb44ea13f5177dcceabb2e3d8c81",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1051",
+      "source": "Shows every tab again and puts them back in the game's order. Keybinds are kept.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "01c7e1c26c0c7374f4d4a587ac873013ba56d4662884e5fd75f0f2ed0388bbd5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1135",
+      "source": "Puts every tab back on the wheel, in tab bar order.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0d568c463df17a07e38ddbe53dad72941548cb75c300d5f0ac01b35bbc3f4c7f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1190",
+      "source": "Removes the quick-access key from every tab.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4c3903d718daf596512ad34ccf6cd35d54f2c12b3f3aa376dfb0f0af94675446",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1238",
+      "source": "Show, hide and reorder the tabs on the bar.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "af39ca4835d1e436e3d9d68208fee1a77412d221edc8454a9dd4313d7b887cb8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1285",
+      "source": "Choose which tabs go on the radial menu.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "de918e2b850667fb6a3db35e99d0a4f803b121f887ff9d1244df4d87a3c768b3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1329",
+      "source": "TAB KEYS WORK IN RAID",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b6057e91abb7fff8eb58df94858d37bcc1b9288d2048df4b1b9066da44987cff",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1354",
+      "source": "Lets a tab's key open the inventory in raid. Off = in raid, the keys only work while the inventory is open.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8426f9271d246a2649c8dd4f0e0db303252b67666b2552a8329ba58f6a76d5ce",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1483",
+      "source": "ru",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4f08e0a4fdc31feffc9452c9eeabdc57c2030face0171a2a21589144357205e4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1497",
+      "source": "СБРОСИТЬ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "525c20357ef6d18d79b64e8855e0e8c237ae89c20383a81575e4840f644d457d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1509",
+      "source": "ОСТАВЬТЕ ХОТЯ БЫ ОДНУ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1045f6cd637b612a187765011af3d5f0ca21e9c73b94e3b9e82d60aa9e224f4b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1534",
+      "source": "МОД",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "be3d267910d13dff332b99258905b4a76263bfb54d47d4b95d1734fe5a0c09ed",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1541",
+      "source": "ПАНЕЛЬ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b309770a3d0b8b8d4930a3bd8c9b3aaa751086fa135b3e8e2dbe7ead43ce20f3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1551",
+      "source": "КОЛЕСО",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e14a6b8a402dc467377260dea6b3632e520874770b6bc59116c768d6c7454281",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1561",
+      "source": "СЛОТЫ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0d9a65c37e60d26f2fb63646f596def7a1a31190bea2613f00a190c487714bc1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1570",
+      "source": "НЕ НА КОЛЕСЕ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "54b6912c8e3a2d0bf0531c71f49d85252bf440169b11e1f131d08f6b22057a84",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1586",
+      "source": "СБРОСИТЬ КЛАВИШИ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "87c58b7ef617a927759eee033d2f6e426078c1d8cdfbc405ca1f21fe0e83ca75",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1606",
+      "source": "Снова показывает все вкладки в порядке игры. Клавиши остаются.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c0507ceb7ca1c0b8686f1d1aa55253ee24a97f807b228e832dbdc44e1596dc85",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1672",
+      "source": "Возвращает все вкладки на колесо в порядке панели.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8620a5f539105903c6fff5a0f0d7258d03726ce5620ff0d7308244f0fbc8d425",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1726",
+      "source": "Убирает клавишу быстрого доступа у всех вкладок.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9d7e230fd1b1cf5a882d0dc53e6d8d2735945eeca1345d72c1ba6c398612547d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1778",
+      "source": "Показать, скрыть и упорядочить вкладки на панели.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3065476875182a4350d48ac58efdb4df1adcff1556234b728bb81cac3d572464",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1831",
+      "source": "Выбрать, какие вкладки будут в радиальном меню.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a9e7b15a0a752360e7c3a11b4397d06e716a7768fc6edd2303bdb315ec8ef44f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1882",
+      "source": "КЛАВИШИ ВКЛАДОК В РЕЙДЕ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2eae30f7ace3ae37fc8e8bf30ca83f10847d3c9b5c88c16d5af67320b82cf5c7",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:1909",
+      "source": "Клавиши вкладок открывают инвентарь в рейде. Выкл. = в рейде клавиши работают только при открытом инвентаре.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5b8ae2df294b9a420dc4bfbf643e9955b410f170ce15fde37ca1a8a4325c6029",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2039",
+      "source": "ge",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "889148a6699913d1684877589b894565808c2e09bba9674755cf9e7b758a8767",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2053",
+      "source": "ZURÜCKSETZEN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "34a0b58cab8e9177c58912bbdfab54a8e0bd87ddd6795788a43bba5194694c03",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2069",
+      "source": "EINE MUSS BLEIBEN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5f25c4aa340f32ca7215e256830fa4cb5db27bdfece3ecf4c62a35d27f0874c2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2090",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5389983db9e40085b9b01f22e1c72d5c504733d76c2614c756f6b4bca49916a7",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2097",
+      "source": "LEISTE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d218c8cd63929756c8249864e490034bf03487ad8c16ac4c6124f5e5d1aa4538",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2107",
+      "source": "RAD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6b6d05b32c8051a586d2daa7f0f71db454ca79c7cf29fe9909fac30576b31c83",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2114",
+      "source": "PLÄTZE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d65adbea0bf00d275c1b9a9484efde85a0dccf488ee0ca45c70b429bb0f6923d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2124",
+      "source": "NICHT IM RAD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a9e42fee9f9ff378fa4931869b3321cd2e14793b8c04dec7791967da48ed4011",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2140",
+      "source": "TASTEN LÖSCHEN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "71ac5ae5e03afb3461b230b1a4cd877ca46646e222f3f116d483eeb8d769ca61",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2158",
+      "source": "Zeigt alle Tabs wieder in der Reihenfolge des Spiels an. Tasten bleiben.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "76302c19be15e0f0d5a629ac408b4222400076ce144c4c8b775b05bf66c1724b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2234",
+      "source": "Setzt alle Tabs wieder aufs Rad, in Leistenreihenfolge.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1bb97f3447be94deefeb60a71ef60476caa35e7ea51cd700061c89b63b193f54",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2293",
+      "source": "Entfernt die Schnelltaste von allen Tabs.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a4efdfeaec7710c17f241eea2d9717b7ec010f72f0b0c26c82ce1aec55ea04e5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2338",
+      "source": "Tabs auf der Leiste ein-, ausblenden und sortieren.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "69e140669b76f943bec2d0061f22b9d3c5102106411e1ec586c791e2ae09c695",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2393",
+      "source": "Wählen, welche Tabs ins Radialmenü kommen.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a1689578266a445111fa46d4786606532ab07f6a1ca4860d428f6751d4e35f9c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2439",
+      "source": "TAB-TASTEN IM RAID",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d6d5b6ff8731da299ef8ab02296ee74696871f15b3711f967af9aafc6e6b8395",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2461",
+      "source": "Tab-Tasten öffnen das Inventar auch im Raid. Aus = im Raid nur bei offenem Inventar.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "41e090651c1502b9848ede13598c9c44439e7635a89d011358df9038cca3271a",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2567",
+      "source": "fr",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "55bb428fb76274d81c090fb99d05c505893f71425c89c4399146881de8f55cb2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2581",
+      "source": "RÉINITIALISER",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0a84e5c33f4c99b9b2de2aa4adf624cb52d8ab088f6f79409698f0df98c9eb14",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2598",
+      "source": "GARDEZ-EN UN VISIBLE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cc6e054ac11ce593d38e36eb145cc7462ed5ab2fa01c281c277b89a87c82bc3e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2622",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b28870f44f606e34daa97d515dc3c025c2d4cddb8a3f1c80ecfabc8ec255d91f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2629",
+      "source": "BARRE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2ed08a8307f79ff876f117a98be9cea6af96c63deaa982adcca034271e7fc729",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2638",
+      "source": "ROUE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f749102d584693ff2308159efede221548857ca69a3b714ea947be3fbafa70da",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2646",
+      "source": "EMPL.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3c4a121943288775bcd953c7f0fe1c5df7ab9cab00db7f46e04da53c560108ff",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2655",
+      "source": "HORS DE LA ROUE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cc30fa69c52a652d319353e266cd0e0705991cee47737a0596639f55fb4b6a53",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2674",
+      "source": "EFFACER LES TOUCHES",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c3e30cedb026f8833fdada5a95e756f9952a61f8c0d735d434a6370dc2fa44b1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2697",
+      "source": "Réaffiche tous les onglets dans l'ordre du jeu. Les touches sont conservées.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5ac2bb8a489be71e6ce79225e39375366dbc2ca1bc015c9f58c417a7acb93754",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2777",
+      "source": "Remet tous les onglets sur la roue, dans l'ordre de la barre.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7a0e2dfb54c19c20c3d2f1c981ec50206e04fc4155fc500c20e80ba51d548ac8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2842",
+      "source": "Retire la touche rapide de tous les onglets.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "77b13af09a40b157266a47d5fc03f9f3aa96af9efc5cf1191f254c937ef83786",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2890",
+      "source": "Afficher, masquer et trier les onglets de la barre.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e4506906d36dbb1e80ada43c5ef62803a7247bf2678e6a3ce9c54559e5d3e5a3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2945",
+      "source": "Choisir les onglets du menu radial.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3b6c7a11936e695a23974b2dc305b2891b9936548851adf8cab63724a20a4b31",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:2984",
+      "source": "TOUCHES D'ONGLET EN RAID",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f92018b382d86bee49243bf978e21b4466181aa990263dda2efa9b961b688749",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3012",
+      "source": "Les touches d'onglet ouvrent l'inventaire en raid. Désactivé = en raid, seulement avec l'inventaire ouvert.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "dd131be981493b5846153e6cbf2bb505f60319c90911dff2909b919bfef883b8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3141",
+      "source": "es",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "95e95236e105ae5eaaa06d0422a3ca1ce987c2d3ff5c4402180b11e5ae5be5dc",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3155",
+      "source": "RESTABLECER",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4a5557530b34bbed9bc9590e3e59d07607f6c2d4c42d0c19a2fac129aee0afef",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3170",
+      "source": "DEJA UNA VISIBLE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "171984ba4eaa191238237f89920f9a4d613c514424c15d86b0fa0be18aaa6886",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3190",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a0572fee130c5472873e5c6b0f9bbab86182f934d97b57d6a01d27c405254c07",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3197",
+      "source": "BARRA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "355e49d289177e511e66c07c734ecb2cd9554d28cc00c785cd669a3be8b99e16",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3206",
+      "source": "RUEDA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2fe96c1535c6ab73c68d05b7feb20894758a7ec12104ebc920d80a42e1b131b8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3215",
+      "source": "HUECOS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "48390f8e645a72449a0b3aef007bb15fbc4a9d6bb7112f72a64ed82afaa4759c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3225",
+      "source": "FUERA DE LA RUEDA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4f58359828e4ab6c1951cec223129248f909097c0ade129f1acff30524f2fd62",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3246",
+      "source": "BORRAR TECLAS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d2d78ef8db685fa456facc80e34f0a743f6da388d738b08f7bad416b964b36c1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3263",
+      "source": "Vuelve a mostrar todas las pestañas en el orden del juego. Las teclas se mantienen.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3c2a006d3991d927345b7d7745d3fcaad857327e787d979169d1fb5b2ce9f9ab",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3350",
+      "source": "Vuelve a poner todas las pestañas en la rueda, en el orden de la barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b2eeaf6bc40d11b47bc24f263c18180c00d8db8b6680f70e6b2093e14435bb72",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3425",
+      "source": "Quita la tecla rápida de todas las pestañas.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e17e50966d7011ab3d8da8c61d78e5acf56085d7caab0864bba298cebdc372da",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3473",
+      "source": "Mostrar, ocultar y ordenar las pestañas de la barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "fb30fc552d031cdb1f6508fc49384d92f878eec9a70c8bffc86a4363f4df4bd1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3529",
+      "source": "Elegir qué pestañas van en el menú radial.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "59c6eb569b173e34b7b742a160cd41d08552e059a4648035644ed0a5ddf64481",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3575",
+      "source": "TECLAS DE PESTAÑA EN INCURSIÓN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4ae3c2f9f718c26ef4920be07721b7de43aede181abfaa3d691fce0cf7199efa",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3609",
+      "source": "Las teclas abren el inventario en incursión. Apagado = en incursión solo funcionan con el inventario abierto.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9292130b3fafed9df137e544b137f86af32124af77bff1b90a13afffa0b047cf",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3740",
+      "source": "es-mx",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "177d1ec0fef1037d97bbf7f91dfbb8eca9de6ade1a5b3ee5f0a1d67bb2568528",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3757",
+      "source": "RESTABLECER",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "376d67c47c27b1a18d9fb7deacc3cc8368c495c1f00889bb6b1c5e1cfc3629f7",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3772",
+      "source": "DEJA UNA VISIBLE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "66387e9db3676451ed1c7fd3fb867f534c036cd7625a433e2dd8df363f7a0aed",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3792",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "31688307a7de7f74ee4cbd3717664cbd95db2669a4241b84aadc8909a64fc79c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3799",
+      "source": "BARRA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e1a96a902ce54dec1a6cdf184fb76a3d50daf9547693025ff53cdde33bca9f1c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3808",
+      "source": "RUEDA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4d4c8ffb011f281cb6d6b18f8501e8ba7021689c42319966ea8d2fa9e06c18fb",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3817",
+      "source": "HUECOS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "26214b7055b31559a2fb22c808e344b50635dfce29a29eb834d75198d3964487",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3827",
+      "source": "FUERA DE LA RUEDA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2ec70aa82e8bb015eaef7f38de71aefa1dbab625cefea473b74561a7d2a6d577",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3848",
+      "source": "BORRAR TECLAS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d3e9009defa5a79a5f39ae458292f1563156b4b0af4f3c91f7f8129779a19427",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3865",
+      "source": "Vuelve a mostrar todas las pestañas en el orden del juego. Las teclas se mantienen.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b6564ded00cad1e60f2fac25e290e73e7ddfb962fb8ce12be7c878f74eda4467",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:3952",
+      "source": "Vuelve a poner todas las pestañas en la rueda, en el orden de la barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1565b0fc59bd72a2962749c8f1b9dd5ac5de37ddbcdd0bb914a29436d71bc469",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4027",
+      "source": "Quita la tecla rápida de todas las pestañas.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cea089ca2d80dcb5aef04f02a7c1898d00d74349dbb2a0a0f8b26ab256fcc547",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4075",
+      "source": "Mostrar, ocultar y ordenar las pestañas de la barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e33de9a03fc4ee19a0163c7b34cbd7bcdb2ff524f5972c900204be074c7b5db6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4131",
+      "source": "Elegir qué pestañas van en el menú radial.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "826c6bded1a8400cae8d52dff7db8258c675c9ee12b15bd93e5d827cf891d6aa",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4177",
+      "source": "TECLAS DE PESTAÑA EN INCURSIÓN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b161b6d0365a1fb1cd411027bd34eff5b756425d5db5a81f04a359d65708ddf9",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4211",
+      "source": "Las teclas abren el inventario en incursión. Apagado = en incursión solo funcionan con el inventario abierto.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "57c172057079654c8619bc5b4969bfa050b09fa2831625ec866f913326d31cdd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4342",
+      "source": "it",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a0839b20af62aaa5373674406d5fab8ecd7f0ecf97ff435299a0139afb82a896",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4356",
+      "source": "RIPRISTINA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c5dc6cfa0a304f32c5b2d10c708a1ddeb07b98d3c3c0961eb9dbc2732cee5b38",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4370",
+      "source": "LASCIANE UNA VISIBILE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "aa684366583535c084aa033468ecb71901b10f166a74ad007cb55f44bd1c7ed4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4395",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "083c08bfd77916fbd689bd62e53a5e41af6f6a7b3882b3f792cf27cc88291621",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4402",
+      "source": "BARRA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e261f695be0552a4da07802a28865fa3a4e107cfb796abfa550470c5f45bb50d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4411",
+      "source": "RUOTA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9abeb0a2ef622ee0dbeaea1396578bc4c9a7c08216daf436aeb698eeb18fced4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4420",
+      "source": "SLOT",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f5813c812cd3cc0f09bcb4a9722b5f4b9b4b2f77415d2a3b53ec0ce1ead753b1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4428",
+      "source": "FUORI DALLA RUOTA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9152da8bfa608b189ba24dba08a75f6b7abae6ba1a79a52cf10915f492e2cacd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4449",
+      "source": "AZZERA TASTI",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "651057a6f38a260b773ea12eae315efad784a14bbccd2e5519839e92578262e2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4465",
+      "source": "Mostra di nuovo tutte le schede nell'ordine del gioco. I tasti restano.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "53c0e1f227a00fe4bba13a076dae68ca523f7e9ef9519cf4d9fc7053d9841ff0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4540",
+      "source": "Rimette tutte le schede sulla ruota, nell'ordine della barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "928e015032499598ec89f9519316ef29999e8acbcbd1d03846acdcb32011dfdd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4605",
+      "source": "Rimuove il tasto rapido da tutte le schede.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b1d79d15175559d9a5c48f8f786820ca187de24291f8701d5d6782b9c14b3938",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4652",
+      "source": "Mostra, nascondi e riordina le schede della barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "55f4d852c03d47316977de9dd22b5438fd0c8d0c4216e315121d7162659e90b4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4706",
+      "source": "Scegli quali schede vanno nel menu radiale.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "11b47c8856ca0119d47fe0d64a6d40b7e7ede3e47587e74fdd510d77bd94ca9a",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4753",
+      "source": "TASTI SCHEDE IN RAID",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e754cd31a1ef2e40166e61055e4595a2f5e134071ddfde706d2b6c5541bc7f44",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4777",
+      "source": "I tasti delle schede aprono l'inventario in raid. Spento = in raid solo a inventario aperto.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "44cc1bb62187ea0b20814e35aec0c230c237653f7f5cd9415b9e721a8accbad0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4891",
+      "source": "pl",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e91fc6077914ef65d896fe89cb1ab6df9027dd5cc9d64ee749b4d6c851cd7758",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4905",
+      "source": "PRZYWRÓĆ DOMYŚLNE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "eae914156e97fd1f99f61ef1e3ce52abe74033f19f606a2b38a651fd9644752c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4926",
+      "source": "ZOSTAW JEDNĄ WIDOCZNĄ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0b35374a272ed3be94e67ffe3644815530b7bbbd95d7d9873e74ad9397b6f832",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4951",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8cb521fe3b2898bdf3ed6bf43163bac437793520ffd1452a72230831a5b61805",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4958",
+      "source": "PASEK",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2218f88dac1f385bca85551c3ab50dbbd125b98cb2ab9be324e2f3235c6fccaa",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4967",
+      "source": "KOŁO",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "96c26afacba9119a6a82cd6484432e5142f8e6b49df41c4cfe51769f7557896b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4975",
+      "source": "MIEJSCA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3172a9221568acec705c52d8aed85cebf5b8854e554fa5da174195e77685325a",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:4986",
+      "source": "POZA KOŁEM",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "50d48d1e4226a2b660aeb348498ff6fdbefb519664a879dec7cc7d85f43ddc47",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5000",
+      "source": "USUŃ SKRÓTY",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5908eb11fa7fde513f2af6e67f10c56e34a6f0db7b0691f249e590af38b5aeb1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5015",
+      "source": "Pokazuje wszystkie karty w kolejności z gry. Skróty zostają.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "887388a2c71880c3a5b7a3199a1b3a2045199184413b59da6943a22bd938b08f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5079",
+      "source": "Przywraca wszystkie karty na koło w kolejności paska.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c9ad131d10a56eed6861826992ce86bceeee1d59c4c33a6664b9832de905d560",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5136",
+      "source": "Usuwa skrót klawiszowy ze wszystkich kart.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "daa9b9c19ed5a7e771b3642b87440256c58fd727fc417efc9b7367935b0672d8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5182",
+      "source": "Pokaż, ukryj i ułóż karty na pasku.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b3f1b98bd19dd159153eb7f39415e30f2ae49967b8b1742b25db4adf2ef50cf7",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5221",
+      "source": "Wybierz, które karty są w menu kołowym.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ea399a1cc4715ea4e6d36ebb49d80c88809795663fe013f0011827bc8ea3ca5f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5264",
+      "source": "SKRÓTY KART W RAJDZIE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c4cda0b7fea70efdee983204d6afd8050f532ac612af9ddae0efb0515e0d3237",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5289",
+      "source": "Skróty kart otwierają ekwipunek w rajdzie. Wył. = w rajdzie działają tylko przy otwartym ekwipunku.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "686ab35f1ef5003d6109785abeca2faa3a4ec12c7a248ed4983359379a9ba455",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5410",
+      "source": "cz",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ae5ae0873503ae761cd771a88f8f22d475bd06cefd755d9279face15d3898147",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5424",
+      "source": "OBNOVIT VÝCHOZÍ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a60566ddd256e0a2171c77bea27d6402c4a052755d8d9f15e42cbe57f62a6475",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5443",
+      "source": "NECHTE JEDNU VIDITELNOU",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7904c30a8f1493eee4e303d983cdf0610717bd184f136b031b1320e0419ca791",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5470",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "40df8b3939ce66968b752bd4a8a7f3031157013bc5b4afa49faf852f08c64032",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5477",
+      "source": "LIŠTA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a79697fd8b7a188843e42977a0f81948a0d1c255f44f80a11aba5c830c4697a5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5486",
+      "source": "KOLO",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "83876dc020f88f01257512f83fa285db4d0c4e92e205381286e9ae9db34c7a4d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5494",
+      "source": "SLOTY",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6468d441b5bf043b35c1aa8222a1fe63da3b3e106b02356659b5d0f66372f227",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5503",
+      "source": "MIMO KOLO",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2532d00d498206bedecd1c5852e3ba4e9844376c0e1ce711b8b95169f9987355",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5516",
+      "source": "SMAZAT KLÁVESY",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "dfd8c34e797812c3252a5d0b2fe9e758389355c77d9240b37b407a69921a46e6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5534",
+      "source": "Znovu zobrazí všechny karty v pořadí hry. Klávesy zůstanou.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "696c509e5eebdb26d61f33168997c3209db0870d2e9b527598afc74c500701c2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5597",
+      "source": "Vrátí všechny karty na kolo v pořadí lišty.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7efb8472a4100b99026916bbf770906034f5f11fb9d676b0d9298bed7fc8a851",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5644",
+      "source": "Odebere rychlou klávesu ze všech karet.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f9809c50ddff3688c35b02c7ab3a1d77ccfcd96d3423d14c87df10b6bbe943b6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5687",
+      "source": "Zobrazit, skrýt a seřadit karty na liště.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "715f39fa85728508b23cd4df9b54242a507148d69d694dc18e5b6830bd2ae405",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5732",
+      "source": "Vybrat, které karty budou v kruhovém menu.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "53f2dc06dfdf869471efcb219cdbfe98b00dd75724ec78e7551430abbba6bfe4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5778",
+      "source": "KLÁVESY KARET V RAIDU",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e515f4b1cd91fdc69cd164eb04372d1fd80e0378f0b2297e92749eb6100460a2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5803",
+      "source": "Klávesy karet otevřou inventář i v raidu. Vyp. = v raidu jen při otevřeném inventáři.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5459cbd52c8495d6c3679b52732d28407c90f5c27f478ca593d11dbc6b65e3e2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5910",
+      "source": "sk",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f0654e818fa23d85b561a54d14874b2cf1fb9c853d7244d82f7d4a1d5ee0e0f1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5924",
+      "source": "OBNOVIŤ PREDVOLENÉ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a7630641e17f7b55c2ff84dffe19e2161b4b395d5e2bc3d909a786de360bee71",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5946",
+      "source": "NECHAJTE JEDNU VIDITEĽNÚ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "67a908b5505b7e6554576040d4d99042199777c3c3c0756b70c70d0a6f0af333",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5974",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "239a6a6c0e21bb86b2fddd565ab6d97c3c6ab4bb4eb68771ba9f35e9b90e1809",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5981",
+      "source": "LIŠTA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6644963ed5790e46e7760cec214c582093364dc65063bdf91a2cf9c8185f897c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:5990",
+      "source": "KOLESO",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e792f7be8923e72848d437bc9796c76e195c15d31a677c939a412bf476d13d23",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6000",
+      "source": "SLOTY",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "bbe164ea97102e117e17e65982f330761f0ebda2d93b64af094eb115872733a3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6009",
+      "source": "MIMO KOLESA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cb9830f768a6ffb73d661d15319eef4cb7a16dd6d54a329730f85f0dacdda274",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6024",
+      "source": "ZMAZAŤ KLÁVESY",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "56bf6f0c45a33661d26f29a745f4984e264bfcd9ce51dacff675bab79ea79d45",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6042",
+      "source": "Znova zobrazí všetky karty v poradí hry. Klávesy zostanú.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6edba05d4d530baac77e3ae72a1b5a2274ec3560621ae80132b31a89f7b8a5d8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6103",
+      "source": "Vráti všetky karty na koleso v poradí lišty.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cb79a91d97dcae5ffd9f76f3e4dafcdb4aa3607d8e87fdf167f100cf4f3613b0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6151",
+      "source": "Odstráni rýchlu klávesu zo všetkých kariet.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "30ce62a4aa55ce15954f89d46686996410130ff489f5c825296390c9ae5538be",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6198",
+      "source": "Zobraziť, skryť a zoradiť karty na lište.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "306d6c4fd4c645edee8b0102aebafe0ac7ed3a4a1514fe04f891b89af5057dbc",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6243",
+      "source": "Vybrať, ktoré karty budú v kruhovom menu.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e52d6b6e8cf3ecacbfdd268ca893500eb33961b9ea24c6740c0923e6f3f91b9d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6288",
+      "source": "KLÁVESY KARIET V RAIDE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "68f04352656610804de4596eb8bd34687165d9878ac5ed56f1191f32ff8e1234",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6314",
+      "source": "Klávesy kariet otvoria inventár aj v raide. Vyp. = v raide len pri otvorenom inventári.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f4c5e0e64e14664a583a3c3d6e855935d3e397c6803aa7acb7633515d04ab08e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6423",
+      "source": "hu",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "510df8b6a49fd0c4ef4134433ce13f0ee6f4091c73113bd48e5fe07a47b70864",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6437",
+      "source": "ALAPÉRTELMEZETT",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "276f9debefa31d78320b515d934fa05054a0b5bd5f28556a7f0bb4751c40dbe7",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6456",
+      "source": "EGY MARADJON LÁTHATÓ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a3e9ab66881fdb81b796d3cd159a93bedafa3f2c837e6782d821c43fd73b7035",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6480",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "49904dc05b4d9860a7b65403e6ab21e88e26f2689947aa990842fdc50bfb7ae5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6487",
+      "source": "SÁV",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e3bd83f292efee38761488bba33523c615cd43bd219a9d936b3019c16e72e626",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6494",
+      "source": "KERÉK",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f6219aea5cdf0ce08ad42aceb86ec4521660b53c346374687630dd0c22866b11",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6503",
+      "source": "HELYEK",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "894fae1d1c74a781d3b1380772e52055ff556845df19458b5c3aa4330d36d6d8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6513",
+      "source": "NINCS A KERÉKEN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0f4be67b9bc2cac7035c4d4e5841a3455165afcc75c686129b36b08e5926c1fa",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6532",
+      "source": "GOMBOK TÖRLÉSE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7c573d48ceb64f0d0e3e231c7c816108f67972373ffc1032ae378386d94ae1d2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6550",
+      "source": "Minden fület újra megjelenít a játék sorrendjében. A gombok maradnak.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "dd380d203f13d6eeb3895b6448a0c85c408b93d6617831b9e4bb454fd9b1ed22",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6623",
+      "source": "Minden fület visszatesz a kerékre, a sáv sorrendjében.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d9382d5407e6af10d1f2af4c8a229161df7b61e89a21305f7e831f58bb8df0ad",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6681",
+      "source": "Eltávolítja a gyorsgombot minden fülről.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "51448b1d4c443d8f576157f70dca0bfd317e5333ec8be6d2a8547380a4832323",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6725",
+      "source": "Fülek megjelenítése, elrejtése és rendezése a sávon.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4e88f46d65d2fab079d4172429cf350b97f98ac5270c0942c9d25636ae537cbc",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6781",
+      "source": "Válaszd ki, mely fülek kerüljenek a körmenübe.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3568d3e5b2ddadd2dbc3ed3249a9f57a65c0f0bf6f7b5cd8dabcf9ff76571555",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6831",
+      "source": "FÜLGOMBOK RAIDBEN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4d8c89c819a04e8f5579917f402941431c1892b856a2048588d48bc4be73a63b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6852",
+      "source": "A fülgombok raidben is megnyitják a felszerelést. Ki = raidben csak nyitott felszerelésnél működnek.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2205a05ba8d36620dbfd7c0eae5c3e2ec6d0f00616b123a905c59eea99624e5d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6974",
+      "source": "ro",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cfa89036658fc2f0d186025873701c676ed5cdc8249d91963444db75d507f9f4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:6988",
+      "source": "RESETARE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1c7cfec4df363d7acbe013e086220125f2a7b03bc46b7f0e8fb98fb5d2c6951c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7000",
+      "source": "LASĂ UNA VIZIBILĂ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c16c0507bc7dbcbb7e6a8f3774084986519d1138f8762976b9f977e338a2c3f1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7021",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b450f03b022460ab7e2821aef6709a0722aa94dfb5fc7092801edd692405b512",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7028",
+      "source": "BARĂ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0762cf8202c91343c2423f9ea90ac8bdea796b68c5bf738d1b7ebac89a917749",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7036",
+      "source": "ROATĂ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7b32332036008e110bbac2fa2eba6617e03b48bd6d83a936e21e961b217f284b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7045",
+      "source": "LOCURI",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e5715c2061c0a171536f44121502f226b73d8b4a2fae23b163c3ea50410433d0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7055",
+      "source": "ÎN AFARA ROȚII",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "85bcecab742b26dd5871699e80333dc5939d82b5d6426d69c8a0862264f51408",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7073",
+      "source": "ȘTERGE TASTELE",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "58009ef863f0fbba310c63412a5a1f2499778da2967548793d071e676bfdc513",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7091",
+      "source": "Afișează din nou toate filele în ordinea jocului. Tastele rămân.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1af10bef362821bf2ebb718e2023ea82296feebd3e11419d3fb52e2569cd4ee2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7159",
+      "source": "Pune toate filele înapoi pe roată, în ordinea barei.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "236de2d68db6d92626c44af1e9c12af67d2e732d5acf5ce83fa41508e0b097cd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7215",
+      "source": "Elimină tasta rapidă de la toate filele.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e44cbfa32f952b1c126e59af5e5e6ed13b10f151d838696cdf7515f8a3226a35",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7259",
+      "source": "Afișează, ascunde și ordonează filele de pe bară.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "019f7083c387c2c637ec56123bed2b299fb6c84bba87a013127d142be4a32e82",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7312",
+      "source": "Alege ce file apar în meniul radial.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "87c75c6ee24cd3893a2c5c0d6eef1bfb9f4fc0f374247b9823e124dce63941b9",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7352",
+      "source": "TASTE FILE ÎN RAID",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "fb30ace068077ebc946da25d7317bd6ba01df297a58564020830a8a330a6e4ca",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7374",
+      "source": "Tastele filelor deschid inventarul și în raid. Oprit = în raid merg doar cu inventarul deschis.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "84679b15c732bc118eb395c1ae28f703f444868169241e79376b47c25ed9f88c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7491",
+      "source": "po",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "93200705f9c53938ac221255984b12a29251928ddd8709a14dd08b0ee7497699",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7505",
+      "source": "REDEFINIR",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1f40fe326d54b4ececd5a9da60e59ec52b5b8829729c8bcea6284a32551cf0cc",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7518",
+      "source": "DEIXE UMA VISÍVEL",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "49f5cc031a72116d4f9331c5067ff678f0bf6382e9bdcbcf3e61423cca97228c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7539",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "871432a9a2021bd49c91f31b25eaa1708d5d7948503ec76cffb9e2e7e64fdc8c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7546",
+      "source": "BARRA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3659842b1bcc8cba0f9120f7489450687a21282d11d8ad75b0c5c76ddfa46ea9",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7555",
+      "source": "RODA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "71775330ac34f036eb055dad35f295fad56c00d62e6f18d9adbd4c3eec1f24a3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7563",
+      "source": "ESPAÇOS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "fda9b00d0e7b9884fcd2c5e5c6d86808fd0087f56c1fec244ca66c7d24779f32",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7574",
+      "source": "FORA DA RODA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "24d02f6150052554779ec284500cec966a1872cec701e4c2a646002cdbd59ca7",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7590",
+      "source": "LIMPAR TECLAS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3853c4e64eccfad3d1a7fa82d037e8cbb19aee94567af905dd9908bf8a28d5d2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7607",
+      "source": "Mostra todas as abas de novo na ordem do jogo. As teclas ficam.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5ad4123bf41bba4e388bced039da460499106c0dc3b3da1e76bccfd5d86f6443",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7674",
+      "source": "Coloca todas as abas de volta na roda, na ordem da barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "629f5547881c2671f4b8fe683e60e39976e970ed9ef270d14fdead08c3342414",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7735",
+      "source": "Remove a tecla rápida de todas as abas.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "44ea53dd2f3e2a668211b1e53095cd870b56d3c0f38c7e31bae062c926f139cf",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7778",
+      "source": "Mostrar, ocultar e ordenar as abas da barra.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b6ec9f33939253567e1bbf993ab96d9e597db8743accaf206a7d6d72536589a1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7826",
+      "source": "Escolher quais abas vão no menu radial.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9998b759b96629a986288dea27195282306d72065d8be7369dad7f45696a76d6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7869",
+      "source": "TECLAS DAS ABAS NA INCURSÃO",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "17f0e8379b60322e7c0549b2d55970b81d1974f637048e93fda875d09dde8213",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:7900",
+      "source": "As teclas das abas abrem o inventário na incursão. Desligado = na incursão só com o inventário aberto.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d3e03163d957777f963b1632ecdb0718b2e5bf83edf999686dee58343f135acc",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8024",
+      "source": "tu",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ac34e9fcd6d06e329fbe7e32b61416bbf1e4c1cdb95a1988761c45452a6284ed",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8038",
+      "source": "VARSAYILANA DÖN",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7d2a697d24dc342638f360a35ac7116e088ce92293ba9970549ec791e4af83df",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8057",
+      "source": "BİRİ GÖRÜNÜR KALMALI",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "0b6c054945836b75dcf2e836916de3d544294b41fcd1c6b23154b3d6cb091c38",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8081",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6e832aff52e44430d3ebb2d80b3aada7acfe5d8fd3ae6e32d480b7f909fb1aac",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8088",
+      "source": "ÇUBUK",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "63f6413a4533cf6c32c1a42716125b383044b24429be69164f2e3f69006c9471",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8097",
+      "source": "ÇARK",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "23a131aa92aaf4827dd4bbf02ca207013f7d9afda566931f66820cdcfd97608e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8105",
+      "source": "YUVA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5988cf67586d300b4044bfcf2be0277844209eee36ad9a2f8e74646b06fe8c92",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8113",
+      "source": "ÇARKTA DEĞİL",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "eb22ed5be9a49d83f68aeea866dc0c47e1ccd7bd6a90b06507bb7e90bc840598",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8129",
+      "source": "TUŞLARI SIFIRLA",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f1519b4502146b3a6b8cce9406ad5a3298af3267d1a4fa54a10b4df84ec817ab",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8148",
+      "source": "Tüm sekmeleri yeniden gösterir ve oyunun sırasına koyar. Tuşlar kalır.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c43398d76eb06f22e28d79390dbed6d3e21d3792b8126075bec2b899ab23a71c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8222",
+      "source": "Tüm sekmeleri çubuk sırasıyla çarka geri koyar.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9dd13e8c53e3de41befd82e8b8e6af184e0a97eef4efabfb12fe8d1bb1540214",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8273",
+      "source": "Tüm sekmelerden kısayol tuşunu kaldırır.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6a4001acf0a3b1527c1d45461298cc20054ae3739c7d1aaf6300ed1c120db19c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8317",
+      "source": "Çubuktaki sekmeleri göster, gizle ve sırala.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "019c71b87b3ba4b5925be7bca4f09a242b76918c47fcc0d4fdb8ff3beead5757",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8365",
+      "source": "Radyal menüde hangi sekmelerin olacağını seç.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c712c5a664234028732f227cebb9aac2fe418f9fa2a8c7e34ea81a264ec93f27",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8414",
+      "source": "BASKINDA SEKME TUŞLARI",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a55471f0a55f42beb0c1cff1ba0811f086c3034433140df584fa986d44ac0ae1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8440",
+      "source": "Sekme tuşları baskında envanteri açar. Kapalı = baskında sadece envanter açıkken çalışır.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9fd71717ccff980f86a213ec364510356ef2e07c9f091261ec9f863c98e59c72",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8551",
+      "source": "jp",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8ef7c107043bdfd57e7b18fb128f894a83295f8d3d648e81f125775e9bce095b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8565",
+      "source": "初期設定に戻す",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "45feaa19712b1df57405b956f0e6027af71792fdc59ff9b41837997c4e89687a",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8576",
+      "source": "1つは表示が必要です",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ad7b1d92db58375f49e0e13f75e6027418b419fcf1ca4cb1405d79ca97131996",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8590",
+      "source": "MOD",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "75892fb69b6a427ea9950349f85a567cdad77b969bc04ceff32d6b09f0aaff09",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8597",
+      "source": "バー",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f3013a49dec6b7e8e469191e0d3d6c4cf4bd7d30728ac0a59c1fb6eb5b97ad41",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8603",
+      "source": "ホイール",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "25054cf5dde3196204d743e1db19efe538c93d98adc738f50a8da8c2e1083cf4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8611",
+      "source": "スロット",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "662825d6cc5bb4577de18270dc5c7de3447c38b80522ec90458fedac3e5325c5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8619",
+      "source": "ホイール外",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "7454c3a86b813930d6ba1a03655b2c32f1fd57e966f317c727a1550ee7dbf4fc",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8628",
+      "source": "キー設定をリセット",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5ea366e8b0c3a52d8debd147c8412a21d69791845032a64094ec49db2f697458",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8641",
+      "source": "すべてのタブを再表示し、ゲームの順番に戻します。キーはそのままです。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1a187e68120caddcf28c20b1cdeca467425a63bc0eb07bb48869583c57e11462",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8679",
+      "source": "すべてのタブをバーの順番でホイールに戻します。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b4c5fcb6c1d7f03d3fe2e0100e13e4f13dfa44c4e38a1bba13505c5a3185e0d8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8706",
+      "source": "すべてのタブからショートカットキーを外します。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6c90d6ff87741db7fe878ebebb420c69f20436c3821f8778f6827f515c1c601c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8733",
+      "source": "バーのタブを表示・非表示・並べ替えします。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f6caea16a410ce9147ded17f7af5fd33ed89293bbe13c50b3fee2f8c6efa5750",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8758",
+      "source": "ラジアルメニューに入れるタブを選びます。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "5738f26e0c73eb16f9133ed96ad6e143245786b61138882adae79b36e6ca4e1e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8782",
+      "source": "レイド中もタブキーを使う",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ad205ddca0cfc8fe15c9c854ef3d6e33b21062edbf5966310a80665da1f37e4e",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8798",
+      "source": "レイド中もタブキーでインベントリを開けます。オフ＝レイド中はインベントリを開いている時のみ。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "859e0f1d7555985ef801cfc5b45945090e0390ed05d2f958ab3af6f8883df00d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8866",
+      "source": "kr",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1961353719fd84eb107d1383e62d16848d5f6aea548627706a16aae88c3f7678",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8880",
+      "source": "기본값으로 초기화",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9263ea89711ecd6dd059f19cf7059a52e4a584ff3b6b3e392a85ccece354c067",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8893",
+      "source": "하나는 표시해야 합니다",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1a07eaf72092ccd15c4b9e221cea5e3a7c1996c060f0ab572b7f36903efaa9f5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8909",
+      "source": "모드",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c09ca9eb8942b62464b68091252a84a5eda5e12001989f28341c4dab3ef84ae8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8915",
+      "source": "바",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9947cea3fb5cd37f8d4defb689b8c25dbe18339d039ea89d23338f0b71807f3f",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8920",
+      "source": "휠",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "46a86dc013c0e5ba263c2b2b26bc0a9225f00797b963d2516c4da3dfcbb2d002",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8925",
+      "source": "슬롯",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "bb1ab8edf672850e5830e1324ca456870161b009c58f2ed31d433c4619982a96",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8931",
+      "source": "휠에 없음",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "ed55bc6a7279754c42f7d31a4f4d880c197dbc6cfbbe528fd9a67abc5fcd56bf",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8940",
+      "source": "단축키 초기화",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3348f0996927fce789e214229fbeea15784c032154eaa81c9013a39d01f1a4ef",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8951",
+      "source": "모든 탭을 다시 표시하고 게임 순서로 되돌립니다. 단축키는 유지됩니다.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "48d016a849cbfac82f99a05686172452e78d92f50f65a180aeec7d48772a29c1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:8994",
+      "source": "모든 탭을 바 순서대로 휠에 다시 넣습니다.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e3722ae9e4f570f0f8bc1912de59fd16102610df74f676218d13274bf83df7e3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9022",
+      "source": "모든 탭의 단축키를 지웁니다.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d9f4b0f6ee068c4972bb25bc538adbf38f3ae8a9fd7ce7c59ac20caac10627fe",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9042",
+      "source": "바의 탭을 표시, 숨기기, 정렬합니다.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b56a8da3d1bfddde03d7c5eb27b7214dae0af1cc0877a967f2c47f4eecd363e8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9067",
+      "source": "원형 메뉴에 넣을 탭을 고릅니다.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "948959fa8248a9e4c13af38cd2c65d5160d5ed45a6bc3fc78f07eaa0c2e98799",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9089",
+      "source": "레이드 중 탭 단축키",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8eb991f7da829a7557f77a3e416511b31a79964246f36a15c1b2886631b864b1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9104",
+      "source": "레이드 중에도 탭 단축키로 인벤토리를 엽니다. 끄면 레이드 중에는 인벤토리가 열려 있을 때만 작동합니다.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2b2b991c3e50c26f38ebc3679cab6778ca238b49a346bf276526aae178d914b2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9184",
+      "source": "ch",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e8acb2c24a49895e55719ed310c27b00aa7ebc8d7ab8798a43ea8ab27dccfaee",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9198",
+      "source": "恢复默认",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "892a35b543c5d559c690daa803706c10a181a6ec13255c4d361d63fdaf1eb8e0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9206",
+      "source": "至少保留一个",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "51f59229f309537cdc665abc25adc6e40242c219334cf8fcd258fd897e183b75",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9216",
+      "source": "模组",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f741d2a54ed43643ce72c494fb32e52f068b0feb368ba93340f4af81519a6c69",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9222",
+      "source": "标签栏",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "b6addf35a9024f6510e9c2e4728d9783c7ca74b669e193bc767c9f639ed37b58",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9229",
+      "source": "轮盘",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f3e22133feda269ba383e2f2ccce05f6d67dee487c18ffb612c5712c0ac7b0b9",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9235",
+      "source": "槽位",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2571b401b9666ef71eacec14b015fffb599ab4ef34732e37449ddb1a50e5b94d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9241",
+      "source": "未在轮盘上",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "47b1f5c33f185a8078aed7f02698e2f60d95f9f38deb46354e5dc66c97d2b542",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9250",
+      "source": "重置按键",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "fe09c9769e46940cc23be909e9df02b342f6a38324c424fdea2c8d0de82b7ff1",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9258",
+      "source": "重新显示所有标签页，并恢复游戏默认顺序。按键保留不变。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "cea3ee7ba5495ef6dfaf012c91ddfdf14404af9234ed292357ca34e5c88b54ce",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9289",
+      "source": "按标签栏顺序把所有标签页放回轮盘。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6174f4a02693a20a070e1fea680a6730296fd460015706e2ec41835bdb96eb0d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9310",
+      "source": "移除所有标签页的快捷键。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "583712b05ff0f21de8098aa6b6efa9cc503f29cbbfb02e7f14bbcbe8fc932c4d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9326",
+      "source": "显示、隐藏并排序标签栏上的标签页。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2723eb8e008a7c531d6930bc0876276e08e59ff6fc6ba03bb36c6f330614dbd2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9347",
+      "source": "选择哪些标签页放在轮盘菜单上。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "108cc47cb347d88f689bbdbc7bd8fcfe29094e7c7d77193f36eddd6c6b16c4d0",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9366",
+      "source": "战局中启用标签快捷键",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "51678fd16ff487c579ab856d3eff4b8d56ebf60f8ac4d3763a799cec76529cc5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9380",
+      "source": "战局中也可用标签快捷键打开物品栏。关闭＝战局中仅在物品栏打开时可用。",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "55540465fccd082209545d435fb170b2c044178cb6cbbba8c631a9078c46df23",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/UiText.cs",
+      "locator": "offset:9831",
+      "source": "en",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "14557cca1183be5a382bbead3bd0a625fb7eaafff15923b69adca68f34b6a4c8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:4038",
+      "source": "WheelEditor",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8e0afc56814d525bc9c75306c4f49583dd92a20f9430c10976fa83a8ce352808",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:15127",
+      "source": " / ",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "a6118ad7302e3302f939dca0e0eb9e41620f4ae91b9ac00297155c73f793e5e5",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:18047",
+      "source": "?",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "76405d3d4ccd95143e2fb23704c059ee4641f0085afecbe0e8bcad09bfc6e091",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:18186",
+      "source": "Wheel",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3ca3318566e44c2792fd71dd2ec87a7db1ac5693830b048d83e28697458907cd",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:18535",
+      "source": "Segment",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8e595e81067fc469f6508a01912adf98a07279cfa0e0ea35efea4b6e980485c8",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:18888",
+      "source": "Icon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e023af903d70da436e6c8dc0e71046c411c67cf29d8219a69513a7b9c7b90c7b",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:19150",
+      "source": "Letter",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c5692025ab8f6d7013d3604dbf935537b6773d660c449ab67c69ed9452c53fb4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:19481",
+      "source": "Center",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "43bd0e31cc497b0b5aa5719737b40cefa4ed10751baea95c3a11769706ed85ba",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:19706",
+      "source": "Name",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "af44184b2e2ff3eaeb0670e618a25e38cc5a143d6690637aaa29ca32c5682b23",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:20079",
+      "source": "Page",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "87ef7440c8e365d5967808567cb23b463f815bdc77a8001fc0cee64948ab68e2",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:20292",
+      "source": "Previous",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f9405685e45304a1bfc4e04e2aa3ea4f184c1d3f6010cbfeda8a6309c1aa53c3",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:20340",
+      "source": "Next",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "3759a199298716eb48efea2879b6a188ea7d9844f0dbdcadce608c3b5e1a988a",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:20388",
+      "source": "Tray",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4820744db323c89898e87e4104a92851cd6943c3f7dd1f218a17257b497b0b17",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:20605",
+      "source": "Label",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "d49ff96508aa195f423ac4359e17fb7463a3c8addd5c46eab571c12db2c2151d",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:20857",
+      "source": "Grid",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "aacd32cdf3a07ba6c3ed6ba3b3a293af51639445ca86f76fa72d2a9c97021e64",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:21055",
+      "source": "Ghost",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8f8ee5cc3c7cf9049f249fda5b03b8e0aababe965655a1fbee235158279d65d6",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:21302",
+      "source": "Letter",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "bb06b502039519ee3f39d7bee016f609ad79810dfcd2f78ba87ddde9ef9a45a4",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:21962",
+      "source": "Icon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "2149995c70998357b24a2c6f2c826f87446cce384d3fd7b67690bc90b51dd15c",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:22454",
+      "source": "Tile",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "1f97b14d7dcc8a911083dcabe2c8a19217a9bc5ae3a00511cb81c84686440d89",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:22652",
+      "source": "Icon",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "9249bb00cc9cf7b050870293ff98e1df98b9b43a57f6773c8b07fb0610e2bf0a",
+      "file": "Improved-Tab-UI-1.0.0/Client/UI/WheelEditor.cs",
+      "locator": "offset:22916",
+      "source": "Letter",
+      "kind": "literal",
+      "key": null
+    }
+  ]
+}

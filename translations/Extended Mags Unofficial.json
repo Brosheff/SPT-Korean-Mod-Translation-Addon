@@ -1,0 +1,1287 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.gmak3r.extendedmags",
+  "mod_name": "Extended Mags Unofficial",
+  "mod_version": "4.1.6",
+  "channels": {
+    "locale": [
+      {
+        "key": "67932708c270d2b12d050355 Name",
+        "source": "Chopped Surefire 60 Round Mag",
+        "translation": "40발, 슈어파이어 60발 모델 단축형 STANAG 탄창",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050355 ShortName",
+        "source": "SF40",
+        "translation": "SF40"
+      },
+      {
+        "key": "67932708c270d2b12d050355 Description",
+        "source": "This is a Surefire 60 round magazine that has been chopped to the length of a 30 round stanag mag, its quad stack nature grants this 40 rounds in the footprint of a 30 round mag. Fits into standard double stanag rifle pouches. ",
+        "translation": "슈어파이어 60발 탄창을 30발 STANAG 탄창과 같은 길이로 줄인 제품입니다. 4열 적재 구조 덕분에 30발 탄창의 크기로 40발을 수용합니다. 표준 STANAG 탄창 2개를 수납하는 소총용 파우치에 넣을 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050356 Name",
+        "source": "Iranian Contract 40 round MP5 mag",
+        "translation": "40발, HK MP5 이란 계약 생산 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050356 ShortName",
+        "source": "MP540",
+        "translation": "MP540"
+      },
+      {
+        "key": "67932708c270d2b12d050356 Description",
+        "source": "40 round MP5 magazine manufactured by HK manufactured on contract for Iran, allegedly for The Shah in the early 70s.  ",
+        "translation": "1970년대 초 이란과의 계약에 따라 HK에서 제조한 MP5용 40발 탄창입니다. 당시 이란 국왕인 샤를 위해 생산된 것으로 알려져 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050357 Name",
+        "source": "Chip McCormick 1911 Extended Mag",
+        "translation": "10발, 칩 맥코믹 1911 .45 ACP 확장 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050357 ShortName",
+        "source": "1911 Chip",
+        "translation": "1911 칩"
+      },
+      {
+        "key": "67932708c270d2b12d050357 Description",
+        "source": "The Chip McCormick 1911 mag, with an extended basepad, granting the user 10 rounds of 45ACP ",
+        "translation": "확장 베이스패드가 장착된 칩 맥코믹 1911용 탄창으로, .45 ACP 탄약 10발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050358 Name",
+        "source": "KS-23 Plus 3+4 extension",
+        "translation": "7발, KS-23 3+4 확장 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050358 ShortName",
+        "source": "KS-23 3+4",
+        "translation": "KS-23 3+4"
+      },
+      {
+        "key": "67932708c270d2b12d050358 Description",
+        "source": "A 4 shell extension for the KS-23 3 round shotgun  ",
+        "translation": "기존 장탄수가 3발인 KS-23 산탄총에 추가로 4발을 장전할 수 있게 해 주는 확장 장치입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050359 Name",
+        "source": "Magpul AICS 5+5 Mag (Black)",
+        "translation": "10발, 맥풀 AICS 5+5 탄창 (검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050359 ShortName",
+        "source": "ACIC5-B",
+        "translation": "ACIC5-B"
+      },
+      {
+        "key": "67932708c270d2b12d050359 Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round black basepad attached",
+        "translation": "검은색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05035a Name",
+        "source": "Magpul AICS 5+5 Mag (Green)",
+        "translation": "10발, 맥풀 AICS 5+5 탄창 (녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05035a ShortName",
+        "source": "ACIC5-G",
+        "translation": "ACIC5-G"
+      },
+      {
+        "key": "67932708c270d2b12d05035a Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round green basepad attached",
+        "translation": "녹색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05035b Name",
+        "source": "Magpul AICS 5+5 Mag (Red)",
+        "translation": "10발, 맥풀 AICS 5+5 탄창 (빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05035b ShortName",
+        "source": "ACIC5-R",
+        "translation": "ACIC5-R"
+      },
+      {
+        "key": "67932708c270d2b12d05035b Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round red basepad attached",
+        "translation": "빨간색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05035c Name",
+        "source": "Magpul AICS 5+5 Mag (Tan)",
+        "translation": "10발, 맥풀 AICS 5+5 탄창 (황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05035c ShortName",
+        "source": "ACIC5-T",
+        "translation": "ACIC5-T"
+      },
+      {
+        "key": "67932708c270d2b12d05035c Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round tan basepad attached",
+        "translation": "황갈색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05035d Name",
+        "source": "Magpul AICS 10+5 Mag (Black)",
+        "translation": "15발, 맥풀 AICS 10+5 탄창 (검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05035d ShortName",
+        "source": "ACIC10-B",
+        "translation": "ACIC10-B"
+      },
+      {
+        "key": "67932708c270d2b12d05035d Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round black basepad attached",
+        "translation": "검은색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05035e Name",
+        "source": "Magpul AICS 10+5 Mag (Green)",
+        "translation": "15발, 맥풀 AICS 10+5 탄창 (녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05035e ShortName",
+        "source": "ACIC10-G",
+        "translation": "ACIC10-G"
+      },
+      {
+        "key": "67932708c270d2b12d05035e Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round green basepad attached",
+        "translation": "녹색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05035f Name",
+        "source": "Magpul AICS 10+5 Mag (Red)",
+        "translation": "15발, 맥풀 AICS 10+5 탄창 (빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05035f ShortName",
+        "source": "ACIC10-R",
+        "translation": "ACIC10-R"
+      },
+      {
+        "key": "67932708c270d2b12d05035f Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round red basepad attached",
+        "translation": "빨간색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050360 Name",
+        "source": "Magpul AICS 10+5 Mag (Tan)",
+        "translation": "15발, 맥풀 AICS 10+5 탄창 (황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050360 ShortName",
+        "source": "ACIC10-T",
+        "translation": "ACIC10-T"
+      },
+      {
+        "key": "67932708c270d2b12d050360 Description",
+        "source": "The Magpul AICS pattern magazine with a +5 round tan basepad attached",
+        "translation": "황갈색 5발 확장 베이스패드가 장착된 맥풀 AICS 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050361 Name",
+        "source": "Magpul SR25 20+5 Mag (Black)",
+        "translation": "25발, 맥풀 SR25 20+5 탄창 (검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050361 ShortName",
+        "source": "SR25PLUS-B",
+        "translation": "SR25PLUS-B"
+      },
+      {
+        "key": "67932708c270d2b12d050361 Description",
+        "source": "The Magpul SR25 pattern magazine with a +5 round black basepad attached",
+        "translation": "검은색 5발 확장 베이스패드가 장착된 맥풀 SR25 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050362 Name",
+        "source": "Magpul SR25 20+5 Mag (Green)",
+        "translation": "25발, 맥풀 SR25 20+5 탄창 (녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050362 ShortName",
+        "source": "SR25PLUS-G",
+        "translation": "SR25PLUS-G"
+      },
+      {
+        "key": "67932708c270d2b12d050362 Description",
+        "source": "The Magpul SR25 pattern magazine with a +5 round green basepad attached",
+        "translation": "녹색 5발 확장 베이스패드가 장착된 맥풀 SR25 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050363 Name",
+        "source": "Magpul SR25 20+5 Mag (Red)",
+        "translation": "25발, 맥풀 SR25 20+5 탄창 (빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050363 ShortName",
+        "source": "SR25PLUS-R",
+        "translation": "SR25PLUS-R"
+      },
+      {
+        "key": "67932708c270d2b12d050363 Description",
+        "source": "The Magpul SR25 pattern magazine with a +5 round red basepad attached",
+        "translation": "빨간색 5발 확장 베이스패드가 장착된 맥풀 SR25 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050364 Name",
+        "source": "Magpul SR25 20+5 Mag (Tan)",
+        "translation": "25발, 맥풀 SR25 20+5 탄창 (황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050364 ShortName",
+        "source": "SR25PLUS-T",
+        "translation": "SR25PLUS-T"
+      },
+      {
+        "key": "67932708c270d2b12d050364 Description",
+        "source": "The Magpul SR25 pattern magazine with a +5 round tan basepad attached",
+        "translation": "황갈색 5발 확장 베이스패드가 장착된 맥풀 SR25 규격 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050365 Name",
+        "source": "MBX 140mm mag (Red)",
+        "translation": "24발, MBX 140mm 글록 탄창 (빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050365 ShortName",
+        "source": "MBX 140-R",
+        "translation": "MBX 140-R"
+      },
+      {
+        "key": "67932708c270d2b12d050365 Description",
+        "source": "The MBX 140mm Glock Magazine with a Red Basepad",
+        "translation": "빨간색 베이스패드가 장착된 MBX 140mm 글록 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050366 Name",
+        "source": "MBX 170mm mag (Red)",
+        "translation": "30발, MBX 170mm 글록 탄창 (빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050366 ShortName",
+        "source": "MBX 170-R",
+        "translation": "MBX 170-R"
+      },
+      {
+        "key": "67932708c270d2b12d050366 Description",
+        "source": "The MBX 170mm Glock Magazine with a Red Basepad",
+        "translation": "빨간색 베이스패드가 장착된 MBX 170mm 글록 탄창입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050367 Name",
+        "source": "MBX 170mm mag bottomless (Red)",
+        "translation": "30발, MBX 170mm 글록 바닥판 없는 형식의 탄창 (빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050367 ShortName",
+        "source": "MBX 170-R B",
+        "translation": "MBX 170-R B"
+      },
+      {
+        "key": "67932708c270d2b12d050367 Description",
+        "source": "The MBX 170mm Glock Magazine with a Red Basepad. Used to be bottomless. ;)",
+        "translation": "빨간색 베이스패드가 장착된 MBX 170mm 글록 탄창입니다. 예전에는 바닥판이 없었습니다. ;)",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050368 Name",
+        "source": "Magpul 10+5 5.56 PMAG (Black)",
+        "translation": "15발, 맥풀 PMAG 5.56x45 탄창 (10+5, 검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050368 ShortName",
+        "source": "PMAG 15-B",
+        "translation": "PMAG 15-B"
+      },
+      {
+        "key": "67932708c270d2b12d050368 Description",
+        "source": "The Magpul 10 round PMAG with a Black Basepad",
+        "translation": "맥풀 5.56x45 PMAG 10발 탄창에 검은색 +5발 확장 베이스패드를 장착한 제품입니다. 총 15발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050369 Name",
+        "source": "Magpul 10+5 5.56 PMAG (Red)",
+        "translation": "15발, 맥풀 PMAG 5.56x45 탄창 (10+5, 빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050369 ShortName",
+        "source": "PMAG 15-R",
+        "translation": "PMAG 15-R"
+      },
+      {
+        "key": "67932708c270d2b12d050369 Description",
+        "source": "The Magpul 10 round PMAG with a Red Basepad",
+        "translation": "맥풀 5.56x45 PMAG 10발 탄창에 빨간색 +5발 확장 베이스패드를 장착한 제품입니다. 총 15발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05036a Name",
+        "source": "Magpul 10+5 5.56 PMAG (Green)",
+        "translation": "15발, 맥풀 PMAG 5.56x45 탄창 (10+5, 녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05036a ShortName",
+        "source": "PMAG 15-G",
+        "translation": "PMAG 15-G"
+      },
+      {
+        "key": "67932708c270d2b12d05036a Description",
+        "source": "The Magpul 10 round PMAG with a Green Basepad",
+        "translation": "맥풀 5.56x45 PMAG 10발 탄창에 녹색 +5발 확장 베이스패드를 장착한 제품입니다. 총 15발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05036b Name",
+        "source": "Magpul 10+5 5.56 PMAG (Tan)",
+        "translation": "15발, 맥풀 PMAG 5.56x45 탄창 (10+5, 황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05036b ShortName",
+        "source": "PMAG 15-T",
+        "translation": "PMAG 15-T"
+      },
+      {
+        "key": "67932708c270d2b12d05036b Description",
+        "source": "The Magpul 10 round PMAG with a Tan Basepad",
+        "translation": "맥풀 5.56x45 PMAG 10발 탄창에 황갈색 +5발 확장 베이스패드를 장착한 제품입니다. 총 15발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05036c Name",
+        "source": "Magpul D50 7.62 Drum",
+        "translation": "50발, 맥풀 PMAG D-50 7.62x51 드럼 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05036c ShortName",
+        "source": "D50",
+        "translation": "D50"
+      },
+      {
+        "key": "67932708c270d2b12d05036c Description",
+        "source": "The Magpul PMAG D-50 is a rugged, lightweight, and reliable 50-round polymer drum magazine designed for 7.62x51 NATO/.308 Winchester ammunition for SR25/M110 pattern rifles. It’s capable of using longer-than-SAAMI-spec match ammunition, up to 2.830” OAL, such as M118LR. Engineered to the same exacting standards as the famous Magpul PMAG and PMAG D-60® drum magazines, the D-50 continues the PMAG tradition of high-capacity performance and dependability.  In addition, the D-50 brings GEN M3 features, which means enhanced strength, durability, and reliability.",
+        "translation": "SR-25/M110 계열 소총용 7.62x51 NATO/.308 Winchester 탄약을 사용하는 견고하고 가벼운 50발 폴리머 드럼 탄창입니다. SAAMI 규격보다 긴 매치용 탄약도 전체 길이(OAL) 2.830인치까지 사용할 수 있으며, M118LR이 그 예입니다. 맥풀 PMAG 및 PMAG D-60 드럼 탄창과 같은 엄격한 설계 기준으로 제작되었으며, PMAG 고용량 탄창의 성능과 신뢰성을 계승했습니다. GEN M3의 설계를 적용하여 강도, 내구성, 신뢰성을 향상했습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05036d Name",
+        "source": "Magpul 20+5 5.56 PMAG (Black)",
+        "translation": "25발, 맥풀 PMAG 5.56x45 탄창 (20+5, 검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05036d ShortName",
+        "source": "PMAG 25-B",
+        "translation": "PMAG 25-B"
+      },
+      {
+        "key": "67932708c270d2b12d05036d Description",
+        "source": "The Magpul 20 round PMAG with a Black Basepad",
+        "translation": "맥풀 5.56x45 PMAG 20발 탄창에 검은색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05036e Name",
+        "source": "Magpul 20+5 5.56 PMAG (Green)",
+        "translation": "25발, 맥풀 PMAG 5.56x45 탄창 (20+5, 녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05036e ShortName",
+        "source": "PMAG 25-G",
+        "translation": "PMAG 25-G"
+      },
+      {
+        "key": "67932708c270d2b12d05036e Description",
+        "source": "The Magpul 20 round PMAG with a Green Basepad",
+        "translation": "맥풀 5.56x45 PMAG 20발 탄창에 녹색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05036f Name",
+        "source": "Magpul 20+5 5.56 PMAG (Red)",
+        "translation": "25발, 맥풀 PMAG 5.56x45 탄창 (20+5, 빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05036f ShortName",
+        "source": "PMAG 25-R",
+        "translation": "PMAG 25-R"
+      },
+      {
+        "key": "67932708c270d2b12d05036f Description",
+        "source": "The Magpul 20 round PMAG with a Red Basepad",
+        "translation": "맥풀 5.56x45 PMAG 20발 탄창에 빨간색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050370 Name",
+        "source": "Magpul 20+5 5.56 PMAG (Tan)",
+        "translation": "25발, 맥풀 PMAG 5.56x45 탄창 (20+5, 황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050370 ShortName",
+        "source": "PMAG 25-T",
+        "translation": "PMAG 25-T"
+      },
+      {
+        "key": "67932708c270d2b12d050370 Description",
+        "source": "The Magpul 20 round PMAG with a Tan Basepad",
+        "translation": "맥풀 5.56x45 PMAG 20발 탄창에 황갈색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050371 Name",
+        "source": "Magpul 30+5 5.56 PMAG (Black)",
+        "translation": "35발, 맥풀 PMAG 5.56x45 탄창 (30+5, 검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050371 ShortName",
+        "source": "PMAG 35-B",
+        "translation": "PMAG 35-B"
+      },
+      {
+        "key": "67932708c270d2b12d050371 Description",
+        "source": "The Magpul 30 round PMAG with a Black Basepad",
+        "translation": "맥풀 5.56x45 PMAG 30발 탄창에 검은색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050372 Name",
+        "source": "Magpul 30+5 5.56 PMAG (Green)",
+        "translation": "35발, 맥풀 PMAG 5.56x45 탄창 (30+5, 녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050372 ShortName",
+        "source": "PMAG 35-G",
+        "translation": "PMAG 35-G"
+      },
+      {
+        "key": "67932708c270d2b12d050372 Description",
+        "source": "The Magpul 30 round PMAG with a Green Basepad",
+        "translation": "맥풀 5.56x45 PMAG 30발 탄창에 녹색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050373 Name",
+        "source": "Magpul 30+5 5.56 PMAG (Red)",
+        "translation": "35발, 맥풀 PMAG 5.56x45 탄창 (30+5, 빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050373 ShortName",
+        "source": "PMAG 35-R",
+        "translation": "PMAG 35-R"
+      },
+      {
+        "key": "67932708c270d2b12d050373 Description",
+        "source": "The Magpul 30 round PMAG with a Red Basepad",
+        "translation": "맥풀 5.56x45 PMAG 30발 탄창에 빨간색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050374 Name",
+        "source": "Magpul 30+5 5.56 PMAG (TAN)",
+        "translation": "35발, 맥풀 PMAG 5.56x45 탄창 (30+5, 황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050374 ShortName",
+        "source": "PMAG 35-T",
+        "translation": "PMAG 35-T"
+      },
+      {
+        "key": "67932708c270d2b12d050374 Description",
+        "source": "The Magpul 30 round PMAG with a Tan Basepad",
+        "translation": "맥풀 5.56x45 PMAG 30발 탄창에 황갈색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050375 Name",
+        "source": "Magpul 40+5 5.56 PMAG (Black)",
+        "translation": "45발, 맥풀 PMAG 5.56x45 탄창 (40+5, 검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050375 ShortName",
+        "source": "PMAG 45-B",
+        "translation": "PMAG 45-B"
+      },
+      {
+        "key": "67932708c270d2b12d050375 Description",
+        "source": "The Magpul 40 round PMAG with a Black Basepad",
+        "translation": "맥풀 5.56x45 PMAG 40발 탄창에 검은색 +5발 확장 베이스패드를 장착한 제품입니다. 총 45발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050376 Name",
+        "source": "Magpul 40+5 5.56 PMAG (Green)",
+        "translation": "45발, 맥풀 PMAG 5.56x45 탄창 (40+5, 녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050376 ShortName",
+        "source": "PMAG 45-G",
+        "translation": "PMAG 45-G"
+      },
+      {
+        "key": "67932708c270d2b12d050376 Description",
+        "source": "The Magpul 40 round PMAG with a Green Basepad",
+        "translation": "맥풀 5.56x45 PMAG 40발 탄창에 녹색 +5발 확장 베이스패드를 장착한 제품입니다. 총 45발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050377 Name",
+        "source": "Magpul 40+5 5.56 PMAG (Red)",
+        "translation": "45발, 맥풀 PMAG 5.56x45 탄창 (40+5, 빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050377 ShortName",
+        "source": "PMAG 45-R",
+        "translation": "PMAG 45-R"
+      },
+      {
+        "key": "67932708c270d2b12d050377 Description",
+        "source": "The Magpul 40 round PMAG with a Red Basepad",
+        "translation": "맥풀 5.56x45 PMAG 40발 탄창에 빨간색 +5발 확장 베이스패드를 장착한 제품입니다. 총 45발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050378 Name",
+        "source": "Magpul 40+5 5.56 PMAG (Tan)",
+        "translation": "45발, 맥풀 PMAG 5.56x45 탄창 (40+5, 황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050378 ShortName",
+        "source": "PMAG 45-T",
+        "translation": "PMAG 45-T"
+      },
+      {
+        "key": "67932708c270d2b12d050378 Description",
+        "source": "The Magpul 40 round PMAG with a Tan Basepad",
+        "translation": "맥풀 5.56x45 PMAG 40발 탄창에 황갈색 +5발 확장 베이스패드를 장착한 제품입니다. 총 45발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050379 Name",
+        "source": "Magpul 20+5 7.62x39 PMAG (Black)",
+        "translation": "25발, 맥풀 PMAG 7.62x39 탄창 (20+5, 검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050379 ShortName",
+        "source": "PMAG7 25-B",
+        "translation": "PMAG7 25-B"
+      },
+      {
+        "key": "67932708c270d2b12d050379 Description",
+        "source": "The Magpul 20 round 7.62x39 PMAG with a Black Basepad",
+        "translation": "맥풀 7.62x39 PMAG 20발 탄창에 검은색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05037a Name",
+        "source": "Magpul 20+5 7.62x39 PMAG (Green)",
+        "translation": "25발, 맥풀 PMAG 7.62x39 탄창 (20+5, 녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05037a ShortName",
+        "source": "PMAG7 25-G",
+        "translation": "PMAG7 25-G"
+      },
+      {
+        "key": "67932708c270d2b12d05037a Description",
+        "source": "The Magpul 20 round 7.62x39 PMAG with a Green Basepad",
+        "translation": "맥풀 7.62x39 PMAG 20발 탄창에 녹색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05037b Name",
+        "source": "Magpul 20+5 7.62x39 PMAG (Red)",
+        "translation": "25발, 맥풀 PMAG 7.62x39 탄창 (20+5, 빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05037b ShortName",
+        "source": "PMAG7 25-R",
+        "translation": "PMAG7 25-R"
+      },
+      {
+        "key": "67932708c270d2b12d05037b Description",
+        "source": "The Magpul 20 round 7.62x39 PMAG with a Red Basepad",
+        "translation": "맥풀 7.62x39 PMAG 20발 탄창에 빨간색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05037c Name",
+        "source": "Magpul 20+5 7.62x39 PMAG (Tan)",
+        "translation": "25발, 맥풀 PMAG 7.62x39 탄창 (20+5, 황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05037c ShortName",
+        "source": "PMAG7 25-T",
+        "translation": "PMAG7 25-T"
+      },
+      {
+        "key": "67932708c270d2b12d05037c Description",
+        "source": "The Magpul 20 round 7.62x39 PMAG with a Tan Basepad",
+        "translation": "맥풀 7.62x39 PMAG 20발 탄창에 황갈색 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05037d Name",
+        "source": "Magpul 30+5 7.62x39 Black PMAG (Black)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 검은색 본체, 검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05037d ShortName",
+        "source": "PMAG7 35-BB",
+        "translation": "PMAG7 35-BB"
+      },
+      {
+        "key": "67932708c270d2b12d05037d Description",
+        "source": "The Black Magpul 30 round 7.62x39 PMAG with a Black Basepad",
+        "translation": "검은색 맥풀 7.62x39 PMAG 30발 탄창에 검은색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05037e Name",
+        "source": "Magpul 30+5 7.62x39 Black PMAG (Green)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 검은색 본체, 녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05037e ShortName",
+        "source": "PMAG7 35-BG",
+        "translation": "PMAG7 35-BG"
+      },
+      {
+        "key": "67932708c270d2b12d05037e Description",
+        "source": "The Black Magpul 30 round 7.62x39 PMAG with a Green Basepad",
+        "translation": "검은색 맥풀 7.62x39 PMAG 30발 탄창에 녹색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05037f Name",
+        "source": "Magpul 30+5 7.62x39 Black PMAG (Red)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 검은색 본체, 빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05037f ShortName",
+        "source": "PMAG7 35-BR",
+        "translation": "PMAG7 35-BR"
+      },
+      {
+        "key": "67932708c270d2b12d05037f Description",
+        "source": "The Black Magpul 30 round 7.62x39 PMAG with a Red Basepad",
+        "translation": "검은색 맥풀 7.62x39 PMAG 30발 탄창에 빨간색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050380 Name",
+        "source": "Magpul 30+5 7.62x39 Black PMAG (Tan)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 검은색 본체, 황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050380 ShortName",
+        "source": "PMAG7 35-BT",
+        "translation": "PMAG7 35-BT"
+      },
+      {
+        "key": "67932708c270d2b12d050380 Description",
+        "source": "The Black Magpul 30 round 7.62x39 PMAG with a Tan Basepad",
+        "translation": "검은색 맥풀 7.62x39 PMAG 30발 탄창에 황갈색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050381 Name",
+        "source": "Magpul 30+5 7.62x39 FDE PMAG (Black)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 사막색 본체, 검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050381 ShortName",
+        "source": "PMAG7 35-FB",
+        "translation": "PMAG7 35-FB"
+      },
+      {
+        "key": "67932708c270d2b12d050381 Description",
+        "source": "The FDE Magpul 30 round 7.62x39 PMAG with a Black Basepad",
+        "translation": "사막색 맥풀 7.62x39 PMAG 30발 탄창에 검은색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050382 Name",
+        "source": "Magpul 30+5 7.62x39 FDE PMAG (Green)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 사막색 본체, 녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050382 ShortName",
+        "source": "PMAG7 35-FG",
+        "translation": "PMAG7 35-FG"
+      },
+      {
+        "key": "67932708c270d2b12d050382 Description",
+        "source": "The FDE Magpul 30 round 7.62x39 PMAG with a Green Basepad",
+        "translation": "사막색 맥풀 7.62x39 PMAG 30발 탄창에 녹색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050383 Name",
+        "source": "Magpul 30+5 7.62x39 FDE PMAG (Red)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 사막색 본체, 빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050383 ShortName",
+        "source": "PMAG7 35-FR",
+        "translation": "PMAG7 35-FR"
+      },
+      {
+        "key": "67932708c270d2b12d050383 Description",
+        "source": "The FDE Magpul 30 round 7.62x39 PMAG with a Red Basepad",
+        "translation": "사막색 맥풀 7.62x39 PMAG 30발 탄창에 빨간색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050384 Name",
+        "source": "Magpul 30+5 7.62x39 FDE PMAG (Tan)",
+        "translation": "35발, 맥풀 PMAG 7.62x39 탄창 (30+5, 사막색 본체, 황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050384 ShortName",
+        "source": "PMAG7 35-FT",
+        "translation": "PMAG7 35-FT"
+      },
+      {
+        "key": "67932708c270d2b12d050384 Description",
+        "source": "The FDE Magpul 30 round 7.62x39 PMAG with a Tan Basepad",
+        "translation": "사막색 맥풀 7.62x39 PMAG 30발 탄창에 황갈색 +5발 확장 베이스패드를 장착한 제품입니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050385 Name",
+        "source": "PCC 33+30 Black Glock Mag (Black)",
+        "translation": "63발, 글록 PCC 확장 탄창 (33+30, 검은색 본체·검은색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050385 ShortName",
+        "source": "G63-BB",
+        "translation": "G63-BB"
+      },
+      {
+        "key": "67932708c270d2b12d050385 Description",
+        "source": "The Black Glock 33 round PCC mag with a Black +30 Basepad",
+        "translation": "검은색 글록 PCC용 기본 33발 탄창에 검은색 +30발 확장 베이스패드를 장착한 제품입니다. 총 63발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050386 Name",
+        "source": "PCC 33+30 Black Glock Mag (Green)",
+        "translation": "63발, 글록 PCC 확장 탄창 (33+30, 검은색 본체·녹색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050386 ShortName",
+        "source": "G63-BG",
+        "translation": "G63-BG"
+      },
+      {
+        "key": "67932708c270d2b12d050386 Description",
+        "source": "The Black Glock 33 round PCC mag with a Green +30 Basepad",
+        "translation": "검은색 글록 PCC용 기본 33발 탄창에 녹색 +30발 확장 베이스패드를 장착한 제품입니다. 총 63발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050387 Name",
+        "source": "PCC 33+30 Black Glock Mag (Red)",
+        "translation": "63발, 글록 PCC 확장 탄창 (33+30, 검은색 본체·빨간색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050387 ShortName",
+        "source": "G63-BR",
+        "translation": "G63-BR"
+      },
+      {
+        "key": "67932708c270d2b12d050387 Description",
+        "source": "The Black Glock 33 round PCC mag with a Red +30 Basepad",
+        "translation": "검은색 글록 PCC용 기본 33발 탄창에 빨간색 +30발 확장 베이스패드를 장착한 제품입니다. 총 63발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050388 Name",
+        "source": "PCC 33+30 Black Glock Mag (Tan)",
+        "translation": "63발, 글록 PCC 확장 탄창 (33+30, 검은색 본체·황갈색 베이스패드)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050388 ShortName",
+        "source": "G63-BT",
+        "translation": "G63-BT"
+      },
+      {
+        "key": "67932708c270d2b12d050388 Description",
+        "source": "The Black Glock 33 round PCC mag with a Tan +30 Basepad",
+        "translation": "검은색 글록 PCC용 기본 33발 탄창에 황갈색 +30발 확장 베이스패드를 장착한 제품입니다. 총 63발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050389 Name",
+        "source": "Competition Saiga 20rd Mag",
+        "translation": "20발, 경기용 사이가 산탄총 결합형 탄창 (10+10)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050389 ShortName",
+        "source": "S20",
+        "translation": "S20"
+      },
+      {
+        "key": "67932708c270d2b12d050389 Description",
+        "source": "Two Saiga 10rd shotgun mags stuck together into one magazine because fuck you.",
+        "translation": "사이가 산탄총용 10발 탄창 두 개를 붙여 하나의 20발 탄창으로 만들었습니다. 왜 이렇게 만들었냐고요? 그냥 엿 먹으라는 겁니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05038a Name",
+        "source": "9A91-30 round magazine",
+        "translation": "30발, 9A-91/VSK-94 확장 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05038a ShortName",
+        "source": "9A91-30",
+        "translation": "9A91-30"
+      },
+      {
+        "key": "67932708c270d2b12d05038a Description",
+        "source": "A modified 30-round magazine for the 9A-91 assault rifle and VSK-94 marksman rifle. Manufactured by Tula KPB Instrument Design Bureau.",
+        "translation": "9A-91 돌격소총과 VSK-94 지정사수소총용으로 개조된 30발 탄창입니다. 툴라 KPB 기기설계국에서 제조했습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05038b Name",
+        "source": "APS 20+15 round magazine",
+        "translation": "35발, 몰로트 APS 확장 탄창 (20발+15발 확장)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05038b ShortName",
+        "source": "APS-35",
+        "translation": "APS-35"
+      },
+      {
+        "key": "67932708c270d2b12d05038b Description",
+        "source": "Standard 20-round magazine for Molot-produced APS pistols. This one has been modified with a +15 round PCC basepad welded onto it for a total of 35 rounds.Features a side observation slot.",
+        "translation": "몰로트에서 생산한 APS 권총용 기본 20발 탄창에 +15발 PCC 확장 베이스패드를 용접한 개조형입니다. 총 35발을 장전할 수 있으며, 측면에 잔탄 확인용 관찰창이 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05038c Name",
+        "source": "APS 20+30 round magazine",
+        "translation": "50발, 몰로트 APS 확장 탄창 (20발+30발 확장)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05038c ShortName",
+        "source": "APS-50",
+        "translation": "APS-50"
+      },
+      {
+        "key": "67932708c270d2b12d05038c Description",
+        "source": "Standard 20-round magazine for Molot-produced APS pistols. This one has been modified with a +30 round PCC basepad welded onto it for a total of 50 rounds.Features a side observation slot.",
+        "translation": "몰로트에서 생산한 APS 권총용 기본 20발 탄창에 +30발 PCC 확장 베이스패드를 용접한 개조형입니다. 총 50발을 장전할 수 있으며, 측면에 잔탄 확인용 관찰창이 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05038d Name",
+        "source": "ASH12 20+5 round magazine",
+        "translation": "25발, ASh-12 12.7x55 확장 탄창 (20발+5발 확장)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05038d ShortName",
+        "source": "ASH25",
+        "translation": "ASH25"
+      },
+      {
+        "key": "67932708c270d2b12d05038d Description",
+        "source": "20-round magazine for 12.7x55 ASh-12 with a plus 5 basepad.",
+        "translation": "12.7x55mm ASh-12용 기본 20발 탄창에 +5발 확장 베이스패드를 장착한 제품입니다. 총 25발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05038e Name",
+        "source": "DVL 15 Round magazine",
+        "translation": "15발, 로바예프 암즈 DVL-10 .308 확장 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05038e ShortName",
+        "source": "DVL15",
+        "translation": "DVL15"
+      },
+      {
+        "key": "67932708c270d2b12d05038e Description",
+        "source": "Extended DVL-10 sniper rifle magazine by LOBAEV Arms , for .308 cartridges",
+        "translation": "로바예프 암즈에서 만든 DVL-10 저격소총용 확장 탄창으로, .308 탄약 15발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d05038f Name",
+        "source": "DVL 20 Round magazine",
+        "translation": "20발, 로바예프 암즈 DVL-10 .308 확장 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d05038f ShortName",
+        "source": "DVL20",
+        "translation": "DVL20"
+      },
+      {
+        "key": "67932708c270d2b12d05038f Description",
+        "source": "Extended DVL-10 sniper rifle magazine by LOBAEV Arms , for .308 cartridges",
+        "translation": "로바예프 암즈에서 만든 DVL-10 저격소총용 확장 탄창으로, .308 탄약 20발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050390 Name",
+        "source": "Beretta M9 17+5 magazine",
+        "translation": "23발, 베레타 M9A3 9x19 확장 탄창 (영문 17+5 표기)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050390 ShortName",
+        "source": "M9-23",
+        "translation": "M9-23"
+      },
+      {
+        "key": "67932708c270d2b12d050390 Description",
+        "source": "Standard 17-round 9x19 magazine for M9A3 with a +5 basepad",
+        "translation": "베레타 M9A3용 9x19mm 기본 17발 탄창에 +5발 베이스패드를 장착한 제품으로 설명되어 있습니다. 다만 게임 데이터의 실제 장탄수는 23발로 설정되어 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050391 Name",
+        "source": "ORSIS 10 round magazine",
+        "translation": "10발, 오르시스 T-5000 .308 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050391 ShortName",
+        "source": "ORSIS10",
+        "translation": "ORSIS10"
+      },
+      {
+        "key": "67932708c270d2b12d050391 Description",
+        "source": "T-5000 sniper rifle magazine by Orsis, for .308 cartridges.",
+        "translation": "오르시스에서 제조한 T-5000 저격소총용 탄창으로, .308 탄약 10발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050392 Name",
+        "source": "PP-19-01 9x19 30+10 magazine",
+        "translation": "40발, PP-19-01 9x19 확장 탄창 (30+10)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050392 ShortName",
+        "source": "PP19-40",
+        "translation": "PP19-40"
+      },
+      {
+        "key": "67932708c270d2b12d050392 Description",
+        "source": "Standard 30 round 9x19 magazine for PP-19-01 and a  +10 PCC basepad, for a 40 round total ammo capacity.",
+        "translation": "PP-19-01용 기본 9x19mm 30발 탄창에 +10발 PCC 확장 베이스패드를 장착하여 총 40발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050393 Name",
+        "source": "PP-19-01-Red 9x19 30+10 magazine",
+        "translation": "40발, PP-19-01 9x19 확장 탄창 (30+10, 빨간색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050393 ShortName",
+        "source": "PP19-40-R",
+        "translation": "PP19-40-R"
+      },
+      {
+        "key": "67932708c270d2b12d050393 Description",
+        "source": "Standard 30 round 9x19 magazine for PP-19-01 and a  +10 PCC basepad, for a 40 round total ammo capacity. This ones red cuz Ork logic.",
+        "translation": "PP-19-01용 기본 9x19mm 30발 탄창에 +10발 PCC 확장 베이스패드를 장착하여 총 40발을 장전할 수 있습니다. 이 모델이 빨간색인 이유요? 오크식 논리 때문입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050394 Name",
+        "source": "PP-91 9x19 30+10 magazine",
+        "translation": "40발, ZMZ PP-91 케드르 9x19 확장 탄창 (30+10)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050394 ShortName",
+        "source": "PP91-40",
+        "translation": "PP91-40"
+      },
+      {
+        "key": "67932708c270d2b12d050394 Description",
+        "source": "Standard 30-round capacity metal magazine for PP-91 Kedr-based SMGs, manufactured by ZMZ, with an added +10 PCC basepad",
+        "translation": "ZMZ에서 제조한 PP-91 케드르 계열 기관단총용 기본 30발 금속 탄창에 +10발 PCC 확장 베이스패드를 장착한 제품입니다. 총 40발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050395 Name",
+        "source": "PP-91 9x19 30+30 magazine",
+        "translation": "60발, ZMZ PP-91 케드르 9x19 확장 탄창 (30+30)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050395 ShortName",
+        "source": "PP91-60",
+        "translation": "PP91-60"
+      },
+      {
+        "key": "67932708c270d2b12d050395 Description",
+        "source": "Standard 30-round capacity metal magazine for PP-91 Kedr-based SMGs, manufactured by ZMZ, with an added +30 PCC basepad",
+        "translation": "ZMZ에서 제조한 PP-91 케드르 계열 기관단총용 기본 30발 금속 탄창에 +30발 PCC 확장 베이스패드를 장착한 제품입니다. 총 60발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050396 Name",
+        "source": "SR3M 30+5 magazine",
+        "translation": "35발, SR-3M 9x39 6L25 확장 탄창 (30+5)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050396 ShortName",
+        "source": "SR3M-35",
+        "translation": "SR3M-35"
+      },
+      {
+        "key": "67932708c270d2b12d050396 Description",
+        "source": "30-round steel TSNIITochMash 6L25 magazine for 9x39 SR3M,VSS and AS VAL ammo, with a +5 basepad",
+        "translation": "TsNIITochMash에서 만든 SR-3M, VSS, AS VAL용 9x39mm 6L25 강철 탄창(기본 30발)에 +5발 확장 베이스패드를 장착했습니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050397 Name",
+        "source": "SR3M 40 magazine",
+        "translation": "40발, SR-3M 9x39 6L25 확장 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050397 ShortName",
+        "source": "SR3M-40",
+        "translation": "SR3M-40"
+      },
+      {
+        "key": "67932708c270d2b12d050397 Description",
+        "source": "40-round extended steel TSNIITochMash 6L25 magazine for 9x39 SR3M,VSS and AS VAL ammo",
+        "translation": "TsNIITochMash에서 만든 SR-3M, VSS, AS VAL용 9x39mm 6L25 강철 확장 탄창으로, 총 40발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050398 Name",
+        "source": "SR3M 40+5 magazine",
+        "translation": "45발, SR-3M 9x39 6L25 확장 탄창 (40+5)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050398 ShortName",
+        "source": "SR3M-45",
+        "translation": "SR3M-45"
+      },
+      {
+        "key": "67932708c270d2b12d050398 Description",
+        "source": "40-round extended steel TSNIITochMash 6L25 magazine for 9x39 SR3M,VSS and AS VAL ammo with a +5 basepad extension",
+        "translation": "TsNIITochMash에서 만든 SR-3M, VSS, AS VAL용 9x39mm 6L25 강철 40발 확장 탄창에 +5발 베이스패드를 장착했습니다. 총 45발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "67932708c270d2b12d050399 Name",
+        "source": "TOZ 10 shot magazine",
+        "translation": "10발, TOZ-106·20-01 MC 20게이지 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "67932708c270d2b12d050399 ShortName",
+        "source": "TOZ-10",
+        "translation": "TOZ-10"
+      },
+      {
+        "key": "67932708c270d2b12d050399 Description",
+        "source": "10-shot 20ga magazine for shotguns 20-01 MC and TOZ-106",
+        "translation": "TOZ-106 및 20-01 MC 산탄총용 20게이지 탄창으로, 산탄 10발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abcd Name",
+        "source": "Arsenal SLR-106 30+5",
+        "translation": "35발, 아스널 SLR-106 5.56x45 와플형 탄창 (30+5)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abcd ShortName",
+        "source": "C-10 30+5",
+        "translation": "C-10 30+5"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abcd Description",
+        "source": "A 30-round 5.56x45 'Waffle Pattern' magazine for the SLR-106 civilian AK-based rifles with a +5 extended basepad. Manufactured by Circle 10",
+        "translation": "서클 10(Circle 10)에서 제조한 SLR-106 민수용 AK 계열 소총의 5.56x45mm 와플 무늬 30발 탄창에 +5발 확장 베이스패드를 장착했습니다. 총 35발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abce Name",
+        "source": "Arsenal SLR-106 40",
+        "translation": "40발, 아스널 SLR-106 5.56x45 와플형 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abce ShortName",
+        "source": "C-10 40",
+        "translation": "C-10 40"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abce Description",
+        "source": "A 40-round 5.56x45 'Waffle Pattern' magazine for the SLR-106 civilian AK-based rifles. Manufactured by Circle 10",
+        "translation": "서클 10(Circle 10)에서 제조한 SLR-106 민수용 AK 계열 소총용 5.56x45mm 와플 무늬 탄창으로, 40발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abcf Name",
+        "source": "Arsenal SLR-106 40+5",
+        "translation": "45발, 아스널 SLR-106 5.56x45 와플형 탄창 (40+5)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abcf ShortName",
+        "source": "C-10 40+5",
+        "translation": "C-10 40+5"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abcf Description",
+        "source": "A 40-round 5.56x45 'Waffle Pattern' magazine for the SLR-106 civilian AK-based rifles with a +5 extended basepad. Manufactured by Circle 10",
+        "translation": "서클 10(Circle 10)에서 제조한 SLR-106 민수용 AK 계열 소총의 5.56x45mm 와플 무늬 40발 탄창에 +5발 확장 베이스패드를 장착했습니다. 총 45발을 장전할 수 있습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd0 Name",
+        "source": "FN 57 20+10 round Extended Mag Black",
+        "translation": "30발, FN 57 확장 탄창 (20발+10발 확장, 검은색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd0 ShortName",
+        "source": "FN 57 20+10",
+        "translation": "FN 57 20+10"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd0 Description",
+        "source": "A factory extended 30 round FN57 magazine",
+        "translation": "FN 57용 순정 30발 확장 탄창의 검은색 모델입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd1 Name",
+        "source": "FN 57 20+10 round Extended Mag FDE",
+        "translation": "30발, FN 57 확장 탄창 (20발+10발 확장, 사막색)",
+        "display_type": "item_name"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd1 ShortName",
+        "source": "FN 57 20+10 FDE",
+        "translation": "FN 57 20+10 FDE"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd1 Description",
+        "source": "A factory extended 30 round FN57 magazine",
+        "translation": "FN 57용 순정 30발 확장 탄창의 사막색 모델입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd2 Name",
+        "source": "Modified FAL Mag",
+        "translation": "30발, SCAR용 FAL 개조 탄창",
+        "display_type": "item_name"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd2 ShortName",
+        "source": "SCAR-FAL 30",
+        "translation": "SCAR-FAL 30"
+      },
+      {
+        "key": "679edba49f79e7dd6e00abd2 Description",
+        "source": "Step 1: file down the forward tab then hit it with a hammer. Step 2: Open the mag, pull the floorplate and remove the spring and magazine follower. Put the mag upside down on a levle surface and measure the height to the rectangular hole. Drill some holes with a 5mm drill bit, then work a file to make it match. Finally take the feedlips and use a file to take away the curve on the forward part. Boom done. ",
+        "translation": "1단계: 전방 걸쇠를 갈아낸 뒤 망치로 두드립니다. 2단계: 탄창을 열고 바닥판을 빼 스프링과 팔로어를 분리합니다. 탄창을 평평한 곳에 거꾸로 세우고 직사각형 구멍까지의 높이를 측정합니다. 5mm 드릴로 구멍을 낸 다음 줄로 다듬어 모양을 맞춥니다. 마지막으로 급탄립의 전방 곡선 부분을 줄로 깎아냅니다. 자, 끝입니다.",
+        "display_type": "item_description"
+      }
+    ]
+  }
+}

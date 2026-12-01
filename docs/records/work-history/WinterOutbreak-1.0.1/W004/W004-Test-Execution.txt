@@ -1,0 +1,92 @@
+$ python -B docs/tools/test_winter_outbreak_w001.py
+exit=0
+PASS WinterOutbreak W001: 77 source C#, 44 F12 keys/descriptions, 7 categories, 2 enum values
+STATIC ONLY: no BepInEx rendering, SPT runtime or game build executed
+
+$ python -B docs/tools/test_winter_outbreak_w002.py
+exit=0
+PASS W002: 6 original callsites, 10 source-derived rule variants, GUID/English/negative guards, count and decimal parameter cases
+NOT TESTED: real caller stack routing, callback Result<IMedsController>, assembly build, game UI
+
+$ python -B docs/tools/test_winter_outbreak_w003.py
+exit=0
+PASS W003: 5 source effect registrations -> 5 exact small_ui rows -> scoped EFTEffectManager dictionary sync
+PASS W003: mod/version/registration ownership guards, initial+retry+language refresh+disable, Fika protocol unmodified
+NOT TESTED: compiled C# execution, actual EFTEffectManager DLL layout, in-game UI, frozen Result callback
+
+$ python -B docs/tools/test_winter_outbreak_w004.py
+exit=0
+PASS W004: 83 source files / 77 C#; all six notification callsites; five effect registration sources
+PASS W004: 44 F12 settings; 10 notification rules; five effect labels; GUID/version and hook linkage
+PENDING: Result<IMedsController> callback consumer, EFTEffectManager runtime, actual C# compilation and SPT UI
+
+$ python -B build/validate_translations.py
+exit=0
+OK: 149 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 28823
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 290
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 45
+small_ui: 6121
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+
+$ python -B build/check_csharp_delimiters.py
+exit=1
+ERROR: src/docs/reference-data/20261109_BetterCursors_100/CursorPatches.cs: line 2: direct EFT type requires an absent game assembly; use scoped runtime reflection
+ERROR: src/docs/reference-data/20261109_BetterCursors_100/CursorSet.cs: line 5: direct EFT type requires an absent game assembly; use scoped runtime reflection
+ERROR: src/docs/reference-data/20261109_CursedThings_010/Client/Nuke/NukeAudio.cs: line 5: direct EFT type requires an absent game assembly; use scoped runtime reflection
+ERROR: src/docs/reference-data/20261109_CursedThings_010/Client/Nuke/NukeBlast.cs: line 5: direct EFT type requires an absent game assembly; use scoped runtime reflection
+... omitted 180 lines ...
+ERROR: src/docs/reference-data/TushonkaTerritories-3.0.0-20261125/Client/Patches/UI/MainMenuShowPatch.cs: line 2: direct EFT type requires an absent game assembly; use scoped runtime reflection
+ERROR: src/docs/reference-data/TushonkaTerritories-3.0.0-20261125/Client/Patches/UI/PreloaderUIAwakePatch.cs: line 2: direct EFT type requires an absent game assembly; use scoped runtime reflection
+ERROR: src/docs/reference-data/TushonkaTerritories-3.0.0-20261125/Client/Patches/UI/PreloaderUIAwakePatch.cs: line 3: direct EFT type requires an absent game assembly; use scoped runtime reflection
+ERROR: src/docs/reference-data/TushonkaTerritories-3.0.0-20261125/Client/UI/FactionSelectWindow.cs: line 3: direct EFT type requires an absent game assembly; use scoped runtime reflection
+
+$ python -B build/verify_release.py source
+exit=0
+OK: runtime source/F12 checks
+
+$ python -B docs/tools/verify_workflow.py documents
+exit=0
+OK: GPT document layout
+
+$ python -B docs/tools/verify_workflow.py handoff --manifest docs/records/work-history/WinterOutbreak-1.0.1/W004/handoff.json --inventory docs/records/work-history/WinterOutbreak-1.0.1/W001/inventory.json --original docs/reference-data/WinterOutbreak-1.0.1/WinterOutbreak-1.0.1.zip
+exit=0
+OK: GPT handoff evidence; NOT proof of build, runtime execution or human review quality
+
+$ python -B docs/tools/verify_workflow.py handoff --manifest docs/records/work-history/WinterOutbreak-1.0.1/W004/handoff.json --inventory docs/records/work-history/WinterOutbreak-1.0.1/W001/inventory.json --original docs/reference-data/WinterOutbreak-1.0.1/WinterOutbreak-1.0.1.zip --require-complete
+exit=1
+FAIL: 8787c13e6014f7f5f02af503f8a5b431d6a0ae6026c0b9916d7a8036272d63f4: blocked target prevents completion
+FAIL: 2b5cdab72d973c266fe5e16a3048d70ad6a444cda6689f45fd0c4093dd5ff323: blocked target prevents completion
+FAIL: e89312dac40a3c6c79510e11ab63c2a5718df52948b7957f88bcfde9c710612c: blocked target prevents completion
+FAIL: 2fd9e23fff6a65e942a79ebe17f65b815b5fb90ebd8e7e8684b3cb8f27ada112: blocked target prevents completion
+... omitted 929 lines ...
+FAIL: stage regression: required stage incomplete
+FAIL: stage delivery: required stage incomplete
+FAIL: stage handoff: required stage incomplete
+FAILED: 936 issue(s)

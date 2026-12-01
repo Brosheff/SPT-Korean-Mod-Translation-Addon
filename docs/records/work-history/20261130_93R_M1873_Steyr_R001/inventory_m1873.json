@@ -1,0 +1,1813 @@
+{
+  "schema_version": 2,
+  "extractor": "conservative-strings-v1",
+  "source_digest": "4a1221c0b31ac381cdcd1f73412c80f1fccac0f58bdc0d84e5df7ac8c037c794",
+  "files": {
+    "M1873-main/.gitignore": {
+      "sha256": "dd2d846743841ee5f44a8f3ebae0553406c39687c04c77239db3ef7bded35d65",
+      "mode": "unparsed"
+    },
+    "M1873-main/LICENSE": {
+      "sha256": "86afd1d86605addff8ca679f0746a79c65df91092356d24590d6525829863f8d",
+      "mode": "unparsed"
+    },
+    "M1873-main/M1873.csproj": {
+      "sha256": "2e0756c32a318b064b5c6aa82deb45ebb63cedc8a9561d30f4e16c2f25904331",
+      "mode": "unparsed"
+    },
+    "M1873-main/M1873.sln": {
+      "sha256": "b64d655c9a135fed9d047568d790f80e3f78f040d47da06f19b45d1c07df91ad",
+      "mode": "unparsed"
+    },
+    "M1873-main/Mod.cs": {
+      "sha256": "815d9ff28a2454b810d8589ab2d33a3ee8e995691e8dd9e1868f45613b1d9a6f",
+      "mode": "code_review"
+    },
+    "M1873-main/README.md": {
+      "sha256": "e29a23ba952f6549351dbe3201e38733b475080da1df417b97faee04df079ba5",
+      "mode": "unparsed"
+    },
+    "M1873-main/bundles.json": {
+      "sha256": "4f70f598856fd62b074f6b090854ec3eacdceb080dfd5b0d11c14e356bfb1702",
+      "mode": "json"
+    },
+    "M1873-main/db/CustomAssortSchemes/ammo_4570.json": {
+      "sha256": "e019bbc42614c44a319f181030888ca31c3f4f2da1eca689b21491a9cdc13266",
+      "mode": "json"
+    },
+    "M1873-main/db/CustomAssortSchemes/trapdoor.json": {
+      "sha256": "17289301aa0f10fe95cb5611df700d1b00fa708b652867a09899a81dc688c999",
+      "mode": "json"
+    },
+    "M1873-main/db/CustomItems/trapdoor_weapon.json": {
+      "sha256": "1a89137101f0b501c3b149fe652b49a09103f9d640e7761199b7a62482bb3c68",
+      "mode": "json"
+    },
+    "M1873-main/db/CustomLocales/en.json": {
+      "sha256": "786eaf549953a18218a0fde9336879ebc8d4ce8f0d1eb91aca2ee59824ae40e8",
+      "mode": "json"
+    },
+    "M1873-main/db/CustomLocales/po.json": {
+      "sha256": "6eab986266c5631ee002361893e31a7f23865073ba646b7e1af5915c7958630a",
+      "mode": "json"
+    },
+    "M1873-main/db/CustomWeaponPresets/trapdoor.json": {
+      "sha256": "2cb1dbcfcd2de3c74068aa2e613ef43ed724bf5c3a7bfb148c595036105e9f81",
+      "mode": "json"
+    }
+  },
+  "candidates": [
+    {
+      "id": "92368957ab9433c657b254b346cced17bcf8f82c8c0227045384f43d8901ab68",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:313",
+      "source": "com.vinihns.m1873",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "869966e2145e98d5d877c19237835acc4cad2c047e82f189ff387c7fb9e2e32b",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:374",
+      "source": "Vini's M1873 'Trapdoor'",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6c185cd771a749a8bdcff13388f409aedb4f8c853a600c3533f2c4f8913ac50a",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:443",
+      "source": "viniHNS",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "6e41e4a1bf3055e278450c6da0da3c1082a363dd5d9905fe2196f4c5403a0859",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:574",
+      "source": "1.0.0",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f9af1ff17323e4c9ffd1b9751bbb27bcbf3d91ea5389ccb75b0d84c57e27cfec",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:633",
+      "source": "~4.1.6",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "4350bd6c9be4aace8e86a89e555f2c95c686d7b572b83b818d2c0ceef4774f57",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:929",
+      "source": "com.wtt.commonlib",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "8fdd08e3bc98ebea0ab8b7d0a372d82170d2858c9ecde314845bdf6249832c48",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:960",
+      "source": "~3.0.6",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f09345a32903f17a1f92e3bf081c0256f174818282a8c41950cf34b0ec4d0914",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:983",
+      "source": "com.vinihns.lotsofammo",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "f7bbb540d13645440f504278cbdd901a179c4bf5aee4e641b5af8079fabc9e99",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:1019",
+      "source": "~2.0.0",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "dbde0ff727baebd501583bbdde978b6510dd6bf101131898ac0961bb366cf965",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:1080",
+      "source": "https://github.com/viniHNS/M1873",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "e8f714ad7f7be219114f3405b48fee985161bc6a28abffbfedd97af628ab2471",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:1159",
+      "source": "MIT",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "c1002a53d8cec7edc5b3ca1fe9706cfbf1d596b93faf2be2324b06d7cb53ad73",
+      "file": "M1873-main/Mod.cs",
+      "locator": "offset:1934",
+      "source": "[M1873] Springfield Model 1873 \"Trapdoor\" .45-70 rifle, barrel, rear sight and scout rail mount loaded.",
+      "kind": "literal",
+      "key": null
+    },
+    {
+      "id": "fe26a19650c56ad5f04574c7f89c01d9916edab4170e56fa155ef5caa5a80d67",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/0/key",
+      "source": "springfield_m1873_textures.bundle",
+      "kind": "json",
+      "key": "key"
+    },
+    {
+      "id": "15b59e1f7e3d1b8d91921dd4df8d59842dc9030333362e02efb1d2286b0c79f4",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/1/key",
+      "source": "springfield_m1873_assets.bundle",
+      "kind": "json",
+      "key": "key"
+    },
+    {
+      "id": "45a6201ff6a8409eefc3fcac7989b6df2010c927e7ed562081d3a2a0264df34f",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/1/dependencyKeys/0",
+      "source": "cubemaps",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "630ff346a2aa3f2d32c67c6c65f4de0913e25d584a77f55fb67742f96d222c40",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/1/dependencyKeys/1",
+      "source": "shaders",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "ea5a7597757c1ad99ac6fd1b63df86a377e7abd3660e07df3632a308f77b9df2",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/1/dependencyKeys/2",
+      "source": "springfield_m1873_textures.bundle",
+      "kind": "json",
+      "key": "2"
+    },
+    {
+      "id": "4d22124b8163be1cbd1c5e37cc38aaceba89a67f63609e94c9a2dedb8a8b41e4",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/key",
+      "source": "weapon_springfield_m1873_1163x53r_container.bundle",
+      "kind": "json",
+      "key": "key"
+    },
+    {
+      "id": "9b3b1fc59402c600ab6cd1bd856b04e3aeb9c1fec6f989e79d5a95734b0e5569",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/0",
+      "source": "assets/commonassets/physics/physicsmaterials.bundle",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "21a3ea6fe0f209146b99442079d9db06351b66cbadccfd078199897b7fc21646",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/1",
+      "source": "assets/content/audio/banks/m1a.bundle",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "357e1f3ffd2dd710c34f0d8f232e9dea39c9a91f6faa20e3c26da507695645b1",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/2",
+      "source": "assets/content/audio/banks/mr133.bundle",
+      "kind": "json",
+      "key": "2"
+    },
+    {
+      "id": "41e8581592b7c1e1238f3f575b3ddb64394f1019507def9cda3f222f0a50b765",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/3",
+      "source": "assets/content/audio/blendoptions/assets.bundle",
+      "kind": "json",
+      "key": "3"
+    },
+    {
+      "id": "87b4bd5c64bd409c2d35dc24f4b9d6d22360d068ed317c06de3e42d73eb58f5b",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/4",
+      "source": "assets/content/audio/weapons/generic",
+      "kind": "json",
+      "key": "4"
+    },
+    {
+      "id": "1e9ac05c1313f0bf7b58ee33432e1a5f624c893b263e220b77a02629f42bc3b7",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/5",
+      "source": "assets/content/audio/weapons/kedr.bundle",
+      "kind": "json",
+      "key": "5"
+    },
+    {
+      "id": "a797e35c09cd88ad38ebc372e4f16feeb2745bcbd7f4c681a084ed62ad0aea03",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/6",
+      "source": "assets/content/audio/weapons/mr133.bundle",
+      "kind": "json",
+      "key": "6"
+    },
+    {
+      "id": "50b3b63f8c8067accc870cbffbb9f318983ffcd59964f0f7a69a31c0f6e9cfce",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/7",
+      "source": "assets/content/audio/weapons/pm.bundle",
+      "kind": "json",
+      "key": "7"
+    },
+    {
+      "id": "fb22c5174c0e1e6bc9c86782a941a7099f35c7ef6063e7803164a023b49595c0",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/8",
+      "source": "assets/content/audio/weapons/saiga12.bundle",
+      "kind": "json",
+      "key": "8"
+    },
+    {
+      "id": "118225cc471c7f8c5770255a906e84d85dc3e784d5438240de92b52351c0382b",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/9",
+      "source": "assets/content/audio/weapons/sv98.bundle",
+      "kind": "json",
+      "key": "9"
+    },
+    {
+      "id": "2880e1598ef3e64e93c5406910215f6616ba8a6d8e27973eaa5adadeae142237",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/10",
+      "source": "assets/content/items/mods/magazines/mag_mr133_izhmeh_12g_6_.textures.bundle",
+      "kind": "json",
+      "key": "10"
+    },
+    {
+      "id": "d6fcd01d80433e8623fbb8babe628cbe1ee0913d21058d0de70618fca1392958",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/11",
+      "source": "assets/content/weapons/additional_hands/client_assets.bundle",
+      "kind": "json",
+      "key": "11"
+    },
+    {
+      "id": "e5a2613dc593eb2454357bc7eeb4a987f783a5e757bf5c9e5cc8d2e4f8ab4fb2",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/12",
+      "source": "assets/content/weapons/animations/spirit_animations.bundle",
+      "kind": "json",
+      "key": "12"
+    },
+    {
+      "id": "d0089afe601b255dd7a6bf154ef9b4f2df26b46e5c32e86cbfe2928f41d55c34",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/13",
+      "source": "springfield_m1873_assets.bundle",
+      "kind": "json",
+      "key": "13"
+    },
+    {
+      "id": "10bccaa37f2dc5b0f16189903b162ac58b228bcf1e0f9ecd5cc1bc216d423af6",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/14",
+      "source": "springfield_m1873_textures.bundle",
+      "kind": "json",
+      "key": "14"
+    },
+    {
+      "id": "a4942a51b9af13b7b21bf7b8bb5f03c898805d1e5758af08024e11f0f6d53284",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/15",
+      "source": "assets/content/weapons/mr133/client_assets.bundle",
+      "kind": "json",
+      "key": "15"
+    },
+    {
+      "id": "2460b5b2033b5632e518acedbe0d69f6e316c340de923c64df3aaad8a9dcbe52",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/16",
+      "source": "assets/content/weapons/mr133/textures/client_assets.bundle",
+      "kind": "json",
+      "key": "16"
+    },
+    {
+      "id": "0346e045f554f1d96a2e8ac16c57f273dbadaa36fcb333c1248d525befd2804e",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/17",
+      "source": "assets/content/weapons/mr133/weapon_izhmeh_mr133_12g_container.bundle",
+      "kind": "json",
+      "key": "17"
+    },
+    {
+      "id": "86f9e43d64745389b16e8da138c25dd19d501c748c83816e7eb481f747416b25",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/18",
+      "source": "assets/content/weapons/weapon_root_anim_fix.bundle",
+      "kind": "json",
+      "key": "18"
+    },
+    {
+      "id": "22d4a34d10576d7b19e065060bac4c1c3f51595bddcbe3ffe115a7e0f2f2d864",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/19",
+      "source": "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+      "kind": "json",
+      "key": "19"
+    },
+    {
+      "id": "ce25d43631c5a05f63bab72ef9984cfb604d80d4774abcb35beec500e0e7763b",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/20",
+      "source": "assets/systems/effects/heathaze/defaultheathaze.bundle",
+      "kind": "json",
+      "key": "20"
+    },
+    {
+      "id": "cc1ed1019f3c864dab91b4dc75a3402d580540e71e1f856fb995ceafa751623e",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/21",
+      "source": "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+      "kind": "json",
+      "key": "21"
+    },
+    {
+      "id": "e866a158f70a834bfa2bae07e74b1d50e2653f2ebb252380ba09477b3a9485b0",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/22",
+      "source": "assets/systems/effects/smoke.bundle",
+      "kind": "json",
+      "key": "22"
+    },
+    {
+      "id": "6db88a7a0a5f2d212bad521c710e4ce594df58d8fa7c35f5aaf60df9741ac134",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/23",
+      "source": "cubemaps",
+      "kind": "json",
+      "key": "23"
+    },
+    {
+      "id": "b1741f2350eab8ac6d3b07cc98bb6e2414746330359c31522e91202bc9decfe3",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/2/dependencyKeys/24",
+      "source": "shaders",
+      "kind": "json",
+      "key": "24"
+    },
+    {
+      "id": "305fda5b9e6e1dfd8228295da631412b5992bba083606f49dcb6de35c4151a48",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/3/key",
+      "source": "barrel_springfield_m1873_830mm_1163x53r.bundle",
+      "kind": "json",
+      "key": "key"
+    },
+    {
+      "id": "3be3116596211726481c411ce2ece489101d727051ff91bddc09b13f5e8055b7",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/3/dependencyKeys/0",
+      "source": "assets/commonassets/physics/physicsmaterials.bundle",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "d3836b826d476084aeb4e26580dba75da5763c5a766924b7be49fa3126b30c61",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/3/dependencyKeys/1",
+      "source": "springfield_m1873_assets.bundle",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "aa108da5dd36a5692cdb0384e6a7f5050b9931551c2eb41cd2368c5bbee3cc9b",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/3/dependencyKeys/2",
+      "source": "springfield_m1873_textures.bundle",
+      "kind": "json",
+      "key": "2"
+    },
+    {
+      "id": "db54a3a7c6d34abb0644df2a7c07aa0e60a19df008120edfdba5d4f9f333c129",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/3/dependencyKeys/3",
+      "source": "assets/systems/effects/smoke.bundle",
+      "kind": "json",
+      "key": "3"
+    },
+    {
+      "id": "8fcdec9a288f2aff9670af734ed88823b1621505fc29093e89fa0a45e44895e5",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/3/dependencyKeys/4",
+      "source": "cubemaps",
+      "kind": "json",
+      "key": "4"
+    },
+    {
+      "id": "0b8f513967351fe4acaaffd90727f81a4b7445e5549d87b9bc3ce19d09ee1422",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/3/dependencyKeys/5",
+      "source": "shaders",
+      "kind": "json",
+      "key": "5"
+    },
+    {
+      "id": "81338a58349d378937059d655532f961fc8f1760307befd30a6129550efa0c4b",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/4/key",
+      "source": "sight_rear_springfield_m1873_std.bundle",
+      "kind": "json",
+      "key": "key"
+    },
+    {
+      "id": "2bc1fc6006c49d17f2330d8cf06958b916302b1b45fa234752e1138398bbd3ac",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/4/dependencyKeys/0",
+      "source": "assets/commonassets/physics/physicsmaterials.bundle",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "66b0de7c42d2fb3e939c733c130a4c3a1604feddfd700344df5490b59478bb7b",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/4/dependencyKeys/1",
+      "source": "cubemaps",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "c1db87511b4d59f0527b9f8389ff6bb88e1bc4b385eaa0d6ad5f0076edb03e5d",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/4/dependencyKeys/2",
+      "source": "shaders",
+      "kind": "json",
+      "key": "2"
+    },
+    {
+      "id": "1b25f09fa3b31ed83bdcc45fc3e12aa5c215e8685a6b2e2e50b603acc1a172ed",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/4/dependencyKeys/3",
+      "source": "springfield_m1873_textures.bundle",
+      "kind": "json",
+      "key": "3"
+    },
+    {
+      "id": "c053b0e4ceca601e2a3fbdff5b5de9b6dfdc4aab8ae687d74e5c26b68cea1005",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/5/key",
+      "source": "sight_rear_springfield_m1873_scout_rail.bundle",
+      "kind": "json",
+      "key": "key"
+    },
+    {
+      "id": "91e6a23f63120da3940d7aa0cbd8d099906c03b22d304b3dcf1a19e5a35fe146",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/5/dependencyKeys/0",
+      "source": "assets/commonassets/physics/physicsmaterials.bundle",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "b48d0de838f248c86918c6c776db7c59f41dedfbc472d5e6fdf7b823bc49f107",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/5/dependencyKeys/1",
+      "source": "cubemaps",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "61f134b91d3e7c7054d840b5f9f6f3da46ae3aecb750a7173a9a4281d536e3de",
+      "file": "M1873-main/bundles.json",
+      "locator": "/manifest/5/dependencyKeys/2",
+      "source": "shaders",
+      "kind": "json",
+      "key": "2"
+    },
+    {
+      "id": "7bdcd55a3d5b984aa303a22882fe0ec26eeac14df07a2138955d1eaad45625c4",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/_id",
+      "source": "607594a885dd82dc4aa069df",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "a4c1fba1f629815e2cac4b897f85a573169ee925027bf8595b7e8904a2423455",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/_tpl",
+      "source": "a2706c278469074839aad6b0",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "14daf78e874c90e9a17b48507d29a29cd102b1ffd789c63bf46e556842fc3d6e",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/parentId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "312f8b65f833bdd45b71a51bed3d8145c779955d8c946c48905831c16d43491f",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/slotId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "0344580e45a35b122faef7a3f52591fa9502b5421e566a7312624be22a793e32",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/_id",
+      "source": "9f373624fb64fbb9354c6a0f",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "a8abe2432e10e4cb0e4ebf70d13faa2edcc24f2b8a53c632304381e1c48cdaad",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/_tpl",
+      "source": "9d192e1e08e9cdec89c586b4",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "ea47e701caffc5195d9bea6fc0f47861a59c8a468b1a04d32d42ee6e0bc2fd11",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/parentId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "94f2f6f9aa088bd98d4c4702eff2d9e7ce0e74c2b562bf2069e50282519ab40f",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/slotId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "97c0721e2f027b8f78d4636e31f48f941cf7565582c9d19cc94cea30ff1de528",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/_id",
+      "source": "c368549268f0fb7c44185669",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "cedb2dff6662ee3dadcba23f5063150c326bfbbea24eb1c14c1b1b9488723290",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/_tpl",
+      "source": "b95bf5b62d684bc1a5666f54",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "4473866b92c2d36009dc292ec78b708448905507f54fc0090c676a81ae3440c1",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/parentId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "2b92aa78e57f0235792d90babc9476b957aa3647c82eeb4b599e9d40971e5e76",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/slotId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "c08b4be9585b6a9d7435871a073cd158c984d9f20e0b13ea328506c4adaf8bd9",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/3/_id",
+      "source": "64e5ef406099408811aa5d0f",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "4d70a3218c1fd50f1bf0a49843e0129ccbffef5bde9504ed7c3dd4f9a69869b3",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/3/_tpl",
+      "source": "1a1ce7b91d8f4d47e299b78a",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "0bec81f521648b0b886d0daa122bfcbca982e1a0d54811b6648f88e104487804",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/3/parentId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "e4ec801eca7493b1e97b5938c73efb339f629320abfed271d3ab450d22410b43",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/3/slotId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "7a67631156ce5ed0756c40ff63fa24df104dba17dfe16300caf079db44b8a644",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/4/_id",
+      "source": "e6077d2f47e3a341561ebfed",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "8433bb41506d053397dc1a2685c35d8390a2c34b6e64f16671b8260478c0906e",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/4/_tpl",
+      "source": "8d02a933231150ef18c66c1b",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "568efcc7da09ba95e5ee5214ee78c96796608434e56a9b734f0826cb4167fa93",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/4/parentId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "3d4a852bd46c5215a6a81ef25122bacbffd8e401560a456d59d4036a144b4552",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/4/slotId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "a59f48a1a1714c6dae649243bd773344ec4e91e4aca710856addf087bc725156",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/5/_id",
+      "source": "3b227ebaf5c00c4b0b271c44",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "6f470fa5308852812f18d3be82b029fe7ef7a5af8614221ea5ece3682944efda",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/5/_tpl",
+      "source": "4c22baa7918ff03793b0a92f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "52301ade25b2528069aab236c3fddf9d1c9c22714928a8efe774aac4b8cf18b6",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/5/parentId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "eb7283b9691bc777b53fc07ceddf300efd78f32e6cec1fc9a44b8614fee1296f",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/5/slotId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "de496ab2df1c7c4054d0baf652ed0a08978278b0a149580e4a2fe5e4826d19dc",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/barter_scheme/607594a885dd82dc4aa069df/0/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "41947777dd61acafb237fc3fa32c8b9945529c2d32bb45f8f2101026b2fa2a5b",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/barter_scheme/9f373624fb64fbb9354c6a0f/0/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "6a266eac6d0ba117069d370a0e877183fb1d630e21957f8a65732b30a6cd67e6",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/barter_scheme/c368549268f0fb7c44185669/0/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "227320243b51329dd15f899213c939d814ebbeb4d65160299f7e696f34ad9d5b",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/barter_scheme/64e5ef406099408811aa5d0f/0/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "5925e0d81ea09b6f1c72a4a119152c37f6fb0369a04bd2c3644899ae257b3384",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/barter_scheme/e6077d2f47e3a341561ebfed/0/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "ff3bcf051b79a727f6b101cf8d239a3496fc43797b86e1bb1f1d2697a1570067",
+      "file": "M1873-main/db/CustomAssortSchemes/ammo_4570.json",
+      "locator": "/5c0647fdd443bc2504c2d371/barter_scheme/3b227ebaf5c00c4b0b271c44/0/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "158c2155f8d4b30f44e855c5e957281b70b74a8d975effefff16af9052565a05",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/_id",
+      "source": "29415797c1a61dbaf34d144c",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "ccff7d888f762fadd9fee77491e907703067250b80d8dc7de6fc4ced634f4ca8",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/_tpl",
+      "source": "35375b2e80a84e2571e6f13a",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "999546fbdbec1e1fde67a233adcc0cd7b2b36745aaee6be31ed5760c57b94da5",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/parentId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "29b1470b940685cdaf48056d256596ba077c2baad01b52700e15b9169a39f679",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/slotId",
+      "source": "hideout",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "f88ceb6e11590b352df73e44fe37710e69b0ba03a6a8733fd79c5f469a27f10b",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/0/upd/FireMode/FireMode",
+      "source": "single",
+      "kind": "json",
+      "key": "FireMode"
+    },
+    {
+      "id": "2e0fc553c32fc2a9f7a13bc2960c55f898d80250b8c6d151ed98f8662a5bd6c6",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/_id",
+      "source": "70f23b237da6736f94845358",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "c23ef489567b89497bd01acda5ea2bc2096dd890ee604fa348199fe5645fb802",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/_tpl",
+      "source": "4091463f1f7a2d28d2e82f3d",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "22c3b45b5c76ce2ca73ee6033a4f72cb3b189bd4caf353cbf00b3683c6b1afbb",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/parentId",
+      "source": "29415797c1a61dbaf34d144c",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "d841bf77e044a1de1c21d979a09051a0b229bd407880b297ab9be7920dfc4027",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/1/slotId",
+      "source": "mod_barrel",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "4852765fc82bd0b451de8e73bd7181d4eaf4467f62f72e2a67e98fa956b92830",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/_id",
+      "source": "58cc94694f0470d033deddc6",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "fea7d638c34c1e4689600cadc34b5b6d2168f8f2e704cd14aea995c8b84b50fb",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/_tpl",
+      "source": "877b3da7f1a63ecaf584fafb",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "2d7efb75260e3db36394d3dc7dc1d573a0ee95a5d3c348d4a4895128311ade7f",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/parentId",
+      "source": "70f23b237da6736f94845358",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "4c4d3c3253d8829d21d2353edab35c4d5b9d7ae192884977031257a09878a592",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/items/2/slotId",
+      "source": "mod_sight_rear",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "ef7a067ad628cd489928b1fb5da6f3eb683c28c94577ee3704d91f1945eae60a",
+      "file": "M1873-main/db/CustomAssortSchemes/trapdoor.json",
+      "locator": "/5c0647fdd443bc2504c2d371/barter_scheme/29415797c1a61dbaf34d144c/0/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "f34a0e7c3a1eddac066713aa89e7d03b59ae06d5448004a7531fdfde6bd986ee",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/itemTplToClone",
+      "source": "61f7c9e189e6fb1a5e3ea78d",
+      "kind": "json",
+      "key": "itemTplToClone"
+    },
+    {
+      "id": "f28ea980db97b14a325616a1386b2cf663ed485225dbb80fbceb33345ff71b62",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/parentId",
+      "source": "5447b6094bdc2dc3278b4567",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "2ce216ec6b73fcf96a1149f4bbdad3d5e1bcf3d5383525a82de777a2242f609a",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/handbookParentId",
+      "source": "5b5f794b86f77409407a7f92",
+      "kind": "json",
+      "key": "handbookParentId"
+    },
+    {
+      "id": "2599358a516516c0c358320cbc8073f7006d7b2d61fd95f6bf2a124d4f0409e1",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Prefab/path",
+      "source": "weapon_springfield_m1873_1163x53r_container.bundle",
+      "kind": "json",
+      "key": "path"
+    },
+    {
+      "id": "1b25e03600a31caf38bff7a452f1cdf12cf1fe0c9263d390c6b9366f13a34b2c",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Prefab/rcid",
+      "source": "",
+      "kind": "json",
+      "key": "rcid"
+    },
+    {
+      "id": "5e432f39dc4618378de94e231c11b4379ddafc23b03e265d8ec5605288771f04",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/ammoCaliber",
+      "source": "Caliber1163x53R",
+      "kind": "json",
+      "key": "ammoCaliber"
+    },
+    {
+      "id": "f312dc17717a4db485c9d0e4365163c5024ab816869837510a1d5fadf69488c7",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/defAmmo",
+      "source": "a2706c278469074839aad6b0",
+      "kind": "json",
+      "key": "defAmmo"
+    },
+    {
+      "id": "e67e83e9c88ba912d9253462b9e04724fd7e5453917068b219db0f5012696b8e",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_id",
+      "source": "724b2740107979ef5324a810",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "c7be2c3767fa868837031d617eaf05341ada44bbd771fb28942b9e03b238432f",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_name",
+      "source": "patron_in_weapon_000",
+      "kind": "json",
+      "key": "_name"
+    },
+    {
+      "id": "2df33be39a152f79ad4abc8dc2c45d1620d317a70f4ddb8b0ba4e6699868d411",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_parent",
+      "source": "35375b2e80a84e2571e6f13a",
+      "kind": "json",
+      "key": "_parent"
+    },
+    {
+      "id": "edfb50b789f8feb32761f57109e9a26842f4c5b9773d5dad37776897a9555872",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_props/filters/0/Filter/0",
+      "source": "a2706c278469074839aad6b0",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "fd7a68acd5bcab2bab8a9e7f7df934743deeebb25b053574570b2e03592e1ee8",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_props/filters/0/Filter/1",
+      "source": "9d192e1e08e9cdec89c586b4",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "8fc90da3b027aee2446b1a16771ce452080786fa4d9bc8685bad4b672026f143",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_props/filters/0/Filter/2",
+      "source": "b95bf5b62d684bc1a5666f54",
+      "kind": "json",
+      "key": "2"
+    },
+    {
+      "id": "772d4fb44c8e93c6008b5016667096cf3894c6a202066d8645b0b48004c608ae",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_props/filters/0/Filter/3",
+      "source": "1a1ce7b91d8f4d47e299b78a",
+      "kind": "json",
+      "key": "3"
+    },
+    {
+      "id": "785b712ce3cb5b9ab265f3a933092be7cf38be09711cd82d0c57a74ffa50b071",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_props/filters/0/Filter/4",
+      "source": "8d02a933231150ef18c66c1b",
+      "kind": "json",
+      "key": "4"
+    },
+    {
+      "id": "6c0f0b74f9c9b7f836173add12fe4eccf358185e258855cd78036275fa198292",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_props/filters/0/Filter/5",
+      "source": "4c22baa7918ff03793b0a92f",
+      "kind": "json",
+      "key": "5"
+    },
+    {
+      "id": "10e35fceb6132730759899073574e16df837b628c10f1f981717fa8ecbfe7afb",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Chambers/0/_proto",
+      "source": "55d4af244bdc2d962f8b4571",
+      "kind": "json",
+      "key": "_proto"
+    },
+    {
+      "id": "c2ca7dd921b5d10bfeca12c07a68c9902fce16a65a29f983bcab7325dfe10eca",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Slots/0/_id",
+      "source": "c7329bcdf174a690b16d6861",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "1cf6703ed1010d36ab5c7f6e9d455ce59e8955be3db0fad11f4b68fd701aa1f7",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Slots/0/_name",
+      "source": "mod_barrel",
+      "kind": "json",
+      "key": "_name"
+    },
+    {
+      "id": "318fac01f11ae0fbcb6aa5ace8b60fcda4d28b673b7f3d463a43650a88b2791d",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Slots/0/_parent",
+      "source": "35375b2e80a84e2571e6f13a",
+      "kind": "json",
+      "key": "_parent"
+    },
+    {
+      "id": "94fcd3e2577f6072f6d8decbaa8bb5cba3c0a918db9244cbb3cfe2f5c443c7da",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Slots/0/_props/filters/0/Filter/0",
+      "source": "4091463f1f7a2d28d2e82f3d",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "e95fabef4791127f882a7f5d6bea016735dfe5bf65ad665a0493f4dcce53dfdd",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/Slots/0/_proto",
+      "source": "55d30c4c4bdc2db4468b457e",
+      "kind": "json",
+      "key": "_proto"
+    },
+    {
+      "id": "fe58a99ace41697759ea253b9ad783d594c10949c21ff41467aafe2e7da17a61",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/weapFireType/0",
+      "source": "single",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "a8abce13a4e1c1284f6b8be920751266d510a5543df1db1e11c66f917fa46879",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/weapClass",
+      "source": "marksmanRifle",
+      "kind": "json",
+      "key": "weapClass"
+    },
+    {
+      "id": "e0b83a148a3f30899ce1fd25b3305ec3d8a30a6e69854828dee6e2c25010d927",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/overrideProperties/ReloadMode",
+      "source": "OnlyBarrel",
+      "kind": "json",
+      "key": "ReloadMode"
+    },
+    {
+      "id": "b5c678edc039295c9d365444478b7f6f45439a7723db5906812222441755b1e5",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/locales/en/name",
+      "source": "Springfield Model 1873 \"Trapdoor\" .45-70 rifle",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "bd0a9e05f312bc1c3766dccd10fb707fc0fdbac7359002fc1c646fb3d0dc7671",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/locales/en/shortName",
+      "source": "M1873",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "5708985249f892a7e3f20e90a317af831521eebceb187fa368c90d12da64699d",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/locales/en/description",
+      "source": "The Springfield Model 1873, the single-shot breech-loading rifle the US Army adopted in 1873. The hinged breechblock flips up like a trapdoor to load and eject the case, and an exposed hammer fires the .45-70 Government cartridge. One round at a time, slow to reload, but it hits hard and the long barrel is accurate.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "4b6ed8176268faecdc74d45cd834589b08fc9b14b8e4b98d917dd47524d402b5",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/locales/po/name",
+      "source": "Fuzil Springfield Model 1873 \"Trapdoor\" .45-70",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "6e0101871f610ad0ab97d0136a827bcad4b814a543d43e8e06fe366430e65efa",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/locales/po/shortName",
+      "source": "M1873",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "69b2bed236dbed3bb9f77bc20cd2739f31d1447803da1939756ff8e602dcfc73",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/locales/po/description",
+      "source": "O Springfield Model 1873, o fuzil de retrocarga e tiro único que o Exército dos EUA adotou em 1873. O bloco da culatra articulado abre para cima como uma \"trapdoor\" para carregar e ejetar o estojo, e o cão externo dispara o cartucho .45-70 Government. Um tiro por vez, recarga lenta, mas bate forte e o cano longo é preciso.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "61be8752efdb28863da4939d0d9c8414dd07b958a70cff7abba25aaea7371832",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/addtoInventorySlots/0",
+      "source": "FirstPrimaryWeapon",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "76301f2a73fb4c2813c8b20a7ecfe11ac68a0725e817995cfc931e777dc07d85",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/35375b2e80a84e2571e6f13a/addtoInventorySlots/1",
+      "source": "SecondPrimaryWeapon",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "82b254c1c4be52f45813695e9916cf38da49512d780619ed03d88d0285e9aa1b",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/itemTplToClone",
+      "source": "61f4012adfc9f01a816adda1",
+      "kind": "json",
+      "key": "itemTplToClone"
+    },
+    {
+      "id": "1c4a83f5aaef2aec95d88bbdee006918c79aa6972964c7c9d25ca35a8bfe3a76",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/parentId",
+      "source": "555ef6e44bdc2de9068b457e",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "6dcae122510a901b9545580a7f15fb13a24e6e7f5e4ca6c9c9b04993b52221a4",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/handbookParentId",
+      "source": "5b5f75c686f774094242f19f",
+      "kind": "json",
+      "key": "handbookParentId"
+    },
+    {
+      "id": "8ff51e528be7a7a0a8d5217a56b0bca2289342b01a788f1dc2125f6028171964",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Prefab/path",
+      "source": "barrel_springfield_m1873_830mm_1163x53r.bundle",
+      "kind": "json",
+      "key": "path"
+    },
+    {
+      "id": "7e89560beb50f500f8556d43dae95d1c0c6159739b7fef4db490f55788ca5c1a",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Prefab/rcid",
+      "source": "",
+      "kind": "json",
+      "key": "rcid"
+    },
+    {
+      "id": "9b158c209f11be27391ec825ff7c7efe662f65ec0f1399b4d278c9fb49add32e",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Slots/0/_id",
+      "source": "1662fbfa6ab6ec9bd2e333be",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "546ef0b1a8912e52a7682405fcd85a9bb60741d5d9e80ae58849b9c1dcc8cfde",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Slots/0/_name",
+      "source": "mod_sight_rear",
+      "kind": "json",
+      "key": "_name"
+    },
+    {
+      "id": "b35b2416c8fd49e1fb180eac384d97c23b7f4fe755f6e593a63054a64a85d8ae",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Slots/0/_parent",
+      "source": "4091463f1f7a2d28d2e82f3d",
+      "kind": "json",
+      "key": "_parent"
+    },
+    {
+      "id": "be8bb9d9d7bf8589e249340abad40da458e5744f50d93f8471841671d423373a",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Slots/0/_props/filters/0/Filter/0",
+      "source": "877b3da7f1a63ecaf584fafb",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "3b3c4fce0d0b9075f1262ac08cb6a8ac0dc76eda4b6e571e9c062d23dfb9ab06",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Slots/0/_props/filters/0/Filter/1",
+      "source": "d42a6c11b8f16771314ff415",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "921486501b020ceb6f1ecd717e306a3a042effb2eb18db54e0fc6197cfb506e9",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/overrideProperties/Slots/0/_proto",
+      "source": "55d30c4c4bdc2db4468b457e",
+      "kind": "json",
+      "key": "_proto"
+    },
+    {
+      "id": "da308d52e142cb0283b3bf35e3d49e00b3c84415fc18e877ebecfde9e77b187a",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/locales/en/name",
+      "source": "Springfield M1873 32.6\" .45-70 barrel",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "f24dd33ac7011d79223adab9735d3819b932c8cddf4d7da5d7bbc7932da02735",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/locales/en/shortName",
+      "source": "M1873 32.6\"",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "6118c73724da64c33076452eac8cdb609195e06339e0ede37531d9aa89a5c4e8",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/locales/en/description",
+      "source": "The 32.6 inch (830mm) barrel of the Springfield Model 1873 in .45-70 Government, with the handguard, barrel bands, cleaning rod and front sight. The rifle only works with this barrel.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "8ee17f6f0349359b6a6fae852295bd8f65e1caa12d4a6024a9fe327127650f9e",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/locales/po/name",
+      "source": "Cano Springfield M1873 de 32,6\" .45-70",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "f36a6819ee82c08ebb3f4109f21ee1ecab69536e8869d2f018e7d82ae0b44d33",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/locales/po/shortName",
+      "source": "M1873 32,6\"",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "76ef11102c2895ae0aaec055ae1931e4f7e10bab7f25be85000691776881afc0",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/locales/po/description",
+      "source": "O cano de 32,6 polegadas (830mm) do Springfield Model 1873 em .45-70 Government, com o guarda-mão, as braçadeiras, a vareta e a massa. O fuzil só funciona com este cano.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "d0ba2fc0a5dedab20acc43c79088723c2490bea0268bb41a7783472ffb98bf84",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/4091463f1f7a2d28d2e82f3d/traders/5c0647fdd443bc2504c2d371/4228fc694555eabc1b4fc53d/barters/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "0d4a44bbba0886a17f34cc0c9c0d23d4ed19edb4d5c3afa215a73f5fa0843bcc",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/itemTplToClone",
+      "source": "5ae099925acfc4001a5fc7b3",
+      "kind": "json",
+      "key": "itemTplToClone"
+    },
+    {
+      "id": "17ece5a4a78405f56a8c8f90627189accf8cbecc435a1709385dfbcc5333c2c4",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/parentId",
+      "source": "55818ac54bdc2d5b648b456e",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "76db9d3ff5d6b3d5c31a97cd72f8ccf6d67aa20558a24a725a8cda70dc3565e0",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/handbookParentId",
+      "source": "5b5f746686f77447ec5d7708",
+      "kind": "json",
+      "key": "handbookParentId"
+    },
+    {
+      "id": "da7df1066911ab5108f6603fcee753dcc71fbfa7548670721a199a3b87d3e363",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/overrideProperties/Prefab/path",
+      "source": "sight_rear_springfield_m1873_std.bundle",
+      "kind": "json",
+      "key": "path"
+    },
+    {
+      "id": "ae238be9785f8e02227871f72d8b90ce11429b2368c874929dada0b7cdea1184",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/overrideProperties/Prefab/rcid",
+      "source": "",
+      "kind": "json",
+      "key": "rcid"
+    },
+    {
+      "id": "067ad1b954efeaf63f9d8d78232a604e8c246f3cb168190d4572e1b28b6a9830",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/locales/en/name",
+      "source": "Springfield M1873 rear sight",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "00dbeeb360dd559911d9a1dda704dd6deada9a76a1c626c51117026182097952",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/locales/en/shortName",
+      "source": "M1873 RS",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "c9b190c06598f46d00e7da856711447800156b5e7449ec8b70aa2cd2ffcedfe4",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/locales/en/description",
+      "source": "The standard rear sight of the Springfield Model 1873, held to the barrel by two screws on its base. Taking it off frees the base for a scout rail.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "e4665153eb3a043e61d2a8d5a5d7e678aae43b18a5bb8c2dc51faaecf9a1a088",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/locales/po/name",
+      "source": "Alça de mira Springfield M1873",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "0aea525aa09b2ccb5ba3b65be79784a0961f44472c2fe205bd203728065f267e",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/locales/po/shortName",
+      "source": "M1873 alça",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "e24e53d18ae7d88db83d21f2b2009ef5ce1b7b8e0896cb5b0e370794191061e0",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/locales/po/description",
+      "source": "A alça de mira original do Springfield Model 1873, presa ao cano por dois parafusos na base. Tirando a alça, a base fica livre para um trilho scout.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "c1a2de532698755c723aa033e247f0996d234b4f95fda5ed537c8e5fc99bbc4f",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/877b3da7f1a63ecaf584fafb/traders/5c0647fdd443bc2504c2d371/f7dd41e6d43f1d783f503a56/barters/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "fbb4c78e7aa01984d4514f293973e9f066ab9ba2663af91b2c0c70b56dfa6cc6",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/itemTplToClone",
+      "source": "5649d9a14bdc2d79388b4580",
+      "kind": "json",
+      "key": "itemTplToClone"
+    },
+    {
+      "id": "575e481f2513bd8f35fe97681aa71fcf16799a1de9609658d05bc5b65f3a6a36",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/parentId",
+      "source": "55818ac54bdc2d5b648b456e",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "a37dd6c853546b465673f0105357861349b2baead2e98c88a293069bf361d442",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/handbookParentId",
+      "source": "5b5f746686f77447ec5d7708",
+      "kind": "json",
+      "key": "handbookParentId"
+    },
+    {
+      "id": "6a4a3c6a6170a78709dcdadd79df0679b307550476f17b257e8df80a047ac00e",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Prefab/path",
+      "source": "sight_rear_springfield_m1873_scout_rail.bundle",
+      "kind": "json",
+      "key": "path"
+    },
+    {
+      "id": "f2b701173c89759fed3543bd8ed03df349fd6f49b640dccee0ee0f228df0dea8",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Prefab/rcid",
+      "source": "",
+      "kind": "json",
+      "key": "rcid"
+    },
+    {
+      "id": "2ed613ad00a326b8621f183da64da8df20e0dc392635ca2e435a622865858ee2",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_id",
+      "source": "45f5799c2cbdde5a8a1d462b",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "52c86b9ef1235ad74919e6eed2db6963c2081b6c5bfd001ccceed46eb086c3e4",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_name",
+      "source": "mod_scope",
+      "kind": "json",
+      "key": "_name"
+    },
+    {
+      "id": "e4270c85dfb72e4016ae9f734821fc857eee8bfdb840819256def12951b9111f",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_parent",
+      "source": "d42a6c11b8f16771314ff415",
+      "kind": "json",
+      "key": "_parent"
+    },
+    {
+      "id": "571ba8f1b9aa764e5156c9043ec94ce19403c705c0d770b1651aae580119f3c2",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/0",
+      "source": "558022b54bdc2dac148b458d",
+      "kind": "json",
+      "key": "0"
+    },
+    {
+      "id": "81383c9bac7c1caea786107659abf20a0ead637463e8862a5caa81200e0807e4",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/1",
+      "source": "58491f3324597764bc48fa02",
+      "kind": "json",
+      "key": "1"
+    },
+    {
+      "id": "f4853d2dd2a014ea4e3e3bbba32773e775125a5a79bfb24d53507375a7d082f6",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/2",
+      "source": "584924ec24597768f12ae244",
+      "kind": "json",
+      "key": "2"
+    },
+    {
+      "id": "ef90ebda223bc3b59b884345184830406f445c54f361a6be5e588604cf9ac0e8",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/3",
+      "source": "5d2da1e948f035477b1ce2ba",
+      "kind": "json",
+      "key": "3"
+    },
+    {
+      "id": "bb7753b2f23275d5be42c2e9a874840b5444091c2ffe6e7580c159cef4ae4e93",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/4",
+      "source": "584984812459776a704a82a6",
+      "kind": "json",
+      "key": "4"
+    },
+    {
+      "id": "2e20209c466a7002fa26476e24263e289b86be29ef3ddeb8d19b76e132cc0c22",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/5",
+      "source": "570fd721d2720bc5458b4596",
+      "kind": "json",
+      "key": "5"
+    },
+    {
+      "id": "e4ef3a27a53058b9455fb4d89635bf5257f1e94b0c94b24fe8772ef32c1616e0",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/6",
+      "source": "57ae0171245977343c27bfcf",
+      "kind": "json",
+      "key": "6"
+    },
+    {
+      "id": "bad11e6f93ac24b19e6fbfd5f55a8d508906d6d501fd370fbde6adae63d078eb",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/7",
+      "source": "58d39d3d86f77445bb794ae7",
+      "kind": "json",
+      "key": "7"
+    },
+    {
+      "id": "745e08cc30f92c19b05e60f771b6215cab4382f5dfd1074e9d4ea906f60b5a35",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/8",
+      "source": "616554fe50224f204c1da2aa",
+      "kind": "json",
+      "key": "8"
+    },
+    {
+      "id": "ca593c2a98d88b8f234e451092d88bac54800caceba56d822f137229ba08043d",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/9",
+      "source": "5c7d55f52e221644f31bff6a",
+      "kind": "json",
+      "key": "9"
+    },
+    {
+      "id": "f3ce46c41e4f55b9d46413078eb2a0b047ec7d00a7a945687bbeb3c0f60f7008",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/10",
+      "source": "616584766ef05c2ce828ef57",
+      "kind": "json",
+      "key": "10"
+    },
+    {
+      "id": "b7b4d9ad94541f1245b2bfcfc251558cd303150016bccf277196555792cd8f04",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/11",
+      "source": "615d8d878004cc50514c3233",
+      "kind": "json",
+      "key": "11"
+    },
+    {
+      "id": "313fab84752df3fa9f34704ba7834cffb0d08c8779e7680a9f8b12dd26158263",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/12",
+      "source": "577d128124597739d65d0e56",
+      "kind": "json",
+      "key": "12"
+    },
+    {
+      "id": "a0d4b9ce029d2d62b0ec60e90f89fa2097dbba168daa41a3ff0945dc0a6649b8",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/13",
+      "source": "58d2664f86f7747fec5834f6",
+      "kind": "json",
+      "key": "13"
+    },
+    {
+      "id": "3d1edfd191ed662604ad24d15ef11f422d1f2e9228d6670327c2438b1e853c8d",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/14",
+      "source": "5b31163c5acfc400153b71cb",
+      "kind": "json",
+      "key": "14"
+    },
+    {
+      "id": "c762584699ea1ca83d02b2ca29c8dd404061b27d4d7bbe5b35f681ea36b6ca30",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/15",
+      "source": "5a33b652c4a28232996e407c",
+      "kind": "json",
+      "key": "15"
+    },
+    {
+      "id": "5200e05a1bcd04580e1eedb3fb95cd670279ebab1dc5bed8a9fa1d139d32adc3",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/16",
+      "source": "5a33b2c9c4a282000c5a9511",
+      "kind": "json",
+      "key": "16"
+    },
+    {
+      "id": "6348578d0065a9fc435dabc669a2962b2288ce12c0e0834f3f11f2f9a2e238fd",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/17",
+      "source": "64785e7c19d732620e045e15",
+      "kind": "json",
+      "key": "17"
+    },
+    {
+      "id": "b6c53725d1a29ed03082d63e242470c13c7a61ba22f6d62a5f78a1a093c0b9da",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_props/filters/0/Filter/18",
+      "source": "570fd6c2d2720bc6458b457f",
+      "kind": "json",
+      "key": "18"
+    },
+    {
+      "id": "07634473d82b89a32028d17248cda60482b86711e5731780c9e616d93b3a32c2",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/overrideProperties/Slots/0/_proto",
+      "source": "55d30c4c4bdc2db4468b457e",
+      "kind": "json",
+      "key": "_proto"
+    },
+    {
+      "id": "611220be7b9f60a65b589cbcc5dbb94b814c6b823c5b12791afcc1f9bc568a5f",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/locales/en/name",
+      "source": "Springfield M1873 scout rail mount",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "5fc2a276cc5f2462217b5f10e0440a13f155a1f7cb80f768bfc416511ae5004f",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/locales/en/shortName",
+      "source": "M1873 Scout",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "44623789ac9f0b0d6a008b91b5a6f04d836b1501f5cfbea20a5174d5e7543538",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/locales/en/description",
+      "source": "A no-drill scout mount for the Springfield Model 1873. It replaces the rear sight using the same two base screws, rests on the barrel and carries a short Picatinny rail ahead of the breechblock, so the block opens without hitting the sight. A ghost ring on its front end keeps the rifle usable with nothing on the rail. Takes compact reflex and holographic sights only; a magnified scope would sit too far from the eye.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "f8046f37d1aa1a99d98c1c3f1bc62687e5607b74562f38b7e916d1a866c5aadf",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/locales/po/name",
+      "source": "Base scout com trilho para Springfield M1873",
+      "kind": "json",
+      "key": "name"
+    },
+    {
+      "id": "c35829b4702bf67b2dcc64db25b2394e4a47148ad41dd9d59305f0d5d49fa58f",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/locales/po/shortName",
+      "source": "M1873 Scout",
+      "kind": "json",
+      "key": "shortName"
+    },
+    {
+      "id": "30c91226c4c4b63e160e7e4c4fc846ac33d79ca15bcb4e67989a12f8125fd3e0",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/locales/po/description",
+      "source": "Uma base scout sem furação para o Springfield Model 1873. Ela entra no lugar da alça usando os mesmos dois parafusos da base, apoia no cano e leva um trilho Picatinny curto à frente do bloco da culatra, então o bloco abre sem bater na mira. Um anel de mira na ponta da frente deixa o fuzil utilizável sem nada no trilho. Só aceita miras reflex e holográficas compactas; uma luneta com aumento ficaria longe demais do olho.",
+      "kind": "json",
+      "key": "description"
+    },
+    {
+      "id": "31f7eaba051937699157b0691360eb8c4b1658b1a780848d7d7a46c870f40a76",
+      "file": "M1873-main/db/CustomItems/trapdoor_weapon.json",
+      "locator": "/d42a6c11b8f16771314ff415/traders/5c0647fdd443bc2504c2d371/cc0d242c769c5ab4d3c8ca12/barters/0/_tpl",
+      "source": "5449016a4bdc2d6f028b456f",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "e2ec6ec86e2b2fa7a6c8fa5bbd3495c01e8cede65d9e1a88b67c45ecb07afb5c",
+      "file": "M1873-main/db/CustomLocales/en.json",
+      "locator": "/1ae7164d2dc65ef23986cff0",
+      "source": "Standard",
+      "kind": "json",
+      "key": "1ae7164d2dc65ef23986cff0"
+    },
+    {
+      "id": "3617cddc1f6a786df4567c4673bdb58d85c8a209a474bdf545c2e93c3289d908",
+      "file": "M1873-main/db/CustomLocales/po.json",
+      "locator": "/1ae7164d2dc65ef23986cff0",
+      "source": "Padrão",
+      "kind": "json",
+      "key": "1ae7164d2dc65ef23986cff0"
+    },
+    {
+      "id": "8ff7c84b820b6273c6b8d8bd2c1308f73587a35ee385c3d216fdfe0947dc48af",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_id",
+      "source": "1ae7164d2dc65ef23986cff0",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "1da405eedeb59577eaf61871bc2d5b33564ba3f257a3683490ab18ab96baea47",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_type",
+      "source": "Preset",
+      "kind": "json",
+      "key": "_type"
+    },
+    {
+      "id": "46c6a9f61f364d346e7c8889fb62ee453066f7b6b8201960928b0ec765c89b5d",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_name",
+      "source": "Springfield M1873",
+      "kind": "json",
+      "key": "_name"
+    },
+    {
+      "id": "9406872a7b8fafe668ad7ff90910a100a8e0138629797e6bca10d08c89658ab9",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_encyclopedia",
+      "source": "35375b2e80a84e2571e6f13a",
+      "kind": "json",
+      "key": "_encyclopedia"
+    },
+    {
+      "id": "a27d63c7821c2e176be185769f786b0f9716079fc249a772542381e06336e76a",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_parent",
+      "source": "27a14a81994d8a40833f2bf6",
+      "kind": "json",
+      "key": "_parent"
+    },
+    {
+      "id": "85c41cbc49dddcb38896f681add6128c901b118b8d7b37f2694b1ca5d82e60d7",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/0/_id",
+      "source": "27a14a81994d8a40833f2bf6",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "c22519b21dd781e82108773cd4766c23cc20d43e2fcaf6168e6603cd4f3067d6",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/0/_tpl",
+      "source": "35375b2e80a84e2571e6f13a",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "64ba6c4302b425378430e266bf12f9b7900a7f8a48e2492f46a9d345600abded",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/0/upd/FireMode/FireMode",
+      "source": "single",
+      "kind": "json",
+      "key": "FireMode"
+    },
+    {
+      "id": "5a3449f194e2981d4c83300632f9fab32702de735b5397fd69e80419129d055d",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/1/_id",
+      "source": "ec87e83d0db7293d698ba3c3",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "262e14d04d3b31c862e3bb5ac91d391164ef880545527f3e1b51bbf18d9b369b",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/1/_tpl",
+      "source": "4091463f1f7a2d28d2e82f3d",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "9ca8ccbdfd69408f8839d664d548fd38128a4bd52fc3b45a19a54a5b6aa5b773",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/1/parentId",
+      "source": "27a14a81994d8a40833f2bf6",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "600bb9e92e864c8456507f4617e95159d2a9923dfc2ad683adce1ec87373c826",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/1/slotId",
+      "source": "mod_barrel",
+      "kind": "json",
+      "key": "slotId"
+    },
+    {
+      "id": "a9d64a7646b1dc4881c89a9d060f9ed3da3edb65b80b4797fe00cf10479895ad",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/2/_id",
+      "source": "5151ced28e602056cd1b68cf",
+      "kind": "json",
+      "key": "_id"
+    },
+    {
+      "id": "197aa1f02cd17cdaf1d58f62eef534e7a170512d7ebd872e9a078472d3094e82",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/2/_tpl",
+      "source": "877b3da7f1a63ecaf584fafb",
+      "kind": "json",
+      "key": "_tpl"
+    },
+    {
+      "id": "0775d8946d06d64d57c15c620ab8d38c8ecb569466de6376962e77a9f6dae2e6",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/2/parentId",
+      "source": "ec87e83d0db7293d698ba3c3",
+      "kind": "json",
+      "key": "parentId"
+    },
+    {
+      "id": "4f81deaeef7824ec06d2267f2ceb1f55041e0e000fba57fb74f6ad7b5318e584",
+      "file": "M1873-main/db/CustomWeaponPresets/trapdoor.json",
+      "locator": "/1ae7164d2dc65ef23986cff0/_items/2/slotId",
+      "source": "mod_sight_rear",
+      "kind": "json",
+      "key": "slotId"
+    }
+  ]
+}

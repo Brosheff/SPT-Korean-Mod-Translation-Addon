@@ -1,0 +1,71 @@
+### validate_translations
+OK: 162 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 30273
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 308
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 46
+small_ui: 6647
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+### verify_release source
+OK: runtime source/F12 checks
+### documents
+OK: GPT document layout
+### handoff partial
+FAIL: handoff: regression change list mismatch
+FAILED: 1 issue(s)
+### R001 final regression
+OK: 15 keys, exact sources, 4 deterministic IDs, legacy safeguard, dynamic excluded, other profile IDs unique; profiles 162
+### display contract
+OK: key-scoped source alternatives, required item formatter and runtime audit wiring (static only)
+### verify handoff
+OK: GPT handoff evidence; NOT proof of build, runtime execution or human review quality
+### strict completion check (expected to fail due to incomplete multi-round inventory)
+FAIL: 51c12a6277411951ac1e429a346851b0d0cc376356ccf4d5128bc505689538f7: blocked target prevents completion
+FAIL: f8c1f6a0a23a0ab80773c5b1d1518f64102317441453c3820790c6f0139ff8f7: blocked target prevents completion
+FAIL: 543d4a21191220ae7dc5ffcc5cc4b41358a1268f43813d4c75e3809fb1e25841: blocked target prevents completion
+FAIL: 249dc71f26fd36ecb2166ea88db66c1e0646af859a9225d733e9f706a1cba369: blocked target prevents completion
+FAIL: b86e926e9aa8a3b711ae25a2292639689c6fb70f7e9571fd1afee3920e6d146a: blocked target prevents completion
+FAIL: ae99456db1d2e76b192ea6683b023e96baadd62bb052b388d16f9439679d0882: blocked target prevents completion
+FAIL: eb1d80b9f376603e0a2866f85f6b4131cfbde1ca9365961f68dfedb859c1a358: blocked target prevents completion
+FAIL: 801daac873911040b55b01fc9fc030e1dba17eaf4edc9c0a6f97f8c8dda5f495: blocked target prevents completion
+FAIL: b19e7f9112e889f53247c4c208bfa26f677bdc33444fc8047ac0a2c469adf526: blocked target prevents completion
+FAIL: 1e9f5b4ff2440eefe8397804aad1c7ec57c29ef5b7ae3aa9db03ca0902401753: blocked target prevents completion
+FAIL: 74ec9065c61287a626f4bf1fb9a4521e59f15a774edba29e91951e490d0ee7e2: blocked target prevents completion
+FAIL: 53a7b17b7552b75e241f77fdf2d5617f6ed6a4a62dcd6329320cc896088e8333: blocked target prevents completion
+FAIL: 47f8079b911a55634c733d729b488e9b51d2d99599023f26090604390c78070e: blocked target prevents completion
+FAIL: ccdb6c820d0fdce0b825e27ece843fdedd222bbedd61de5c2242f013b442cd8c: blocked target prevents completion
+FAIL: df4dc2e39d306f1321a8a534e700072beff5a06279cf3c48ac32990e34748534: blocked target prevents completion
+FAIL: f4bfd9691b4f055789ed65c6abb7d46d3ff6b24d7b95af210dc5631617095720: blocked target prevents completion
+FAIL: e33e5f89db31a9ac32777fb19a278f9640023cfc49e505658c7a47899217cc5c: blocked target prevents completion
+FAIL: 2a778aec4d6f5919ed8bdaa0f3d1ab7a7388d64018b0b6336ddbe3581b2803af: blocked target prevents completion
+FAIL: cf664e0548d386b5e02ecb167e96a0a107e5265382f369cf9676b89ab05178c5: blocked target prevents completion
+FAIL: 5bfa5f398b0732b8074b86589f7218f495fac559e926f92b58e4ba381446e633: blocked target prevents completion
+FAIL: df629100be0e1189926ac267dc4c407cda64b0db5d7add6db4f259397fb25979: blocked target prevents completion
+FAIL: cec78182cd41b2164505e31f15c102b8bc18a58f5a5a60dcf68f5644cff3bddd: blocked target prevents completion
+FAIL: def659be4dea49be07c0684771d391aa6e026f2d398746cf5ba32abb7c85a892: blocked target prevents completion
+FAIL: e415136d76ab7bea2fe6063c728bef54638fe8b9d4f2c842fdeb9aa8d696fe8f: blocked target prevents completion

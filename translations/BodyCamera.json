@@ -1,0 +1,2489 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "BodyCamera",
+  "mod_name": "BodyCamera",
+  "mod_version": "1.0.0",
+  "channels": {
+    "small_ui": [
+      {
+        "id": "bodycam_menu_r001_001",
+        "source": "General",
+        "translation": "일반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_002",
+        "source": "Основное",
+        "translation": "일반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_003",
+        "source": "Camera Position",
+        "translation": "카메라 위치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_004",
+        "source": "Положение камеры",
+        "translation": "카메라 위치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_005",
+        "source": "Camera Rotation",
+        "translation": "카메라 회전",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_006",
+        "source": "Поворот камеры",
+        "translation": "카메라 회전",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_007",
+        "source": "Camera Motion",
+        "translation": "카메라 움직임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_008",
+        "source": "Движение камеры",
+        "translation": "카메라 움직임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_009",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_010",
+        "source": "Оружие",
+        "translation": "무기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_011",
+        "source": "Overlay",
+        "translation": "오버레이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_012",
+        "source": "Оверлей",
+        "translation": "오버레이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_013",
+        "source": "Lens",
+        "translation": "렌즈",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_014",
+        "source": "Линза",
+        "translation": "렌즈",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_015",
+        "source": "Sounds",
+        "translation": "소리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_016",
+        "source": "Звуки",
+        "translation": "소리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_017",
+        "source": "Body",
+        "translation": "신체",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_018",
+        "source": "Тело",
+        "translation": "신체",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_019",
+        "source": "Debug",
+        "translation": "디버그",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_020",
+        "source": "Отладка",
+        "translation": "디버그",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_021",
+        "source": "CAMERA",
+        "translation": "카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_022",
+        "source": "КАМЕРА",
+        "translation": "카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_023",
+        "source": "WEAPON CAMERA",
+        "translation": "총기 카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_024",
+        "source": "КАМЕРА НА ОРУЖИИ",
+        "translation": "총기 카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_025",
+        "source": "TOGGLE ANIMATION",
+        "translation": "전환 애니메이션",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_026",
+        "source": "АНИМАЦИЯ ВКЛЮЧЕНИЯ",
+        "translation": "전환 애니메이션",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_027",
+        "source": "CHEST",
+        "translation": "가슴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_028",
+        "source": "ГРУДЬ",
+        "translation": "가슴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_029",
+        "source": "CHEST, PISTOL",
+        "translation": "권총 사용 시 가슴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_030",
+        "source": "ГРУДЬ, ПИСТОЛЕТ",
+        "translation": "권총 사용 시 가슴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_031",
+        "source": "HIP AIM",
+        "translation": "비조준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_032",
+        "source": "ОТ БЕДРА",
+        "translation": "비조준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_033",
+        "source": "OVERALL",
+        "translation": "전체",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_034",
+        "source": "ОБЩЕЕ",
+        "translation": "전체",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_035",
+        "source": "STEPS",
+        "translation": "발걸음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_036",
+        "source": "ШАГИ",
+        "translation": "발걸음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_037",
+        "source": "TURNS & TILT",
+        "translation": "회전 및 기울임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_038",
+        "source": "ПОВОРОТЫ И НАКЛОН",
+        "translation": "회전 및 기울임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_039",
+        "source": "SHOOTING",
+        "translation": "사격",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_040",
+        "source": "ВЫСТРЕЛ",
+        "translation": "사격",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_041",
+        "source": "IMPACTS",
+        "translation": "충격",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_042",
+        "source": "ИМПАКТ",
+        "translation": "충격",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_043",
+        "source": "HIP",
+        "translation": "비조준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_044",
+        "source": "AIMING",
+        "translation": "조준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_045",
+        "source": "В ПРИЦЕЛЕ",
+        "translation": "조준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_046",
+        "source": "SPRING",
+        "translation": "스프링",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_047",
+        "source": "ПРУЖИНА",
+        "translation": "스프링",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_048",
+        "source": "INERTIA",
+        "translation": "관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_049",
+        "source": "ИНЕРЦИЯ",
+        "translation": "관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_050",
+        "source": "CORNER TILT",
+        "translation": "모서리 기울임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_051",
+        "source": "НАКЛОН У УГЛОВ",
+        "translation": "모서리 기울임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_052",
+        "source": "HIP FIRE",
+        "translation": "비조준 사격",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_053",
+        "source": "СТРЕЛЬБА ОТ БЕДРА",
+        "translation": "비조준 사격",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_054",
+        "source": "CLOSE COMBAT",
+        "translation": "근접 전투",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_055",
+        "source": "БЛИЖНИЙ БОЙ",
+        "translation": "근접 전투",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_056",
+        "source": "RELOAD & CHECKS",
+        "translation": "재장전 및 확인",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_057",
+        "source": "ПЕРЕЗАРЯДКА И ПРОВЕРКА",
+        "translation": "재장전 및 확인",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_058",
+        "source": "TEXT",
+        "translation": "표시 문자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_059",
+        "source": "НАДПИСИ",
+        "translation": "표시 문자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_060",
+        "source": "LOOK",
+        "translation": "외형",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_061",
+        "source": "ВИД",
+        "translation": "외형",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_062",
+        "source": "BATTERY",
+        "translation": "배터리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_063",
+        "source": "БАТАРЕЯ",
+        "translation": "배터리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_064",
+        "source": "SOUNDS",
+        "translation": "소리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_065",
+        "source": "ЗВУКИ",
+        "translation": "소리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_066",
+        "source": "LENS",
+        "translation": "렌즈",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_067",
+        "source": "ЛИНЗА",
+        "translation": "렌즈",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_068",
+        "source": "VIGNETTE",
+        "translation": "비네팅",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_069",
+        "source": "ВИНЬЕТКА",
+        "translation": "비네팅",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_070",
+        "source": "DIRT",
+        "translation": "오염",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_071",
+        "source": "ГРЯЗЬ",
+        "translation": "오염",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_072",
+        "source": "MICROPHONE",
+        "translation": "마이크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_073",
+        "source": "МИКРОФОН",
+        "translation": "마이크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_074",
+        "source": "BREATHING",
+        "translation": "호흡",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_075",
+        "source": "ДЫХАНИЕ",
+        "translation": "호흡",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_076",
+        "source": "WIND",
+        "translation": "바람",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_077",
+        "source": "ВЕТЕР",
+        "translation": "바람",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_078",
+        "source": "TURNS",
+        "translation": "방향 전환",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_079",
+        "source": "ПОВОРОТЫ",
+        "translation": "방향 전환",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_080",
+        "source": "СТРЕЛЬБА",
+        "translation": "사격",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_081",
+        "source": "THIRD PERSON",
+        "translation": "3인칭",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_082",
+        "source": "3-Е ЛИЦО",
+        "translation": "3인칭",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_083",
+        "source": "WHAT IS SEEN: THIRD PERSON",
+        "translation": "3인칭 표시 항목",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_084",
+        "source": "ЧТО ВИДНО: 3-Е ЛИЦО",
+        "translation": "3인칭 표시 항목",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_085",
+        "source": "WHAT IS SEEN: FIRST PERSON",
+        "translation": "1인칭 표시 항목",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_086",
+        "source": "ЧТО ВИДНО: 1-Е ЛИЦО",
+        "translation": "1인칭 표시 항목",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_087",
+        "source": "CLOSE",
+        "translation": "닫기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_088",
+        "source": "ЗАКРЫТЬ",
+        "translation": "닫기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_089",
+        "source": "RESET",
+        "translation": "초기화",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_090",
+        "source": "СБРОС",
+        "translation": "초기화",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_091",
+        "source": "SURE?",
+        "translation": "초기화 확인?",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_092",
+        "source": "ТОЧНО?",
+        "translation": "초기화 확인?",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_093",
+        "source": "ON",
+        "translation": "켜짐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_094",
+        "source": "ВКЛ",
+        "translation": "켜짐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_095",
+        "source": "OFF",
+        "translation": "꺼짐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_096",
+        "source": "ВЫКЛ",
+        "translation": "꺼짐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_097",
+        "source": "default",
+        "translation": "기본값",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_098",
+        "source": "по умолчанию",
+        "translation": "기본값",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_099",
+        "source": "Press a key",
+        "translation": "키를 누르세요",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_100",
+        "source": "Нажми клавишу",
+        "translation": "키를 누르세요",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_101",
+        "source": "empty",
+        "translation": "비어 있음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_102",
+        "source": "пусто",
+        "translation": "비어 있음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_103",
+        "source": "PROFILES",
+        "translation": "프로필",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_104",
+        "source": "ПРОФИЛИ",
+        "translation": "프로필",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_105",
+        "source": "Save",
+        "translation": "저장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_106",
+        "source": "Сохранить",
+        "translation": "저장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_107",
+        "source": "Load",
+        "translation": "불러오기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_108",
+        "source": "Загрузить",
+        "translation": "불러오기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_109",
+        "source": "saved",
+        "translation": "저장됨",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_110",
+        "source": "сохранено",
+        "translation": "저장됨",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_111",
+        "source": "loaded",
+        "translation": "불러옴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r001_112",
+        "source": "загружено",
+        "translation": "불러옴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_001",
+        "source": "Enabled",
+        "translation": "바디캠 활성화",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_002",
+        "source": "Toggle Key",
+        "translation": "바디캠 전환 키",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_003",
+        "source": "Menu Key",
+        "translation": "설정 메뉴 키",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_004",
+        "source": "Menu Color",
+        "translation": "메뉴 색상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_005",
+        "source": "Weapon Camera Key",
+        "translation": "총기 카메라 전환 키",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_006",
+        "source": "Toggle Animation",
+        "translation": "전환 애니메이션",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_007",
+        "source": "Toggle Animation Strength",
+        "translation": "전환 애니메이션 충격 강도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_008",
+        "source": "Toggle Tilt Up",
+        "translation": "전환 시 카메라 들림 각도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_009",
+        "source": "Toggle Hand",
+        "translation": "왼손 카메라 조정(시험 기능)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_010",
+        "source": "Random Readjust",
+        "translation": "무작위 카메라 재조정",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_011",
+        "source": "Offset X",
+        "translation": "카메라 위치 X",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_012",
+        "source": "Offset Y",
+        "translation": "카메라 위치 Y",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_013",
+        "source": "Offset Z",
+        "translation": "카메라 위치 Z",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_014",
+        "source": "Pistol Offset X",
+        "translation": "권총 카메라 위치 X",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_015",
+        "source": "Pistol Offset Y",
+        "translation": "권총 카메라 위치 Y",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_016",
+        "source": "Pistol Offset Z",
+        "translation": "권총 카메라 위치 Z",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_017",
+        "source": "Hip Aim Offset Up",
+        "translation": "비조준 상태 카메라 높이 보정",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_018",
+        "source": "Hip Aim Offset Side",
+        "translation": "비조준 상태 카메라 좌우 보정",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_019",
+        "source": "Hip Aim Offset Roll",
+        "translation": "비조준 상태 화면 기울기 보정",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_020",
+        "source": "Keep Camera Rotation",
+        "translation": "카메라 회전 방식 유지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_021",
+        "source": "Rotation Inertia",
+        "translation": "카메라 회전 관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_022",
+        "source": "Dead Zone Mode",
+        "translation": "데드존 방식",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_023",
+        "source": "Camera Dead Zone",
+        "translation": "카메라 데드존",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_024",
+        "source": "Weapon Dead Zone",
+        "translation": "무기 데드존",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_025",
+        "source": "Camera Look Down Limit",
+        "translation": "카메라 하향 시야 한계",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_026",
+        "source": "Lean Roll Strength",
+        "translation": "기울이기 화면 회전 강도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_027",
+        "source": "Camera Shake Multiplier",
+        "translation": "카메라 흔들림 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_028",
+        "source": "Motion Smoothing",
+        "translation": "움직임 부드럽게",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_029",
+        "source": "Step Nod",
+        "translation": "걸음별 상하 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_030",
+        "source": "ADS Step Nod",
+        "translation": "조준 중 걸음별 상하 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_031",
+        "source": "Step Roll Strength",
+        "translation": "걸음별 좌우 기울기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_032",
+        "source": "Random Sway",
+        "translation": "무작위 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_033",
+        "source": "Idle Shake",
+        "translation": "정지 시 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_034",
+        "source": "Idle Shake In Motion",
+        "translation": "이동 중 정지 흔들림 적용",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_035",
+        "source": "Turn Roll",
+        "translation": "회전 시 화면 기울기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_036",
+        "source": "Look Shake",
+        "translation": "시점 이동 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_037",
+        "source": "Body Tilt Strength",
+        "translation": "신체 기울기 반영 강도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_038",
+        "source": "Shot Reaction 1",
+        "translation": "발사 시 카메라 반응 1",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_039",
+        "source": "Shot Reaction 2",
+        "translation": "발사 시 카메라 반응 2",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_040",
+        "source": "Hit Impact",
+        "translation": "피격 충격 반응",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_041",
+        "source": "Explosion Impact",
+        "translation": "폭발 충격 반응",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_042",
+        "source": "Fall Impact",
+        "translation": "착지 충격 반응",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_043",
+        "source": "Idle Motion",
+        "translation": "정지 시 무기 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_044",
+        "source": "Walk Motion",
+        "translation": "이동 중 무기 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_045",
+        "source": "Walk Slow",
+        "translation": "느린 걸음 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_046",
+        "source": "Walk Normal",
+        "translation": "보통 걸음 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_047",
+        "source": "Walk Fast",
+        "translation": "빠른 걸음 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_048",
+        "source": "Walk Sprint",
+        "translation": "전력 질주 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_049",
+        "source": "ADS Idle Motion",
+        "translation": "조준 중 정지 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_050",
+        "source": "ADS Walk Motion",
+        "translation": "조준 중 이동 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_051",
+        "source": "ADS Walk Slow",
+        "translation": "조준 중 느린 걸음 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_052",
+        "source": "ADS Walk Normal",
+        "translation": "조준 중 보통 걸음 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_053",
+        "source": "ADS Walk Fast",
+        "translation": "조준 중 빠른 걸음 배율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_054",
+        "source": "Weapon Motion Spring",
+        "translation": "무기 움직임 탄성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_055",
+        "source": "Weapon Inertia Hip",
+        "translation": "비조준 상태 무기 관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_056",
+        "source": "Weapon Inertia ADS",
+        "translation": "조준 중 무기 관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_057",
+        "source": "Weapon Inertia Pistol Hip",
+        "translation": "비조준 상태 권총 관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_058",
+        "source": "Weapon Inertia Pistol ADS",
+        "translation": "조준 중 권총 관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_059",
+        "source": "Corner Tilt",
+        "translation": "모서리에서 무기 기울기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_060",
+        "source": "Corner Tilt Speed",
+        "translation": "모서리에서 기울기 속도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_061",
+        "source": "Fire Raise",
+        "translation": "발사 시 권총 들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_062",
+        "source": "Muzzle Shove",
+        "translation": "근접 시 총구 밀기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_063",
+        "source": "Handling Camera",
+        "translation": "무기 조작 시 카메라 움직임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_064",
+        "source": "Mag Check Look",
+        "translation": "탄창 확인 시 시선 이동",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_065",
+        "source": "Overlay Style",
+        "translation": "오버레이 스타일",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_066",
+        "source": "Overlay Enabled",
+        "translation": "오버레이 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_067",
+        "source": "Show Cam Connected",
+        "translation": "카메라 연결 문구 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_068",
+        "source": "Overlay Name",
+        "translation": "오버레이 표시 이름",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_069",
+        "source": "Device Text",
+        "translation": "장치 정보 문구",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_070",
+        "source": "Use Raid Time",
+        "translation": "레이드 시간 사용",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_071",
+        "source": "Show Mag Check Count",
+        "translation": "탄창 확인 시 탄수 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_072",
+        "source": "Overlay Scale",
+        "translation": "오버레이 크기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_073",
+        "source": "Overlay Curve",
+        "translation": "오버레이 굴곡",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_074",
+        "source": "Battery Drain",
+        "translation": "배터리 소모 시간",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_075",
+        "source": "Overlay Sound",
+        "translation": "오버레이 효과음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_076",
+        "source": "Toggle Sound",
+        "translation": "전환 효과음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_077",
+        "source": "Toggle Sound Volume",
+        "translation": "전환 효과음 음량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_078",
+        "source": "Lens Effects",
+        "translation": "렌즈 효과",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_079",
+        "source": "Fisheye Horizontal",
+        "translation": "수평 어안 왜곡",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_080",
+        "source": "Fisheye Vertical",
+        "translation": "수직 어안 왜곡",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_081",
+        "source": "Radial Blur",
+        "translation": "방사형 흐림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_082",
+        "source": "Vignette Strength",
+        "translation": "비네팅 강도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_083",
+        "source": "Vignette Proportion",
+        "translation": "비네팅 가로세로 비율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_084",
+        "source": "Vignette Tint",
+        "translation": "비네팅 색조",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_085",
+        "source": "Vignette Edge Width",
+        "translation": "비네팅 가장자리 폭",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_086",
+        "source": "Vignette Movement",
+        "translation": "움직임에 따른 비네팅 이동",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_087",
+        "source": "Vignette Step Movement",
+        "translation": "걸음에 따른 비네팅 이동",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_088",
+        "source": "Lens Dirt",
+        "translation": "렌즈 오염 효과",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_089",
+        "source": "Lens Dirt Scale",
+        "translation": "렌즈 오염 무늬 크기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_090",
+        "source": "Camera Mic",
+        "translation": "카메라 마이크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_091",
+        "source": "Breathing Volume",
+        "translation": "호흡 소리 음량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_092",
+        "source": "Wind",
+        "translation": "바람 소리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_093",
+        "source": "Wind Volume",
+        "translation": "바람 소리 음량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_094",
+        "source": "Turn Sounds",
+        "translation": "회전 시 마찰음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_095",
+        "source": "Turn Sounds Volume",
+        "translation": "회전 마찰음 음량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_096",
+        "source": "Step Sounds",
+        "translation": "걸음 소리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_097",
+        "source": "Step Sounds Volume",
+        "translation": "걸음 소리 음량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_098",
+        "source": "Mic Tremor",
+        "translation": "발사 시 마이크 진동",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_099",
+        "source": "Mic Tremor Volume",
+        "translation": "마이크 진동 음량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_100",
+        "source": "Third Person Key",
+        "translation": "3인칭 카메라 전환 키",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_101",
+        "source": "Shoulder Swap Key",
+        "translation": "어깨 전환 키",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_102",
+        "source": "Third Person ADS Chest",
+        "translation": "3인칭 조준 시 가슴 시점",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_103",
+        "source": "Third Person Vision Effects",
+        "translation": "3인칭 야간·열상 장비 효과",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_104",
+        "source": "Third Person X",
+        "translation": "3인칭 카메라 위치 X",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_105",
+        "source": "Third Person Y",
+        "translation": "3인칭 카메라 위치 Y",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_106",
+        "source": "Third Person Z",
+        "translation": "3인칭 카메라 위치 Z",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_107",
+        "source": "Third Person Inertia",
+        "translation": "3인칭 카메라 관성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_108",
+        "source": "Third Person Shake",
+        "translation": "3인칭 카메라 흔들림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_109",
+        "source": "Show Torso",
+        "translation": "3인칭 상체 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_110",
+        "source": "Show Armor",
+        "translation": "3인칭 방어구 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_111",
+        "source": "Show Head",
+        "translation": "3인칭 머리 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_112",
+        "source": "Show Helmet",
+        "translation": "3인칭 헬멧 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_113",
+        "source": "Show Backpack",
+        "translation": "3인칭 배낭 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_114",
+        "source": "Show Weapons",
+        "translation": "3인칭 무기 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_115",
+        "source": "First Person Torso",
+        "translation": "1인칭 상체 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_116",
+        "source": "First Person Armor",
+        "translation": "1인칭 방어구 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_117",
+        "source": "First Person Backpack",
+        "translation": "1인칭 배낭 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_118",
+        "source": "First Person Weapons",
+        "translation": "1인칭 무기 표시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_119",
+        "source": "Debug Logging",
+        "translation": "디버그 로그 기록",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_120",
+        "source": "Lens Flip Picture",
+        "translation": "렌즈 영상 뒤집기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_121",
+        "source": "Lens Flip Overlay",
+        "translation": "렌즈 오버레이 뒤집기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_122",
+        "source": " — Вкл / выкл нательную камеру.",
+        "translation": " — 바디캠을 켜거나 끕니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_123",
+        "source": " — Body camera on / off.",
+        "translation": " — 바디캠을 켜거나 끕니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_124",
+        "source": " — Открыть / закрыть меню.",
+        "translation": " — 이 설정 메뉴를 열거나 닫습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_125",
+        "source": " — Open / close this menu.",
+        "translation": " — 이 설정 메뉴를 열거나 닫습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_126",
+        "source": " — Цвет оформления меню.",
+        "translation": " — 설정 메뉴의 색상을 변경합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_127",
+        "source": " — Menu colour.",
+        "translation": " — 설정 메뉴의 색상을 변경합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_128",
+        "source": " — Рука поправляет камеру при вкл / выкл.",
+        "translation": " — 바디캠을 켜거나 끌 때 손으로 카메라를 조정합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_129",
+        "source": " — A hand adjusts the camera on / off.",
+        "translation": " — 바디캠을 켜거나 끌 때 손으로 카메라를 조정합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_130",
+        "source": " — Сила рывка в анимации.",
+        "translation": " — 전환 애니메이션에서 발생하는 충격의 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_131",
+        "source": " — Jolt strength of the animation.",
+        "translation": " — 전환 애니메이션에서 발생하는 충격의 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_132",
+        "source": " — Подъём камеры в анимации (°).",
+        "translation": " — 전환 애니메이션에서 카메라가 위로 들리는 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_133",
+        "source": " — Camera lift in the animation (°).",
+        "translation": " — 전환 애니메이션에서 카메라가 위로 들리는 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_134",
+        "source": " — Иногда рука поправляет камеру сама.",
+        "translation": " — 가끔 손이 자동으로 카메라를 다시 조정합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_135",
+        "source": " — Now and then a hand adjusts the camera.",
+        "translation": " — 가끔 손이 자동으로 카메라를 다시 조정합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_136",
+        "source": " — Левая рука тянется к камере (тест).",
+        "translation": " — 왼손을 카메라 쪽으로 뻗습니다(시험 기능).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_137",
+        "source": " — Left hand reaches for the camera (test).",
+        "translation": " — 왼손을 카메라 쪽으로 뻗습니다(시험 기능).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_138",
+        "source": " — Камера выше / ниже оружия от бедра (°).",
+        "translation": " — 비조준 상태에서 총에 대한 카메라의 위아래 위치를 조정합니다(°).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_139",
+        "source": " — Camera above / below the gun, hip (°).",
+        "translation": " — 비조준 상태에서 총에 대한 카메라의 위아래 위치를 조정합니다(°).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_140",
+        "source": " — Камера левее / правее оружия от бедра (°).",
+        "translation": " — 비조준 상태에서 총에 대한 카메라의 좌우 위치를 조정합니다(°).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_141",
+        "source": " — Camera left / right of the gun, hip (°).",
+        "translation": " — 비조준 상태에서 총에 대한 카메라의 좌우 위치를 조정합니다(°).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_142",
+        "source": " — Наклон картинки от бедра (°, + по часовой).",
+        "translation": " — 비조준 상태의 화면 기울기를 조정합니다(°, 양수는 시계 방향).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_143",
+        "source": " — Picture tilt from the hip (°, + clockwise).",
+        "translation": " — 비조준 상태의 화면 기울기를 조정합니다(°, 양수는 시계 방향).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_144",
+        "source": " — Камера на стволе, смотрит на тебя.",
+        "translation": " — 총열에 장착되어 플레이어 쪽을 향하는 카메라로 전환합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_145",
+        "source": " — Camera on the barrel, facing you.",
+        "translation": " — 총열에 장착되어 플레이어 쪽을 향하는 카메라로 전환합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_146",
+        "source": " — Камера от 3-го лица.",
+        "translation": " — 3인칭 카메라로 전환합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_147",
+        "source": " — Third person camera.",
+        "translation": " — 3인칭 카메라로 전환합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_148",
+        "source": " — Камера к другому плечу.",
+        "translation": " — 카메라를 반대쪽 어깨로 전환합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_149",
+        "source": " — Camera to the other shoulder.",
+        "translation": " — 카메라를 반대쪽 어깨로 전환합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_150",
+        "source": " — Отставание камеры от бедра (0 = нет).",
+        "translation": " — 비조준 상태에서 카메라가 뒤따르는 정도입니다(0 = 없음).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_151",
+        "source": " — Camera lag from the hip (0 = none).",
+        "translation": " — 비조준 상태에서 카메라가 뒤따르는 정도입니다(0 = 없음).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_152",
+        "source": " — Сила тряски камеры.",
+        "translation": " — 카메라 흔들림 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_153",
+        "source": " — Camera shake strength.",
+        "translation": " — 카메라 흔들림 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_154",
+        "source": " — В прицеле камера на груди.",
+        "translation": " — 조준하면 카메라 시점을 가슴 위치로 옮깁니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_155",
+        "source": " — Aiming puts the camera on the chest.",
+        "translation": " — 조준하면 카메라 시점을 가슴 위치로 옮깁니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_156",
+        "source": " — ПНВ / тепловизор в 3-м лице.",
+        "translation": " — 3인칭 시점에서 야간투시경·열상 장비 효과를 적용합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_157",
+        "source": " — Night vision / thermal in third person.",
+        "translation": " — 3인칭 시점에서 야간투시경·열상 장비 효과를 적용합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_158",
+        "source": " — Вкл — на груди, выкл — как в Таркове.",
+        "translation": " — 켜면 가슴 부착 카메라 방식, 끄면 타르코프 기본 회전 방식입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_159",
+        "source": " — On — chest, off — like Tarkov.",
+        "translation": " — 켜면 가슴 부착 카메라 방식, 끄면 타르코프 기본 회전 방식입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_160",
+        "source": " — Скорость поворота камеры за взглядом.",
+        "translation": " — 카메라가 시선의 회전을 따라오는 속도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_161",
+        "source": " — How fast the camera follows the look.",
+        "translation": " — 카메라가 시선의 회전을 따라오는 속도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_162",
+        "source": " — Отставание оружия от бедра.",
+        "translation": " — 비조준 상태에서 총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_163",
+        "source": " — Gun lag from the hip.",
+        "translation": " — 비조준 상태에서 총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_164",
+        "source": " — Отставание оружия в прицеле.",
+        "translation": " — 조준 중 총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_165",
+        "source": " — Gun lag while aiming.",
+        "translation": " — 조준 중 총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_166",
+        "source": " — Отставание пистолета от бедра.",
+        "translation": " — 비조준 상태에서 권총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_167",
+        "source": " — Pistol lag from the hip.",
+        "translation": " — 비조준 상태에서 권총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_168",
+        "source": " — Отставание пистолета в прицеле.",
+        "translation": " — 조준 중 권총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_169",
+        "source": " — Pistol lag while aiming.",
+        "translation": " — 조준 중 권총이 움직임을 뒤따르는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_170",
+        "source": " — Предел взгляда вниз (°).",
+        "translation": " — 시선을 아래로 내릴 수 있는 한계 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_171",
+        "source": " — Look down limit (°).",
+        "translation": " — 시선을 아래로 내릴 수 있는 한계 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_172",
+        "source": " — Крен картинки при наклоне Q / E.",
+        "translation": " — Q/E로 몸을 기울일 때 화면이 회전하는 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_173",
+        "source": " — Picture roll when leaning Q / E.",
+        "translation": " — Q/E로 몸을 기울일 때 화면이 회전하는 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_174",
+        "source": " — Общая сила тряски.",
+        "translation": " — 전체 카메라 흔들림의 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_175",
+        "source": " — Overall shake strength.",
+        "translation": " — 전체 카메라 흔들림의 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_176",
+        "source": " — Мягкость тряски при ходьбе.",
+        "translation": " — 걸을 때 발생하는 흔들림을 부드럽게 합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_177",
+        "source": " — Softer walking shake.",
+        "translation": " — 걸을 때 발생하는 흔들림을 부드럽게 합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_178",
+        "source": " — Кивок на каждый шаг.",
+        "translation": " — 걸음을 내디딜 때마다 화면이 위아래로 움직입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_179",
+        "source": " — Nod on every step.",
+        "translation": " — 걸음을 내디딜 때마다 화면이 위아래로 움직입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_180",
+        "source": " — Кивок на шаг в прицеле.",
+        "translation": " — 조준 중 걸음을 내디딜 때 화면이 위아래로 움직입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_181",
+        "source": " — Step nod while aiming.",
+        "translation": " — 조준 중 걸음을 내디딜 때 화면이 위아래로 움직입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_182",
+        "source": " — Тряска стоя на месте.",
+        "translation": " — 가만히 서 있을 때 화면이 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_183",
+        "source": " — Shake while standing.",
+        "translation": " — 가만히 서 있을 때 화면이 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_184",
+        "source": " — Тряска стоя и в движении.",
+        "translation": " — 이동 중에도 정지 상태의 흔들림을 적용합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_185",
+        "source": " — Idle shake also when moving.",
+        "translation": " — 이동 중에도 정지 상태의 흔들림을 적용합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_186",
+        "source": " — Рывок при попадании в тебя.",
+        "translation": " — 플레이어가 피격될 때 카메라가 순간적으로 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_187",
+        "source": " — Jolt when you are hit.",
+        "translation": " — 플레이어가 피격될 때 카메라가 순간적으로 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_188",
+        "source": " — Тряска от взрыва (до 50 м).",
+        "translation": " — 최대 50m 거리의 폭발에 의해 카메라가 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_189",
+        "source": " — Explosion shake (up to 50 m).",
+        "translation": " — 최대 50m 거리의 폭발에 의해 카메라가 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_190",
+        "source": " — Тряска при приземлении.",
+        "translation": " — 착지할 때 카메라가 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_191",
+        "source": " — Shake on landing.",
+        "translation": " — 착지할 때 카메라가 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_192",
+        "source": " — Случайное блуждание в движении.",
+        "translation": " — 이동 중 카메라가 불규칙하게 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_193",
+        "source": " — Random sway when moving.",
+        "translation": " — 이동 중 카메라가 불규칙하게 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_194",
+        "source": " — Качание вбок на каждый шаг.",
+        "translation": " — 걸음을 내디딜 때마다 화면이 좌우로 기울어집니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_195",
+        "source": " — Side rock on every step.",
+        "translation": " — 걸음을 내디딜 때마다 화면이 좌우로 기울어집니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_196",
+        "source": " — Выкл, стоит камера или стоит оружие.",
+        "translation": " — 끔, 카메라 고정, 무기 고정 중에서 선택합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_197",
+        "source": " — Off, camera stays or gun stays.",
+        "translation": " — 끔, 카메라 고정, 무기 고정 중에서 선택합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_198",
+        "source": " — Камера ходит, оружие стоит (°).",
+        "translation": " — 카메라는 움직이고 무기는 고정되는 범위의 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_199",
+        "source": " — Camera moves, gun stays (°).",
+        "translation": " — 카메라는 움직이고 무기는 고정되는 범위의 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_200",
+        "source": " — Крен наружу при повороте.",
+        "translation": " — 방향을 전환할 때 화면이 바깥쪽으로 기울어집니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_201",
+        "source": " — Roll outward in turns.",
+        "translation": " — 방향을 전환할 때 화면이 바깥쪽으로 기울어집니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_202",
+        "source": " — Дрожание при движении мыши.",
+        "translation": " — 마우스를 움직일 때 화면이 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_203",
+        "source": " — Shake while moving the mouse.",
+        "translation": " — 마우스를 움직일 때 화면이 흔들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_204",
+        "source": " — Наклон камеры вместе с телом.",
+        "translation": " — 신체의 기울어짐에 따라 카메라가 기울어지는 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_205",
+        "source": " — Camera tilts with the body.",
+        "translation": " — 신체의 기울어짐에 따라 카메라가 기울어지는 강도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_206",
+        "source": " — Реакция камеры на каждый выстрел.",
+        "translation": " — 각 발사에 대한 카메라 반응입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_207",
+        "source": " — Camera reaction to every shot.",
+        "translation": " — 각 발사에 대한 카메라 반응입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_208",
+        "source": " — Покачивание оружия стоя.",
+        "translation": " — 서 있을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_209",
+        "source": " — Gun sway standing.",
+        "translation": " — 서 있을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_210",
+        "source": " — Покачивание оружия при ходьбе.",
+        "translation": " — 걸을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_211",
+        "source": " — Gun sway walking.",
+        "translation": " — 걸을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_212",
+        "source": " — Покачивание стоя в прицеле.",
+        "translation": " — 조준한 상태로 서 있을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_213",
+        "source": " — Gun sway standing, aiming.",
+        "translation": " — 조준한 상태로 서 있을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_214",
+        "source": " — Покачивание при ходьбе в прицеле.",
+        "translation": " — 조준한 상태로 걸을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_215",
+        "source": " — Gun sway walking, aiming.",
+        "translation": " — 조준한 상태로 걸을 때 무기가 흔들리는 정도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_216",
+        "source": " — Покачивание с запаздыванием.",
+        "translation": " — 무기가 약간 늦게 따라오는 탄성 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_217",
+        "source": " — Gun sway with a little lag.",
+        "translation": " — 무기가 약간 늦게 따라오는 탄성 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_218",
+        "source": " — Медленный шаг (× Walk Motion).",
+        "translation": " — 느린 걸음에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_219",
+        "source": " — Slow walk (× Walk Motion).",
+        "translation": " — 느린 걸음에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_220",
+        "source": " — Обычный шаг (× Walk Motion).",
+        "translation": " — 보통 걸음에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_221",
+        "source": " — Normal walk (× Walk Motion).",
+        "translation": " — 보통 걸음에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_222",
+        "source": " — Быстрый шаг (× Walk Motion).",
+        "translation": " — 빠른 걸음에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_223",
+        "source": " — Fast walk (× Walk Motion).",
+        "translation": " — 빠른 걸음에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_224",
+        "source": " — Спринт (× Walk Motion).",
+        "translation": " — 전력 질주에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_225",
+        "source": " — Sprint (× Walk Motion).",
+        "translation": " — 전력 질주에 적용하는 Walk Motion의 배율입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_226",
+        "source": " — Медленный шаг в прицеле.",
+        "translation": " — 조준 상태에서 느리게 걸을 때의 무기 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_227",
+        "source": " — Slow walk, aiming.",
+        "translation": " — 조준 상태에서 느리게 걸을 때의 무기 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_228",
+        "source": " — Обычный шаг в прицеле.",
+        "translation": " — 조준 상태에서 보통 속도로 걸을 때의 무기 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_229",
+        "source": " — Normal walk, aiming.",
+        "translation": " — 조준 상태에서 보통 속도로 걸을 때의 무기 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_230",
+        "source": " — Быстрый шаг в прицеле.",
+        "translation": " — 조준 상태에서 빠르게 걸을 때의 무기 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_231",
+        "source": " — Fast walk, aiming.",
+        "translation": " — 조준 상태에서 빠르게 걸을 때의 무기 움직임입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_232",
+        "source": " — Наклон оружия у углов (°).",
+        "translation": " — 모서리에서 총을 기울이는 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_233",
+        "source": " — Gun tilt at corners (°).",
+        "translation": " — 모서리에서 총을 기울이는 각도(°)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_234",
+        "source": " — Пистолет поднимается при стрельбе.",
+        "translation": " — 발사할 때 권총이 위로 들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_235",
+        "source": " — Pistol rises when firing.",
+        "translation": " — 발사할 때 권총이 위로 들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_236",
+        "source": " — Камера за руками при перезарядке и проверке.",
+        "translation": " — 재장전하거나 무기를 확인할 때 카메라가 손 움직임을 따라갑니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_237",
+        "source": " — Camera follows the hands on reload and checks.",
+        "translation": " — 재장전하거나 무기를 확인할 때 카메라가 손 움직임을 따라갑니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_238",
+        "source": " — Взгляд на магазин при проверке.",
+        "translation": " — 탄창을 확인할 때 시선이 탄창으로 이동합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_239",
+        "source": " — Look at the mag when checking.",
+        "translation": " — 탄창을 확인할 때 시선이 탄창으로 이동합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_240",
+        "source": " — Толчок дулом вплотную.",
+        "translation": " — 근접 거리에서 총구로 상대를 밀어냅니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_241",
+        "source": " — Muzzle shove up close.",
+        "translation": " — 근접 거리에서 총구로 상대를 밀어냅니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_242",
+        "source": " — Скорость наклона у углов.",
+        "translation": " — 모서리에서 무기를 기울이는 속도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_243",
+        "source": " — Corner tilt speed.",
+        "translation": " — 모서리에서 무기를 기울이는 속도입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_244",
+        "source": " — Надписи оверлея.",
+        "translation": " — 오버레이 문구를 표시합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_245",
+        "source": " — Overlay text.",
+        "translation": " — 오버레이 문구를 표시합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_246",
+        "source": " — Надпись CAM CONNECTED.",
+        "translation": " — 오버레이에 CAM CONNECTED 문구를 표시합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_247",
+        "source": " — CAM CONNECTED text.",
+        "translation": " — 오버레이에 CAM CONNECTED 문구를 표시합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_248",
+        "source": " — Число патронов при проверке.",
+        "translation": " — 탄창 확인 시 남은 탄약 수를 표시합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_249",
+        "source": " — Round count when checking.",
+        "translation": " — 탄창 확인 시 남은 탄약 수를 표시합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_250",
+        "source": " — Строка устройства (v2).",
+        "translation": " — 장치 정보 표시 줄입니다(v2).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_251",
+        "source": " — Device line (v2).",
+        "translation": " — 장치 정보 표시 줄입니다(v2).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_252",
+        "source": " — Минут на деление батареи.",
+        "translation": " — 배터리 한 칸이 소모되는 데 걸리는 시간(분)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_253",
+        "source": " — Minutes per battery bar.",
+        "translation": " — 배터리 한 칸이 소모되는 데 걸리는 시간(분)입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_254",
+        "source": " — Изгиб надписей с линзой.",
+        "translation": " — 렌즈 효과에 맞춰 오버레이 글자가 휘어집니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_255",
+        "source": " — Text bends with the lens.",
+        "translation": " — 렌즈 효과에 맞춰 오버레이 글자가 휘어집니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_256",
+        "source": " — Эффекты линзы.",
+        "translation": " — 렌즈 효과를 적용합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_257",
+        "source": " — Lens effects.",
+        "translation": " — 렌즈 효과를 적용합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_258",
+        "source": " — 0 — круг, 1 — овал.",
+        "translation": " — 0은 원형, 1은 타원형입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_259",
+        "source": " — 0 — circle, 1 — oval.",
+        "translation": " — 0은 원형, 1은 타원형입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_260",
+        "source": " — Мягкость края.",
+        "translation": " — 비네팅 가장자리가 부드럽게 변하는 폭입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_261",
+        "source": " — Edge softness.",
+        "translation": " — 비네팅 가장자리가 부드럽게 변하는 폭입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_262",
+        "source": " — Сдвиг на шаг.",
+        "translation": " — 걸음에 따라 비네팅이 이동합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_263",
+        "source": " — Shift on steps.",
+        "translation": " — 걸음에 따라 비네팅이 이동합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_264",
+        "source": " — Ветер в микрофоне.",
+        "translation": " — 바람 소리가 마이크에 들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_265",
+        "source": " — Wind on the mic.",
+        "translation": " — 바람 소리가 마이크에 들립니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_266",
+        "source": " — Шорох при повороте.",
+        "translation": " — 방향을 전환할 때 마찰음이 납니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_267",
+        "source": " — Rustle on turns.",
+        "translation": " — 방향을 전환할 때 마찰음이 납니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_268",
+        "source": " — Стук крепления на шаг.",
+        "translation": " — 걸을 때 카메라 장착부가 부딪히는 소리가 납니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_269",
+        "source": " — Mount knock on steps.",
+        "translation": " — 걸을 때 카메라 장착부가 부딪히는 소리가 납니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_270",
+        "source": " — Дребезг микрофона при стрельбе.",
+        "translation": " — 발사할 때 마이크가 떨리는 소리가 납니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_271",
+        "source": " — Mic rattle when firing.",
+        "translation": " — 발사할 때 마이크가 떨리는 소리가 납니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_272",
+        "source": " — Звук через микрофон камеры.",
+        "translation": " — 카메라 마이크를 통과한 것처럼 소리를 처리합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r002_273",
+        "source": " — Sound through the camera mic.",
+        "translation": " — 카메라 마이크를 통과한 것처럼 소리를 처리합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_001",
+        "source": "Profile 1",
+        "translation": "프로필 1",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_002",
+        "source": "Профиль 1",
+        "translation": "프로필 1",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_003",
+        "source": "Profile 2",
+        "translation": "프로필 2",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_004",
+        "source": "Профиль 2",
+        "translation": "프로필 2",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_005",
+        "source": "Profile 3",
+        "translation": "프로필 3",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_006",
+        "source": "Профиль 3",
+        "translation": "프로필 3",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_007",
+        "source": "Profile 4",
+        "translation": "프로필 4",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_008",
+        "source": "Профиль 4",
+        "translation": "프로필 4",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_009",
+        "source": "Profile 5",
+        "translation": "프로필 5",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_010",
+        "source": "Профиль 5",
+        "translation": "프로필 5",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_011",
+        "source": "Profile 6",
+        "translation": "프로필 6",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_012",
+        "source": "Профиль 6",
+        "translation": "프로필 6",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_013",
+        "source": "Profile 7",
+        "translation": "프로필 7",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_014",
+        "source": "Профиль 7",
+        "translation": "프로필 7",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_015",
+        "source": "Profile 8",
+        "translation": "프로필 8",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_016",
+        "source": "Профиль 8",
+        "translation": "프로필 8",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_017",
+        "source": "Profile 9",
+        "translation": "프로필 9",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_018",
+        "source": "Профиль 9",
+        "translation": "프로필 9",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_019",
+        "source": "Profile 10",
+        "translation": "프로필 10",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_020",
+        "source": "Профиль 10",
+        "translation": "프로필 10",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_021",
+        "source": "Red",
+        "translation": "빨간색",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_022",
+        "source": "Yellow",
+        "translation": "노란색",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_023",
+        "source": "Green",
+        "translation": "초록색",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_024",
+        "source": "Off",
+        "translation": "끄기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_025",
+        "source": "Camera",
+        "translation": "카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_026",
+        "source": "Action cam v1",
+        "translation": "액션캠 v1",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_027",
+        "source": "Action cam v2",
+        "translation": "액션캠 v2",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r003_028",
+        "source": "None",
+        "translation": "없음",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

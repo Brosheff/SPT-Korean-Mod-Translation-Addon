@@ -1,0 +1,3142 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.hood.gamblertrader",
+  "mod_name": "Hood's Gambler Trader",
+  "mod_version": "2.0.1",
+  "channels": {
+    "locale": [
+      {
+        "key": "67b7b52a4767af842e0521d0 FullName",
+        "source": "Gambler",
+        "translation": "갬블러",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "67b7b52a4767af842e0521d0 FirstName",
+        "source": "Gambler",
+        "translation": "갬블러",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "67b7b52a4767af842e0521d0 Nickname",
+        "source": "Gambler",
+        "translation": "갬블러",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "67b7b52a4767af842e0521d0 Location",
+        "source": "Streets of Tarkov Casino",
+        "translation": "타르코프 시내 카지노",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "67b7b52a4767af842e0521d0 Description",
+        "source": "Welcome warrior! I have many loot boxes for sale if you wish to try your luck.",
+        "translation": "전사여, 환영하오! 운을 시험하고 싶다면 내가 파는 여러 종류의 전리품 상자를 둘러보시오.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "67b7b98b4767af842e050000 Name",
+        "source": "Mystery Roubles Wallet",
+        "translation": "미스터리 루블 지갑",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050000 ShortName",
+        "source": "Mystery Wallet",
+        "translation": "미스터리 지갑",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050000 Description",
+        "source": "Wager your Roubles to win more or lose it all!\n==============================\n10K Roubles - 10%\n25K Roubles - 15%\n50K Roubles - 25%\n100K Roubles - 25%\n250K Roubles - 10%\n500K Roubles - 7.5%\n1 Million Roubles - 5%\n2 Million Roubles - 2.5%",
+        "translation": "루블을 걸고 더 많은 돈을 얻거나 전부 잃을 수 있습니다!\n==============================\n10,000루블 - 10%\n25,000루블 - 15%\n50,000루블 - 25%\n100,000루블 - 25%\n250,000루블 - 10%\n500,000루블 - 7.5%\n1,000,000루블 - 5%\n2,000,000루블 - 2.5%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050001 Name",
+        "source": "Coinflip 25k Roubles",
+        "translation": "동전 던지기 25,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050001 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050001 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n50K Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n50,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050002 Name",
+        "source": "Coinflip 50k Roubles",
+        "translation": "동전 던지기 50,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050002 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050002 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n100K Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n100,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050003 Name",
+        "source": "Coinflip 100k Roubles",
+        "translation": "동전 던지기 100,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050003 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050003 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n200K Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n200,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050004 Name",
+        "source": "Coinflip 250k Roubles",
+        "translation": "동전 던지기 250,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050004 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050004 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n500K Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n500,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050005 Name",
+        "source": "Coinflip 500k Roubles",
+        "translation": "동전 던지기 500,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050005 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050005 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n1 Million Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n1,000,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050006 Name",
+        "source": "Coinflip 1 Million Roubles",
+        "translation": "동전 던지기 1,000,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050006 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050006 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n2 Million Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n2,000,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050007 Name",
+        "source": "Coinflip 2.5 Million Roubles",
+        "translation": "동전 던지기 2,500,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050007 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050007 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n5 Million Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n5,000,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050008 Name",
+        "source": "Coinflip 5 Million Roubles",
+        "translation": "동전 던지기 5,000,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050008 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050008 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n10 Million Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n10,000,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050009 Name",
+        "source": "Coinflip 10 Million Roubles",
+        "translation": "동전 던지기 10,000,000루블",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050009 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e050009 Description",
+        "source": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - 50%\n20 Million Roubles - 50%",
+        "translation": "루블을 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0루블 - 50%\n20,000,000루블 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051000 Name",
+        "source": "Mystery Dollars Wallet",
+        "translation": "미스터리 달러 지갑",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051000 ShortName",
+        "source": "Mystery Wallet",
+        "translation": "미스터리 지갑",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051000 Description",
+        "source": "Wager your Dollars to win more or lose it all!\n==============================\n50 Dollars - 15%\n100 Dollars - 20%\n250 Dollars - 25%\n500 Dollars - 20%\n1K Dollars - 10%\n2.5K Dollars - 5.5%\n5K Dollars - 3%\n10K Dollars - 1.5%",
+        "translation": "달러를 걸고 더 많은 돈을 얻거나 전부 잃을 수 있습니다!\n==============================\n50달러 - 15%\n100달러 - 20%\n250달러 - 25%\n500달러 - 20%\n1,000달러 - 10%\n2,500달러 - 5.5%\n5,000달러 - 3%\n10,000달러 - 1.5%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051001 Name",
+        "source": "Coinflip 50 Dollars",
+        "translation": "동전 던지기 50달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051001 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051001 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n100 Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n100달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051002 Name",
+        "source": "Coinflip 100 Dollars",
+        "translation": "동전 던지기 100달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051002 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051002 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n200 Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n200달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051003 Name",
+        "source": "Coinflip 250 Dollars",
+        "translation": "동전 던지기 250달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051003 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051003 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n500 Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n500달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051004 Name",
+        "source": "Coinflip 500 Dollars",
+        "translation": "동전 던지기 500달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051004 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051004 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n1K Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n1,000달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051005 Name",
+        "source": "Coinflip 1K Dollars",
+        "translation": "동전 던지기 1,000달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051005 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051005 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n2K Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n2,000달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051006 Name",
+        "source": "Coinflip 2.5K Dollars",
+        "translation": "동전 던지기 2,500달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051006 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051006 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n5K Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n5,000달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051007 Name",
+        "source": "Coinflip 2.5K Dollars",
+        "translation": "동전 던지기 2,500달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051007 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051007 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n10K Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n10,000달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051008 Name",
+        "source": "Coinflip 10K Dollars",
+        "translation": "동전 던지기 10,000달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051008 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051008 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n20K Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n20,000달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051009 Name",
+        "source": "Coinflip 50K Dollars",
+        "translation": "동전 던지기 50,000달러",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051009 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e051009 Description",
+        "source": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - 50%\n100K Dollars - 50%",
+        "translation": "달러를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0달러 - 50%\n100,000달러 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052000 Name",
+        "source": "Mystery Euros Wallet",
+        "translation": "미스터리 유로 지갑",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052000 ShortName",
+        "source": "Mystery Wallet",
+        "translation": "미스터리 지갑",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052000 Description",
+        "source": "Wager your Euros to win more or lose it all!\n==============================\n50 Euros - 15%\n100 Euros - 20%\n250 Euros - 25%\n500 Euros - 20%\n1K Euros - 10%\n2.5K Euros - 5.5%\n5K Euros - 3%\n10K Euros - 1.5%",
+        "translation": "유로를 걸고 더 많은 돈을 얻거나 전부 잃을 수 있습니다!\n==============================\n50유로 - 15%\n100유로 - 20%\n250유로 - 25%\n500유로 - 20%\n1,000유로 - 10%\n2,500유로 - 5.5%\n5,000유로 - 3%\n10,000유로 - 1.5%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052001 Name",
+        "source": "Coinflip 50 Euros",
+        "translation": "동전 던지기 50유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052001 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052001 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n100 Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n100유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052002 Name",
+        "source": "Coinflip 100 Euros",
+        "translation": "동전 던지기 100유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052002 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052002 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n200 Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n200유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052003 Name",
+        "source": "Coinflip 250 Euros",
+        "translation": "동전 던지기 250유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052003 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052003 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n500 Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n500유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052004 Name",
+        "source": "Coinflip 500 Euros",
+        "translation": "동전 던지기 500유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052004 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052004 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n1K Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n1,000유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052005 Name",
+        "source": "Coinflip 1K Euros",
+        "translation": "동전 던지기 1,000유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052005 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052005 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n2K Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n2,000유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052006 Name",
+        "source": "Coinflip 2.5K Euros",
+        "translation": "동전 던지기 2,500유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052006 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052006 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n5K Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n5,000유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052007 Name",
+        "source": "Coinflip 5K Euros",
+        "translation": "동전 던지기 5,000유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052007 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052007 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n10K Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n10,000유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052008 Name",
+        "source": "Coinflip 10K Euros",
+        "translation": "동전 던지기 10,000유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052008 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052008 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n20K Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n20,000유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052009 Name",
+        "source": "Coinflip 50K Euros",
+        "translation": "동전 던지기 50,000유로",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052009 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052009 Description",
+        "source": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - 50%\n100K Euros - 50%",
+        "translation": "유로를 걸고 돈을 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n0유로 - 50%\n100,000유로 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052997 Name",
+        "source": "Mystery 12/70 Rounds",
+        "translation": "12/70 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052997 ShortName",
+        "source": "12/70",
+        "translation": "12/70",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052997 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-15 rounds of chosen ammo. Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~15발 생성됩니다. 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052998 Name",
+        "source": "Mystery 20/70 Rounds",
+        "translation": "20/70 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052998 ShortName",
+        "source": "20/70",
+        "translation": "20/70",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052998 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-15 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~15발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052999 Name",
+        "source": "Mystery 7.62x25 Rounds",
+        "translation": "7.62x25 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052999 ShortName",
+        "source": "7.62x25",
+        "translation": "7.62x25",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e052999 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053000 Name",
+        "source": "Mystery 9x18 Rounds",
+        "translation": "9x18 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053000 ShortName",
+        "source": "9x18",
+        "translation": "9x18",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053000 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053001 Name",
+        "source": "Mystery 9x19 Rounds",
+        "translation": "9x19 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053001 ShortName",
+        "source": "9x19",
+        "translation": "9x19",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053001 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053002 Name",
+        "source": "Mystery 9x21 Rounds",
+        "translation": "9x21 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053002 ShortName",
+        "source": "9x21",
+        "translation": "9x21",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053002 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053003 Name",
+        "source": "Mystery .45 ACP Rounds",
+        "translation": ".45 ACP 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053003 ShortName",
+        "source": ".45",
+        "translation": ".45",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053003 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053004 Name",
+        "source": "Mystery .50 Action Express Rounds",
+        "translation": ".50 액션 익스프레스 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053004 ShortName",
+        "source": ".50 Action",
+        "translation": ".50 Action",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053004 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053005 Name",
+        "source": "Mystery 4.6x30mm HK Rounds",
+        "translation": "4.6x30mm HK 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053005 ShortName",
+        "source": "4.6x30",
+        "translation": "4.6x30",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053005 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053006 Name",
+        "source": "Mystery 5.7x28mm FN Rounds",
+        "translation": "5.7x28mm FN 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053006 ShortName",
+        "source": "5.7x28",
+        "translation": "5.7x28",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053006 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053007 Name",
+        "source": "Mystery 9x39mm Rounds",
+        "translation": "9x39mm 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053007 ShortName",
+        "source": "9x39",
+        "translation": "9x39",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053007 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053008 Name",
+        "source": "Mystery .366 TKM Rounds",
+        "translation": ".366 TKM 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053008 ShortName",
+        "source": ".366",
+        "translation": ".366",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053008 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053009 Name",
+        "source": "Mystery 5.45x39mm Rounds",
+        "translation": "5.45x39mm 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053009 ShortName",
+        "source": "5.45x39",
+        "translation": "5.45x39",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053009 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300a Name",
+        "source": "Mystery 5.56x45mm NATO Rounds",
+        "translation": "5.56x45mm NATO 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300a ShortName",
+        "source": "5.56x45",
+        "translation": "5.56x45",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300a Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300b Name",
+        "source": "Mystery .300 Blackout Rounds",
+        "translation": ".300 블랙아웃 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300b ShortName",
+        "source": ".300",
+        "translation": ".300",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300b Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300c Name",
+        "source": "Mystery 7.62x39mm Rounds",
+        "translation": "7.62x39mm 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300c ShortName",
+        "source": "7.62x39",
+        "translation": "7.62x39",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300c Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300d Name",
+        "source": "Mystery 7.62x51mm NATO Rounds",
+        "translation": "7.62x51mm NATO 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300d ShortName",
+        "source": "7.62x51",
+        "translation": "7.62x51",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300d Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300e Name",
+        "source": "Mystery 7.62x54mmR Rounds",
+        "translation": "7.62x54mmR 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300e ShortName",
+        "source": "7.62x54",
+        "translation": "7.62x54",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300e Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300f Name",
+        "source": "Mystery 12.7x55mm Rounds",
+        "translation": "12.7x55mm 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300f ShortName",
+        "source": "12.7x55",
+        "translation": "12.7x55",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05300f Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다.\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053010 Name",
+        "source": "Mystery .338 Lapua Magnum Rounds",
+        "translation": ".338 라푸아 매그넘 미스터리 탄약 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053010 ShortName",
+        "source": ".338",
+        "translation": ".338",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e053010 Description",
+        "source": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo. Ammo cam be generated from range: (5-60)\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - 85%\nUncommon Rounds - 12.5%\nRare Rounds - 2.5%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - 60%\nUncommon Rounds - 35%\nRare Rounds - 5%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - 35%\nUncommon Rounds - 55%\nRare Rounds - 10%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - 25%\nUncommon Rounds - 55%\nRare Rounds - 20%",
+        "translation": "PMC에게 탄약은 아무리 많아도 부족합니다! 루블을 걸고 더 좋은 탄약을 얻을 기회를 노려 보세요! 선택된 탄약이 무작위로 5~60발 생성됩니다. 탄약 생성 수량 범위: (5~60발)\n==============================\n충성도 1단계 확률:\n일반 탄약 - 85%\n드문 탄약 - 12.5%\n희귀 탄약 - 2.5%\n==============================\n충성도 2단계 확률:\n일반 탄약 - 60%\n드문 탄약 - 35%\n희귀 탄약 - 5%\n==============================\n충성도 3단계 확률:\n일반 탄약 - 35%\n드문 탄약 - 55%\n희귀 탄약 - 10%\n==============================\n충성도 4단계 확률:\n일반 탄약 - 25%\n드문 탄약 - 55%\n희귀 탄약 - 20%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054000 Name",
+        "source": "Weapon Mystery Box",
+        "translation": "무기 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054000 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054000 Description",
+        "source": "Randomly generates a weapon from a pool of over 3500 possible weapon presets that also have their sights, foregrips, and flashlighs/lasers completely randomized each time to increase the amount of variety. Higher Gambler loyalty levels unlock more expensive and rarer weapons tiers to randomly generate.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\nMeme Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\nMeme Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 3.5%\nEarly Game Weapon - 25%\nMid Game Weapon - 60%\nLate Game Weapon - 10%\nMeme Weapon - 1.5%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 2.5%\nEarly Game Weapon - 5%\nMid Game Weapon - 30%\nLate Game Weapon - 60%\nMeme Weapon - 2.5%",
+        "translation": "3,500종이 넘는 무기 프리셋 중 하나를 무작위로 생성합니다. 조준경, 수직손잡이, 손전등·레이저도 매번 무작위로 구성해 다양한 조합이 나옵니다. 갬블러의 충성도가 높아질수록 더 비싸고 희귀한 무기 등급이 추가됩니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n밈 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n밈 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 3.5%\n초반 무기 - 25%\n중반 무기 - 60%\n후반 무기 - 10%\n밈 무기 - 1.5%\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 2.5%\n초반 무기 - 5%\n중반 무기 - 30%\n후반 무기 - 60%\n밈 무기 - 2.5%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054001 Name",
+        "source": "Scav Weapon Mystery Box",
+        "translation": "스캐브 무기 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054001 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054001 Description",
+        "source": "Contains over 600 war-torn, broken down, and slighly modular scav weaponry. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon (if applicable) to add much more variaton.\n==============================\nScav Weapon - 100%",
+        "translation": "전투로 낡고 손상되었으며 개조가 적은 스캐브 무기 600종 이상이 들어 있습니다. 선택된 무기에 장착할 수 있는 경우 조준경, 수직손잡이, 손전등·레이저가 무작위로 구성됩니다.\n==============================\n스캐브 무기 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054002 Name",
+        "source": "Early Game Weapon Mystery Box",
+        "translation": "초반 무기 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054002 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054002 Description",
+        "source": "Contains over 700 slighly modded guns found during the early game of Tarkov. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon (if applicable) to add much more variaton.\n==============================\nEarly Game Weapon - 100%",
+        "translation": "타르코프 초반에 볼 수 있는 간단히 개조된 총기 700종 이상이 들어 있습니다. 선택된 무기에 장착할 수 있는 경우 조준경, 수직손잡이, 손전등·레이저가 무작위로 구성됩니다.\n==============================\n초반 무기 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054003 Name",
+        "source": "Mid Game Weapon Mystery Box",
+        "translation": "중반 무기 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054003 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054003 Description",
+        "source": "Contains over 1000 moderately modded weapons that can be seen during the mid game of Tarkov. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon to add much more variaton.\n==============================\nMid Game Weapon - 100%",
+        "translation": "타르코프 중반에 볼 수 있는 적당히 개조된 무기 1,000종 이상이 들어 있습니다. 선택된 무기에 조준경, 수직손잡이, 손전등·레이저가 무작위로 구성됩니다.\n==============================\n중반 무기 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054004 Name",
+        "source": "Late Game Weapon Mystery Box",
+        "translation": "후반 무기 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054004 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054004 Description",
+        "source": "Contains over 1000 heavily modded and rare weapons that can be widely seen during the late game of Tarkov. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon to add much more variaton. \n==============================\nLate Game Weapon - 100%",
+        "translation": "타르코프 후반에 흔히 볼 수 있는 고도로 개조된 희귀 무기 1,000종 이상이 들어 있습니다. 선택된 무기에 조준경, 수직손잡이, 손전등·레이저가 무작위로 구성됩니다.\n==============================\n후반 무기 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054005 Name",
+        "source": "Premium Weapon Mystery Box",
+        "translation": "프리미엄 무기 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054005 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054005 Description",
+        "source": "Contains over 2000 weapons that can be seen that are usually found during the mid to later stages of Tarkov.\n==============================\nLate Game Weapon - 50%\nMid Game Weapon - 50%",
+        "translation": "타르코프 중반부터 후반에 주로 볼 수 있는 무기 2,000종 이상이 들어 있습니다.\n==============================\n후반 무기 - 50%\n중반 무기 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054006 Name",
+        "source": "Pistol Weapon Mystery Box",
+        "translation": "권총 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054006 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054006 Description",
+        "source": "Randomly generates a pistol.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 5%\nEarly Game Weapon - 25%\nMid Game Weapon - 60%\nLate Game Weapon - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 2.5%\nEarly Game Weapon - 7.5%\nMid Game Weapon - 30%\nLate Game Weapon - 60%",
+        "translation": "권총 한 정을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 5%\n초반 무기 - 25%\n중반 무기 - 60%\n후반 무기 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 2.5%\n초반 무기 - 7.5%\n중반 무기 - 30%\n후반 무기 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054007 Name",
+        "source": "SMG Weapon Mystery Box",
+        "translation": "기관단총 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054007 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054007 Description",
+        "source": "Randomly generates a submachine gun..\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 5%\nEarly Game Weapon - 25%\nMid Game Weapon - 60%\nLate Game Weapon - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 2.5%\nEarly Game Weapon - 7.5%\nMid Game Weapon - 30%\nLate Game Weapon - 60%",
+        "translation": "기관단총 한 정을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 5%\n초반 무기 - 25%\n중반 무기 - 60%\n후반 무기 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 2.5%\n초반 무기 - 7.5%\n중반 무기 - 30%\n후반 무기 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054008 Name",
+        "source": "Shotgun Weapon Mystery Box",
+        "translation": "산탄총 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054008 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054008 Description",
+        "source": "Randomly generates a shotgun.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 5%\nEarly Game Weapon - 25%\nMid Game Weapon - 60%\nLate Game Weapon - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 2.5%\nEarly Game Weapon - 7.5%\nMid Game Weapon - 30%\nLate Game Weapon - 60%",
+        "translation": "산탄총 한 정을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 5%\n초반 무기 - 25%\n중반 무기 - 60%\n후반 무기 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 2.5%\n초반 무기 - 7.5%\n중반 무기 - 30%\n후반 무기 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054009 Name",
+        "source": "Assault Rifle Weapon Mystery Box",
+        "translation": "돌격소총 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054009 ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e054009 Description",
+        "source": "Randomly generates an assault rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 5%\nEarly Game Weapon - 25%\nMid Game Weapon - 60%\nLate Game Weapon - 10\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 2.5%\nEarly Game Weapon - 7.5%\nMid Game Weapon - 30%\nLate Game Weapon - 60%",
+        "translation": "돌격소총 한 정을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 5%\n초반 무기 - 25%\n중반 무기 - 60%\n후반 무기 - 10\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 2.5%\n초반 무기 - 7.5%\n중반 무기 - 30%\n후반 무기 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400a Name",
+        "source": "Sniper Weapon Mystery Box",
+        "translation": "저격소총 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400a ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400a Description",
+        "source": "Randomly generates a sniper.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 5%\nEarly Game Weapon - 25%\nMid Game Weapon - 60%\nLate Game Weapon - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 2.5%\nEarly Game Weapon - 7.5%\nMid Game Weapon - 30%\nLate Game Weapon - 60%",
+        "translation": "저격소총 한 정을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 5%\n초반 무기 - 25%\n중반 무기 - 60%\n후반 무기 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 2.5%\n초반 무기 - 7.5%\n중반 무기 - 30%\n후반 무기 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400b Name",
+        "source": "DMR Weapon Mystery Box",
+        "translation": "지정사수소총 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400b ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400b Description",
+        "source": "Randomly generates a DMR.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 5%\nEarly Game Weapon - 25%\nMid Game Weapon - 60%\nLate Game Weapon - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 2.5%\nEarly Game Weapon - 7.5%\nMid Game Weapon - 30%\nLate Game Weapon - 60%",
+        "translation": "지정사수소총(DMR) 한 정을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 5%\n초반 무기 - 25%\n중반 무기 - 60%\n후반 무기 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 2.5%\n초반 무기 - 7.5%\n중반 무기 - 30%\n후반 무기 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400c Name",
+        "source": "Cursed Weapon Mystery Box",
+        "translation": "괴상한 무기 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400c ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400c Description",
+        "source": "Randomly generates a cursed/meme weapon.",
+        "translation": "괴상하거나 밈으로 유명한 무기 한 정을 무작위로 생성합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400d Name",
+        "source": "LMG Weapon Mystery Box",
+        "translation": "경기관총 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400d ShortName",
+        "source": "Weapon",
+        "translation": "무기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05400d Description",
+        "source": "Randomly generates an LMG.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - 60%\nEarly Game Weapon - 40%\nMid Game Weapon - 0%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - 30%\nEarly Game Weapon - 60%\nMid Game Weapon - 10%\nLate Game Weapon - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - 0%\nEarly Game Weapon - 0%\nMid Game Weapon - 90%\nLate Game Weapon - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - 0%\nEarly Game Weapon - 0%\nMid Game Weapon - 30%\nLate Game Weapon - 70%",
+        "translation": "경기관총(LMG) 한 정을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 무기 - 60%\n초반 무기 - 40%\n중반 무기 - 0%\n후반 무기 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 무기 - 30%\n초반 무기 - 60%\n중반 무기 - 10%\n후반 무기 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 무기 - 0%\n초반 무기 - 0%\n중반 무기 - 90%\n후반 무기 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 무기 - 0%\n초반 무기 - 0%\n중반 무기 - 30%\n후반 무기 - 70%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055000 Name",
+        "source": "Loadout Mystery Box",
+        "translation": "로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055000 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055000 Description",
+        "source": "This loadout randomly geneates a mix of gear from a randomly chosen tier. Gear includes possibly scav gear all the way to extremely valuable and late game gear. Good Luck!\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 5%\nEarly Game Loadout - 25%\nMid Game Loadout - 60%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 2.5%\nEarly Game Loadout - 7.5%\nMid Game Loadout - 30%\nLate Game Loadout - 60%",
+        "translation": "무작위로 선택된 장비 등급에서 여러 장비를 섞어 로드아웃을 생성합니다. 스캐브 장비부터 매우 값비싼 후반 장비까지 나올 수 있습니다. 행운을 빕니다!\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 5%\n초반 로드아웃 - 25%\n중반 로드아웃 - 60%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 2.5%\n초반 로드아웃 - 7.5%\n중반 로드아웃 - 30%\n후반 로드아웃 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055001 Name",
+        "source": "Scav Loadout Mystery Box",
+        "translation": "스캐브 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055001 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055001 Description",
+        "source": "This loadout randomly generates a mix of gear that a scav would wear.\n==============================\nScav Loadout - 100%",
+        "translation": "스캐브가 착용할 법한 장비들을 무작위로 조합해 로드아웃을 생성합니다.\n==============================\n스캐브 로드아웃 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055002 Name",
+        "source": "Early Game Loadout Mystery Box",
+        "translation": "초반 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055002 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055002 Description",
+        "source": "This loadout randomly generates a mix of gear found during the ealy game of Tarkov.\n==============================\nEarly Game Loadoutt - 100%",
+        "translation": "타르코프 초반에 볼 수 있는 장비들을 무작위로 조합해 로드아웃을 생성합니다.\n==============================\n초반 로드아웃 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055003 Name",
+        "source": "Mid Game Loadout Mystery Box",
+        "translation": "중반 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055003 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055003 Description",
+        "source": "This loadout randomly generates a mix of gear found during the mid game of Tarkov.\n==============================\nMid Game Loadout - 100%",
+        "translation": "타르코프 중반에 볼 수 있는 장비들을 무작위로 조합해 로드아웃을 생성합니다.\n==============================\n중반 로드아웃 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055004 Name",
+        "source": "Late Game Loadout Mystery Box",
+        "translation": "후반 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055004 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055004 Description",
+        "source": "This loadout randomly generates a mix of gear found during the late game of Tarkov.\n==============================\nLate Game Loadout - 100%",
+        "translation": "타르코프 후반에 볼 수 있는 장비들을 무작위로 조합해 로드아웃을 생성합니다.\n==============================\n후반 로드아웃 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055005 Name",
+        "source": "Premium Loadout Mystery Box",
+        "translation": "프리미엄 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055005 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055005 Description",
+        "source": "This loadout randomly generates a mix of Mid & Late Game gear. Each piece of gear generated randomly pulls from mid game or late game pools. This heavily increases the amount of variety of generated items.",
+        "translation": "중반과 후반 장비를 무작위로 섞은 로드아웃을 생성합니다. 각 장비는 중반 또는 후반 장비 목록 중 하나에서 개별적으로 선택되므로 생성되는 장비 조합이 더욱 다양해집니다.",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055600 Name",
+        "source": "Pistol Loadout Mystery Box",
+        "translation": "권총 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055600 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055600 Description",
+        "source": "Randomly generates a loadout with a guaranteed pistol.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 5%\nEarly Game Loadout - 25%\nMid Game Loadout - 60%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 2.5%\nEarly Game Loadout - 7.5%\nMid Game Loadout - 30%\nLate Game Loadout - 60%",
+        "translation": "권총이 반드시 포함된 로드아웃을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 5%\n초반 로드아웃 - 25%\n중반 로드아웃 - 60%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 2.5%\n초반 로드아웃 - 7.5%\n중반 로드아웃 - 30%\n후반 로드아웃 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055601 Name",
+        "source": "SMG Loadout Mystery Box",
+        "translation": "기관단총 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055601 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055601 Description",
+        "source": "Randomly generates a loadout with a guaranteed SMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 5%\nEarly Game Loadout - 25%\nMid Game Loadout - 60%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 2.5%\nEarly Game Loadout - 7.5%\nMid Game Loadout - 30%\nLate Game Loadout - 60%",
+        "translation": "기관단총이 반드시 포함된 로드아웃을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 5%\n초반 로드아웃 - 25%\n중반 로드아웃 - 60%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 2.5%\n초반 로드아웃 - 7.5%\n중반 로드아웃 - 30%\n후반 로드아웃 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055602 Name",
+        "source": "Shotgun Loadout Mystery Box",
+        "translation": "산탄총 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055602 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055602 Description",
+        "source": "Randomly generates a loadout with a guaranteed Shotgun.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 5%\nEarly Game Loadout - 25%\nMid Game Loadout - 60%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 2.5%\nEarly Game Loadout - 7.5%\nMid Game Loadout - 30%\nLate Game Loadout - 60%",
+        "translation": "산탄총이 반드시 포함된 로드아웃을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 5%\n초반 로드아웃 - 25%\n중반 로드아웃 - 60%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 2.5%\n초반 로드아웃 - 7.5%\n중반 로드아웃 - 30%\n후반 로드아웃 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055603 Name",
+        "source": "Assault Rifle Loadout Mystery Box",
+        "translation": "돌격소총 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055603 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055603 Description",
+        "source": "Randomly generates a loadout with a guaranteed assault rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 5%\nEarly Game Loadout - 25%\nMid Game Loadout - 60%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 2.5%\nEarly Game Loadout - 7.5%\nMid Game Loadout - 30%\nLate Game Loadout - 60%",
+        "translation": "돌격소총이 반드시 포함된 로드아웃을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 5%\n초반 로드아웃 - 25%\n중반 로드아웃 - 60%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 2.5%\n초반 로드아웃 - 7.5%\n중반 로드아웃 - 30%\n후반 로드아웃 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055604 Name",
+        "source": "Sniper Loadout Mystery Box",
+        "translation": "저격소총 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055604 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055604 Description",
+        "source": "Randomly generates a loadout with a guaranteed Sniper.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 5%\nEarly Game Loadout - 25%\nMid Game Loadout - 60%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 2.5%\nEarly Game Loadout - 7.5%\nMid Game Loadout - 30%\nLate Game Loadout - 60%",
+        "translation": "저격소총이 반드시 포함된 로드아웃을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 5%\n초반 로드아웃 - 25%\n중반 로드아웃 - 60%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 2.5%\n초반 로드아웃 - 7.5%\n중반 로드아웃 - 30%\n후반 로드아웃 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055605 Name",
+        "source": "DMR Loadout Mystery Box",
+        "translation": "지정사수소총 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055605 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055605 Description",
+        "source": "Randomly generates a loadout with a guaranteed Marksman Rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 5%\nEarly Game Loadout - 25%\nMid Game Loadout - 60%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 2.5%\nEarly Game Loadout - 7.5%\nMid Game Loadout - 30%\nLate Game Loadout - 60%",
+        "translation": "지정사수소총이 반드시 포함된 로드아웃을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 5%\n초반 로드아웃 - 25%\n중반 로드아웃 - 60%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 2.5%\n초반 로드아웃 - 7.5%\n중반 로드아웃 - 30%\n후반 로드아웃 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055606 Name",
+        "source": "Cursed Loadout Mystery Box",
+        "translation": "괴상한 무기 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055606 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055606 Description",
+        "source": "Randomly generates a loadout with a guaranteed Meme/Cursed weapon. Beware! This loadout is not for the faint of heart.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 65%\nMid Game Loadout - 5%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 0%\nEarly Game Loadout - 0%\nMid Game Loadout - 90%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 0%\nEarly Game Loadout - 0%\nMid Game Loadout - 30%\nLate Game Loadout - 70%",
+        "translation": "괴상한 밈 무기가 반드시 포함된 로드아웃을 무작위로 생성합니다. 주의하세요! 심장이 약한 분에게는 권하지 않습니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 65%\n중반 로드아웃 - 5%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 0%\n초반 로드아웃 - 0%\n중반 로드아웃 - 90%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 0%\n초반 로드아웃 - 0%\n중반 로드아웃 - 30%\n후반 로드아웃 - 70%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055607 Name",
+        "source": "LMG Loadout Mystery Box",
+        "translation": "경기관총 로드아웃 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055607 ShortName",
+        "source": "Loadout",
+        "translation": "로드아웃",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e055607 Description",
+        "source": "Randomly generates a loadout with a guaranteed LMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - 60%\nEarly Game Loadout - 40%\nMid Game Loadout - 0%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - 30%\nEarly Game Loadout - 60%\nMid Game Loadout - 10%\nLate Game Loadout - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - 0%\nEarly Game Loadout - 0%\nMid Game Loadout - 90%\nLate Game Loadout - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - 0%\nEarly Game Loadout - 0%\nMid Game Loadout - 30%\nLate Game Loadout - 70%",
+        "translation": "경기관총(LMG)이 반드시 포함된 로드아웃을 무작위로 생성합니다.\n==============================\n충성도 1단계 확률:\n스캐브 로드아웃 - 60%\n초반 로드아웃 - 40%\n중반 로드아웃 - 0%\n후반 로드아웃 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 로드아웃 - 30%\n초반 로드아웃 - 60%\n중반 로드아웃 - 10%\n후반 로드아웃 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 로드아웃 - 0%\n초반 로드아웃 - 0%\n중반 로드아웃 - 90%\n후반 로드아웃 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 로드아웃 - 0%\n초반 로드아웃 - 0%\n중반 로드아웃 - 30%\n후반 로드아웃 - 70%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056000 Name",
+        "source": "Mystery Customs Key",
+        "translation": "세관 미스터리 열쇠",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056000 ShortName",
+        "source": "Key",
+        "translation": "열쇠",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056000 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056001 Name",
+        "source": "Mystery Shoreline Key",
+        "translation": "해안선 미스터리 열쇠",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056001 ShortName",
+        "source": "Key",
+        "translation": "열쇠",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056001 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056002 Name",
+        "source": "Mystery Reserve Key",
+        "translation": "리저브 미스터리 열쇠",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056002 ShortName",
+        "source": "Key",
+        "translation": "열쇠",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056002 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056003 Name",
+        "source": "Mystery Interchange Key",
+        "translation": "인터체인지 미스터리 열쇠",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056003 ShortName",
+        "source": "Key",
+        "translation": "열쇠",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056003 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056004 Name",
+        "source": "Mystery Streets Of Tarkov Key",
+        "translation": "타르코프 시내 미스터리 열쇠",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056004 ShortName",
+        "source": "Key",
+        "translation": "열쇠",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056004 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056005 Name",
+        "source": "Mystery Lighthouse Key",
+        "translation": "등대 미스터리 열쇠",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056005 ShortName",
+        "source": "Key",
+        "translation": "열쇠",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e056005 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057000 Name",
+        "source": "Mystery Facecover",
+        "translation": "얼굴 가리개 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057000 ShortName",
+        "source": "Facecover",
+        "translation": "얼굴 가리개",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057000 Description",
+        "source": "Gamble your roubles for your next facecover.\n==============================\nLoyalty Level 1 Odds:\nScav Facecover - 60%\nEarly Game Facecover - 40%\nMid Game Facecover - 0%\nLate Game Facecover - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Facecover - 30%\nEarly Game Facecover - 60%\nMid Game Facecover - 10%\nLate Game Facecover - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Facecover - 5%\nEarly Game Facecover - 25%\nMid Game Facecover - 60%\nLate Game Facecover - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Facecover - 2.5%\nEarly Game Facecover - 7.5%\nMid Game Facecover - 30%\nLate Game Facecover - 60%",
+        "translation": "다음에 사용할 얼굴 가리개를 얻기 위해 루블을 걸어 보세요.\n==============================\n충성도 1단계 확률:\n스캐브 얼굴 가리개 - 60%\n초반 얼굴 가리개 - 40%\n중반 얼굴 가리개 - 0%\n후반 얼굴 가리개 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 얼굴 가리개 - 30%\n초반 얼굴 가리개 - 60%\n중반 얼굴 가리개 - 10%\n후반 얼굴 가리개 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 얼굴 가리개 - 5%\n초반 얼굴 가리개 - 25%\n중반 얼굴 가리개 - 60%\n후반 얼굴 가리개 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 얼굴 가리개 - 2.5%\n초반 얼굴 가리개 - 7.5%\n중반 얼굴 가리개 - 30%\n후반 얼굴 가리개 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057001 Name",
+        "source": "Mystery Scav Facecover",
+        "translation": "스캐브 얼굴 가리개 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057001 ShortName",
+        "source": "Facecover",
+        "translation": "얼굴 가리개",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057001 Description",
+        "source": "Randomly generates a facecover that a scav would wear.\n==============================\nScav Facecover - 100%",
+        "translation": "스캐브가 착용할 법한 얼굴 가리개를 무작위로 생성합니다.\n==============================\n스캐브 얼굴 가리개 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057002 Name",
+        "source": "Mystery Early Game Facecover",
+        "translation": "초반 얼굴 가리개 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057002 ShortName",
+        "source": "Facecover",
+        "translation": "얼굴 가리개",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057002 Description",
+        "source": "Randomly generates a facecover found during the early game of Tarkov.\n==============================\nEarly Game Facecover - 100%",
+        "translation": "타르코프 초반에 발견할 수 있는 얼굴 가리개를 무작위로 생성합니다.\n==============================\n초반 얼굴 가리개 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057003 Name",
+        "source": "Mystery Mid Game Facecover",
+        "translation": "중반 얼굴 가리개 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057003 ShortName",
+        "source": "Facecover",
+        "translation": "얼굴 가리개",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057003 Description",
+        "source": "Randomly generates a facecover found during the mid game of Tarkov.\n==============================\nMid Game Facecover - 100%",
+        "translation": "타르코프 중반에 발견할 수 있는 얼굴 가리개를 무작위로 생성합니다.\n==============================\n중반 얼굴 가리개 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057004 Name",
+        "source": "Mystery Late Game Facecover",
+        "translation": "후반 얼굴 가리개 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057004 ShortName",
+        "source": "Facecover",
+        "translation": "얼굴 가리개",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e057004 Description",
+        "source": "Randomly generates a facecover found during the late game of Tarkov.\n==============================\nLate Game Facecover - 100%",
+        "translation": "타르코프 후반에 발견할 수 있는 얼굴 가리개를 무작위로 생성합니다.\n==============================\n후반 얼굴 가리개 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058000 Name",
+        "source": "Mystery Headcover",
+        "translation": "모자 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058000 ShortName",
+        "source": "Headcover",
+        "translation": "모자",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058000 Description",
+        "source": "Gamble your roubles for your next headcover.\n==============================\nLoyalty Level 1 Odds:\nScav Headcover - 60%\nEarly Game Headcover - 40%\nMid Game Headcover - 0%\nLate Game Headcover - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Headcover - 30%\nEarly Game Headcover - 60%\nMid Game Headcover - 10%\nLate Game Headcover - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Headcover - 5%\nEarly Game Headcover - 25%\nMid Game Headcover - 60%\nLate Game Headcover - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Headcover - 2.5%\nEarly Game Headcover - 7.5%\nMid Game Headcover - 30%\nLate Game Headcover - 60%",
+        "translation": "다음에 사용할 모자를 얻기 위해 루블을 걸어 보세요.\n==============================\n충성도 1단계 확률:\n스캐브 모자 - 60%\n초반 모자 - 40%\n중반 모자 - 0%\n후반 모자 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 모자 - 30%\n초반 모자 - 60%\n중반 모자 - 10%\n후반 모자 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 모자 - 5%\n초반 모자 - 25%\n중반 모자 - 60%\n후반 모자 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 모자 - 2.5%\n초반 모자 - 7.5%\n중반 모자 - 30%\n후반 모자 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058001 Name",
+        "source": "Mystery Scav Headcover",
+        "translation": "스캐브 모자 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058001 ShortName",
+        "source": "Headcover",
+        "translation": "모자",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058001 Description",
+        "source": "Randomly generates a headcover that a scav would wear.\n==============================\nScav Headcover - 100%",
+        "translation": "스캐브가 착용할 법한 모자를 무작위로 생성합니다.\n==============================\n스캐브 모자 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058002 Name",
+        "source": "Mystery Early Game Headcover",
+        "translation": "초반 모자 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058002 ShortName",
+        "source": "Headcover",
+        "translation": "모자",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058002 Description",
+        "source": "Randomly generates a headcover found during the early game of Tarkov.\n==============================\nEarly Game Headcover - 100%",
+        "translation": "타르코프 초반에 발견할 수 있는 모자를 무작위로 생성합니다.\n==============================\n초반 모자 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058003 Name",
+        "source": "Mystery Mid Game Headcover",
+        "translation": "중반 모자 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058003 ShortName",
+        "source": "Headcover",
+        "translation": "모자",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058003 Description",
+        "source": "Randomly generates a headcover found during the mid game of Tarkov.\n==============================\nMid Game Headcover - 100%",
+        "translation": "타르코프 중반에 발견할 수 있는 모자를 무작위로 생성합니다.\n==============================\n중반 모자 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058004 Name",
+        "source": "Mystery Late Game Headcover",
+        "translation": "후반 모자 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058004 ShortName",
+        "source": "Headcover",
+        "translation": "모자",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e058004 Description",
+        "source": "Randomly generates a headcover found during the late game of Tarkov.\n==============================\nLate Game Headcover - 100%",
+        "translation": "타르코프 후반에 발견할 수 있는 모자를 무작위로 생성합니다.\n==============================\n후반 모자 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059000 Name",
+        "source": "Headset Mystery Box",
+        "translation": "헤드셋 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059000 ShortName",
+        "source": "Headset",
+        "translation": "헤드셋",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059000 Description",
+        "source": "Gamble your roubles for your next headset.\n==============================\nLoyalty Level 1 Odds:\nScav Headset - 60%\nEarly Game Headset - 40%\nMid Game Headset - 0%\nLate Game Headset - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Headset - 30%\nEarly Game Headset - 60%\nMid Game Headset - 10%\nLate Game Headset - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Headset - 5%\nEarly Game Headset - 25%\nMid Game Headset - 60%\nLate Game Headset - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Headset - 2.5%\nEarly Game Headset - 7.5%\nMid Game Headset - 30%\nLate Game Headset - 60%",
+        "translation": "다음에 사용할 헤드셋을 얻기 위해 루블을 걸어 보세요.\n==============================\n충성도 1단계 확률:\n스캐브 헤드셋 - 60%\n초반 헤드셋 - 40%\n중반 헤드셋 - 0%\n후반 헤드셋 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 헤드셋 - 30%\n초반 헤드셋 - 60%\n중반 헤드셋 - 10%\n후반 헤드셋 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 헤드셋 - 5%\n초반 헤드셋 - 25%\n중반 헤드셋 - 60%\n후반 헤드셋 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 헤드셋 - 2.5%\n초반 헤드셋 - 7.5%\n중반 헤드셋 - 30%\n후반 헤드셋 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059001 Name",
+        "source": "Scav Headset Mystery Box",
+        "translation": "스캐브 헤드셋 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059001 ShortName",
+        "source": "Headset",
+        "translation": "헤드셋",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059001 Description",
+        "source": "Randomly generates a headset that a scav would wear.\n==============================\nScav Headset - 100%",
+        "translation": "스캐브가 착용할 법한 헤드셋을 무작위로 생성합니다.\n==============================\n스캐브 헤드셋 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059002 Name",
+        "source": "Early Game Headset Mystery Box",
+        "translation": "초반 헤드셋 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059002 ShortName",
+        "source": "Headset",
+        "translation": "헤드셋",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059002 Description",
+        "source": "Randomly generates a headset found during the early game of Tarkov.\n==============================\nEarly Game Headset - 100%",
+        "translation": "타르코프 초반에 발견할 수 있는 헤드셋을 무작위로 생성합니다.\n==============================\n초반 헤드셋 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059003 Name",
+        "source": "Mid Game Headset Mystery Box",
+        "translation": "중반 헤드셋 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059003 ShortName",
+        "source": "Headset",
+        "translation": "헤드셋",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059003 Description",
+        "source": "Randomly generates a headset found during the mid game of Tarkov.\n==============================\nMid Game Headset - 100%",
+        "translation": "타르코프 중반에 발견할 수 있는 헤드셋을 무작위로 생성합니다.\n==============================\n중반 헤드셋 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059004 Name",
+        "source": "Late Game Headset Mystery Box",
+        "translation": "후반 헤드셋 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059004 ShortName",
+        "source": "Headset",
+        "translation": "헤드셋",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e059004 Description",
+        "source": "Randomly generates a headset found during the late game of Tarkov.\n==============================\nLate Game Headset - 100%",
+        "translation": "타르코프 후반에 발견할 수 있는 헤드셋을 무작위로 생성합니다.\n==============================\n후반 헤드셋 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a000 Name",
+        "source": "Helmet Mystery Box",
+        "translation": "헬멧 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a000 ShortName",
+        "source": "Helmet",
+        "translation": "헬멧",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a000 Description",
+        "source": "Contains a wide range of late game helmets including class 4 and 5 helmets with possibility of nvgs.\n==============================\nLoyalty Level 1 Odds:\nScav Helmet - 60%\nEarly Game Helmet - 40%\nMid Game Helmet - 0%\nLate Game Helmet - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Helmet - 30%\nEarly Game Helmet - 60%\nMid Game Helmet - 10%\nLate Game Helmet - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Helmet - 5%\nEarly Game Helmet - 25%\nMid Game Helmet - 60%\nLate Game Helmet - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Helmet - 2.5%\nEarly Game Helmet - 7.5%\nMid Game Helmet - 30%\nLate Game Helmet - 60%",
+        "translation": "야간투시경을 함께 얻을 가능성이 있으며, 4~5등급 헬멧을 포함한 다양한 후반부 헬멧이 들어 있습니다.\n==============================\n충성도 1단계 확률:\n스캐브 헬멧 - 60%\n초반 헬멧 - 40%\n중반 헬멧 - 0%\n후반 헬멧 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 헬멧 - 30%\n초반 헬멧 - 60%\n중반 헬멧 - 10%\n후반 헬멧 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 헬멧 - 5%\n초반 헬멧 - 25%\n중반 헬멧 - 60%\n후반 헬멧 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 헬멧 - 2.5%\n초반 헬멧 - 7.5%\n중반 헬멧 - 30%\n후반 헬멧 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a001 Name",
+        "source": "Scav Helmet Mystery Box",
+        "translation": "스캐브 헬멧 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a001 ShortName",
+        "source": "Helmet",
+        "translation": "헬멧",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a001 Description",
+        "source": "Randomly generates a helmet that a scav would wear.\n==============================\nScav Helmet - 100%",
+        "translation": "스캐브가 착용할 법한 헬멧을 무작위로 생성합니다.\n==============================\n스캐브 헬멧 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a002 Name",
+        "source": "Early Game Helmet Mystery Box",
+        "translation": "초반 헬멧 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a002 ShortName",
+        "source": "Helmet",
+        "translation": "헬멧",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a002 Description",
+        "source": "Randomly generates a helmet found during the early game of Tarkov.\n==============================\nEarly Game Helmet - 100%",
+        "translation": "타르코프 초반에 발견할 수 있는 헬멧을 무작위로 생성합니다.\n==============================\n초반 헬멧 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a003 Name",
+        "source": "Mid Game Helmet Mystery Box",
+        "translation": "중반 헬멧 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a003 ShortName",
+        "source": "Helmet",
+        "translation": "헬멧",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a003 Description",
+        "source": "Randomly generates a helmet found during the mid game of Tarkov.\n==============================\nMid Game Helmet - 100%",
+        "translation": "타르코프 중반에 발견할 수 있는 헬멧을 무작위로 생성합니다.\n==============================\n중반 헬멧 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a004 Name",
+        "source": "Late Game Helmet Mystery Box",
+        "translation": "후반 헬멧 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a004 ShortName",
+        "source": "Helmet",
+        "translation": "헬멧",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05a004 Description",
+        "source": "Randomly generates a helmet found during the late game of Tarkov.\n==============================\nLate Game Helmet - 100%",
+        "translation": "타르코프 후반에 발견할 수 있는 헬멧을 무작위로 생성합니다.\n==============================\n후반 헬멧 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b000 Name",
+        "source": "Armor Mystery Box",
+        "translation": "방탄복 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b000 ShortName",
+        "source": "Armor",
+        "translation": "방탄복",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b000 Description",
+        "source": "Gamble your roubles for your next armor.\n==============================\nLoyalty Level 1 Odds:\nScav Armor - 60%\nEarly Game Armor - 40%\nMid Game Armor - 0%\nLate Game Armor - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Armor - 30%\nEarly Game Armor - 60%\nMid Game Armor - 10%\nLate Game Armor - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Armor - 5%\nEarly Game Armor - 25%\nMid Game Armor - 60%\nLate Game Armor - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Armor - 2.5%\nEarly Game Armor - 7.5%\nMid Game Armor - 30%\nLate Game Armor - 60%",
+        "translation": "다음에 사용할 방탄복을 얻기 위해 루블을 걸어 보세요.\n==============================\n충성도 1단계 확률:\n스캐브 방탄복 - 60%\n초반 방탄복 - 40%\n중반 방탄복 - 0%\n후반 방탄복 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 방탄복 - 30%\n초반 방탄복 - 60%\n중반 방탄복 - 10%\n후반 방탄복 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 방탄복 - 5%\n초반 방탄복 - 25%\n중반 방탄복 - 60%\n후반 방탄복 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 방탄복 - 2.5%\n초반 방탄복 - 7.5%\n중반 방탄복 - 30%\n후반 방탄복 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b001 Name",
+        "source": "Scav Armor Mystery Box",
+        "translation": "스캐브 방탄복 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b001 ShortName",
+        "source": "Armor",
+        "translation": "방탄복",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b001 Description",
+        "source": "Randomly generates an armor that a scav would wear. Mostly low tier armors.\n==============================\nScav Armor - 100%",
+        "translation": "스캐브가 착용할 법한 방탄복을 무작위로 생성합니다. 대부분 낮은 등급의 방탄복입니다.\n==============================\n스캐브 방탄복 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b002 Name",
+        "source": "Early Game Armor Mystery Box",
+        "translation": "초반 방탄복 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b002 ShortName",
+        "source": "Armor",
+        "translation": "방탄복",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b002 Description",
+        "source": "Randomly generates an armor found during the early game of Tarkov. Mostly tier 3-4 armors\n==============================\nEarly Game Armor - 100%",
+        "translation": "타르코프 초반에 발견할 수 있는 방탄복을 무작위로 생성합니다. 대부분 3~4등급 방탄복입니다.\n==============================\n초반 방탄복 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b003 Name",
+        "source": "Mid Game Armor Mystery Box",
+        "translation": "중반 방탄복 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b003 ShortName",
+        "source": "Armor",
+        "translation": "방탄복",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b003 Description",
+        "source": "Randomly generates an armor found during the mid game of Tarkov. Mostly tier 4 armors with a small chance for tier 5.\n==============================\nMid Game Armor - 100%",
+        "translation": "타르코프 중반에 발견할 수 있는 방탄복을 무작위로 생성합니다. 대부분 4등급이며, 낮은 확률로 5등급 방탄복도 나옵니다.\n==============================\n중반 방탄복 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b004 Name",
+        "source": "Late Game Armor Mystery Box",
+        "translation": "후반 방탄복 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b004 ShortName",
+        "source": "Armor",
+        "translation": "방탄복",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b004 Description",
+        "source": "Randomly generates an armor found during the late game of Tarkov. Mostly tier 5-6 armors.\n==============================\nLate Game Armor - 100%",
+        "translation": "타르코프 후반에 발견할 수 있는 방탄복을 무작위로 생성합니다. 대부분 5~6등급 방탄복입니다.\n==============================\n후반 방탄복 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b005 Name",
+        "source": "Premium Armor Mystery Box",
+        "translation": "프리미엄 방탄복 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b005 ShortName",
+        "source": "Armor",
+        "translation": "방탄복",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05b005 Description",
+        "source": "Randomly generates a random mix of mid game and late game armors. Includes tier 4-6 armors\n==============================\nMid Game Armor  - 50%\nLate Game Armor - 50%",
+        "translation": "중반부와 후반부 방탄복을 섞어 무작위로 생성합니다. 4~6등급 방탄복이 포함됩니다.\n==============================\n중반 방탄복  - 50%\n후반 방탄복 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c000 Name",
+        "source": "Coinflip Bitcoin",
+        "translation": "비트코인 동전 던지기",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c000 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c000 Description",
+        "source": "Wager your bitcoin to double it or lose it!\n==============================\n2 Bitcoins - 50%\nNothing - 50%",
+        "translation": "비트코인을 걸고 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\n비트코인 2개 - 50%\n아무것도 없음 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c001 Name",
+        "source": "Coinflip GP Coin",
+        "translation": "GP 코인 동전 던지기",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c001 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c001 Description",
+        "source": "Wager your GP Coins to double them or lose them all!\n==============================\n20 GP Coins - 50%\nNothing - 50%",
+        "translation": "GP 코인을 걸고 두 배로 불리거나 전부 잃을 수 있습니다!\n==============================\nGP 코인 20개 - 50%\n아무것도 없음 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c002 Name",
+        "source": "Mystery Injector",
+        "translation": "미스터리 주사제",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c002 ShortName",
+        "source": "Injector",
+        "translation": "주사제",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c002 Description",
+        "source": "Looking for your next pick me up? We have all the drugs you could ask for!\n==============================\nLoyalty Level 1 Odds:\nCommon Injectors - 90%\nUncommon Injectors - 10%\nRare Injectors - 0%\nExtremely Rare Injectors - 0%\n==============================\nLoyalty Level 2 Odds:\nCommon Injectors - 60%\nUncommon Injectors - 30%\nRare Injectors - 0%\nExtremely Rare Injectors - 0%\n==============================\nLoyalty Level 3 Odds:\nCommon Injectors - 30%\nUncommon Injectors - 50%\nRare Injectors - 18.5%\nExtremely Rare Injectors - 1.5%\n==============================\nLoyalty Level 4 Odds:\nCommon Injectors - 30%\nUncommon Injectors - 35%\nRare Injectors - 27.5%\nExtremely Rare Injectors - 7.5%",
+        "translation": "기운을 북돋울 약물이 필요하신가요? 원하실 만한 약물은 모두 준비되어 있습니다!\n==============================\n충성도 1단계 확률:\n흔한 주사제 - 90%\n드문 주사제 - 10%\n희귀 주사제 - 0%\n극히 희귀한 주사제 - 0%\n==============================\n충성도 2단계 확률:\n흔한 주사제 - 60%\n드문 주사제 - 30%\n희귀 주사제 - 0%\n극히 희귀한 주사제 - 0%\n==============================\n충성도 3단계 확률:\n흔한 주사제 - 30%\n드문 주사제 - 50%\n희귀 주사제 - 18.5%\n극히 희귀한 주사제 - 1.5%\n==============================\n충성도 4단계 확률:\n흔한 주사제 - 30%\n드문 주사제 - 35%\n희귀 주사제 - 27.5%\n극히 희귀한 주사제 - 7.5%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c003 Name",
+        "source": "Mystery Keycard",
+        "translation": "미스터리 키카드",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c003 ShortName",
+        "source": "Keycard",
+        "translation": "키카드",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05c003 Description",
+        "source": "So you want to get into labs? Well your in luck! I have a few gambles I can offer you for the right price. Maybe you get the card you've been dreaming of or maybe you don't!\n==============================\nLabs Access Keycard - 40%\n21WS Keycard - 7%\n11SR Keycard - 7%\nBlue Marking Keycard - 7%\nLabs Residential Unit Keycard - 7%\nLabs Yellow Keycard - 6.5%\nLabrys Access Keycard - 6.5%\nLabs Violet Keycard - 6%\nLabs Blue Keycard - 5%\nLabs Black Keycard - 3.5%\nLabs Green Keycard - 2%\nLabs Red Keycard - 1.5%\nTerragroup Storage Keycard - 1%",
+        "translation": "연구소에 들어가고 싶소? 운이 좋군! 제값을 치른다면 내가 도박 몇 가지를 제안하겠소. 꿈에 그리던 키카드를 얻을 수도, 얻지 못할 수도 있지!\n==============================\n연구소 출입 키카드 - 40%\n21WS 키카드 - 7%\n11SR 키카드 - 7%\n파란색 표시 키카드 - 7%\n연구소 거주 구역 키카드 - 7%\n연구소 노란색 키카드 - 6.5%\nLabrys 출입 키카드 - 6.5%\n연구소 보라색 키카드 - 6%\n연구소 파란색 키카드 - 5%\n연구소 검은색 키카드 - 3.5%\n연구소 초록색 키카드 - 2%\n연구소 빨간색 키카드 - 1.5%\n테라그룹 보관소 키카드 - 1%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d000 Name",
+        "source": "Vest Mystery Box",
+        "translation": "전술 조끼 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d000 ShortName",
+        "source": "Vest",
+        "translation": "전술 조끼",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d000 Description",
+        "source": "Gamble your roubles for your next vest.\n==============================\nLoyalty Level 1 Odds:\nScav Vest - 60%\nEarly Game Vest - 40%\nMid Game Vest - 0%\nLate Game Vest - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Vest - 30%\nEarly Game Vest - 60%\nMid Game Vest - 10%\nLate Game Vest - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Vest - 5%\nEarly Game Vest - 25%\nMid Game Vest - 60%\nLate Game Vest - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Vest - 2.5%\nEarly Game Vest - 7.5%\nMid Game Vest - 30%\nLate Game Vest - 60%",
+        "translation": "다음에 사용할 전술 조끼를 얻기 위해 루블을 걸어 보세요.\n==============================\n충성도 1단계 확률:\n스캐브 전술 조끼 - 60%\n초반 전술 조끼 - 40%\n중반 전술 조끼 - 0%\n후반 전술 조끼 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 전술 조끼 - 30%\n초반 전술 조끼 - 60%\n중반 전술 조끼 - 10%\n후반 전술 조끼 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 전술 조끼 - 5%\n초반 전술 조끼 - 25%\n중반 전술 조끼 - 60%\n후반 전술 조끼 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 전술 조끼 - 2.5%\n초반 전술 조끼 - 7.5%\n중반 전술 조끼 - 30%\n후반 전술 조끼 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d001 Name",
+        "source": "Scav Vest Mystery Box",
+        "translation": "스캐브 전술 조끼 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d001 ShortName",
+        "source": "Vest",
+        "translation": "전술 조끼",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d001 Description",
+        "source": "Randomly generates a vest that a scav would wear.\n==============================\nScav Vest - 100%",
+        "translation": "스캐브가 착용할 법한 전술 조끼를 무작위로 생성합니다.\n==============================\n스캐브 전술 조끼 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d002 Name",
+        "source": "Early Game Vest Mystery Box",
+        "translation": "초반 전술 조끼 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d002 ShortName",
+        "source": "Vest",
+        "translation": "전술 조끼",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d002 Description",
+        "source": "Randomly generates a vest found during the early game of Tarkov.\n==============================\nEarly Game Vest - 100%",
+        "translation": "타르코프 초반에 발견할 수 있는 전술 조끼를 무작위로 생성합니다.\n==============================\n초반 전술 조끼 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d003 Name",
+        "source": "Mid Game Vest Mystery Box",
+        "translation": "중반 전술 조끼 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d003 ShortName",
+        "source": "Vest",
+        "translation": "전술 조끼",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d003 Description",
+        "source": "Randomly generates a vest found during the mid game of Tarkov.\n==============================\nMid Game Vest - 100%",
+        "translation": "타르코프 중반에 발견할 수 있는 전술 조끼를 무작위로 생성합니다.\n==============================\n중반 전술 조끼 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d004 Name",
+        "source": "Late Game Vest Mystery Box",
+        "translation": "후반 전술 조끼 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d004 ShortName",
+        "source": "Vest",
+        "translation": "전술 조끼",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d004 Description",
+        "source": "Randomly generates a vest found during the late game of Tarkov.\n==============================\nLate Game Vest - 100%",
+        "translation": "타르코프 후반에 발견할 수 있는 전술 조끼를 무작위로 생성합니다.\n==============================\n후반 전술 조끼 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d005 Name",
+        "source": "Premium Vest Mystery Box",
+        "translation": "프리미엄 전술 조끼 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d005 ShortName",
+        "source": "Vest",
+        "translation": "전술 조끼",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05d005 Description",
+        "source": "Randomly generates a random mix of mid game and late game vests.\n==============================\nMid Game Vest  - 50%\nLate Game Vest - 50%",
+        "translation": "중반부와 후반부 전술 조끼를 섞어 무작위로 생성합니다.\n==============================\n중반 전술 조끼  - 50%\n후반 전술 조끼 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e000 Name",
+        "source": "Backpack Mystery Bag",
+        "translation": "배낭 미스터리 가방",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e000 ShortName",
+        "source": "Bag",
+        "translation": "가방",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e000 Description",
+        "source": "Gamble your roubles for your next backpack.\n==============================\nLoyalty Level 1 Odds:\nScav Backpack - 60%\nEarly Game Backpack - 40%\nMid Game Backpack - 0%\nLate Game Backpack - 0%\n==============================\nLoyalty Level 2 Odds:\nScav Backpack - 30%\nEarly Game Backpack - 60%\nMid Game Backpack - 10%\nLate Game Backpack - 0%\n==============================\nLoyalty Level 3 Odds:\nScav Backpack - 5%\nEarly Game Backpack - 25%\nMid Game Backpack - 60%\nLate Game Backpack - 10%\n==============================\nLoyalty Level 4 Odds:\nScav Backpack - 2.5%\nEarly Game Backpack - 7.5%\nMid Game Backpack - 30%\nLate Game Backpack - 60%",
+        "translation": "다음에 사용할 배낭을 얻기 위해 루블을 걸어 보세요.\n==============================\n충성도 1단계 확률:\n스캐브 배낭 - 60%\n초반 배낭 - 40%\n중반 배낭 - 0%\n후반 배낭 - 0%\n==============================\n충성도 2단계 확률:\n스캐브 배낭 - 30%\n초반 배낭 - 60%\n중반 배낭 - 10%\n후반 배낭 - 0%\n==============================\n충성도 3단계 확률:\n스캐브 배낭 - 5%\n초반 배낭 - 25%\n중반 배낭 - 60%\n후반 배낭 - 10%\n==============================\n충성도 4단계 확률:\n스캐브 배낭 - 2.5%\n초반 배낭 - 7.5%\n중반 배낭 - 30%\n후반 배낭 - 60%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e001 Name",
+        "source": "Scav Backpack Mystery Bag",
+        "translation": "스캐브 배낭 미스터리 가방",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e001 ShortName",
+        "source": "Bag",
+        "translation": "가방",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e001 Description",
+        "source": "Randomly generates a backpack that a scav would wear.\n==============================\nScav Backpack - 100%",
+        "translation": "스캐브가 착용할 법한 배낭을 무작위로 생성합니다.\n==============================\n스캐브 배낭 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e002 Name",
+        "source": "Early Game Backpack Mystery Bag",
+        "translation": "초반 배낭 미스터리 가방",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e002 ShortName",
+        "source": "Bag",
+        "translation": "가방",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e002 Description",
+        "source": "Randomly generates a backpack found during the early game of Tarkov.\n==============================\nEarly Game Backpack - 100%",
+        "translation": "타르코프 초반에 발견할 수 있는 배낭을 무작위로 생성합니다.\n==============================\n초반 배낭 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e003 Name",
+        "source": "Mid Game Backpack Mystery Bag",
+        "translation": "중반 배낭 미스터리 가방",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e003 ShortName",
+        "source": "Bag",
+        "translation": "가방",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e003 Description",
+        "source": "Randomly generates a backpack found during the mid game of Tarkov.\n==============================\nMid Game Backpack - 100%",
+        "translation": "타르코프 중반에 발견할 수 있는 배낭을 무작위로 생성합니다.\n==============================\n중반 배낭 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e004 Name",
+        "source": "Late Game Backpack Mystery Bag",
+        "translation": "후반 배낭 미스터리 가방",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e004 ShortName",
+        "source": "Bag",
+        "translation": "가방",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e004 Description",
+        "source": "Randomly generates a backpack found during the late game of Tarkov.\n==============================\nLate Game Backpack - 100%",
+        "translation": "타르코프 후반에 발견할 수 있는 배낭을 무작위로 생성합니다.\n==============================\n후반 배낭 - 100%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e005 Name",
+        "source": "Premium Backpack Mystery Bag",
+        "translation": "프리미엄 배낭 미스터리 가방",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e005 ShortName",
+        "source": "Bag",
+        "translation": "가방",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05e005 Description",
+        "source": "Randomly generates a random mix of mid game and late game backpacks.\n==============================\nMid Game Backpack  - 50%\nLate Game Backpack - 50%",
+        "translation": "중반부와 후반부 배낭을 섞어 무작위로 생성합니다.\n==============================\n중반 배낭  - 50%\n후반 배낭 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f000 Name",
+        "source": "Streamer Item Mystery Box",
+        "translation": "스트리머 아이템 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f000 ShortName",
+        "source": "Streamer",
+        "translation": "스트리머",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f000 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f001 Name",
+        "source": "Medical Mystery Box",
+        "translation": "의료품 미스터리 상자",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f001 ShortName",
+        "source": "Meds",
+        "translation": "의료품",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f001 Description",
+        "source": "Test Desc",
+        "translation": "테스트용 설명",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f002 Name",
+        "source": "50/50 Money Case",
+        "translation": "50/50 현금 케이스",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f002 ShortName",
+        "source": "Coinflip",
+        "translation": "동전 던지기",
+        "match_mode": "exact",
+        "display_type": "default",
+        "seed_missing": true
+      },
+      {
+        "key": "67b7b98b4767af842e05f002 Description",
+        "source": "The true all in or nothing. This case was taken from Reshala's stash and has a 50% chance to double your money!. This could be your chance to win it all! `Scared money don't make money.` -YG \n==============================\n50 Million Roubles - 50%\nDelicious Can of Beef Stew - 50%",
+        "translation": "전부를 걸어 승리하거나 빈손으로 돌아오는 진정한 도박입니다. 르샬라의 은닉처에서 가져온 이 케이스에는 돈을 두 배로 불릴 기회가 50% 있습니다! 이번이 모든 것을 따낼 기회일지도 모릅니다! `겁내기만 해서는 돈을 벌 수 없다.` -YG \n==============================\n50,000,000루블 - 50%\n맛있는 소고기 스튜 통조림 - 50%",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      }
+    ]
+  }
+}

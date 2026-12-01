@@ -1,0 +1,118 @@
+# Russian SF R005 — 실행된 검사와 결과
+
+$ python -B docs/tools/test_russian_sf_pack_r001.py
+exit=0
+OK: Russian SF R001; 5 sources, 20 items, 60 exact source matches, 15 intentional ShortName retains; static semantic anchors passed
+
+
+$ python -B docs/tools/test_russian_sf_pack_r002.py
+exit=0
+OK: Russian SF R002; 2 original JSON files, 21 items, 63 exact source matches, 10 intentional ShortName retains; manually selected meaning anchors passed
+
+
+$ python -B docs/tools/test_russian_sf_pack_r003.py
+exit=0
+OK: Russian SF R003; 19 items/57 fields; 52 exact, 2 source_variants, 3 conflicting ID fields; 14 source-kept; semantic anchors/loader guards verified
+
+
+$ python -B docs/tools/test_russian_sf_pack_r004.py
+exit=0
+OK: Russian SF Pack R004; 16 items, 48 exact source fields, 11 identifiers kept, 1 dust-cover Description harmonized; 365 other rows preserved
+
+
+$ python -B docs/tools/test_russian_sf_pack_r005.py
+exit=0
+OK: R005; SVCh 8 + SVDM 12 items, 60 source fields, 15 English-kept, collision 3 fields blocked, previous 366 rows protected
+
+
+$ python -B build/validate_translations.py
+exit=0
+OK: 160 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 30129
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 308
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 46
+small_ui: 6620
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+
+
+$ python -B build/check_csharp_delimiters.py
+exit=0
+OK: C# source delimiter precheck (compiler validation still required)
+
+
+$ python -B build/verify_release.py source
+exit=0
+OK: runtime source/F12 checks
+
+
+$ python -B docs/tools/verify_workflow.py documents
+exit=0
+OK: GPT document layout
+
+
+$ python -B docs/tools/verify_workflow.py handoff --original /mnt/data/Russian-SF-Pack-2.0.2.zip --inventory docs/records/work-history/Russian-SF-Pack-2.0.2/R001/inventory.json --manifest docs/records/work-history/Russian-SF-Pack-2.0.2/R005/handoff.json
+exit=0
+OK: GPT handoff evidence; NOT proof of build, runtime execution or human review quality
+
+
+$ negative source_change
+expected failure: 1
+stderr: FAIL: existing 366 rows modified
+
+$ negative translation_change
+expected failure: 1
+stderr: FAIL: existing 366 rows modified
+
+$ negative missing_row
+expected failure: 1
+stderr: FAIL:
+
+$ python -B docs/tools/verify_workflow.py handoff --original /mnt/data/Russian-SF-Pack-2.0.2.zip --inventory docs/records/work-history/Russian-SF-Pack-2.0.2/R001/inventory.json --manifest docs/records/work-history/Russian-SF-Pack-2.0.2/R005/handoff.json --require-complete
+exit=1
+first errors:
+
+FAIL: ddcd59bc9c87d4bb1aae7d40cb48a5371840d695f721b5169ac87512077aee6e: blocked target prevents completion
+FAIL: f39787e9e7b78f44963379dae1cbf6d4d1b7f7d06bca92b1b2cd8cf47f89482e: blocked target prevents completion
+FAIL: 55c65588f8398dfb55004a35f32bb1786d3b34733e743ccf71be630ef376e383: blocked target prevents completion
+FAIL: 5d2bdf592acd3e2a699e783e25b644e79fc5482e4c96352b294499270756f503: blocked target prevents completion
+FAIL: ad5a9cc42eec502f5cbe23f18b0289043e1abf616ded302505b39db523626515: blocked target prevents completion
+FAIL: 4495170516188eabba141d6839c351a76e0b345970c7f33a8dcd135b67e1ee3d: blocked target prevents completion
+FAIL: 26dcd086a23fdd6b4abbffbf8695fc1e9600504d6e1d0c62121a27909383421f: blocked target prevents completion
+FAIL: c44dff183c6f26a0b88341a6e90591697a1ae1c2af8888fe249578c01b31e66c: blocked target prevents completion
+FAIL: 9b2519116f53e7bbf0d87eb27bc6f0c4bd87332c33fb2aa8e2cd10212e891e9b: blocked target prevents completion
+FAIL: 8e17d58ca44f61b9c59921ed487e1c30ec4aa6c8492f2e6383f8517e421f8a95: blocked target prevents completion
+FAIL: 4ab3a46f9cf61aba8c4367c0f0ce41bc7bea54582e84bc2fe2aaadee4f726e25: blocked target prevents completion
+FAIL: 4fab9d1fe3c3366dcfc1db09435bc92e02651143564d63646d158aac1fea6610: blocked target prevents completion
+FAIL: f6568982a806ab897a95c9ef9c9958ecb0bfd117c598ec153e1201c2bb16995f: blocked target prevents completion
+FAIL: d272a9f5fb212d5a860225effb72939402bac220d1c8d2260cbf9e45bfccfc13: blocked target prevents completion
+FAIL: d9da0bd5e9773023bf6b38912cc94debe174cea6569b54e9fd3a5911830273b2: blocked target prevents completion
+FAIL: fa9a895d2e89c63d1780fb733cc3c870548d4b6b80613b30c541be1591255d83: blocked target prevents completion
+FAIL: a56c10e1ff0022348a9701ce7d7ff376afed214108c3b9b80221b394fbd9d7bb: blocked target prevents completion
+
+빌드 미실시: dotnet 실행기가 환경에 없습니다. 게임 실행 미실시.

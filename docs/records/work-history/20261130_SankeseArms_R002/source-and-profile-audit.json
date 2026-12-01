@@ -1,0 +1,143 @@
+{
+  "status": "partial_static_pass",
+  "addon_baseline_sha256": "1e493631e55face05969ffe19c02a3a1d0074631cf6ec808040a25d627d2ae10",
+  "original_sha256": "40181d0d09262e73138286c2d5b59bf34842b2e8a9ca715cef1aa089b8053a12",
+  "module_results": {
+    "CWGroza": {
+      "items": 49,
+      "rows": 147,
+      "profile": "Sankese Arms - CW Groza.json",
+      "guid": "com.sankese.cwgroza",
+      "internal_server_version": "1.0.0",
+      "server_registration": "CreateCustomItems(Assembly.GetExecutingAssembly())",
+      "source_item_json": "release/SPT_Runtime/user/mods/CWGroza/db/CustomItems/CWGroza.json",
+      "source_json_sha256": "a340c24d438bdf7b803b771486697f832dcec50927cce2a43921e47ec60e90e2",
+      "profile_sha256": "b8e7aed66ea86a2b167ac6cfb8a4395bf330e2ef0b0f76d650cfdfdf9ad10a0e",
+      "premade_presets": [
+        {
+          "id": "6af4c0de1a2b3c4d5e6fc010",
+          "name": "OTs-14 Groza standard"
+        },
+        {
+          "id": "6af4c0de1a2b3c4d5e6fc020",
+          "name": "OTs-14 Groza Grizzly Blossom"
+        },
+        {
+          "id": "6af4c0de1a2b3c4d5e6fc030",
+          "name": "OTs-14 Groza 9x39 standard"
+        }
+      ]
+    },
+    "USAS12": {
+      "items": 9,
+      "rows": 27,
+      "profile": "Sankese Arms - USAS-12.json",
+      "guid": "com.sankese.usas12",
+      "internal_server_version": "0.1.0",
+      "server_registration": "CreateCustomItems(Assembly.GetExecutingAssembly())",
+      "source_item_json": "release/SPT_Runtime/user/mods/USAS12/db/CustomItems/USAS12.json",
+      "source_json_sha256": "0b504ac144d21a644e9cfd777c1ff0ac8c707188e8ec7028290c94138a063abe",
+      "profile_sha256": "a32ca51e4b15d45e60089c320ae7a8aaf442cbcdc8e434eb7b9a8e37f2c3882f",
+      "premade_presets": [
+        {
+          "id": "6af113c26c5a8315d92efa4a",
+          "name": "USAS-12 standard"
+        },
+        {
+          "id": "6af113c26c5a8315d92efa4b",
+          "name": "USAS-12 civilian standard"
+        }
+      ]
+    },
+    "SG09R": {
+      "items": 8,
+      "rows": 24,
+      "profile": "Sankese Arms - SG-09 R.json",
+      "guid": "com.sankese.sg09r",
+      "internal_server_version": "0.1.0",
+      "server_registration": "CreateCustomItems(Assembly.GetExecutingAssembly())",
+      "source_item_json": "release/SPT_Runtime/user/mods/SG09R/db/CustomItems/SG09R.json",
+      "source_json_sha256": "16a87520f0d925a06becd62d566dcdfba109acc9f60e977eade2fa5569bd456f",
+      "profile_sha256": "d60d05049ddcec0b5f106a0a1770bf5bff3fcc92e4a4770279b991ffcf0084e0",
+      "premade_presets": [
+        {
+          "id": "6af2a0c1d4e5f60718293c01",
+          "name": "SG-09 R standard"
+        },
+        {
+          "id": "6af2a0c1d4e5f60718293c30",
+          "name": "SG-09 R Leon's"
+        }
+      ]
+    },
+    "PaleRider": {
+      "items": 5,
+      "rows": 15,
+      "profile": "Sankese Arms - Pale Rider.json",
+      "guid": "com.sankese.palerider",
+      "internal_server_version": "1.0.0",
+      "server_registration": "CreateCustomItems(Assembly.GetExecutingAssembly())",
+      "source_item_json": "release/SPT_Runtime/user/mods/PaleRider/db/CustomItems/PaleRider.json",
+      "source_json_sha256": "b1089c4fbcf70e8dee185e7edec697362b5440a85eea393184ba55b9e72e79f0",
+      "profile_sha256": "18fef890bdaf7c5887d13758f759961356baddb6eaae4bcceb40ae7313e3a4ec",
+      "premade_presets": [
+        {
+          "id": "6a7e5a1e0c0de0000000c010",
+          "name": "Pale Rider standard"
+        }
+      ]
+    }
+  },
+  "versions": {
+    "CWGroza": {
+      "csv": "1.0.0",
+      "profile": "1.0.0",
+      "ledger_file": "docs/records/versioning/번역_원본모드_버전관리대장_20261023.md",
+      "rows": 1
+    },
+    "USAS12": {
+      "csv": "1.0.0",
+      "profile": "1.0.0",
+      "ledger_file": "docs/records/versioning/번역_원본모드_버전관리대장_20261023.md",
+      "rows": 1
+    },
+    "SG09R": {
+      "csv": "1.0.0",
+      "profile": "1.0.0",
+      "ledger_file": "docs/records/versioning/번역_원본모드_버전관리대장_20261023.md",
+      "rows": 1
+    },
+    "PaleRider": {
+      "csv": "1.0.0",
+      "profile": "1.0.0",
+      "ledger_file": "docs/records/versioning/번역_원본모드_버전관리대장_20261023.md",
+      "rows": 1
+    }
+  },
+  "original_items": 71,
+  "original_item_fields": 213,
+  "new_profile_keys": 213,
+  "duplicate_locale_keys_in_new_profiles": 0,
+  "existing_profile_key_conflicts": 0,
+  "protected_files_changed": [],
+  "protected_files_missing": [],
+  "new_profiles": [
+    "translations/Sankese Arms - CW Groza.json",
+    "translations/Sankese Arms - Pale Rider.json",
+    "translations/Sankese Arms - SG-09 R.json",
+    "translations/Sankese Arms - USAS-12.json"
+  ],
+  "unverified": [
+    "SPT 게임 로케일의 실제 입력값",
+    "WTT CommonLib 실서버 병합 결과",
+    "C# 컴파일·Harmony 적용",
+    "무기 프리셋 표시 키",
+    "원본 Git 소스와 공개 1.0.0 배포본 일치"
+  ],
+  "next_scope": [
+    "InsScopes 44종×3 로케일 필드",
+    "Mauser C96 메카닉 퀘스트 4개",
+    "Malorian3516 및 StanceWeaponExclude F12 설정 5개",
+    "전체 경로 회귀"
+  ]
+}

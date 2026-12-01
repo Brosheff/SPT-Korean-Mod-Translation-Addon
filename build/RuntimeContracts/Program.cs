@@ -152,6 +152,75 @@ internal static class Program
         Equal("Enabled", input.key, "F12 internal key preserved");
     }
 
+    private static void ImprovedTabDynamicF12(string project)
+    {
+        // These call the production ConfigManagerProfiles.Resolve implementation, not a
+        // reimplementation of the dynamic matching algorithm.
+        var configs = new ConfigManagerProfiles(project);
+        var original = new ConfigUiSource { plugin_guid = "com.hj.improvedtabui",
+            section = "2. Tab Visibility", key = "Gear", source_category = "2. Tab Visibility",
+            source_display_name = "GEAR", source_description = "Shows this tab on the tab bar." };
+        var mod = new ConfigUiSource { plugin_guid = "com.hj.improvedtabui",
+            section = "3. Tab Keys", key = "Mod: CustomTab", source_category = "3. Tab Keys",
+            source_display_name = "CUSTOM (mod)", source_description = "Opens this tab. Empty = no key." };
+        foreach (var culture in new[] { "kr", "kr-en", "en", "kr" })
+        {
+            Culture(culture);
+            var vanilla = configs.Resolve(original);
+            var foreign = configs.Resolve(mod);
+            var ko = culture != "en";
+            Equal(null, vanilla.display_name, culture + " vanilla tab name sourced by game, not overwritten");
+            Equal(ko ? "탭 바에 이 탭을 표시합니다." : "Shows this tab on the tab bar.",
+                vanilla.description, culture + " vanilla visibility description");
+            Equal(ko ? "CUSTOM (모드)" : "CUSTOM (mod)", foreign.display_name,
+                culture + " foreign tab suffix; original name retained");
+            Equal(ko ? "이 탭을 엽니다. 비워 두면 단축키를 사용하지 않습니다." : "Opens this tab. Empty = no key.",
+                foreign.description, culture + " foreign tab shortcut description");
+        }
+        Culture("kr");
+        original.key = "Other Setting";
+        Equal(null, configs.Resolve(original)?.description, "unexpected dynamic key does not match");
+        original.key = "Gear";
+        original.source_description = "Changed upstream description";
+        Equal(null, configs.Resolve(original)?.description, "changed upstream description fails open");
+        original.source_description = "Shows this tab on the tab bar.";
+        original.section = "4. Radial Menu";
+        Equal(null, configs.Resolve(original)?.description, "wrong dynamic section does not match");
+        original.section = "2. Tab Visibility";
+        original.plugin_guid = "foreign.plugin";
+        Equal(null, configs.Resolve(original)?.description, "foreign plugin cannot receive dynamic translation");
+        mod.source_display_name = "CUSTOM";
+        Equal(null, configs.Resolve(mod)?.description, "foreign tab without upstream suffix fails open");
+        mod.source_display_name = "CUSTOM (mod)";
+        mod.source_description = "New upstream description";
+        Equal(null, configs.Resolve(mod)?.display_name, "foreign tab upstream mismatch fails open");
+        Equal("Mod: CustomTab", mod.key, "foreign tab internal key unmodified");
+    }
+
+    private static void ImprovedTabCustomUi(string project)
+    {
+        // Production EditableProfiles / TextRules contract. The original
+        // Improved Tab UI getter and Unity/Harmony patches cannot execute in
+        // this fixture; those are independently source-audited in docs/tools.
+        var data = new EditableProfiles(project);
+        Equal(true, data.HasRules("com.hj.improvedtabui", "small_ui"),
+            "Improved Tab UI custom label profile loaded");
+        foreach (var language in new[] { "kr", "kr-en", "en", "fr", "kr" })
+        {
+            Culture(language);
+            var expected = language == "kr" || language == "kr-en"
+                ? "탭 탐색 창" : "TAB NAVIGATOR";
+            Equal(expected, data.Translate("com.hj.improvedtabui", "small_ui", "TAB NAVIGATOR"),
+                language + " Improved Tab UI navigator title");
+            Equal("Changed upstream title",
+                data.Translate("com.hj.improvedtabui", "small_ui", "Changed upstream title"),
+                language + " changed title source untouched");
+            Equal("TAB NAVIGATOR",
+                data.Translate("foreign.plugin", "small_ui", "TAB NAVIGATOR"),
+                language + " foreign plugin title untouched");
+        }
+    }
+
     private static void CurrentProfiles(string project, string temp)
     {
         MinimalLog.Reset(); Warnings.Clear();
@@ -181,6 +250,8 @@ internal static class Program
             Selection(Path.Combine(temp, "selection"));
             RejectionsAndF12(Path.Combine(temp, "rejections"));
             CurrentProfiles(Path.GetFullPath(args[0]), Path.Combine(temp, "current"));
+            ImprovedTabDynamicF12(Path.GetFullPath(args[0]));
+            ImprovedTabCustomUi(Path.GetFullPath(args[0]));
             Console.WriteLine("PASS: " + checks + " production C# loader assertions (.NET Framework 4.8). Game rendering/Harmony installation not exercised.");
             return 0;
         }

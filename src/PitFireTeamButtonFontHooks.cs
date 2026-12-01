@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace SPT.ModKoreanAddon
 {
-    // PitFireTeam 1.1.0 re-creates the roster button from two different EFT templates.
+    // PitFireTeam 1.1.3 re-creates menu buttons and roster name labels from EFT templates.
     // Preserve the original button hierarchy, labels, interaction, and text. Only fix
     // missing Korean glyphs on labels owned by the confirmed SquadControlMenuUi factories.
     // The actual DefaultUIButton._headerLabel must be used; the first child TMP is not
@@ -20,6 +20,9 @@ namespace SPT.ModKoreanAddon
         private const BindingFlags InstanceFlags = BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public;
         private const int FontRefreshFrames = 300;
         private static FieldInfo addButtonField;
+        private static PropertyInfo renameOverlayRootProperty;
+        private static FieldInfo squadButtonField;
+        private static FieldInfo raidSettingsButtonField;
         private static ConditionalWeakTable<TMP_Text, LabelState> states = new ConditionalWeakTable<TMP_Text, LabelState>();
         private static readonly List<WeakReference<TMP_Text>> labels = new List<WeakReference<TMP_Text>>();
         private static TMP_FontAsset[] knownFonts;
@@ -41,16 +44,20 @@ namespace SPT.ModKoreanAddon
         {
             if (harmony == null || assemblies == null) return 0;
             Type ui = null;
+            Assembly pitAssembly = null;
             foreach (var assembly in assemblies)
             {
                 if (assembly != null && string.Equals(assembly.GetName().Name, AssemblyName, StringComparison.Ordinal))
                 {
+                    pitAssembly = assembly;
                     ui = assembly.GetType(UiTypeName, false);
                     break;
                 }
             }
             if (ui == null) return 0;
             addButtonField = AccessTools.Field(ui, "addTeammateButton");
+            squadButtonField = AccessTools.Field(ui, "squadButton");
+            raidSettingsButtonField = AccessTools.Field(ui, "raidSettingsButton");
             var create = ui.GetMethod("CreateAddTeammateButton", InstanceFlags);
             var refresh = ui.GetMethod("RefreshLocalizedText", InstanceFlags);
             if (addButtonField == null || create == null || refresh == null ||
@@ -68,6 +75,29 @@ namespace SPT.ModKoreanAddon
             // player-button template. They can exhibit the same missing-glyph failure.
             installed += PatchOptional(harmony, ui, "CreateText", 4, nameof(AfterCreateText));
             installed += PatchOptional(harmony, ui, "CreateWindowCloseButton", 2, nameof(AfterCreateWindowCloseButton));
+            // The roster rebuild makes the nickname label directly, outside CreateText.
+            // Both menu buttons are cloned and relabeled independently of AddTeammate.
+            installed += PatchOptional(harmony, ui, "CreateRosterNameLabel", 2, nameof(AfterCreateRosterNameLabel));
+            installed += PatchOptional(harmony, ui, "EnsureSquadButton", 0, nameof(AfterEnsureMenuButtons));
+            installed += PatchOptional(harmony, ui, "EnsureRaidSettingsButton", 0, nameof(AfterEnsureMenuButtons));
+
+            // Profile/gear overlays are not constructed by SquadControlMenuUi.
+            // Track only the four confirmed PitFireTeam UI factory/display paths;
+            // never patch TMP_Text globally or change the original screen actions.
+            var profile = pitAssembly.GetType("pitTeam.Patches.OtherPlayerProfileScreenPatch", false);
+            if (profile != null)
+            {
+                installed += PatchOptional(harmony, profile, "CreateOverlayText", 8, nameof(AfterProfileOverlayText));
+                installed += PatchOptional(harmony, profile, "CreateAggressionLabel", 10, nameof(AfterProfileOverlayText));
+                renameOverlayRootProperty = profile.GetProperty("RenameOverlayRoot",
+                    BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic);
+                if (renameOverlayRootProperty != null && renameOverlayRootProperty.PropertyType == typeof(GameObject))
+                    installed += PatchOptional(harmony, profile, "ShowRenameOverlay", 2, nameof(AfterShowRenameOverlay));
+            }
+            var builds = pitAssembly.GetType("pitTeam.Patches.TeammateEquipmentBuildsScreenFlow", false);
+            if (builds != null)
+                installed += PatchOptional(harmony, builds, "CreateOverlayText", 4, nameof(AfterBuildOverlayText));
+
             if (!subscribed)
             {
                 Canvas.preWillRenderCanvases += BeforeCanvasRender;
@@ -107,6 +137,9 @@ namespace SPT.ModKoreanAddon
             preferredFont = null;
             lastFontSearchFrame = -FontRefreshFrames;
             addButtonField = null;
+            renameOverlayRootProperty = null;
+            squadButtonField = null;
+            raidSettingsButtonField = null;
         }
 
         private static TMP_Text ButtonHeader(object button)
@@ -145,14 +178,59 @@ namespace SPT.ModKoreanAddon
 
         private static void AfterRefresh(object __instance)
         {
-            try { TrackButton(addButtonField?.GetValue(__instance)); }
+            try
+            {
+                TrackButton(addButtonField?.GetValue(__instance));
+                TrackMenuButtons(__instance);
+            }
             catch (Exception ex) { Warn("pit-squad-font-refresh", ex); }
+        }
+
+        private static void TrackMenuButtons(object instance)
+        {
+            TrackButton(squadButtonField?.GetValue(instance));
+            TrackButton(raidSettingsButtonField?.GetValue(instance));
+        }
+
+        private static void AfterEnsureMenuButtons(object __instance)
+        {
+            try { TrackMenuButtons(__instance); }
+            catch (Exception ex) { Warn("pit-squad-font-menu-buttons", ex); }
+        }
+
+        private static void AfterCreateRosterNameLabel(TextMeshProUGUI __result)
+        {
+            try { Track(__result); }
+            catch (Exception ex) { Warn("pit-squad-font-roster-name", ex); }
         }
 
         private static void AfterCreateButton(object __result)
         {
             try { TrackButton(__result); }
             catch (Exception ex) { Warn("pit-squad-font-overlay", ex); }
+        }
+
+        private static void AfterProfileOverlayText(object __result)
+        {
+            try { Track(__result as TMP_Text); }
+            catch (Exception ex) { Warn("pit-profile-font-text", ex); }
+        }
+
+        private static void AfterBuildOverlayText(GameObject __result)
+        {
+            try { if (__result != null) Track(__result.GetComponent<TMP_Text>()); }
+            catch (Exception ex) { Warn("pit-builds-font-text", ex); }
+        }
+
+        private static void AfterShowRenameOverlay()
+        {
+            try
+            {
+                var root = renameOverlayRootProperty?.GetValue(null, null) as GameObject;
+                if (root == null || !string.Equals(root.name, "pitFireTeam_RenameOverlay", StringComparison.Ordinal)) return;
+                foreach (var label in root.GetComponentsInChildren<TMP_Text>(true)) Track(label);
+            }
+            catch (Exception ex) { Warn("pit-profile-font-rename", ex); }
         }
 
         private static void AfterCreateText(GameObject __result)

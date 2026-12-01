@@ -42,11 +42,15 @@ namespace SPT.ModKoreanAddon
                 ["com.manimal.terminal"] = "com.manimal.terminal",
                 ["com.vinihns.makeshotgunsgreatagain"] = "source3.make_shotguns_great_again",
                 ["jrs.hideoutinteriors"] = "jrs.hideoutinteriors",
+                ["jrs.hideoutextensions"] = "jrs.hideoutextensions",
                 ["com.kennerz.paphideoutmodule"] = "com.kennerz.paphideoutmodule",
                 ["com.kennerz.raygun"] = "com.kennerz.raygun",
                 ["com.kennerz.thundergun"] = "com.kennerz.thundergun",
                 ["jrs.k9companion"] = "jrs.k9companion",
-                ["com.minesettimi.territories"] = "com.minesettimi.territories"
+                ["com.minesettimi.territories"] = "com.minesettimi.territories",
+                ["com.harmonyzt.winteroutbreak"] = "com.harmonyzt.winteroutbreak",
+                ["com.nicotine.client"] = "Nicotine",
+                ["com.hawks.ronshields.client"] = "com.hawks.ronshields"
             };
 
         private static readonly Dictionary<Assembly, string> ProfileByAssembly =

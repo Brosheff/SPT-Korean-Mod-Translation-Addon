@@ -1,0 +1,64 @@
+
+$ python -B docs/tools/test_improved_tab_r001.py --original /mnt/data/Improved-Tab-UI-1.0.0.zip
+PASS: source version/GUID, 18 exact section+key/display/description pairs, 4 categories
+PASS: no fixed entry rewritten from dynamic TabSettings keys; display-only data, original source untouched
+LIMIT: this is static source/profile verification, NOT the actual C# loader/F12 UI or game runtime
+EXIT_CODE=0
+
+$ python -B docs/tools/test_improved_tab_r002.py --original /mnt/data/Improved-Tab-UI-1.0.0.zip
+PASS: original TabSettings.Bind/Label/Rename and InventoryTabs IDs matched to 2 config-ui dynamic rules
+PASS: static C# scoped GUID/section/description/tab ID/suffix guards, exact-entry priority, runtime contracts declared
+LIMIT: C# contract tests are not executed by this Python test; F12 UI/game behavior unverified
+EXIT_CODE=0
+
+$ python -B docs/tools/test_improved_tab_r003.py --original /mnt/data/Improved-Tab-UI-1.0.0.zip
+PASS: original 1.0.0 GUID, 15 en/kr native strings, kr-en fallback, language listener
+PASS: original title create/refresh and exact live UI label path
+PASS: R003 version/GUID/method guards, native catalog reuse, scoped three postfixes, unpatch
+PASS: R003 exact title profile, loader contract declared, R001/R002 F12 preservation
+LIMIT: static-only; C# compile, Harmony execution, Unity TMP and SPT in-game unverified
+EXIT_CODE=0
+
+$ python -B build/validate_translations.py
+OK: 153 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 29892
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 308
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 46
+small_ui: 6127
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+EXIT_CODE=0
+
+$ python -B build/verify_release.py source
+OK: runtime source/F12 checks
+EXIT_CODE=0
+
+$ python -B docs/tools/verify_workflow.py documents
+OK: GPT document layout
+EXIT_CODE=0
+dotnet SDK unavailable

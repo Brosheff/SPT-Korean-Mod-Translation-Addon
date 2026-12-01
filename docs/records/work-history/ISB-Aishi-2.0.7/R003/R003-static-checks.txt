@@ -1,0 +1,64 @@
+=== R001 clothing original-versus-profile regression ===
+OK: six injected errors rejected
+OK: 307 clothing suites, 921 locale keys; Chaos 6 suites/18 keys
+OK: source/installation alignment and source/translation/name-link checks
+NOT RUN: WTT live registration, SPT merge, UI and DLL build
+=== R002 preset original-versus-profile regression ===
+REJECTED deliberate defect: obsolete MultiCam source
+REJECTED deliberate defect: new item source mismatch
+REJECTED deliberate defect: translation mismatch
+REJECTED deliberate defect: wrong display type
+REJECTED deliberate defect: missing new locale row
+REJECTED deliberate defect: existing item translation mutation
+OK R002: installed/source files match; unique preset IDs=403; profile locale rows=5611; 6 new + 1 corrected; 3 source-collision candidates preserved; static only
+=== R003 direct UI source-route/negative regression ===
+REJECTED deliberate defect: suffix whitespace removed :: aishi.hammerhead.charged_suffix
+REJECTED deliberate defect: missing tape label :: Wrong new UI row count
+REJECTED deliberate defect: wrong color mapping :: aishi.tape.color.blue
+REJECTED deliberate defect: existing wardrobe UI corruption :: Existing UI rows modified or moved
+REJECTED deliberate defect: missing charged hook :: 
+REJECTED deliberate defect: incorrect tape picker option signature :: 
+REJECTED deliberate defect: language guard removed :: 
+REJECTED deliberate defect: mutate color selection :: 
+OK R003: 11 exact small_ui rows + 2 exact literal owners; color choices 35 families x 9; wardrobe code preserved; all prior R002 rows preserved; static only
+=== source and F12 ===
+OK: runtime source/F12 checks
+=== localization profile validation ===
+OK: 160 profiles
+ammo_ui: 9
+casino_war_ui: 71
+coti_dpad: 11
+custom_ui: 4
+decor_names: 4
+dependency_errors: 7
+dialogs: 27
+equipment_placements: 31
+error_screens: 4
+external_ui_literals: 2
+horse_racing_ui: 76
+interactions: 18
+locale: 30168
+locale_additions: 7
+locale_clone_suffix: 21
+locale_source_fallback: 219
+map_content: 559
+mercy_debug_ui: 90
+notification_terms: 91
+notifications: 308
+npc_messages: 347
+raygun_ui: 25
+reference_only: 20
+scenario_ui: 550
+server_errors: 2
+server_messages: 46
+small_ui: 6631
+stats_ui: 3
+thundergun_ui: 26
+ui_literals: 95
+x2_description: 1
+=== locale integrity ===
+PASS: explicit capacity consistency and identical-source translation uniqueness (static check only)
+=== docs ===
+OK: GPT document layout
+=== supported list ===
+Support list regenerated with mod_version metadata: 256 lines.
