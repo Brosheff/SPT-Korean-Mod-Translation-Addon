@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.choochoo.tradermodding",
   "plugin_name": "ChooChoo-TraderModding-master",
-  "mod_version": "2.1.2",
+  "mod_version": "2.2.0",
   "_note": "SPT 4.1.6 F12 Configuration Manager display-only Korean translation. Config keys and saved values are not modified.",
   "categories": [
     {
@@ -56,12 +56,74 @@
     },
     {
       "section": "1. General",
+      "key": "First stat when holding Alt",
+      "source_display_name": "First stat when holding Alt",
+      "source_description": "Stat shown the first time Alt is pressed after starting the game, afterwards the last used one",
+      "translation_display_name": "Alt 비교 시 첫 능력치",
+      "translation_description": "게임을 실행한 뒤 Alt 키를 처음 눌렀을 때 표시할 능력치를 선택합니다. 이후에는 마지막으로 사용한 능력치가 표시됩니다.",
+      "values": [
+        {
+          "source": "Recoil",
+          "translation": "반동"
+        },
+        {
+          "source": "Ergonomics",
+          "translation": "인체공학"
+        },
+        {
+          "source": "Weight",
+          "translation": "무게"
+        }
+      ]
+    },
+    {
+      "section": "1. General",
+      "key": "Hold Alt to compare stats",
+      "source_display_name": "Hold Alt to compare stats",
+      "source_description": "While Alt is held, every part in the open dropdown shows how much it changes recoil, ergo or weight compared to the part on the gun, and the dropdown is sorted best first. Alt + mouse wheel switches the stat. Releasing Alt hides the stats, the order stays until the dropdown closes",
+      "translation_display_name": "Alt 키로 능력치 비교",
+      "translation_description": "Alt 키를 누르면 열린 부품 목록의 각 부품에 현재 무기에 장착된 부품 대비 반동·인체공학·무게 변화량이 표시되고, 성능이 좋은 순서로 정렬됩니다. Alt+마우스 휠로 비교 능력치를 바꿀 수 있습니다. Alt 키를 놓으면 수치가 사라지지만 목록을 닫을 때까지 정렬 순서는 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Mouse wheel zoom",
+      "source_display_name": "Mouse wheel zoom",
+      "source_description": "Zoom the weapon with the mouse wheel. Turn off if another mod (f.e. UI Fixes) already does it",
+      "translation_display_name": "마우스 휠로 무기 확대·축소",
+      "translation_description": "마우스 휠로 무기를 확대하거나 축소합니다. 다른 모드(예: UI Fixes)가 이미 이 기능을 제공한다면 끄십시오.",
+      "values": []
+    },
+    {
+      "section": "1. General",
       "key": "Show attached items (Not buyable)",
       "source_display_name": "Show attached items (Not buyable)",
       "source_description": "Show items that are already attached to other weapons, but not currently purchasable from traders",
       "translation_display_name": "다른 무기에 부착된 비구매 가능 부품 표시",
       "translation_description": "다른 무기에 이미 부착되어 있지만 현재 상인에게서 구매할 수 없는 부품도 목록에 표시합니다.",
       "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Sort mods by",
+      "source_display_name": "Sort mods by",
+      "source_description": "Order of the mod dropdowns when they open: the game's own order, by name, or cheapest first. To sort by recoil / ergo / weight, hold Alt in an open dropdown",
+      "translation_display_name": "부품 정렬 기준",
+      "translation_description": "부품 목록을 열 때 게임 기본 순서, 이름순 또는 저렴한 가격순으로 정렬합니다. 열린 목록에서 Alt 키를 누르면 반동·인체공학·무게 기준으로도 정렬할 수 있습니다.",
+      "values": [
+        {
+          "source": "Game",
+          "translation": "게임 기본 순서"
+        },
+        {
+          "source": "Name",
+          "translation": "이름순"
+        },
+        {
+          "source": "Price",
+          "translation": "가격순"
+        }
+      ]
     },
     {
       "section": "2. Price Tags",
@@ -76,9 +138,9 @@
       "section": "2. Price Tags",
       "key": "Price tags on current weapon",
       "source_display_name": "Price tags on current weapon",
-      "source_description": "Also show trader price tags of mods that are already on the weapon you are currently modding (Default off, looks cleaner to me)",
+      "source_description": "Also show price tags on the parts of the build you already have (on the weapon, or loose in the stash). Off = only parts that get bought have a price, same as the build cost",
       "translation_display_name": "현재 무기에 장착된 부품에도 가격 표시",
-      "translation_description": "현재 편집 중인 무기에 이미 붙어 있는 부품에도 상인 가격표를 표시합니다. 기본값은 꺼짐입니다.",
+      "translation_description": "무기에 장착되어 있거나 보관함에 따로 있는 조립 부품에도 가격표를 표시합니다. 끄면 조립 비용 계산과 마찬가지로 추가 구매할 부품에만 가격이 표시됩니다.",
       "values": []
     },
     {
@@ -100,12 +162,48 @@
       "values": []
     },
     {
+      "section": "2. Price Tags",
+      "key": "Use trader barters",
+      "source_display_name": "Use trader barters",
+      "source_description": "Parts that no trader sells for money show their item barter instead (blue tag, dimmed if your stash can't pay it). They count as trader items in the trader only view.",
+      "translation_display_name": "상인 물물교환 제안 이용",
+      "translation_description": "상인이 화폐로 판매하지 않는 부품에는 물물교환 제안을 표시합니다. 파란색 가격표로 표시되며, 보관함에 필요한 재료가 부족하면 흐리게 나타납니다. 상인 판매품 전용 보기에서는 해당 부품도 상인 판매품으로 취급합니다.",
+      "values": []
+    },
+    {
       "section": "3. Build Cost",
       "key": "Build cost font size",
       "source_display_name": "Build cost font size",
       "source_description": "Font size for the build cost panel",
       "translation_display_name": "총 조립 비용 글꼴 크기",
       "translation_description": "총 조립 비용 글꼴 크기 값을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Build Cost",
+      "key": "Quick buy also assembles",
+      "source_display_name": "Quick buy also assembles",
+      "source_description": "Quick buy assembles the weapon right after buying, Shift + click only buys. When off it's the other way around.",
+      "translation_display_name": "빠른 구매 후 자동 조립",
+      "translation_description": "빠른 구매 직후 무기를 조립합니다. Shift 키를 누른 채 클릭하면 구매만 합니다. 이 설정을 끄면 두 동작이 반대로 바뀝니다.",
+      "values": []
+    },
+    {
+      "section": "3. Build Cost",
+      "key": "Quick buy barters",
+      "source_display_name": "Quick buy barters",
+      "source_description": "Quick buy trades the required items for barter parts. Only uses loose items from your stash, never weapon parts, weapons, locked items or items with stuff in them. The build cost panel lists what gets traded away.",
+      "translation_display_name": "물물교환 부품 빠른 구매",
+      "translation_description": "빠른 구매 시 필요한 아이템을 교환하여 물물교환 부품을 획득합니다. 보관함에 따로 있는 아이템만 사용하며, 무기 부품·무기·잠긴 아이템·내용물이 들어 있는 아이템은 사용하지 않습니다. 조립 비용 패널에 교환할 아이템이 표시됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Build Cost",
+      "key": "Quick buy flea items",
+      "source_display_name": "Quick buy flea items",
+      "source_description": "Parts no trader sells get bought from the cheapest flea offer and count towards the build cost. Needs 'Show flea price tags' and flea access.",
+      "translation_display_name": "플리마켓 부품 빠른 구매",
+      "translation_description": "상인이 판매하지 않는 부품을 플리마켓의 최저가 제안에서 구매하며, 구매 금액을 조립 비용에 포함합니다. 플리마켓 가격표 표시 설정과 플리마켓 이용 권한이 필요합니다.",
       "values": []
     },
     {

@@ -1,0 +1,1302 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "BodyCamera",
+  "plugin_name": "BodyCamera",
+  "mod_version": "1.1.0",
+  "_note": "BodyCamera 1.1.0 F12: all 135 source registrations, 10 categories and 8 enum labels matched against source. The BetterBepInEx 1.0.4 F12 model hook now permits BodyCamera hidden-group row translation, retaining the original hidden group heading and settings state. This is source-level connectivity only: actual BetterBepInEx runtime version, C# compilation and in-game F12 display/language switching are unverified. BodyCamera F8 translation profile and the Text/TextW/Style hook now target 1.1.0 with 416 source-aligned rules. Both F8 and F12 still require compilation, installation and in-game verification; the installed BetterBepInEx version is unknown.",
+  "categories": [
+    {
+      "source": "1. General",
+      "translation": "일반"
+    },
+    {
+      "source": "2. Camera Position",
+      "translation": "카메라 위치"
+    },
+    {
+      "source": "3. Camera Rotation",
+      "translation": "카메라 회전"
+    },
+    {
+      "source": "4. Camera Motion",
+      "translation": "카메라 움직임"
+    },
+    {
+      "source": "5. Weapon",
+      "translation": "무기"
+    },
+    {
+      "source": "6. Overlay",
+      "translation": "오버레이"
+    },
+    {
+      "source": "7. Lens",
+      "translation": "렌즈"
+    },
+    {
+      "source": "8. Sounds",
+      "translation": "소리"
+    },
+    {
+      "source": "9. Body",
+      "translation": "신체"
+    },
+    {
+      "source": "99. Debug",
+      "translation": "디버그"
+    }
+  ],
+  "entries": [
+    {
+      "section": "1. General",
+      "key": "Toggle Animation",
+      "source_display_name": "Toggle Animation",
+      "source_description": "A hand adjusts the camera when BodyCam is turned on or off.",
+      "translation_display_name": "바디캠 조작 애니메이션",
+      "translation_description": "바디캠을 켜거나 끌 때 손으로 카메라를 조정하는 애니메이션을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Toggle Animation Strength",
+      "source_display_name": "Toggle Animation Strength",
+      "source_description": "Strength of the camera jolt in that animation.",
+      "translation_display_name": "바디캠 조작 흔들림 강도",
+      "translation_description": "바디캠 조작 애니메이션 중 카메라가 순간적으로 흔들리는 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Toggle Tilt Up",
+      "source_display_name": "Toggle Tilt Up",
+      "source_description": "How far the camera is lifted during that animation (degrees).",
+      "translation_display_name": "바디캠 조작 시 위로 들기",
+      "translation_description": "바디캠 조작 애니메이션 중 카메라를 위로 들어 올리는 각도를 설정합니다(도).",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Toggle Hand",
+      "source_display_name": "Toggle Hand",
+      "source_description": "Left hand reaches to the camera in that animation (experimental).",
+      "translation_display_name": "바디캠 조작 손동작",
+      "translation_description": "바디캠 조작 애니메이션에서 왼손이 카메라에 닿도록 합니다. 실험적 기능입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Random Readjust",
+      "source_display_name": "Random Readjust",
+      "source_description": "Now and then a hand adjusts the camera (not in a fight, not with busy hands).",
+      "translation_display_name": "불규칙한 바디캠 재조정",
+      "translation_description": "가끔 손으로 바디캠을 다시 조정합니다. 교전 중이거나 손이 다른 작업으로 바쁠 때는 작동하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Weapon Camera Key",
+      "source_display_name": "Weapon Camera Key",
+      "source_description": "Key that switches the camera on the end of the barrel, looking back at you.",
+      "translation_display_name": "총구 카메라 전환 키",
+      "translation_description": "총구 끝에서 플레이어를 향해 뒤를 보는 카메라로 전환하는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Menu Key",
+      "source_display_name": "Menu Key",
+      "source_description": "Opens and closes the BodyCamera menu.",
+      "translation_display_name": "바디캠 메뉴 키",
+      "translation_description": "BodyCamera 메뉴를 열거나 닫는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Menu Color",
+      "source_display_name": "Menu Color",
+      "source_description": "Accent colour of the BodyCamera menu.",
+      "translation_display_name": "메뉴 강조색",
+      "translation_description": "BodyCamera 메뉴의 강조색을 설정합니다.",
+      "values": [
+        {
+          "source": "Red",
+          "translation": "빨강"
+        },
+        {
+          "source": "Yellow",
+          "translation": "노랑"
+        },
+        {
+          "source": "Green",
+          "translation": "초록"
+        }
+      ]
+    },
+    {
+      "section": "1. General",
+      "key": "Menu Language",
+      "source_display_name": "Menu Language",
+      "source_description": "Menu language (switched in the menu header).",
+      "translation_display_name": "메뉴 언어",
+      "translation_description": "메뉴에 표시할 언어를 선택합니다. 메뉴 상단에서도 변경할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Menu Position X",
+      "source_display_name": "Menu Position X",
+      "source_description": "Menu position on the screen (drag the menu by its header).",
+      "translation_display_name": "메뉴 가로 위치",
+      "translation_description": "화면에서 메뉴의 가로 위치를 설정합니다. 메뉴 상단을 끌어 이동할 수도 있습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Menu Position Y",
+      "source_display_name": "Menu Position Y",
+      "source_description": "Menu position on the screen (drag the menu by its header).",
+      "translation_display_name": "메뉴 세로 위치",
+      "translation_description": "화면에서 메뉴의 세로 위치를 설정합니다. 메뉴 상단을 끌어 이동할 수도 있습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 1 Key",
+      "source_display_name": "Profile 1 Key",
+      "source_description": "Key that loads profile 1.",
+      "translation_display_name": "프로필 1 불러오기 키",
+      "translation_description": "저장된 프로필 1번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 2 Key",
+      "source_display_name": "Profile 2 Key",
+      "source_description": "Key that loads profile 2.",
+      "translation_display_name": "프로필 2 불러오기 키",
+      "translation_description": "저장된 프로필 2번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 3 Key",
+      "source_display_name": "Profile 3 Key",
+      "source_description": "Key that loads profile 3.",
+      "translation_display_name": "프로필 3 불러오기 키",
+      "translation_description": "저장된 프로필 3번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 4 Key",
+      "source_display_name": "Profile 4 Key",
+      "source_description": "Key that loads profile 4.",
+      "translation_display_name": "프로필 4 불러오기 키",
+      "translation_description": "저장된 프로필 4번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 5 Key",
+      "source_display_name": "Profile 5 Key",
+      "source_description": "Key that loads profile 5.",
+      "translation_display_name": "프로필 5 불러오기 키",
+      "translation_description": "저장된 프로필 5번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 6 Key",
+      "source_display_name": "Profile 6 Key",
+      "source_description": "Key that loads profile 6.",
+      "translation_display_name": "프로필 6 불러오기 키",
+      "translation_description": "저장된 프로필 6번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 7 Key",
+      "source_display_name": "Profile 7 Key",
+      "source_description": "Key that loads profile 7.",
+      "translation_display_name": "프로필 7 불러오기 키",
+      "translation_description": "저장된 프로필 7번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 8 Key",
+      "source_display_name": "Profile 8 Key",
+      "source_description": "Key that loads profile 8.",
+      "translation_display_name": "프로필 8 불러오기 키",
+      "translation_description": "저장된 프로필 8번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 9 Key",
+      "source_display_name": "Profile 9 Key",
+      "source_description": "Key that loads profile 9.",
+      "translation_display_name": "프로필 9 불러오기 키",
+      "translation_description": "저장된 프로필 9번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Profile 10 Key",
+      "source_display_name": "Profile 10 Key",
+      "source_description": "Key that loads profile 10.",
+      "translation_display_name": "프로필 10 불러오기 키",
+      "translation_description": "저장된 프로필 10번을 불러오는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Turns the body camera on or off.",
+      "translation_display_name": "바디캠 활성화",
+      "translation_description": "바디캠 기능을 켜거나 끕니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Toggle Key",
+      "source_display_name": "Toggle Key",
+      "source_description": "Key that turns BodyCam on or off.",
+      "translation_display_name": "바디캠 전환 키",
+      "translation_description": "바디캠 기능을 켜거나 끄는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Third Person Key",
+      "source_display_name": "Third Person Key",
+      "source_description": "Key that switches the third person camera.",
+      "translation_display_name": "3인칭 시점 전환 키",
+      "translation_description": "3인칭 카메라로 전환하는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Offset X",
+      "source_display_name": "Offset X",
+      "source_description": "Camera position left / right from the chest (m).",
+      "translation_display_name": "카메라 가로 위치",
+      "translation_description": "가슴을 기준으로 카메라를 좌우로 배치하는 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Offset Y",
+      "source_display_name": "Offset Y",
+      "source_description": "Camera position up / down from the chest (m).",
+      "translation_display_name": "카메라 높이",
+      "translation_description": "가슴을 기준으로 카메라를 위아래로 배치하는 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Offset Z",
+      "source_display_name": "Offset Z",
+      "source_description": "Camera position forward / back from the chest (m).",
+      "translation_display_name": "카메라 앞뒤 위치",
+      "translation_description": "가슴을 기준으로 카메라를 앞뒤로 배치하는 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Pistol Offset X",
+      "source_display_name": "Pistol Offset X",
+      "source_description": "Camera left / right with a pistol or revolver (m).",
+      "translation_display_name": "권총 카메라 가로 위치",
+      "translation_description": "권총이나 리볼버를 들었을 때 카메라의 좌우 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Pistol Offset Y",
+      "source_display_name": "Pistol Offset Y",
+      "source_description": "Camera up / down with a pistol or revolver (m).",
+      "translation_display_name": "권총 카메라 높이",
+      "translation_description": "권총이나 리볼버를 들었을 때 카메라의 위아래 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Pistol Offset Z",
+      "source_display_name": "Pistol Offset Z",
+      "source_description": "Camera forward / back with a pistol or revolver (m).",
+      "translation_display_name": "권총 카메라 앞뒤 위치",
+      "translation_description": "권총이나 리볼버를 들었을 때 카메라의 앞뒤 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Hip Aim Offset Up",
+      "source_display_name": "Hip Aim Offset Up",
+      "source_description": "Tilts the camera up / down relative to the gun, not while aiming.",
+      "translation_display_name": "비조준 시 카메라 상하 각도",
+      "translation_description": "조준하지 않을 때 총기를 기준으로 카메라가 위아래로 기울어지는 각도를 조정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Hip Aim Offset Side",
+      "source_display_name": "Hip Aim Offset Side",
+      "source_description": "Turns the camera left / right relative to the gun, not while aiming.",
+      "translation_display_name": "비조준 시 카메라 좌우 각도",
+      "translation_description": "조준하지 않을 때 총기를 기준으로 카메라가 좌우로 돌아가는 각도를 조정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Hip Aim Offset Roll",
+      "source_display_name": "Hip Aim Offset Roll",
+      "source_description": "Tips the picture round to the left / right (+ = clockwise), not while aiming.",
+      "translation_display_name": "비조준 시 카메라 좌우 기울기",
+      "translation_description": "조준하지 않을 때 화면의 좌우 기울기를 조정합니다. 양수는 시계 방향으로 기울어집니다.",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Third Person X",
+      "source_display_name": "Third Person X",
+      "source_description": "Third person: camera left / right (m).",
+      "translation_display_name": "3인칭 카메라 가로 위치",
+      "translation_description": "3인칭 시점에서 카메라의 좌우 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Third Person Y",
+      "source_display_name": "Third Person Y",
+      "source_description": "Third person: camera up / down (m).",
+      "translation_display_name": "3인칭 카메라 높이",
+      "translation_description": "3인칭 시점에서 카메라의 위아래 위치를 설정합니다(m).",
+      "values": []
+    },
+    {
+      "section": "2. Camera Position",
+      "key": "Third Person Z",
+      "source_display_name": "Third Person Z",
+      "source_description": "Third person: camera forward / back (m, behind = minus).",
+      "translation_display_name": "3인칭 카메라 앞뒤 위치",
+      "translation_description": "3인칭 시점에서 카메라의 앞뒤 위치를 설정합니다(m). 음수는 뒤쪽입니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Keep Camera Rotation",
+      "source_display_name": "Keep Camera Rotation",
+      "source_description": "On: chest camera that follows the body with inertia. Off: at Tarkov's camera, inertia stays.",
+      "translation_display_name": "몸통 추적 카메라 회전 유지",
+      "translation_description": "켜면 가슴 카메라가 관성을 두고 몸통의 움직임을 따라 회전합니다. 끄면 타르코프 기본 카메라 위치에서 관성 효과만 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Rotation Inertia",
+      "source_display_name": "Rotation Inertia",
+      "source_description": "How quickly the camera follows body and mouse rotation.",
+      "translation_display_name": "카메라 회전 관성",
+      "translation_description": "몸통과 마우스의 회전을 카메라가 얼마나 빠르게 따라갈지 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Dead Zone Mode",
+      "source_display_name": "Dead Zone Mode",
+      "source_description": "Off, Camera (the aim moves, the camera stays) or Weapon (the camera moves, the gun stays).",
+      "translation_display_name": "데드존 방식",
+      "translation_description": "꺼짐, 카메라(조준 방향만 움직이고 카메라는 고정), 무기(카메라만 움직이고 총기는 고정) 중 선택합니다.",
+      "values": [
+        {
+          "source": "Off",
+          "translation": "꺼짐"
+        },
+        {
+          "source": "Camera",
+          "translation": "카메라"
+        },
+        {
+          "source": "Weapon",
+          "translation": "무기"
+        }
+      ]
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Camera Dead Zone",
+      "source_display_name": "Camera Dead Zone",
+      "source_description": "Angle the aim moves before the camera follows (degrees).",
+      "translation_display_name": "카메라 데드존",
+      "translation_description": "카메라가 따라 회전하기 전에 조준 방향만 움직일 수 있는 각도를 설정합니다(도).",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Weapon Dead Zone",
+      "source_display_name": "Weapon Dead Zone",
+      "source_description": "Angle the camera turns before the gun follows (degrees, hip only).",
+      "translation_display_name": "무기 데드존",
+      "translation_description": "총기가 따라 회전하기 전에 카메라만 움직일 수 있는 각도를 설정합니다(도). 비조준 상태에서만 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Weapon Inertia Hip",
+      "source_display_name": "Weapon Inertia Hip",
+      "source_description": "Weapon swing when you turn, from the hip.",
+      "translation_display_name": "비조준 무기 회전 관성",
+      "translation_description": "조준하지 않은 상태에서 방향을 바꿀 때 총기가 흔들리는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Weapon Inertia ADS",
+      "source_display_name": "Weapon Inertia ADS",
+      "source_description": "Weapon swing when you turn, while aiming.",
+      "translation_display_name": "조준 중 무기 회전 관성",
+      "translation_description": "조준한 상태에서 방향을 바꿀 때 총기가 흔들리는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Weapon Inertia Pistol Hip",
+      "source_display_name": "Weapon Inertia Pistol Hip",
+      "source_description": "Pistol swing when you turn, from the hip.",
+      "translation_display_name": "비조준 권총 회전 관성",
+      "translation_description": "권총을 조준하지 않은 상태에서 방향을 바꿀 때 총기가 흔들리는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Weapon Inertia Pistol ADS",
+      "source_display_name": "Weapon Inertia Pistol ADS",
+      "source_description": "Pistol swing when you turn, while aiming.",
+      "translation_display_name": "조준 중 권총 회전 관성",
+      "translation_description": "권총을 조준한 상태에서 방향을 바꿀 때 총기가 흔들리는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Camera Look Down Limit",
+      "source_display_name": "Camera Look Down Limit",
+      "source_description": "How far down the chest camera can look.",
+      "translation_display_name": "카메라 아래 보기 제한",
+      "translation_description": "가슴 카메라가 아래쪽으로 내려다볼 수 있는 최대 범위를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Camera Rotation",
+      "key": "Lean Roll Strength",
+      "source_display_name": "Lean Roll Strength",
+      "source_description": "Camera tilt when leaning with Q / E.",
+      "translation_display_name": "기울여 보기 시 카메라 기울기",
+      "translation_description": "Q/E 키로 몸을 기울일 때 카메라가 함께 기울어지는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Vibration",
+      "source_display_name": "Vibration",
+      "source_description": "Strength of the fine camera vibration while moving.",
+      "translation_display_name": "이동 중 미세 진동",
+      "translation_description": "이동할 때 발생하는 카메라의 미세한 진동 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Vibration Smoothing",
+      "source_display_name": "Vibration Smoothing",
+      "source_description": "Softens the vibration only.",
+      "translation_display_name": "미세 진동 완화",
+      "translation_description": "카메라의 미세 진동만 부드럽게 완화합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Camera Shake Multiplier",
+      "source_display_name": "Camera Shake Multiplier",
+      "source_description": "Overall strength of the walk / run camera motion.",
+      "translation_display_name": "이동 중 카메라 움직임 배율",
+      "translation_description": "걷거나 달릴 때 발생하는 카메라 움직임의 전체 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Motion Smoothing",
+      "source_display_name": "Motion Smoothing",
+      "source_description": "Softens the walk / run motion (nod, sway, rocking, tilt): 0 = as is, higher = softer.",
+      "translation_display_name": "이동 움직임 완화",
+      "translation_description": "걷기·달리기 중 카메라의 끄덕임, 흔들림, 좌우 요동과 기울기를 부드럽게 합니다. 0은 원래 움직임이며 값이 클수록 부드러워집니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Step Nod",
+      "source_display_name": "Step Nod",
+      "source_description": "The view nods with every step.",
+      "translation_display_name": "걸음에 따른 끄덕임",
+      "translation_description": "걸음을 내디딜 때마다 화면이 위아래로 끄덕이는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "ADS Step Nod",
+      "source_display_name": "ADS Step Nod",
+      "source_description": "The view nods with every step while aiming.",
+      "translation_display_name": "조준 중 걸음 끄덕임",
+      "translation_description": "조준한 채 걸을 때 걸음마다 화면이 위아래로 끄덕이는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Random Sway",
+      "source_display_name": "Random Sway",
+      "source_description": "Small uneven wandering of the view while you move.",
+      "translation_display_name": "이동 중 불규칙한 흔들림",
+      "translation_description": "이동 중 화면이 작고 불규칙하게 흔들리는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Idle Shake",
+      "source_display_name": "Idle Shake",
+      "source_description": "Small camera shake while you stand still (0 = off).",
+      "translation_display_name": "정지 중 카메라 흔들림",
+      "translation_description": "가만히 서 있을 때 발생하는 미세한 카메라 흔들림을 설정합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Idle Shake In Motion",
+      "source_display_name": "Idle Shake In Motion",
+      "source_description": "Idle Shake keeps going while you move.",
+      "translation_display_name": "이동 중에도 정지 흔들림 적용",
+      "translation_description": "이동 중에도 정지 상태의 카메라 흔들림 효과를 유지합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Step Roll Strength",
+      "source_display_name": "Step Roll Strength",
+      "source_description": "The camera rocks left / right on every step.",
+      "translation_display_name": "걸음에 따른 좌우 요동",
+      "translation_description": "걸음을 내디딜 때마다 카메라가 좌우로 기울어지는 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Turn Roll",
+      "source_display_name": "Turn Roll",
+      "source_description": "The picture tips outward when you turn.",
+      "translation_display_name": "회전 시 화면 기울기",
+      "translation_description": "방향을 바꿀 때 화면이 회전 바깥쪽으로 기울어지는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Body Tilt Strength",
+      "source_display_name": "Body Tilt Strength",
+      "source_description": "Camera leans with your movement: forward, sideways, into turns.",
+      "translation_display_name": "몸 움직임에 따른 카메라 기울기",
+      "translation_description": "전진, 좌우 이동 및 방향 전환에 따라 카메라가 기울어지는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Shot Reaction 1",
+      "source_display_name": "Shot Reaction 1",
+      "source_description": "Camera reaction to every shot.",
+      "translation_display_name": "사격 반응 1",
+      "translation_description": "발사할 때마다 발생하는 카메라의 반응 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Shot Reaction 2",
+      "source_display_name": "Shot Reaction 2",
+      "source_description": "Camera reaction to every shot.",
+      "translation_display_name": "사격 반응 2",
+      "translation_description": "발사할 때마다 발생하는 카메라의 반응 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Hit Impact",
+      "source_display_name": "Hit Impact",
+      "source_description": "Camera jolt when you are hit (0 = off).",
+      "translation_display_name": "피격 시 카메라 충격",
+      "translation_description": "피격 시 카메라가 순간적으로 흔들리는 강도를 설정합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Explosion Impact",
+      "source_display_name": "Explosion Impact",
+      "source_description": "Camera shake from explosions, weaker with distance up to 50 m (0 = off).",
+      "translation_display_name": "폭발 시 카메라 충격",
+      "translation_description": "폭발로 발생하는 카메라 흔들림을 설정합니다. 최대 50m까지 거리가 멀수록 약해지며, 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "4. Camera Motion",
+      "key": "Fall Impact",
+      "source_display_name": "Fall Impact",
+      "source_description": "Camera shake when you land from a height, from 0.5 m, full at 3 m (0 = off).",
+      "translation_display_name": "착지 시 카메라 충격",
+      "translation_description": "높은 곳에서 착지할 때 발생하는 카메라 흔들림을 설정합니다. 낙하 높이 0.5m부터 적용되고 3m에서 최대 강도에 도달합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Handling Camera",
+      "source_display_name": "Handling Camera",
+      "source_description": "Camera follows the hands when reloading, inspecting and checking (0 = off).",
+      "translation_display_name": "무기 조작 시 카메라 추적",
+      "translation_description": "재장전, 무기 살펴보기, 상태 확인 중 손의 움직임을 카메라가 따라갑니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Mag Check Look",
+      "source_display_name": "Mag Check Look",
+      "source_description": "On a magazine check the camera turns to the top of the magazine (0 = off, 1 = centred).",
+      "translation_display_name": "탄창 확인 시 시선 이동",
+      "translation_description": "탄창을 확인할 때 카메라가 탄창 위쪽을 향하도록 움직입니다. 0은 끔, 1은 중앙 정렬입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Idle Motion",
+      "source_display_name": "Idle Motion",
+      "source_description": "Weapon breathing while standing.",
+      "translation_display_name": "정지 중 무기 호흡 움직임",
+      "translation_description": "서 있을 때 호흡에 따라 무기가 움직이는 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Walk Motion",
+      "source_display_name": "Walk Motion",
+      "source_description": "Weapon motion while walking.",
+      "translation_display_name": "보행 중 무기 움직임",
+      "translation_description": "걸을 때 무기가 움직이는 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "ADS Idle Motion",
+      "source_display_name": "ADS Idle Motion",
+      "source_description": "Weapon breathing while aiming (off while holding breath).",
+      "translation_display_name": "조준 중 무기 호흡 움직임",
+      "translation_description": "조준 중 호흡에 따라 무기가 움직이는 강도를 설정합니다. 숨을 참는 동안에는 적용되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "ADS Walk Motion",
+      "source_display_name": "ADS Walk Motion",
+      "source_description": "Weapon motion while walking and aiming.",
+      "translation_display_name": "조준 보행 중 무기 움직임",
+      "translation_description": "조준한 상태로 걸을 때 무기가 움직이는 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Walk Slow",
+      "source_display_name": "Walk Slow",
+      "source_description": "Walk Motion at a slow walk.",
+      "translation_display_name": "느린 보행 무기 움직임 배율",
+      "translation_description": "천천히 걸을 때 적용되는 보행 중 무기 움직임의 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Walk Normal",
+      "source_display_name": "Walk Normal",
+      "source_description": "Walk Motion at a normal walk.",
+      "translation_display_name": "보통 보행 무기 움직임 배율",
+      "translation_description": "보통 속도로 걸을 때 적용되는 보행 중 무기 움직임의 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Walk Fast",
+      "source_display_name": "Walk Fast",
+      "source_description": "Walk Motion at a fast walk.",
+      "translation_display_name": "빠른 보행 무기 움직임 배율",
+      "translation_description": "빠르게 걸을 때 적용되는 보행 중 무기 움직임의 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Walk Sprint",
+      "source_display_name": "Walk Sprint",
+      "source_description": "Walk Motion while sprinting.",
+      "translation_display_name": "질주 중 무기 움직임 배율",
+      "translation_description": "질주할 때 적용되는 보행 중 무기 움직임의 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "ADS Walk Slow",
+      "source_display_name": "ADS Walk Slow",
+      "source_description": "ADS Walk Motion at a slow walk.",
+      "translation_display_name": "느린 조준 보행 무기 움직임 배율",
+      "translation_description": "조준한 채 천천히 걸을 때 적용되는 무기 움직임 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "ADS Walk Normal",
+      "source_display_name": "ADS Walk Normal",
+      "source_description": "ADS Walk Motion at a normal walk.",
+      "translation_display_name": "보통 조준 보행 무기 움직임 배율",
+      "translation_description": "조준한 채 보통 속도로 걸을 때 적용되는 무기 움직임 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "ADS Walk Fast",
+      "source_display_name": "ADS Walk Fast",
+      "source_description": "ADS Walk Motion at a fast walk.",
+      "translation_display_name": "빠른 조준 보행 무기 움직임 배율",
+      "translation_description": "조준한 채 빠르게 걸을 때 적용되는 무기 움직임 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Weapon Motion Spring",
+      "source_display_name": "Weapon Motion Spring",
+      "source_description": "Idle / Walk Motion through a spring: the gun lags and overshoots a little (0 = off).",
+      "translation_display_name": "무기 움직임 스프링 효과",
+      "translation_description": "정지 및 보행 중 무기 움직임에 스프링 효과를 적용하여 총기가 움직임을 조금 늦게 따라오고 관성으로 약간 더 움직이게 합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Corner Tilt",
+      "source_display_name": "Corner Tilt",
+      "source_description": "Weapon cant at corners and door frames, hip only; the camera stays level (degrees, 0 = off).",
+      "translation_display_name": "모서리에서 무기 기울기",
+      "translation_description": "모서리와 문틀 근처에서 조준하지 않은 총기만 기울어집니다. 카메라는 수평을 유지합니다. 단위는 도이며, 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Corner Tilt Speed",
+      "source_display_name": "Corner Tilt Speed",
+      "source_description": "How fast the gun tips at corners and straightens back.",
+      "translation_display_name": "모서리 무기 기울기 속도",
+      "translation_description": "모서리에서 총기가 기울어지고 원래 각도로 돌아오는 속도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Fire Raise",
+      "source_display_name": "Fire Raise",
+      "source_description": "A pistol rises a little with every shot from the hip (0 = off).",
+      "translation_display_name": "권총 비조준 발사 상승",
+      "translation_description": "조준하지 않고 권총을 발사할 때마다 총구가 조금씩 올라가는 정도를 설정합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Weapon",
+      "key": "Muzzle Shove",
+      "source_display_name": "Muzzle Shove",
+      "source_description": "From the hip: a bot up close in front gets a shove with the muzzle (1 HP).",
+      "translation_display_name": "총구로 근접 밀치기",
+      "translation_description": "조준하지 않은 상태에서 가까이 있는 전방의 봇을 총구로 밀칩니다. 체력 피해는 1입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Toggle Sound",
+      "source_display_name": "Toggle Sound",
+      "source_description": "Beep when BodyCam turns on, lower beep when it turns off.",
+      "translation_display_name": "바디캠 전환 알림음",
+      "translation_description": "바디캠을 켤 때 신호음이 울리고, 끌 때는 더 낮은 신호음이 울립니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Toggle Sound Volume",
+      "source_display_name": "Toggle Sound Volume",
+      "source_description": "Volume of the camera beep.",
+      "translation_display_name": "바디캠 전환 알림음 음량",
+      "translation_description": "바디캠 신호음의 음량을 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Show Mag Check Count",
+      "source_display_name": "Show Mag Check Count",
+      "source_description": "Exact rounds left next to the magazine when you check it.",
+      "translation_display_name": "탄창 확인 시 정확한 잔탄 표시",
+      "translation_description": "탄창을 확인할 때 탄창 옆에 남은 탄약 수를 정확하게 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Overlay Style",
+      "source_display_name": "Overlay Style",
+      "source_description": "Action cam v1: time, battery, REC, PLAY. Action cam v2: date, name, device line and icon.",
+      "translation_display_name": "오버레이 스타일",
+      "translation_description": "액션캠 v1은 시간·배터리·REC·PLAY를 표시합니다. 액션캠 v2는 날짜·이름·기기 정보 줄·아이콘을 표시합니다.",
+      "values": [
+        {
+          "source": "Action_cam_v1",
+          "translation": "액션캠 v1"
+        },
+        {
+          "source": "Action_cam_v2",
+          "translation": "액션캠 v2"
+        }
+      ]
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Overlay Enabled",
+      "source_display_name": "Overlay Enabled",
+      "source_description": "Overlay text (v1 / v2); the mag check count is a separate setting.",
+      "translation_display_name": "오버레이 표시",
+      "translation_description": "액션캠 v1 또는 v2의 오버레이 문구를 표시합니다. 탄창 잔탄 수 표시는 별도 설정입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Show Cam Connected",
+      "source_display_name": "Show Cam Connected",
+      "source_description": "CAM CONNECTED when the camera switches on, also with the overlay off.",
+      "translation_display_name": "카메라 연결 메시지 표시",
+      "translation_description": "카메라를 켤 때 CAM CONNECTED 메시지를 표시합니다. 오버레이를 꺼도 표시됩니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Overlay Name",
+      "source_display_name": "Overlay Name",
+      "source_description": "Name in the overlay. Empty: none (v1), your nickname (v2).",
+      "translation_display_name": "오버레이 이름",
+      "translation_description": "오버레이에 표시할 이름입니다. 비워 두면 v1에서는 표시하지 않고, v2에서는 플레이어 닉네임을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Device Text",
+      "source_display_name": "Device Text",
+      "source_description": "Device line of Action cam v2. Empty = none.",
+      "translation_display_name": "오버레이 기기 정보",
+      "translation_description": "액션캠 v2의 기기 정보 줄에 표시할 문구입니다. 비워 두면 표시하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Battery Drain",
+      "source_display_name": "Battery Drain",
+      "source_description": "Minutes of raid per battery bar.",
+      "translation_display_name": "배터리 칸당 소모 시간",
+      "translation_description": "레이드 중 배터리 표시가 한 칸 줄어드는 데 걸리는 시간입니다. 단위는 분입니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Use Raid Time",
+      "source_display_name": "Use Raid Time",
+      "source_description": "On: raid time of day. Off: real PC time.",
+      "translation_display_name": "레이드 시간 사용",
+      "translation_description": "켜면 레이드 내 시각을 표시하고, 끄면 실제 PC 시각을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Overlay Sound",
+      "source_display_name": "Overlay Sound",
+      "source_description": "Short beep when the overlay appears.",
+      "translation_display_name": "오버레이 표시 알림음",
+      "translation_description": "오버레이가 나타날 때 짧은 신호음이 울립니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Overlay Scale",
+      "source_display_name": "Overlay Scale",
+      "source_description": "Size of the overlay text and icons.",
+      "translation_display_name": "오버레이 크기",
+      "translation_description": "오버레이 문구와 아이콘의 크기를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Overlay",
+      "key": "Overlay Curve",
+      "source_display_name": "Overlay Curve",
+      "source_description": "Bends the overlay like the lens (needs Lens Effects).",
+      "translation_display_name": "오버레이 곡률",
+      "translation_description": "렌즈처럼 오버레이를 휘어 보이게 합니다. 렌즈 효과를 활성화해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Lens Effects",
+      "source_display_name": "Lens Effects",
+      "source_description": "Lens look: fisheye, vignette, dirt. Raid only.",
+      "translation_display_name": "렌즈 효과",
+      "translation_description": "어안 왜곡, 비네팅, 렌즈 오염 등 렌즈의 시각 효과를 적용합니다. 레이드 중에만 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Fisheye Horizontal",
+      "source_display_name": "Fisheye Horizontal",
+      "source_description": "Vertical lines bow out, more to the top and bottom (0 = off).",
+      "translation_display_name": "어안 왜곡: 가로 방향",
+      "translation_description": "세로선이 화면의 위쪽과 아래쪽에서 더 바깥으로 휘어지도록 합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Fisheye Vertical",
+      "source_display_name": "Fisheye Vertical",
+      "source_description": "Horizontal lines bow out, more to the left and right (0 = off).",
+      "translation_display_name": "어안 왜곡: 세로 방향",
+      "translation_description": "가로선이 화면의 왼쪽과 오른쪽에서 더 바깥으로 휘어지도록 합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Radial Blur",
+      "source_display_name": "Radial Blur",
+      "source_description": "The picture smears around the centre towards the edges (0 = off).",
+      "translation_display_name": "방사형 흐림 효과",
+      "translation_description": "화면 중앙에서 가장자리 방향으로 영상이 번져 보이게 합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Vignette Strength",
+      "source_display_name": "Vignette Strength",
+      "source_description": "Size of the image circle: higher = black reaches further in.",
+      "translation_display_name": "비네팅 강도",
+      "translation_description": "화면의 원형 영상 영역 크기를 조정합니다. 값이 높을수록 검은 테두리가 안쪽으로 더 깊게 들어옵니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Vignette Proportion",
+      "source_display_name": "Vignette Proportion",
+      "source_description": "Shape of the image circle: 0 = round, 1 = screen proportions (oval).",
+      "translation_display_name": "비네팅 형태 비율",
+      "translation_description": "원형 영상 영역의 모양을 조절합니다. 0은 원형, 1은 화면 종횡비에 따른 타원형입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Vignette Tint",
+      "source_display_name": "Vignette Tint",
+      "source_description": "Orange rim at the edge of the image circle.",
+      "translation_display_name": "비네팅 가장자리 색조",
+      "translation_description": "원형 영상 영역 가장자리에 나타나는 주황색 테두리를 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Vignette Edge Width",
+      "source_display_name": "Vignette Edge Width",
+      "source_description": "Width of the soft edge of the image circle (1 = old).",
+      "translation_display_name": "비네팅 경계 흐림 폭",
+      "translation_description": "원형 영상 영역의 부드럽게 흐려지는 가장자리 폭을 설정합니다. 1은 이전 방식입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Vignette Movement",
+      "source_display_name": "Vignette Movement",
+      "source_description": "Image circle slides on fast turns.",
+      "translation_display_name": "비네팅 화면 이동",
+      "translation_description": "빠르게 방향을 돌릴 때 원형 영상 영역이 미끄러지듯 이동하는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Vignette Step Movement",
+      "source_display_name": "Vignette Step Movement",
+      "source_description": "Image circle bounces on every footstep.",
+      "translation_display_name": "비네팅 발걸음 흔들림",
+      "translation_description": "걸음을 내디딜 때마다 원형 영상 영역이 튀어 오르는 정도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Lens Dirt",
+      "source_display_name": "Lens Dirt",
+      "source_description": "Dust and smudges on the lens glass (0 = off).",
+      "translation_display_name": "렌즈 오염",
+      "translation_description": "렌즈 유리에 묻은 먼지와 얼룩을 표시합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "7. Lens",
+      "key": "Lens Dirt Scale",
+      "source_display_name": "Lens Dirt Scale",
+      "source_description": "Size of the dust and smudges (1 = picture fits the screen, higher = bigger).",
+      "translation_display_name": "렌즈 오염 크기",
+      "translation_description": "렌즈의 먼지와 얼룩 크기를 설정합니다. 1이면 이미지가 화면에 맞고 값이 높을수록 커집니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Breathing Volume",
+      "source_display_name": "Breathing Volume",
+      "source_description": "Breathing by stamina, wounds and bullets flying past (0 = off, Tarkov breathes).",
+      "translation_display_name": "호흡 소리 음량",
+      "translation_description": "스태미나, 부상 상태, 근처를 지나가는 총탄에 따라 달라지는 호흡 소리의 음량입니다. 0이면 이 효과를 끄고 타르코프 기본 호흡 소리를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Camera Mic",
+      "source_display_name": "Camera Mic",
+      "source_description": "Game sound as heard through the camera microphone (0 = off).",
+      "translation_display_name": "카메라 마이크 효과",
+      "translation_description": "카메라 마이크를 통해 듣는 것처럼 게임 소리를 처리합니다. 0은 끔입니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Wind",
+      "source_display_name": "Wind",
+      "source_description": "Wind noise on the camera microphone.",
+      "translation_display_name": "바람 소리",
+      "translation_description": "카메라 마이크에 잡히는 바람 소리를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Wind Volume",
+      "source_display_name": "Wind Volume",
+      "source_description": "Wind volume.",
+      "translation_display_name": "바람 소리 음량",
+      "translation_description": "바람 소리의 음량을 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Turn Sounds",
+      "source_display_name": "Turn Sounds",
+      "source_description": "Clothes and gear rubbing when you turn.",
+      "translation_display_name": "회전 시 장비 마찰음",
+      "translation_description": "방향을 돌릴 때 옷과 장비가 스치는 소리를 재생합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Turn Sounds Volume",
+      "source_display_name": "Turn Sounds Volume",
+      "source_description": "Turn sounds volume.",
+      "translation_display_name": "회전 시 장비 마찰음 음량",
+      "translation_description": "방향을 돌릴 때 나는 마찰음의 음량을 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Step Sounds",
+      "source_display_name": "Step Sounds",
+      "source_description": "Camera and mount knocks on every step.",
+      "translation_display_name": "발걸음 장착부 충격음",
+      "translation_description": "걸음을 내디딜 때마다 카메라와 장착부가 부딪치는 소리를 재생합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Step Sounds Volume",
+      "source_display_name": "Step Sounds Volume",
+      "source_description": "Step sounds volume.",
+      "translation_display_name": "발걸음 장착부 충격음 음량",
+      "translation_description": "발걸음마다 발생하는 카메라 충격음의 음량을 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Mic Tremor",
+      "source_display_name": "Mic Tremor",
+      "source_description": "Microphone rattle when you fire.",
+      "translation_display_name": "사격 시 마이크 떨림음",
+      "translation_description": "사격할 때 마이크가 덜컹거리는 소리를 재생합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sounds",
+      "key": "Mic Tremor Volume",
+      "source_display_name": "Mic Tremor Volume",
+      "source_description": "Mic tremor volume.",
+      "translation_display_name": "사격 시 마이크 떨림음 음량",
+      "translation_description": "사격 중 마이크의 떨림음 음량을 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Show Torso",
+      "source_display_name": "Show Torso",
+      "source_description": "Third person: your torso and legs with their own arms are seen.",
+      "translation_display_name": "3인칭 몸통·다리 표시",
+      "translation_description": "3인칭 시점에서 팔이 연결된 몸통과 다리를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Show Armor",
+      "source_display_name": "Show Armor",
+      "source_description": "Third person: body armor and the chest rig are seen.",
+      "translation_display_name": "3인칭 방탄복·전술 조끼 표시",
+      "translation_description": "3인칭 시점에서 방탄복과 가슴 장비 조끼를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Show Head",
+      "source_display_name": "Show Head",
+      "source_description": "Third person: your head is seen.",
+      "translation_display_name": "3인칭 머리 표시",
+      "translation_description": "3인칭 시점에서 플레이어의 머리를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Show Helmet",
+      "source_display_name": "Show Helmet",
+      "source_description": "Third person: helmet, headset, glasses and face cover are seen.",
+      "translation_display_name": "3인칭 머리 장비 표시",
+      "translation_description": "3인칭 시점에서 헬멧, 헤드셋, 안경, 얼굴 가리개를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Show Backpack",
+      "source_display_name": "Show Backpack",
+      "source_description": "Third person: your backpack is seen.",
+      "translation_display_name": "3인칭 배낭 표시",
+      "translation_description": "3인칭 시점에서 배낭을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Show Weapons",
+      "source_display_name": "Show Weapons",
+      "source_description": "Third person: weapons on the back and the pistol in the holster are seen.",
+      "translation_display_name": "3인칭 휴대 무기 표시",
+      "translation_description": "3인칭 시점에서 등에 멘 무기와 권총집에 넣은 권총을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "First Person Torso",
+      "source_display_name": "First Person Torso",
+      "source_description": "First person: your torso with its own arms (game hands hidden).",
+      "translation_display_name": "1인칭 몸통 표시",
+      "translation_description": "1인칭 시점에서 팔이 연결된 몸통을 표시합니다. 게임 기본 손은 숨깁니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "First Person Armor",
+      "source_display_name": "First Person Armor",
+      "source_description": "First person: body armor and the chest rig are seen.",
+      "translation_display_name": "1인칭 방탄복·전술 조끼 표시",
+      "translation_description": "1인칭 시점에서 방탄복과 가슴 장비 조끼를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "First Person Backpack",
+      "source_display_name": "First Person Backpack",
+      "source_description": "First person: your backpack is seen.",
+      "translation_display_name": "1인칭 배낭 표시",
+      "translation_description": "1인칭 시점에서 배낭을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "First Person Weapons",
+      "source_display_name": "First Person Weapons",
+      "source_description": "First person: weapons on the back and the pistol in the holster are seen.",
+      "translation_display_name": "1인칭 휴대 무기 표시",
+      "translation_description": "1인칭 시점에서 등에 멘 무기와 권총집에 넣은 권총을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Shoulder Swap Key",
+      "source_display_name": "Shoulder Swap Key",
+      "source_description": "Third person: moves the camera to the other shoulder and back.",
+      "translation_display_name": "3인칭 어깨 전환 키",
+      "translation_description": "3인칭 시점에서 카메라 위치를 반대쪽 어깨로 옮겼다가 다시 되돌리는 단축키입니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Third Person Inertia",
+      "source_display_name": "Third Person Inertia",
+      "source_description": "Third person: camera turn lag from the hip (0 = none, off while aiming).",
+      "translation_display_name": "3인칭 카메라 회전 관성",
+      "translation_description": "3인칭 시점에서 허리 움직임에 따른 카메라 회전 지연을 설정합니다. 0이면 관성이 없으며, 조준 중에는 적용되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Third Person Shake",
+      "source_display_name": "Third Person Shake",
+      "source_description": "Third person: camera shake strength.",
+      "translation_display_name": "3인칭 카메라 흔들림",
+      "translation_description": "3인칭 시점에서 카메라가 흔들리는 강도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Third Person ADS Chest",
+      "source_display_name": "Third Person ADS Chest",
+      "source_description": "Third person: aiming moves the camera to the chest at once.",
+      "translation_display_name": "3인칭 조준 시 가슴 위치로 이동",
+      "translation_description": "3인칭 시점에서 조준하면 카메라를 즉시 가슴 위치로 옮깁니다.",
+      "values": []
+    },
+    {
+      "section": "9. Body",
+      "key": "Third Person Vision Effects",
+      "source_display_name": "Third Person Vision Effects",
+      "source_description": "Third person: On - the night vision / thermal effect stays (without the masks). Off - no night vision / thermal effect in third person.",
+      "translation_display_name": "3인칭 야간투시·열화상 효과",
+      "translation_description": "3인칭 시점에서 켜면 야간투시·열화상 효과를 마스크 없이 유지합니다. 끄면 3인칭 시점에서는 두 효과를 사용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "99. Debug",
+      "key": "Lens Flip Picture",
+      "source_display_name": "Lens Flip Picture",
+      "source_description": "Turn on only if the picture is upside down.",
+      "translation_display_name": "렌즈 화면 상하 반전",
+      "translation_description": "영상이 거꾸로 표시되는 경우에만 켜십시오.",
+      "values": []
+    },
+    {
+      "section": "99. Debug",
+      "key": "Lens Flip Overlay",
+      "source_display_name": "Lens Flip Overlay",
+      "source_description": "Turn on only if the overlay text is upside down.",
+      "translation_display_name": "렌즈 오버레이 상하 반전",
+      "translation_description": "오버레이 문구가 거꾸로 표시되는 경우에만 켜십시오.",
+      "values": []
+    },
+    {
+      "section": "99. Debug",
+      "key": "Debug Logging",
+      "source_display_name": "Debug Logging",
+      "source_description": "Writes extra status lines to the log.",
+      "translation_display_name": "디버그 로그 기록",
+      "translation_description": "상태 정보를 추가로 로그에 기록합니다.",
+      "values": []
+    }
+  ]
+}

@@ -1,0 +1,956 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.odt.enginefixes",
+  "plugin_name": "EngineFixes",
+  "mod_version": "0.30.0",
+  "categories": [
+    {
+      "source": "1. Engine Core Optimizations",
+      "translation": "1. 엔진 핵심 최적화"
+    },
+    {
+      "source": "2. Visibility, Lighting, and Shadows",
+      "translation": "2. 가시성·조명·그림자"
+    },
+    {
+      "source": "3. Graphics, Textures, and Raid Fixes",
+      "translation": "3. 그래픽·텍스처·레이드 수정"
+    },
+    {
+      "source": "4. Physics and Movement",
+      "translation": "4. 물리·이동"
+    },
+    {
+      "source": "5. Memory and Stutter Reduction",
+      "translation": "5. 메모리·끊김 감소"
+    },
+    {
+      "source": "6. Menu and UI Performance",
+      "translation": "6. 메뉴·UI 성능"
+    },
+    {
+      "source": "7. Troubleshooting and Benchmarks",
+      "translation": "7. 문제 해결·벤치마크"
+    },
+    {
+      "source": "8. Raid Loading and Bot Spawns",
+      "translation": "8. 레이드 로딩·봇 생성"
+    }
+  ],
+  "entries": [
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Enable core engine speedups",
+      "source_display_name": "Enable core engine speedups",
+      "source_description": "Master switch for low-level CPU speedups inside the game's core engine files (UnityPlayer and Mono). These replace slow, repetitive engine loops with fast modern CPU instructions (AVX2/SSE2) and remove wasted checks.\nImpact: CPU (big FPS gain in raids and menus, especially on Streets and Lighthouse).\nSafety: Very high. Exact game build and bytes are verified before applying, and patches are skipped safely if anything does not match. Zero visual or gameplay changes.\nDefault: ON (vanilla has none of these patches). Recommended: Keep ON unless troubleshooting a crash.",
+      "translation_display_name": "엔진 핵심 최적화 활성화",
+      "translation_description": "UnityPlayer와 Mono의 반복적인 엔진 연산을 AVX2/SSE2 명령으로 최적화합니다. 정확한 게임 빌드와 바이트가 일치할 때만 적용하므로 일치하지 않으면 안전하게 건너뜁니다. 레이드와 메뉴의 CPU 성능 향상에 도움이 됩니다. 기본값: 켜짐. 충돌 원인을 조사할 때만 끄는 것을 권장합니다.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Background CPU worker threads (0 for auto, best for most PCs)",
+      "source_display_name": "Background CPU worker threads (0 for auto, best for most PCs)",
+      "source_description": "Sets how many background CPU threads Unity uses for parallel work like visibility checks, lighting, and preparing objects to draw. By default (0), Unity chooses automatically (usually logical threads minus 1, capped internally).\nImpact: CPU (affects raid FPS and frame pacing).\nWhat to know: Too few threads starves background work; too many can cause contention on dual-CCD X3D CPUs, Intel hybrid P+E CPUs, or when running bots locally. Good starting points if tuning: 6-7 on 8C/16T, 6-8 on 16C dual-CCD X3D (keeps workers on CCD0), or P-cores minus 1-2 (e.g. 6-7) on Intel hybrid CPUs; 0 is already close to optimal on most PCs.\nSafety: High (live-switchable). Default: 0 (auto). Recommended: Leave at 0 unless benchmarking your CPU.",
+      "translation_display_name": "백그라운드 CPU 작업 스레드 수(0: 자동)",
+      "translation_description": "가시성·조명·오브젝트 준비 등 병렬 작업에 사용할 Unity 스레드 수를 지정합니다. 0이면 Unity가 자동 결정합니다. 너무 적으면 작업이 지연되고, 너무 많으면 X3D 듀얼 CCD·Intel P/E 코어·로컬 봇 처리에서 경합이 발생할 수 있습니다. 8코어 16스레드에서는 6~7개, 듀얼 CCD X3D에서는 6~8개를 시험할 수 있습니다. 기본값: 0. 벤치마크하지 않는다면 자동을 권장합니다.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Speed up script memory tracking",
+      "source_display_name": "Speed up script memory tracking",
+      "source_description": "Millions of times per second, whenever game code links one piece of data to another, the scripting runtime marks that memory region for later cleanup using a slow CPU-wide lock - even when it is already marked.\nWhat it changes: Checks whether the region is already marked before locking, and removes dead checks that never trigger in this engine build.\nImpact: CPU (noticeable main CPU thread speedup everywhere, especially in heavy raids and menus).\nSafety: Lossless (identical memory tracking behavior). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "스크립트 메모리 추적 가속",
+      "translation_description": "스크립트 메모리 영역을 이미 표시했는지 먼저 확인해 불필요한 전역 잠금을 없앱니다. 메인 CPU 스레드의 반복 작업을 줄이며 메모리 추적 결과는 동일합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Skip unused script thread checks",
+      "source_display_name": "Skip unused script thread checks",
+      "source_description": "The game's scripting runtime runs four safety-checkpoint functions repeatedly on every thread for a thread-pausing feature that this Windows version of the game does not even use.\nWhat it changes: Makes those four empty checks return immediately instead of burning CPU cycles.\nImpact: CPU (small steady speedup across raids and menus).\nSafety: Lossless (these functions always did nothing on this engine configuration). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "사용하지 않는 스크립트 스레드 검사 생략",
+      "translation_description": "Windows 게임 빌드에서 사용하지 않는 스레드 일시정지용 안전 검사 함수 4개를 즉시 반환하도록 합니다. 기존 동작을 유지하면서 반복 CPU 사용을 줄입니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Speed up engine visibility and AI obstacle loops",
+      "source_display_name": "Speed up engine visibility and AI obstacle loops",
+      "source_description": "Accelerates several hot Unity engine loops: scanning which objects became visible/hidden, checking animation scripts without thread locks, reading light counts directly, and skipping stationary AI pathing obstacles that have not moved.\nWhy it was patched: On big maps, Unity re-measures thousands of unmoving doors and obstacles every single frame.\nImpact: CPU (strong raid FPS gain, especially on maps with many doors and props).\nSafety: Lossless (moving obstacles and doors still update immediately). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "엔진 가시성·AI 장애물 반복 처리 가속",
+      "translation_description": "가시성 변경 탐색, 애니메이션 검사, 광원 개수 조회, 움직이지 않은 AI 경로 장애물 재검사를 최적화합니다. 많은 문과 오브젝트가 있는 맵에서 CPU 부담을 낮추며 실제 이동하는 장애물은 계속 갱신됩니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Speed up object detail distance math",
+      "source_display_name": "Speed up object detail distance math",
+      "source_description": "To pick whether a building or prop shows high, medium, or low detail (LOD), Unity calculates exact square-root distances to tens of thousands of objects every frame, even objects that are hidden or turned off.\nWhat it changes: Uses fast CPU vector math to skip hidden groups in bulk and avoids slow square-root calculations.\nImpact: CPU (large main CPU thread FPS boost on dense maps like Streets, especially when scoped).\nSafety: Lossless (produces the exact same detail levels as vanilla). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "오브젝트 LOD 거리 계산 가속",
+      "translation_description": "화면 밖 오브젝트를 묶어서 건너뛰고 불필요한 제곱근 연산을 줄여 LOD 거리 계산을 가속합니다. 보이는 오브젝트의 세부 단계는 원본과 같습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Speed up material and shader lookups",
+      "source_display_name": "Speed up material and shader lookups",
+      "source_description": "When preparing every visible surface to draw, Unity searches through material property lists one by one and reads packed numbers in a way that stalls modern CPUs.\nWhat it changes: Searches property lists 8 at a time with AVX2/SSE2 and fixes the CPU memory stalls.\nImpact: CPU (speeds up both the rendering thread and background CPU threads across all maps).\nSafety: Lossless (zero visual difference). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "머티리얼·셰이더 검색 가속",
+      "translation_description": "머티리얼 속성을 AVX2/SSE2로 여러 개씩 검색하고 CPU 메모리 대기를 줄입니다. 렌더 스레드와 작업 스레드의 부담을 낮추며 화면 결과는 동일합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Speed up active light scanning",
+      "source_display_name": "Speed up active light scanning",
+      "source_description": "Before drawing each frame, Unity repeatedly re-checks every light on the map to see which ones are active and whether they moved, even bolted-down streetlamps.\nWhat it changes: Scans light lists 4 at a time and avoids duplicate position checks within the same frame.\nImpact: CPU (helps most on maps with lots of lamps and interior lights like Streets and Interchange).\nSafety: Lossless (identical lighting). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "활성 광원 탐색 가속",
+      "translation_description": "광원 목록을 여러 개씩 탐색하고 프레임 내 중복 위치 검사를 생략합니다. 광원이 많은 맵에서 유용하며 조명 결과는 그대로입니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Stop unnecessary HUD layout rebuilds",
+      "source_display_name": "Stop unnecessary HUD layout rebuilds",
+      "source_description": "Whenever any HUD or menu element refreshes, Unity often marks its position as changed even when it stayed in the exact same spot, triggering full multi-pass UI layout recalculations.\nWhat it changes: Checks whether a UI element actually moved before marking it for redraw, and removes redundant layout passes.\nImpact: CPU (smoother raids with HUD active and snappier menus/inventory).\nSafety: Lossless (UI looks and behaves identically). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "불필요한 HUD 레이아웃 재계산 방지",
+      "translation_description": "UI 위치가 실제로 달라졌을 때만 레이아웃을 다시 계산합니다. HUD·인벤토리·메뉴에서 중복 연산을 제거하며 외형과 조작은 동일합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Cache engine thread wait timer",
+      "source_display_name": "Cache engine thread wait timer",
+      "source_description": "Every time the main game thread waits briefly for background work to finish, Unity re-reads its boot.config file and parses text from scratch just to look up a wait-time setting that does not exist (burning 4-8% of main CPU thread time), and runs redundant job-queue fences.\nWhat it changes: Reads the wait duration once at startup, adds CPU pause backoff, skips redundant work-stealing fences on x86-64, and fast-paths empty job lanes.\nImpact: CPU (steady FPS boost everywhere in raids).\nSafety: Lossless on x86-64 (keeps Unity's exact wait timing; turn OFF only if troubleshooting on an ARM64 emulator). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "엔진 스레드 대기 타이머 캐시",
+      "translation_description": "백그라운드 작업 대기 때마다 boot.config를 반복해서 읽는 동작을 없애고 작업 큐 대기를 최적화합니다. Unity 대기 시간은 유지합니다. x86-64 환경을 기준으로 하며 ARM64 에뮬레이터 문제 조사 시 끌 수 있습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Speed up texture streaming distance and combine loops",
+      "source_display_name": "Speed up texture streaming distance and combine loops",
+      "source_description": "Fixes Unity's native texture-distance overwrite bug (where distant bots stole texture priority from your held weapon) and replaces Unity's slow texture-streaming combine loop with a cache-tiled AVX2/SSE2 kernel.\nWhat to know: Only active when both this setting and Fix and modernize Texture MipStreaming are ON and MIP Streaming is enabled in game Graphics settings. Toggle OFF to isolate native MipStreaming caves while keeping managed MipStreaming fixes active.\nImpact: CPU (large reduction in background job-worker CPU while MipStreaming is ON) + prevents weapon texture blur under VRAM pressure.\nSafety: Lossless (exact IEEE-754 parity with vanilla). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "텍스처 스트리밍 거리·병합 연산 가속",
+      "translation_description": "멀리 있는 봇 때문에 손에 든 무기 텍스처의 우선순위가 낮아지는 Unity 오류를 수정하고 텍스처 병합 연산을 AVX2/SSE2로 가속합니다. 이 설정과 MipStreaming 개선, 게임 그래픽 설정의 MIP 스트리밍이 모두 켜져 있을 때 작동합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "1. Engine Core Optimizations",
+      "key": "Thread wait spin time in microseconds (negative for default)",
+      "source_display_name": "Thread wait spin time in microseconds (negative for default)",
+      "source_description": "Controls how long the main CPU thread stays awake helping finish short background jobs before sleeping. Vanilla Unity default is 500 microseconds (0.5 ms); -1 uses this default and 0 sleeps immediately.\nImpact: CPU (frame pacing and rendering wait time).\nWhat to know: Testing showed 500 microseconds is fastest on 6+ core CPUs because the main thread helps finish render jobs instead of waiting for OS wakeups. On 4-core CPUs/laptops running a local SPT server, lowering to 0-50 microseconds can prevent the main thread spin from starving worker threads.\nSafety: High (live-switchable). Default: -1 (500 microseconds). Recommended: Leave at -1 (or 0-50 on 4-core CPUs).",
+      "translation_display_name": "스레드 대기 중 스핀 시간(마이크로초, 음수는 기본값)",
+      "translation_description": "메인 스레드가 짧은 작업을 돕기 위해 대기 전 얼마 동안 스핀할지 정합니다. -1은 Unity 기본 500μs, 0은 즉시 절전 대기입니다. 6코어 이상에서는 500μs가 유리할 수 있고 4코어·노트북에서 로컬 서버를 구동할 때는 0~50μs를 시험할 수 있습니다. 기본값: -1.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Enable visibility, lighting, and shadow optimizations",
+      "source_display_name": "Enable visibility, lighting, and shadow optimizations",
+      "source_description": "Master switch for skipping wasted CPU and GPU work on distant, hidden, or out-of-range props, lights, and shadows.\nWhy it was patched: On large maps like Streets, the game scans over 100,000 objects and 160,000 shadow meshes every frame even when they are behind you or far past your shadow distance.\nImpact: CPU + GPU (one of the biggest FPS gains in the mod, especially when aiming through magnified scopes).\nSafety: High (nearby visuals, shadows, and zoomed scopes stay intact). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "가시성·조명·그림자 최적화 활성화",
+      "translation_description": "멀리 있거나 보이지 않는 오브젝트·광원·그림자의 불필요한 CPU/GPU 작업을 줄입니다. 확대 조준 시 성능 개선에 특히 도움이 되며 가까운 오브젝트와 그림자는 유지합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Raid-start optimization aggressiveness (initial deliberate lags)",
+      "source_display_name": "Raid-start optimization aggressiveness (initial deliberate lags)",
+      "source_description": "Controls how aggressively EngineFixes pre-caches its one-time distant detail and shadow optimizations right after spawning into a raid.\nAggressive (default): Front-loads pre-caching into the first ~5-8 seconds of the raid (2 s delay, 5 ms build slices, denser initial shadow pass) so full FPS kicks in before you leave spawn; automatically drops to smooth pacing for the rest of the raid.\nBalanced: Spreads pre-caching over ~9-14 seconds (5 s delay, 2.5 ms slices) for gentler spawn frames.\nSmooth: Delays pre-caching to 8 s with very light 1.5 ms slices (~15-24 s settle) if you want the smoothest possible first few seconds on maps like Factory.\nImpact: Only affects the one-time raid-start pre-cache; steady-state raid FPS is identical across all modes.\nSafety: Lossless. Default: Aggressive. Recommended: Aggressive (or Smooth for instant-spawn Factory runs).",
+      "translation_display_name": "레이드 시작 시 사전 최적화 강도",
+      "translation_description": "스폰 직후 먼 거리 LOD·그림자 캐시 준비 작업의 집중도를 지정합니다. Aggressive는 약 5~8초 동안 집중 처리, Balanced는 약 9~14초에 분산, Smooth는 8초 후 가볍게 시작해 약 15~24초에 안정화합니다. 장기 레이드 성능은 같습니다. 기본값: Aggressive. 스폰 직후 부드러움을 원하면 Smooth를 선택하세요.",
+      "values": [
+        {
+          "source": "Aggressive",
+          "translation": "집중 처리"
+        },
+        {
+          "source": "Balanced",
+          "translation": "균형"
+        },
+        {
+          "source": "Smooth",
+          "translation": "부드럽게"
+        }
+      ]
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Skip detail updates for distant and off-screen objects",
+      "source_display_name": "Skip detail updates for distant and off-screen objects",
+      "source_description": "Organizes static map objects (buildings, cars, furniture) into a map grid and tells Unity to skip per-frame detail checks for objects behind you or far past your view/shadow range.\nWhat it changes: Only updates detail levels for objects that can actually be seen on screen, cast visible shadows, or appear inside a zoomed scope.\nImpact: CPU (major FPS boost on large maps, especially while scoped).\nSafety: High (no pop-in on visible objects; respects zoomed scopes). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "화면 밖·원거리 오브젝트 LOD 갱신 생략",
+      "translation_description": "정적 오브젝트를 공간 격자로 관리하고 화면에 보이거나 그림자를 만들거나 확대 조준경에 나타날 때만 세부 단계를 갱신합니다. 가시 오브젝트의 표시와 확대 조준을 유지합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Speed up visibility and light range checks",
+      "source_display_name": "Speed up visibility and light range checks",
+      "source_description": "Rewrites the game's internal visibility manager so it only processes objects that actually changed state instead of scanning the full list every frame, and spreads distant light range checks cleanly across frames.\nImpact: CPU (reduces frame spikes when turning the camera or moving between indoor and outdoor areas).\nSafety: High (no visual loss; nearby objects update immediately). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "가시성·광원 거리 검사 가속",
+      "translation_description": "상태가 변경된 오브젝트만 검사하고 먼 거리 광원 검사를 여러 프레임에 나누어 처리합니다. 카메라 회전과 실내·실외 이동 때 프레임 급락을 줄입니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Speed up map light and lamp updates",
+      "source_display_name": "Speed up map light and lamp updates",
+      "source_description": "Replaces slow per-frame scanning of every map light and breakable lamp with fast lists that skip lights nothing changed on.\nImpact: CPU (most noticeable on indoor/urban maps with hundreds of lights like Streets, Interchange, and Labs).\nSafety: Lossless (all lamps, switches, and shootable lights work normally). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "맵 광원·램프 갱신 가속",
+      "translation_description": "맵 광원과 파괴 가능한 램프를 매 프레임 전부 검사하지 않고 변경된 항목만 갱신합니다. 스위치와 파괴 가능한 광원은 정상 작동합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Skip out-of-range hidden shadow meshes",
+      "source_display_name": "Skip out-of-range hidden shadow meshes",
+      "source_description": "Maps contain over 160,000 invisible helper meshes whose only job is casting shadows. Vanilla checks almost all of them every frame, even ones hundreds of meters beyond your Shadows Visibility distance or on unused layers.\nWhat it changes: Disables shadow-only helper meshes while they are outside your shadow distance (or on unused layers) and re-enables them smoothly before you get close.\nImpact: CPU + GPU (big drop in shadow draw work, especially on High/Ultra shadows and while scoped).\nSafety: High (visible shadows inside your shadow distance stay intact). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "범위 밖의 숨은 그림자 메시 생략",
+      "translation_description": "그림자 표시 거리 밖이거나 사용하지 않는 레이어의 그림자 전용 메시를 비활성화하고 접근하면 다시 활성화합니다. 보이는 거리 안의 그림자는 유지됩니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Skip tiny shadow helper meshes below (meters)",
+      "source_display_name": "Skip tiny shadow helper meshes below (meters)",
+      "source_description": "Hides very small static shadow-only helper meshes whose largest dimension (bounds size / diameter) is smaller than this value in meters. Vanilla default is 0 (every tiny helper mesh casts a shadow).\nImpact: CPU + GPU (cuts extra shadow work from tiny street clutter).\nWhat to know: At 0.5 m, real objects still cast their normal shadows; only tiny invisible shadow-only helper boxes are skipped. Set to 0 if you want 100% vanilla shadow accuracy on small clutter.\nSafety: High (tiny visual trade-off on small clutter shadows). Default: 0.5 m. Recommended: 0.5 m (or 0 for purists).",
+      "translation_display_name": "생략할 미세 그림자 메시 크기(미터)",
+      "translation_description": "가장 긴 변이 지정한 미터 값보다 작은 정적 그림자 전용 보조 메시를 생략합니다. 0이면 모두 표시하며 기본값 0.5m는 작은 주변 사물의 그림자에 미세한 차이를 줄 수 있습니다. 원래 그림자를 그대로 원하면 0으로 설정하세요.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Pause distant terrain shadow redraws when still",
+      "source_display_name": "Pause distant terrain shadow redraws when still",
+      "source_description": "For very far buildings and hills beyond normal shadow range, the game continuously re-renders ~68,000 objects onto a huge 4K distant shadow texture in a loop even when you are standing still and the sun has barely moved.\nWhat it changes: Once initial warmup finishes, pauses those distant shadow rebuilds until you walk far enough or the sun shifts enough to matter.\nImpact: CPU + GPU (removes periodic background frame-time spikes on outdoor maps).\nSafety: High (far horizon shadows refresh cleanly as you move or time passes). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "정지 중 원거리 지형 그림자 재생성 일시 중지",
+      "translation_description": "정지 중이거나 태양 이동이 작은 동안 매우 먼 배경 그림자 텍스처를 반복 생성하지 않습니다. 충분히 이동하거나 태양 위치가 바뀌면 갱신합니다. 근거리 그림자에는 영향을 주지 않습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Distant shadow redraw travel distance (meters)",
+      "source_display_name": "Distant shadow redraw travel distance (meters)",
+      "source_description": "How far you must walk (in meters) before paused distant horizon shadows refresh. Only used when Pause distant terrain shadow redraws is ON.\nImpact: CPU + GPU (higher = fewer background rebuilds; lower = more frequent distant shadow updates).\nWhat to know: This only affects very far background shadows, never close or medium shadows around you.\nSafety: High. Default: 120 m. Recommended: Leave at 120 m (lower to 50-80 m if you ever notice distant horizon shadows lag behind).",
+      "translation_display_name": "원거리 그림자 재갱신 이동 거리(미터)",
+      "translation_description": "원거리 그림자 갱신이 일시 중지된 뒤 다시 갱신할 때 필요한 플레이어 이동 거리입니다. 클수록 재생성 횟수가 감소합니다. 근거리·중거리 그림자에는 영향을 주지 않습니다. 기본값: 120m. 원거리 그림자가 늦게 따라오면 50~80m를 시험하세요.",
+      "values": []
+    },
+    {
+      "section": "2. Visibility, Lighting, and Shadows",
+      "key": "Distant shadow redraw sun movement (degrees)",
+      "source_display_name": "Distant shadow redraw sun movement (degrees)",
+      "source_description": "How many degrees the sun must move across the sky before paused distant horizon shadows refresh. Only used when Pause distant terrain shadow redraws is ON.\nImpact: CPU + GPU (higher = fewer rebuilds; lower = smoother long-range shadow movement at sunrise/sunset).\nSafety: High. Default: 2.0 deg. Recommended: Leave at 2.0 deg.",
+      "translation_display_name": "원거리 그림자 재갱신 태양 이동각(도)",
+      "translation_description": "태양이 지정 각도만큼 움직이면 일시 중지된 원거리 그림자를 갱신합니다. 클수록 재생성 횟수가 줄지만 일출·일몰의 그림자 변화는 덜 자주 반영됩니다. 기본값: 2.0도.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Enable graphics and raid bug fixes",
+      "source_display_name": "Enable graphics and raid bug fixes",
+      "source_description": "Master switch for graphics bug fixes, wasted GPU effect skips, memory leak fixes, and the Texture MipStreaming overhaul.\nImpact: CPU + GPU + VRAM (fewer wasted graphics passes, cleaner thermal/scope rendering, and fixed texture streaming when enabled).\nSafety: High (lossless bug fixes; MipStreaming fixes stay completely inactive if MipStreaming is OFF in the game's Graphics menu).\nDefault: ON. Recommended: Keep ON.",
+      "translation_display_name": "그래픽·레이드 오류 수정 활성화",
+      "translation_description": "그래픽 효과 낭비, 텍스처 스트리밍 문제, 메모리 누수, 열화상·조준경 렌더링 문제 등의 수정 기능을 통합 제어합니다. 게임 그래픽 설정에서 MIP 스트리밍이 꺼져 있으면 해당 수정은 작동하지 않습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Pause hidden main-menu background videos in raid",
+      "source_display_name": "Pause hidden main-menu background videos in raid",
+      "source_description": "The animated main-menu background video stays silently loaded and decoding in the background even while you are in a raid.\nWhat it changes: Pauses hidden menu video players during raids and resumes them when you return to the menu.\nImpact: CPU + GPU video decoder (small free savings during raids).\nSafety: Lossless (zero effect on gameplay or menus). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "레이드 중 숨겨진 메인 메뉴 영상 일시 중지",
+      "translation_description": "레이드 중에도 백그라운드에서 디코딩되는 메인 메뉴 영상을 멈추고 메뉴 복귀 시 재개합니다. 게임 플레이와 메뉴 동작에는 영향을 주지 않습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Skip off-screen ambient lighting and fix raid leaks",
+      "source_display_name": "Skip off-screen ambient lighting and fix raid leaks",
+      "source_description": "Fixes four vanilla bugs: skips ambient lighting work on cameras that are not actually drawing, prevents bot visual data from leaking memory, cleans up stale spawn delay timers, and stops landed airdrops from keeping active physics bodies forever.\nImpact: CPU + RAM (better long-raid stability and slightly faster frames).\nSafety: Lossless bug fixes. Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "화면 밖 환경광 처리 생략·레이드 누수 수정",
+      "translation_description": "렌더링하지 않는 카메라의 환경광 연산을 건너뛰고 봇 시각 데이터, 생성 지연 타이머, 착륙한 공중보급품의 물리 객체에 관한 누수를 정리합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Skip inactive screen effects and finished shadow blends",
+      "source_display_name": "Skip inactive screen effects and finished shadow blends",
+      "source_description": "Full-screen post-processing effects (bleeding overlay, death fade, grayscale, heat distortion) still run full-screen GPU copies every frame even when you are healthy and the effect strength is zero. Completed distant shadow transitions also kept sampling two shadow maps forever.\nWhat it changes: Skips those fullscreen passes while their intensity is zero and switches distant shadows to a single lookup once a transition finishes.\nImpact: GPU (free GPU frame-time reduction with zero visual difference).\nSafety: Lossless (effects turn on immediately the instant you bleed, overheat, etc.). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "비활성 화면 효과·완료된 그림자 전환 생략",
+      "translation_description": "출혈·사망·흑백·열기 효과의 강도가 0일 때 GPU 전체 화면 처리를 생략하고 끝난 그림자 전환에 중복 텍스처를 사용하지 않습니다. 효과가 필요해지면 즉시 다시 적용합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Skip unused light beams and fix scope lighting textures",
+      "source_display_name": "Skip unused light beams and fix scope lighting textures",
+      "source_description": "Fixes three volumetric light (foggy light shaft) bugs: thermal scopes turn volumetric beams off, yet the renderer still ran the full GPU pass and threw the image away; empty views with no light beams still ran blur passes; and scope cameras allocated unused textures and repeatedly destroyed/recreated shared ones.\nImpact: GPU + CPU + VRAM (especially noticeable on thermal scopes and indoor/night maps).\nSafety: Lossless (all visible volumetric light shafts look identical). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "불필요한 광선 효과 생략·조준경 조명 텍스처 수정",
+      "translation_description": "열화상 조준경 등에서 화면에 사용하지 않는 볼류메트릭 광원 렌더링과 블러를 생략하고 조준경 카메라의 불필요한 텍스처 생성·재생성을 막습니다. 보이는 광선 효과는 동일합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Fix and modernize Texture MipStreaming",
+      "source_display_name": "Fix and modernize Texture MipStreaming",
+      "source_description": "Overhauls the game's Texture MipStreaming system (which loads high-res textures nearby and lower-res ones far away to save massive VRAM - ~5-6 GB saved on Streets with High textures).\nWhy it was patched: Vanilla MipStreaming had a tiny 1-3.8 GB budget (causing blurry guns, scopes, and props right in front of you), evicted textures every time you turned your head, suffered a Unity engine bug where distant bots stole texture priority from your weapon, and blurred item icons and Inspect windows.\nImportant: Controlled by the game's own MIP Streaming checkbox in Graphics settings - completely dormant when OFF. When ON, EngineFixes handles budget, buffer, and disk queue automatically.\nImpact: Massive VRAM savings + faster CPU/stutter-free streaming + crisp weapons, props, and icons.\nSafety: High (fully reversible live; compatible with SharperItemIcons and DERP). Default: ON. Recommended: Keep ON (and turn ON MIP Streaming in game Graphics settings).",
+      "translation_display_name": "Texture MipStreaming 수정·개선",
+      "translation_description": "가까운 텍스처는 고해상도로, 먼 텍스처는 낮은 해상도로 불러오는 MipStreaming을 개선합니다. 원래 게임의 작은 VRAM 예산, 카메라 회전 때 텍스처 제거, 무기·아이콘 흐림 문제를 수정합니다. 게임 그래픽 메뉴에서 MIP 스트리밍이 켜져 있어야 작동하며 예산·버퍼·디스크 대기를 자동 조절합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Automatic live MipStreaming VRAM budget (turn OFF if having Linux/overlay issues)",
+      "source_display_name": "Automatic live MipStreaming VRAM budget (turn OFF if having Linux/overlay issues)",
+      "source_description": "Queries Windows DXGI 1.4 once per second for your live OS VRAM budget so auto-sizing adapts when other apps (browser, OBS, Discord) use VRAM and scales properly on integrated/UMA handhelds.\nWhat to know: Automatically skipped whenever Manual GPU memory budget is > 0. Turn OFF if textures stay blurry or pop in on Linux/Wine/Proton/DXVK or with overlays (ReShade/RTSS/Special K) - EngineFixes will cleanly use an 80% physical VRAM ceiling instead. Live budget numbers are logged to BepInEx/LogOutput.log on activation and every 5 minutes.\nImpact: Prevents VRAM oversubscription on Windows; zero polling overhead when OFF.\nSafety: High (live-switchable). Default: ON. Recommended: Keep ON (turn OFF if Linux/overlay misreports VRAM).",
+      "translation_display_name": "실시간 MipStreaming VRAM 예산 자동 조절(Linux·오버레이 문제 시 끄기)",
+      "translation_description": "Windows DXGI 1.4에서 초당 한 번 사용 가능한 VRAM 예산을 조회해 다른 프로그램의 사용량에 적응합니다. 수동 예산이 0보다 크면 조회하지 않습니다. Linux/Wine/Proton/DXVK 또는 ReShade/RTSS 등에서 VRAM이 잘못 보고되어 흐림·팝인이 생기면 끄세요. 이때 물리 VRAM의 80%를 상한으로 사용합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "MipStreaming GPU memory share (percent)",
+      "source_display_name": "MipStreaming GPU memory share (percent)",
+      "source_description": "Sets what percentage of your GPU's VRAM is reserved for textures when Manual GPU memory budget is 0 (auto). Vanilla used tiny hardcoded map limits (1024-3850 MB) that starved modern GPUs.\nWhat to know: EngineFixes automatically keeps this above textures that cannot stream (such as effects and UI) plus 1-2.5 GB of adaptive headroom (1 GB on 6-8 GB GPUs and handheld APUs, scaling up to 2.5 GB on 10-16+ GB discrete GPUs, with dormant-texture relief when live DXGI confirms free physical VRAM), capped safely from live DXGI VRAM budget (up to 88% of physical VRAM, 80% fallback, and 50% of system RAM on unified-memory APUs/handhelds) so textures stay crisp while leaving room for screen buffers, shadows, DLSS, and OS overhead. On tight 6-8 GB GPUs, lowering to 45-50% can keep more VRAM free.\nImpact: VRAM vs texture sharpness.\nSafety: High. Default: 55% (~8.8 GB on a 16 GB GPU, ~4.5 GB on an 8 GB GPU). Recommended: Leave at 55% (or 45-50% on 6-8 GB GPUs).",
+      "translation_display_name": "MipStreaming GPU 메모리 할당 비율(%)",
+      "translation_description": "수동 예산이 0일 때 GPU VRAM 중 텍스처에 사용할 비율을 정합니다. 비스트리밍 텍스처와 여유 공간(약 1~2.5GB), OS·화면 버퍼·DLSS 등을 고려해 안전한 한도로 조정됩니다. 기본값: 55%(16GB GPU 약 8.8GB). 6~8GB GPU에서는 45~50%를 시험할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "MipStreaming manual GPU memory budget (MB, 0 for auto)",
+      "source_display_name": "MipStreaming manual GPU memory budget (MB, 0 for auto)",
+      "source_description": "Manually sets Unity's total texture memory budget in MB instead of auto-scaling from your GPU's VRAM (explicit values below 512 clamp up to 512 MB). Setting this > 0 also skips live DXGI VRAM polling.\nWhat to know: Unity counts BOTH streaming and non-streaming textures inside this single budget (on Streets, non-streaming textures alone use ~5 GB). Setting this too low forces nearby props and attachments to drop to blurry low-res textures; setting it higher than ~80% of your GPU VRAM can cause stuttering.\nImpact: VRAM vs texture sharpness.\nSafety: High. Default: 0 (auto). Recommended: Leave at 0.",
+      "translation_display_name": "MipStreaming 수동 GPU 메모리 예산(MB, 0: 자동)",
+      "translation_description": "텍스처 전체 VRAM 예산을 MB로 직접 지정합니다. 0보다 크면 DXGI 실시간 조회를 끄며 512MB 미만의 양수는 512MB로 보정됩니다. 스트리밍하지 않는 텍스처도 예산에 포함되므로 너무 낮으면 흐려지고 VRAM의 약 80%를 넘기면 끊김이 발생할 수 있습니다. 기본값: 0.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "MipStreaming objects checked per frame",
+      "source_display_name": "MipStreaming objects checked per frame",
+      "source_description": "How many objects Unity checks texture distance for each frame while MipStreaming is active. Vanilla game default is 512.\nImpact: CPU (runs directly on the main CPU thread and scales linearly: 512 costs ~0.25 ms/frame on Streets, while 2048 costs ~1.0 ms/frame!).\nWhat to know: Static buildings never move and your held weapon is pinned at full detail anyway, so raising this hurts FPS for almost no visual gain. Lowering to 256 can save a tiny bit of CPU on older processors.\nSafety: High. Default: 512. Recommended: Keep at 512.",
+      "translation_display_name": "프레임당 MipStreaming 검사 오브젝트 수",
+      "translation_description": "한 프레임에서 텍스처 거리를 검사할 오브젝트 수를 지정합니다. 검사 비용은 개수에 비례하며 Streets 기준 512개 약 0.25ms, 2048개 약 1.0ms가 걸릴 수 있습니다. 기본값: 512. 구형 CPU에서는 256을 시험하세요.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "MipStreaming texture upload time per frame (ms)",
+      "source_display_name": "MipStreaming texture upload time per frame (ms)",
+      "source_description": "Maximum milliseconds per frame Unity may spend uploading newly streamed textures to your GPU during gameplay. Vanilla Unity default is 2 ms (raid loading boosts are kept separate).\nImpact: CPU/GPU upload speed (only used when textures are actively streaming in, zero cost when steady).\nWhat to know: 4 ms lets fast SSDs and GPUs sharpen textures twice as fast after spawning or turning quickly without noticeable hitches. Lower to 2 ms on very slow PCs or 240-360 Hz displays if you want tighter frame pacing during streaming bursts.\nSafety: High. Default: 4 ms. Recommended: Keep at 4 ms (or 2 ms for 240+ Hz pacing).",
+      "translation_display_name": "프레임당 MipStreaming 텍스처 업로드 시간(ms)",
+      "translation_description": "새 텍스처를 GPU에 업로드할 때 프레임당 허용하는 최대 시간입니다. 4ms는 빠른 SSD에서 텍스처 선명도를 빠르게 복구하지만 저사양 PC나 240Hz 이상에서는 2ms가 안정적일 수 있습니다. 기본값: 4ms.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "MipStreaming RAM staging buffer (MB, 0 for auto)",
+      "source_display_name": "MipStreaming RAM staging buffer (MB, 0 for auto)",
+      "source_description": "Size in MB of the system RAM staging buffer Unity uses while loading textures off disk onto your GPU. Completely overrides the game's 16-64 MB MIP Streaming buffer size slider while active (and restores it if disabled; explicit values clamp to 16-256 MB because the game doubles this during raid loading up to Unity's 512 MB cap).\nAuto (0) picks by usable system RAM: 32 MB (<16 GB PCs), 64 MB (16 GB PCs), or 128 MB (32+ GB PCs).\nImpact: System RAM (tiny cost) and faster texture streaming bursts with fewer hiccups. Does NOT use GPU VRAM.\nSafety: High. Default: 0 (auto). Recommended: Leave at 0.",
+      "translation_display_name": "MipStreaming RAM 임시 버퍼(MB, 0: 자동)",
+      "translation_description": "디스크에서 GPU로 텍스처를 전송할 때 사용할 시스템 RAM 버퍼입니다. 게임의 버퍼 슬라이더를 덮어쓰며 끄면 복원됩니다. 자동: RAM 16GB 미만 32MB, 16GB 64MB, 32GB 이상 128MB. 명시값은 16~256MB로 제한됩니다. GPU VRAM은 사용하지 않습니다. 기본값: 0.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "MipStreaming max concurrent disk reads (0 for auto)",
+      "source_display_name": "MipStreaming max concurrent disk reads (0 for auto)",
+      "source_description": "Maximum number of simultaneous texture file read requests queued to your drive. Completely overrides the game's 256-1024 MIP Streaming disk usage intensity slider while active (and restores it if disabled; explicit values clamp to 256-4096).\nWhat to know: Higher does NOT read more total data or wear out your SSD; it just prevents Unity from artificially queuing and delaying texture sharpening on fast SSDs/NVMe. Auto (0) uses 1024 (Unity's standard default; vanilla game defaulted to 512). On mechanical HDDs or Steam Deck microSD cards, lowering to 256-512 reduces seek contention.\nImpact: Texture pop-in speed on SSDs (zero steady-state CPU/VRAM cost).\nSafety: High. Default: 0 (auto = 1024). Recommended: Leave at 0 (or 256-512 on HDD/microSD).",
+      "translation_display_name": "MipStreaming 동시 디스크 읽기 최대 수(0: 자동)",
+      "translation_description": "동시에 대기시킬 텍스처 파일 읽기 요청 수입니다. 게임의 디스크 사용 강도 슬라이더를 덮어쓰며 끄면 복원됩니다. 명시값 256~4096, 자동 1024. 빠른 NVMe/SSD의 텍스처 선명도 복구에 유리하고 HDD·microSD에서는 256~512가 나을 수 있습니다. 기본값: 0.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "MipStreaming keep cached textures on camera turns",
+      "source_display_name": "MipStreaming keep cached textures on camera turns",
+      "source_description": "Turns off Unity's streamingTextureDiscardUnusedMips debug flag so already-loaded textures stay cached in VRAM up to your budget instead of being evicted the moment you turn your head (Unity still evicts distant textures automatically whenever VRAM reaches budget).\nWhat to know: Keeping this ON eliminates turn-around texture blur and streaming stutter. On tight 6-8 GB GPUs (or 8-12 GB GPUs running 4K/OBS/heavy ReShade), toggling OFF restores vanilla immediate eviction to keep steady VRAM usage lower.\nImpact: Turn-around sharpness and stutter vs slightly higher steady VRAM usage.\nSafety: High (live-switchable). Default: ON. Recommended: Keep ON (try OFF if VRAM-starved on 6-8 GB GPUs).",
+      "translation_display_name": "카메라 회전 시 MipStreaming 텍스처 캐시 유지",
+      "translation_description": "시선을 돌렸다고 이미 적재한 텍스처를 바로 버리지 않고 VRAM 예산 내에서 재사용합니다. 회전 시 흐림과 끊김을 줄이지만 평상시 VRAM 사용이 다소 늘 수 있습니다. 6~8GB GPU에서 메모리가 부족하면 끄고 비교하세요. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Keep held weapon, attachments, and hands sharp",
+      "source_display_name": "Keep held weapon, attachments, and hands sharp",
+      "source_description": "Locks all streaming textures on your currently held weapon, scopes, attachments, gloves, and watch at full resolution (Mip 0 / full detail), and releases them cleanly when you swap weapons or leave raid.\nWhy it was patched: Game weapon and attachment files have inconsistent streaming flags, so even with generous VRAM budgets some attachments (like scopes and mounts) could randomly turn blurry in your hands.\nImpact: Negligible VRAM (~30-80 MB for your active gun) for guaranteed razor-sharp first-person gear.\nSafety: High (zero leaks; tracks active weapon automatically). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "현재 무기·부착물·손의 텍스처 선명도 고정",
+      "translation_description": "장착한 무기와 조준경·부착물·장갑·시계의 스트리밍 텍스처를 최고 해상도로 유지하고 무기 교체·레이드 종료 때 해제합니다. 활성 무기에 약 30~80MB의 VRAM을 추가로 사용합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Sharpen GPU-instanced grass, rocks, and windows",
+      "source_display_name": "Sharpen GPU-instanced grass, rocks, and windows",
+      "source_description": "Drives texture streaming resolution for GPU-instanced foliage, small rocks, and windows (which bypass Unity's standard renderer tracker and otherwise stay stuck 2 mip levels blurry even right next to you).\nImpact: Tiny VRAM (~7-25 MB on typical maps) and zero measurable CPU cost (~0.5 Hz check); automatically steps down on low-VRAM GPUs so nearby world props stay prioritized.\nSafety: High (respects Unity's VRAM budget and restores original state cleanly on raid exit or toggle OFF). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "GPU 인스턴싱 풀·바위·창문 텍스처 선명화",
+      "translation_description": "일반 렌더러 추적에서 빠지는 GPU 인스턴싱 식생·작은 바위·창문의 텍스처 해상도를 보정합니다. VRAM은 일반 맵에서 약 7~25MB 증가할 수 있고 VRAM이 부족하면 자동으로 조절합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "World texture sharpness offset",
+      "source_display_name": "World texture sharpness offset",
+      "source_description": "Optional fine-tuning offset for main-camera world texture streaming sharpness while MipStreaming is ON. 0.0 keeps accurate native and DLSS/FSR sharpness; negative values (-0.5) sharpen triplanar and detail surfaces at slightly higher VRAM cost; positive values (+0.5) save VRAM on 6-8 GB GPUs.\nImpact: VRAM vs world texture sharpness.\nSafety: High (live-switchable). Default: 0.0. Recommended: Leave at 0.0.",
+      "translation_display_name": "월드 텍스처 선명도 보정",
+      "translation_description": "MipStreaming이 켜져 있을 때 메인 카메라 월드 텍스처의 선명도를 조절합니다. 0은 기본, 음수(-0.5)는 더 선명하지만 VRAM을 더 사용하고, 양수(+0.5)는 VRAM을 절약합니다. 기본값: 0.0.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Scope view texture sharpness offset",
+      "source_display_name": "Scope view texture sharpness offset",
+      "source_description": "Fine-tunes texture resolution inside magnified picture-in-picture scopes while MipStreaming is ON. 0 keeps native sharpness; positive values (+0.5 to +1.0) use slightly lower-res textures through scopes to save VRAM; negative values force sharper distant textures at higher VRAM cost.\nImpact: VRAM during ADS (especially helpful on 6-8 GB GPUs on Streets).\nWhat to know: Vanilla had no separate scope control and upscalers like DLSS/FSR could accidentally force overly heavy textures inside scopes. Compatible with DERP.\nSafety: High (visual sharpness trade-off only if raised above 0). Default: 0.0. Recommended: 0.0 (or +0.5 on 6-8 GB GPUs).",
+      "translation_display_name": "조준경 화면 텍스처 선명도 보정",
+      "translation_description": "확대 조준경 내부 텍스처의 해상도를 조절합니다. 0은 기본, 양수(+0.5~+1.0)는 VRAM을 절약하지만 흐려질 수 있고 음수는 더 선명하지만 VRAM을 더 사용합니다. DLSS/FSR 및 DERP와 함께 사용할 수 있습니다. 기본값: 0.0.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Optimize 3D object sorting for",
+      "source_display_name": "Optimize 3D object sorting for",
+      "source_description": "Chooses whether the main raid camera sorts solid 3D world objects to save CPU work or GPU work.\nCPU (default): Groups objects by material/shader to cut CPU render-state overhead on modern desktop GPUs.\nGPU: Restores vanilla front-to-back depth sorting (early-Z rejection), which can improve FPS on weaker or fill-rate-bound GPUs (laptops, 6-8 GB cards, Steam Deck/ROG Ally APUs).\nImpact: CPU vs GPU trade-off (live-switchable in raid).\nSafety: Lossless (identical visuals). Default: CPU. Recommended: CPU on modern desktop GPUs; try GPU if GPU-bound.",
+      "translation_display_name": "3D 오브젝트 정렬 최적화 대상",
+      "translation_description": "레이드 메인 카메라의 불투명 오브젝트를 CPU 부담 감소 또는 GPU 부담 감소 위주로 정렬합니다. CPU는 머티리얼/셰이더별로 묶고 GPU는 원래의 앞→뒤 깊이 정렬을 사용합니다. GPU 성능이 부족한 노트북·휴대용 PC에서는 GPU를 시험하세요. 기본값: CPU.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Disable shadows on other characters muzzle flashes",
+      "source_display_name": "Disable shadows on other characters muzzle flashes",
+      "source_description": "Every time a bot or other player fires a gun, vanilla spawns a shadow-casting light on their muzzle that forces an extra shadow pass for that frame.\nWhat it changes: Keeps the muzzle flash glow and light illumination intact, but disables real-time shadows cast by other characters' muzzle flashes (your own gun is untouched).\nImpact: CPU + GPU (smooths out sudden micro-stutters during intense multi-bot firefights).\nSafety: High (almost unnoticeable visual difference in combat). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "다른 캐릭터의 총구 화염 그림자 비활성화",
+      "translation_description": "봇이나 다른 플레이어가 사격할 때 생기는 총구 화염의 실시간 그림자만 끕니다. 화염의 빛과 밝기는 유지하고 자신의 총기에는 영향을 주지 않습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Cache sky cloud drawing commands",
+      "source_display_name": "Cache sky cloud drawing commands",
+      "source_description": "Reuses the game's sky-cloud camera command lookup instead of searching for it repeatedly every frame, automatically refreshing if screen resolution or graphics quality changes.\nImpact: CPU (small steady main CPU thread cleanup).\nSafety: Lossless (safe with cloud/weather mods). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "하늘 구름 렌더링 명령 캐시",
+      "translation_description": "구름을 그릴 때 필요한 카메라 명령 조회를 재사용하며 해상도나 그래픽 품질이 바뀌면 자동 갱신합니다. 구름·날씨 모드와 호환되도록 설계되었습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Fix stuck decal textures and failed item icon renders",
+      "source_display_name": "Fix stuck decal textures and failed item icon renders",
+      "source_description": "Fixes two MipStreaming bugs: wall and floor decals (blood, bullet holes, grime) that were copied into their shared texture arrays while still low-res stay blurry or solid-colored for the whole raid, and an item icon whose render fails or times out stays a permanent loading icon until restart.\nWhat it changes: Re-copies a decal array slice once its full-resolution texture is loaded, and clears the failed icon from the icon cache so the next request renders it again.\nImpact: Visual correctness (sharp decals, no stuck item icons). Only active while MipStreaming is ON.\nSafety: Lossless bug fixes. Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "흐릿한 데칼·실패한 아이템 아이콘 수정",
+      "translation_description": "혈흔·총탄 자국 등의 텍스처가 낮은 해상도로 고정되는 문제와 렌더링 실패한 아이템 아이콘이 계속 로딩 중으로 남는 문제를 수정합니다. MipStreaming 사용 시에만 적용됩니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Apply texture quality as a mipmap limit while MipStreaming is on",
+      "source_display_name": "Apply texture quality as a mipmap limit while MipStreaming is on",
+      "source_description": "With MipStreaming ON, vanilla drops the game's texture quality limit to full resolution, so Medium and Low texture quality no longer shrink textures that cannot stream (~5 GB on Streets).\nWhat it changes: Keeps the game's own texture quality limit (Medium drops one detail level, Low drops two) with MipStreaming ON, so textures that cannot stream are reduced exactly as with MipStreaming OFF. Streaming textures already follow texture quality and are unchanged.\nLimits: the held weapon and upscaler sharpening (DLSS/FSR) cannot go below the quality limit, and item icons rendered under it are not saved to the game's icon cache.\nImpact: VRAM (measured on Streets: Medium 15 GB -> 10.8 GB peak). No effect on High texture quality.\nSafety: High (live-switchable). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "MipStreaming 사용 시 텍스처 품질 제한 유지",
+      "translation_description": "MipStreaming을 켜도 게임의 보통·낮음 텍스처 품질 제한을 적용합니다. 비스트리밍 텍스처의 VRAM 사용을 줄이며 높음 품질에는 영향을 주지 않습니다. Streets 보통 품질의 VRAM 최고 사용량이 15GB에서 10.8GB로 감소한 사례가 있습니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "3. Graphics, Textures, and Raid Fixes",
+      "key": "Mark item and weapon textures as streamable (restart required)",
+      "source_display_name": "Mark item and weapon textures as streamable (restart required)",
+      "source_description": "Many item and weapon files ship their textures with streaming turned off, so every loaded item keeps full-resolution textures in VRAM even with MipStreaming ON.\nWhat it changes: While the game loads an item or weapon file, EngineFixes flags its eligible textures as streamable in memory (files on disk are never modified). A small index is built in the background on first launch and after game updates (BepInEx/cache/ODT-EngineFixes); files not indexed yet load normally.\nImpact: VRAM (measured on Streets with High textures: 14.5 GB -> 13.6 GB peak).\nWhat to know: Requires a game restart after changing, and after turning MipStreaming ON in the game's Graphics settings.\nSafety: High (any file that cannot be read safely loads exactly as vanilla). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "아이템·무기 텍스처 스트리밍 가능 설정(재시작 필요)",
+      "translation_description": "스트리밍이 꺼진 일부 아이템·무기 텍스처를 메모리에서만 스트리밍 가능하게 처리합니다. 원본 파일은 바꾸지 않으며 첫 실행이나 게임 업데이트 후 백그라운드 색인을 만듭니다. 옵션 변경 또는 게임 그래픽 설정에서 MIP 스트리밍을 켠 뒤에는 재시작이 필요합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Enable physics and movement fixes",
+      "source_display_name": "Enable physics and movement fixes",
+      "source_description": "Master switch for collision grid improvements, dead bot collider cleanup, vaulting scan fixes, distant shell physics culling, BTR and tripwire physics releases, the post-death bot floor-sink fix, and first-person sway smoothing (Limit raid physics simulation to 60 Hz below is an independent opt-in toggle).\nImpact: CPU (noticeable savings in heavy bot raids and high-FPS movement).\nSafety: High (strictly preserves gameplay feel; auto-disables individual sub-fixes if incompatible mods are detected).\nDefault: ON. Recommended: Keep ON.",
+      "translation_display_name": "물리·이동 오류 수정 활성화",
+      "translation_description": "충돌 격자, 사망한 봇의 충돌체, 장애물 넘기 검사, 원거리 탄피·BTR 물리 등 이동·물리 최적화를 통합 제어합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Limit raid physics simulation to 60 Hz",
+      "source_display_name": "Limit raid physics simulation to 60 Hz",
+      "source_description": "Opt-in: Does NOT cap your FPS. Vanilla runs raid movement and physics steps on every single rendered frame (so at 150 FPS, physics steps 150 times per second instead of 60). Turning this ON limits raid physics to a steady 60 steps per second whenever FPS is above 60, and passes straight through below 60 FPS.\nImpact: CPU (meaningful FPS boost if you play above 90-100+ FPS).\nWhat to know: Left OFF by default because players on high-refresh monitors can sometimes perceive subtle differences in physics feel when stepping at 60 Hz vs frame rate.\nSafety: Medium-High (live-switchable, no slow-motion or hitch exploits). Default: OFF. Recommended: Try ON if you play above 90 FPS and want extra CPU headroom.",
+      "translation_display_name": "레이드 물리 시뮬레이션 60Hz 제한",
+      "translation_description": "선택 기능입니다. FPS를 60으로 제한하지 않고 물리·이동 시뮬레이션 빈도를 60Hz로 제한하여 높은 FPS에서 반복되는 물리 계산을 줄입니다. 원래 동작과 차이가 발생할 수 있으므로 변경 후 이동·충돌을 확인하세요. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Use finer map collision grid",
+      "source_display_name": "Use finer map collision grid",
+      "source_description": "Divides the map's physics collision search area into a finer 16x16 grid on raid load instead of vanilla's coarser layout.\nWhy it was patched: Smaller grid cells mean bullets, bots, and movement checks test far fewer unrelated nearby collision shapes.\nImpact: CPU (faster physics queries in dense indoor areas and multi-bot raids).\nSafety: Lossless (exact same collisions and hit registration). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "더 촘촘한 맵 충돌 탐색 격자 사용",
+      "translation_description": "레이드 로딩 때 물리 충돌 탐색 공간을 16×16 격자로 세분화하여 불필요한 충돌 후보 확인을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Skip unused collision trigger checks",
+      "source_display_name": "Skip unused collision trigger checks",
+      "source_description": "Turns off Unity physics overlap checks between character hit-collider layers that vanilla never listens to.\nWhat to know: Automatically detects if any installed mod (such as DoorDash or custom trigger-based mods) listens to physics triggers and safely disables itself to avoid breaking mod interactions.\nImpact: CPU (fewer wasted physics overlap checks around bots and players).\nSafety: Very high (self-disables when other mods need triggers). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "사용하지 않는 충돌 트리거 검사 생략",
+      "translation_description": "게임이 실제로 사용하지 않는 캐릭터 피격 충돌 레이어 사이의 Unity 중첩 검사를 건너뜁니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Fix excessive vaulting obstacle scans",
+      "source_display_name": "Fix excessive vaulting obstacle scans",
+      "source_description": "Fixes four vanilla vaulting bugs: stops non-local players from running local auto-vault checks, stops your PMC from firing ~41 obstacle distance scans (raycasts) per frame into completely flat ground, stops scanning while airborne/prone/standing still, and fixes a stuck vault key after Alt-Tab.\nWhat to know: Automatically yields and turns itself off if BetterClimbing is installed (since BetterClimbing manages vaulting directly).\nImpact: CPU (cuts wasted physics obstacle scans every frame).\nSafety: Very high (vaulting feels identical or cleaner). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "과도한 장애물 넘기 검사 수정",
+      "translation_description": "다른 플레이어에게 로컬 자동 넘기 검사를 실행하거나 장애물을 반복 탐색하는 등의 문제를 수정합니다. 장애물 넘기 기능을 유지하면서 CPU 사용을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Auto-vault scan rate (checks per second)",
+      "source_display_name": "Auto-vault scan rate (checks per second)",
+      "source_description": "Limits how many times per second automatic vaulting scans for climbable ledges in front of you when Fix excessive vaulting obstacle scans is active (vanilla scans every single frame, 60-200+ times/sec).\nImpact: CPU (20 checks/sec = once every 50 ms, which is still faster than human reaction time while cutting obstacle scan work by 3-8x).\nSafety: High. Default: 20 Hz. Recommended: Leave at 20 Hz (raise to 30-40 if you use auto-vault heavily and want instant ledge detection).",
+      "translation_display_name": "자동 넘기 검사 빈도(초당 횟수)",
+      "translation_description": "자동 장애물 넘기 기능을 사용할 때 전방의 오를 수 있는 턱을 초당 몇 번 검사할지 지정합니다. 지나치게 낮추면 감지가 늦어질 수 있습니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Fix dead bot colliders, laser spam, and BTR physics",
+      "source_display_name": "Fix dead bot colliders, laser spam, and BTR physics",
+      "source_description": "Fixes four combat physics waste bugs: ignores disabled bot collision shapes parked at world origin (0,0,0), limits distant ejected shell casing bounce physics, caches laser beam lookups and throttles distant non-local lasers, and reduces out-of-view BTR ground-height checks.\nImpact: CPU (especially noticeable on Streets with BTR active and in big scav/PMC shootouts).\nSafety: High (zero impact on ballistics, hitboxes, or your own lasers/shells). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "사망한 봇 충돌체·레이저·BTR 물리 수정",
+      "translation_description": "월드 원점에 남은 봇 충돌체, 반복되는 레이저 관련 검사, BTR 물리 등 불필요한 전투 물리 연산을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Spent shell casing bounce distance (meters, 0 for default)",
+      "source_display_name": "Spent shell casing bounce distance (meters, 0 for default)",
+      "source_description": "Maximum distance from you (in meters) at which ejected brass shell casings simulate full physics bounces off the ground. Vanilla simulates bouncing shells even 180 meters away. Set to 0 for exact vanilla behavior.\nImpact: CPU (reduces physics spikes during distant bot gunfights).\nWhat to know: Shells within 25 m (including all of your own and nearby enemies) still bounce and clink normally; distant ones simply skip ground-bounce physics.\nSafety: High. Default: 25 m. Recommended: Leave at 25 m.",
+      "translation_display_name": "발사 후 탄피 물리 시뮬레이션 거리(미터, 0: 기본값)",
+      "translation_description": "플레이어 주변에서 탄피가 실제 튕김 물리 시뮬레이션을 수행할 최대 거리를 지정합니다. 멀리 있는 탄피 연산을 줄이며 0은 원래 게임 동작을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Release the parked BTR from physics",
+      "source_display_name": "Release the parked BTR from physics",
+      "source_description": "Vanilla registers the BTR's suspension body with the game's physics step every time the BTR starts driving and never unregisters it when the BTR stops, so a parked BTR keeps Physics.Simulate running every frame for the rest of the raid.\nWhat it changes: Unregisters the suspension body each time the BTR stops (the game re-registers it on the next departure).\nImpact: CPU (the physics step can switch off again while the BTR is parked; Woods only, Streets never enables the suspension).\nWhat to know: Runs on every machine including FIKA clients, since each machine simulates its own BTR suspension.\nSafety: Lossless (the parked BTR body is not simulated anyway). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "정차한 BTR 물리 연산 해제",
+      "translation_description": "BTR이 정차한 뒤에도 활성화된 채 남아 있는 차체·서스펜션 물리 연산을 해제합니다. 운행이 다시 시작되면 필요한 물리 동작을 복구합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Skip BTR suspension bobbing (Streets behaviour on every map)",
+      "source_display_name": "Skip BTR suspension bobbing (Streets behaviour on every map)",
+      "source_description": "Vanilla switches on a sprung suspension body while the BTR drives on Woods, which keeps Physics.Simulate running every frame for the whole drive. Streets never switches it on.\nWhat it changes: Never switches the BTR suspension on, so every map behaves like Streets.\nImpact: CPU (measured in a Woods raid: physics step active on 9% of frames instead of 35%, Physics.Simulate ~1.1 -> ~0.25 ms per frame).\nWhat to know: The BTR body no longer bobs or settles over bumps. Driving, passengers, turret and hits are unchanged. Applies from the BTR's next departure. Runs on every machine including FIKA clients.\nSafety: Medium (visual only). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "BTR 서스펜션 흔들림 생략(전 맵에 Streets 방식 적용)",
+      "translation_description": "Woods 등에서 BTR이 주행할 때 반복 실행되는 서스펜션 물리 연산을 줄여 Streets 방식과 유사하게 처리합니다. 시각적 거동이 달라질 가능성을 고려하세요. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Stop planted tripwires from running physics",
+      "source_display_name": "Stop planted tripwires from running physics",
+      "source_description": "Vanilla registers every planted tripwire (the Partisan boss plants up to ~30) with the game's physics step for the rest of the raid, only so its trigger can notice walk-ins, which keeps Physics.Simulate running on most frames.\nWhat it changes: Unregisters armed wires and checks player and bot walk-ins itself every frame, then calls the game's own tripwire trigger handling (bot ignore chance and FIKA authority stay vanilla).\nImpact: CPU (the physics step can switch off again on maps with planted wires).\nWhat to know: Doors and other animated non-player objects no longer set off a wire unless something else is running the physics step at that moment. Loot, grenades and ragdolls still trigger wires as in vanilla.\nSafety: High. Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "설치된 인계철선의 불필요한 물리 연산 중단",
+      "translation_description": "설치 후 움직이지 않는 인계철선이 계속 물리 시뮬레이션에 참가하는 비용을 줄입니다. 설치물의 판정은 보존합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Fix bots falling through the map after your corpse is looted",
+      "source_display_name": "Fix bots falling through the map after your corpse is looted",
+      "source_description": "Vanilla bug: when you die holding an item and someone loots that item from your corpse, the game stops syncing object positions to the physics engine for the rest of the raid, and bots sink into the ground and fall through the map.\nWhat it changes: Keeps the game's own per-frame transform sync running after that point, exactly as it ran while you were alive.\nImpact: Bugfix (same per-frame cost as while you were alive).\nSafety: Lossless. Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "시체 약탈 후 봇이 맵 아래로 떨어지는 문제 수정",
+      "translation_description": "플레이어 사망 후 시체에 있던 아이템을 다른 캐릭터가 가져갈 때 발생할 수 있는 Transform 동기화 오류를 방지합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "4. Physics and Movement",
+      "key": "Smooth first-person weapon sway between 50 Hz ticks",
+      "source_display_name": "Smooth first-person weapon sway between 50 Hz ticks",
+      "source_description": "Vanilla computes first-person weapon sway, recoil, breathing, bob and wall pullback at a fixed 50 Hz, so above 50 FPS your weapon, hands and camera move in visible steps.\nWhat it changes: Blends those effects between the 50 Hz ticks for your own first-person view (normal, mounted and stationary weapons, in raids and the Hideout Shooting Range). The simulation itself is unchanged.\nImpact: Visual smoothness (no measurable CPU cost).\nWhat to know: Adds up to ~20 ms of latency to those effects; shots follow the weapon pose on screen. Disabled on FIKA Headless.\nSafety: High. Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "50Hz 간격 사이의 1인칭 무기 흔들림 부드럽게 처리",
+      "translation_description": "무기 흔들림·반동·호흡·이동 흔들림·벽면 충돌 반응이 50Hz로 계산될 때 프레임 사이를 보간하여 고주사율에서 움직임이 더 자연스럽게 보이도록 합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Enable memory and stutter reductions",
+      "source_display_name": "Enable memory and stutter reductions",
+      "source_description": "Master switch for eliminating unnecessary per-frame throwaway memory, prewarming compiled scripts in the menu, and coordinating memory cleanup (garbage collection) to reduce mid-raid micro-stutters.\nImpact: CPU + frame pacing (fewer first-time script compile stalls and garbage-collection hitches during raids and menus).\nSafety: High (all default-ON sub-fixes are lossless; aggressive Raid GC Pause is opt-in).\nDefault: ON. Recommended: Keep ON.",
+      "translation_display_name": "메모리·끊김 감소 기능 활성화",
+      "translation_description": "프레임별 임시 메모리 할당, 스크립트 사전 컴파일, GC 실행 시점, 오브젝트 풀 누수 등의 최적화를 통합 제어합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Pause memory GC cleanups in raids (stops stutters, high-RAM PCs, >32GB, 64GB if modded)",
+      "source_display_name": "Pause memory GC cleanups in raids (stops stutters, high-RAM PCs, >32GB, 64GB if modded)",
+      "source_description": "Opt-in: Normally the engine pauses the game briefly every so often to clean up temporary script memory (garbage collection / GC), which can cause sharp mid-firefight stutters. Turning this ON keeps automatic GC paused during raids and instead relies on a RAM-growth safety limit plus optional incremental cleanups while in inventory.\nImpact: Eliminates mid-fight GC stutters at the cost of higher RAM usage during raids (always cleans up on raid exit).\nWhat to know: Requires at least the game's 25 GB usable RAM threshold (blocks 16 GB PCs and 24 GB UMA handhelds with a 4 GB GPU carveout, logging a clear warning if enabled). Keep OFF on heavily modded 32 GB installs where RAM already nears 32 GB (which can push Windows into pagefile swaps) or alongside other GC/RAM-cleaner mods.\nSafety: High on 64 GB RAM (or light 32 GB installs with a 2-3 GB safety limit). Default: OFF. Recommended: ON for 64 GB RAM, OFF for 16 GB or heavily modded 32 GB RAM.",
+      "translation_display_name": "레이드 중 메모리 GC 일시 중지(대용량 RAM 권장)",
+      "translation_description": "레이드 중 스크립트 메모리 정리로 인한 끊김을 줄이는 선택 기능입니다. 대신 RAM 사용량이 증가하므로 32GB 초과, 모드가 많은 경우 64GB 등 여유 메모리가 있는 PC에 적합합니다. 보호 한계에 도달하면 정리를 재개합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Prewarm compiled game scripts in menu",
+      "source_display_name": "Prewarm compiled game scripts in menu",
+      "source_description": "The scripting runtime normally compiles each game and mod function the very first time it runs, which causes sharp micro-stutters the first time a weapon fires, a bot spawns, or an effect plays in a session.\nWhat it changes: Remembers which scripts compiled in earlier sessions and pre-compiles them in small slices while you sit in the menu (pausing during raids and inside the 3D Hideout), prioritizing scripts that previously ran on the main thread during raids.\nImpact: Frame pacing (eliminates first-encounter script compilation hitches in raids; zero steady-state raid CPU cost).\nSafety: High (skips patched methods and lazy static initializers, quarantines any failing entry, and auto-imports an existing FuckThisJIT cache on first run). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "메뉴에서 게임 스크립트 미리 컴파일",
+      "translation_description": "게임이나 모드 함수가 처음 호출될 때 발생하는 JIT 컴파일 끊김을 줄이기 위해 메뉴 단계에서 미리 준비합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Record newly compiled scripts for future launches",
+      "source_display_name": "Record newly compiled scripts for future launches",
+      "source_description": "Records which scripts the runtime compiles during menus, Hideout, and raids and saves their build-independent list to BepInEx/cache/ODT-EngineFixes/JitPrewarmMethods.tsv (saved off the main thread so menus never hitch).\nWhat to know: Turning this OFF detaches the native compile listener completely (zero overhead) while still prewarming everything already in your cache.\nImpact: Negligible (only runs when a script compiles for the very first time in a session).\nSafety: High (live-switchable). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "다음 실행을 위해 새로 컴파일한 스크립트 기록",
+      "translation_description": "메뉴·은신처·레이드 중 JIT 컴파일한 메서드 목록을 빌드 식별 정보와 함께 저장해 다음 실행에서 사전 준비에 사용합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Script prewarm menu frame budget (ms)",
+      "source_display_name": "Script prewarm menu frame budget (ms)",
+      "source_description": "Maximum milliseconds per menu frame that script recording and prewarming may share. Lower values keep menu FPS higher; higher values finish the one-time warmup pass sooner.\nWhat to know: Only runs while in the menu (never in raids or while walking around the 3D Hideout). On FIKA Headless (1 FPS idle menu), EngineFixes automatically uses a larger slice so warmup finishes before players connect.\nImpact: Menu smoothness vs warmup speed (zero raid impact).\nSafety: High (live-switchable). Default: 4.0 ms. Recommended: 4.0 ms (lower to 2.0 ms if you want ultra-high menu FPS).",
+      "translation_display_name": "메뉴 프레임당 스크립트 사전 준비 시간(ms)",
+      "translation_description": "스크립트 기록·사전 컴파일이 메뉴 한 프레임에서 사용할 수 있는 최대 처리 시간을 정합니다. 낮추면 메뉴가 부드러워지지만 사전 준비에는 시간이 더 걸립니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Force raid memory cleanup after RAM growth (GB)",
+      "source_display_name": "Force raid memory cleanup after RAM growth (GB)",
+      "source_description": "Safety valve for Pause memory GC cleanups in raids: if script memory grows by this many GB during a raid, EngineFixes forces a cleanup automatically so your PC never runs out of RAM.\nImpact: RAM headroom vs frequency of mid-raid safety cleanups.\nWhat to know: Lower (2-3 GB) is safer on 32 GB PCs; 4-8 GB lets most raids finish with zero forced cleanups on 64 GB PCs. Avoid raising above 8 GB without inventory cleanup enabled, or a single forced cleanup on a huge heap can cause a multi-second mid-fight freeze.\nSafety: High. Default: 4 GB. Recommended: 2-3 GB on 32 GB RAM, 4-8 GB on 64 GB RAM.",
+      "translation_display_name": "RAM 증가에 따른 레이드 강제 메모리 정리 한계(GB)",
+      "translation_description": "레이드 중 GC 일시 중지가 켜졌을 때 스크립트 메모리가 지정한 GB만큼 증가하면 안전을 위해 메모리 정리를 다시 수행합니다. 메모리 부족을 막는 보호 설정입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Run small memory cleanups when opening inventory",
+      "source_display_name": "Run small memory cleanups when opening inventory",
+      "source_description": "Only used when Pause memory GC cleanups in raids is ON. When you open your inventory after enough RAM has grown, instead of letting SPT trigger a long full-pause cleanup, this starts a capped 20 ms incremental cleanup slice and finishes any remaining work in tiny 8 ms slices while you stay in your inventory (pausing immediately when you close it).\nImpact: Completes memory cleanups even on large modded heaps while looting so RAM stays below the safety valve without mid-fight stutters or long inventory freezes.\nSafety: High. Default: ON. Recommended: Keep ON whenever Raid GC Pause is enabled.",
+      "translation_display_name": "인벤토리 열 때 소규모 메모리 정리 실행",
+      "translation_description": "레이드 중 GC 중지가 켜진 상태에서 RAM 사용량이 충분히 증가하면 인벤토리 열기 시 짧은 메모리 정리 작업을 수행합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Inventory cleanup minimum RAM growth (MB)",
+      "source_display_name": "Inventory cleanup minimum RAM growth (MB)",
+      "source_description": "Minimum script memory growth (in MB) required before opening your inventory triggers a 20 ms cleanup slice. Only used when Raid GC Pause and Inventory cleanup are ON.\nImpact: Prevents pointless cleanups when you rapidly open and close your inventory.\nSafety: High. Default: 512 MB. Recommended: Leave at 512 MB.",
+      "translation_display_name": "인벤토리 정리 실행에 필요한 최소 RAM 증가량(MB)",
+      "translation_description": "인벤토리 열기 시 약 20ms 메모리 정리를 시작할 최소 스크립트 메모리 증가량을 지정합니다. 레이드 GC 중지 및 인벤토리 정리가 켜져 있어야 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Inventory cleanup cooldown (seconds)",
+      "source_display_name": "Inventory cleanup cooldown (seconds)",
+      "source_description": "Minimum time in seconds between inventory cleanup slices. Only used when Raid GC Pause and Inventory cleanup are ON.\nImpact: Prevents back-to-back inventory opens from repeating cleanup slices.\nSafety: High. Default: 45 seconds. Recommended: Leave at 45 seconds.",
+      "translation_display_name": "인벤토리 메모리 정리 간격(초)",
+      "translation_description": "인벤토리에서 실행하는 메모리 정리 작업 사이의 최소 대기 시간을 정합니다. 레이드 GC 중지와 인벤토리 정리가 켜져 있을 때만 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Reuse encrypted network connection buffers",
+      "source_display_name": "Reuse encrypted network connection buffers",
+      "source_description": "Every time the client talks to the local SPT server over HTTPS, the networking layer allocates and throws away fresh 16 KB temporary buffers.\nWhat it changes: Reuses existing buffers in place when they are already the right size.\nImpact: RAM/stutters (cuts background garbage creation in menus, flea, and traders).\nSafety: Lossless (zero behavior change). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "암호화 네트워크 연결 버퍼 재사용",
+      "translation_description": "로컬 SPT 서버와 HTTPS로 통신할 때 새로 만드는 TLS 임시 버퍼를 재사용하여 메모리 할당과 GC 부담을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Reuse empty mod overlay layout memory",
+      "source_display_name": "Reuse empty mod overlay layout memory",
+      "source_description": "Many BepInEx mods draw debug or HUD overlays using Unity's older overlay system (OnGUI), which creates throwaway layout memory every frame even when no overlay is open.\nWhat it changes: Resets and reuses untouched empty layout groups in place.\nImpact: CPU + stutters (reduces continuous per-frame memory churn from installed mods).\nSafety: Lossless (does not affect F12 or any mod windows). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "빈 모드 오버레이 레이아웃 메모리 재사용",
+      "translation_description": "BepInEx 모드의 OnGUI 디버그 화면과 HUD에서 발생하는 불필요한 빈 레이아웃 메모리 할당을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Remove redundant per-frame memory allocations",
+      "source_display_name": "Remove redundant per-frame memory allocations",
+      "source_description": "Eliminates several tiny memory allocations vanilla makes on every single frame (such as creating temporary objects just to check if your gun has an underbarrel grenade launcher, checking empty strings, and refreshing Hideout/world ticks).\nImpact: CPU + stutters (reduces steady garbage buildup during raids so GC triggers less often).\nSafety: Lossless (identical gameplay). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "프레임마다 발생하는 중복 메모리 할당 제거",
+      "translation_description": "임시 배열·목록 등 게임이 매 프레임 반복 생성하는 소규모 객체를 줄여 GC로 인한 끊김을 완화합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Fix leaked asset bundles and incomplete object pools",
+      "source_display_name": "Fix leaked asset bundles and incomplete object pools",
+      "source_description": "Fixes four vanilla asset-pool memory leaks: releases duplicate bundle references overwritten when two background loads hit the same item at once, cleans up canceled or failed object pools that raid exit otherwise skips forever, disposes the zombie player pool alongside the normal player pool, and guards pool teardown against missing parent objects and double-dispose errors.\nImpact: RAM + VRAM (prevents asset bundles and textures from leaking permanently across long multi-raid sessions).\nSafety: Lossless bug fixes (active on both client and FIKA Headless). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "에셋 번들 누수·불완전한 오브젝트 풀 수정",
+      "translation_description": "에셋 번들의 중복 참조와 풀 정리가 누락되는 문제 등을 수정해 장시간 게임 실행 중 메모리 누적을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "5. Memory and Stutter Reduction",
+      "key": "Unload cached item and ammo pools after raids",
+      "source_display_name": "Unload cached item and ammo pools after raids",
+      "source_description": "By default, the game keeps cached item and ammo object pools (and their textures and bundles) loaded across two additional raids, which lets multi-raid sessions pile up several extra GB of old loot textures from previous maps like Streets when entering Lighthouse.\nWhat it changes: Unloads those cached item and ammo pools cleanly when a raid finishes so your next raid starts with a clean RAM and VRAM footprint (weapons, attachments, and magazines already unload after every raid in vanilla).\nImpact: Massive multi-raid RAM and VRAM savings (and avoids multi-raid MipStreaming slowdown) at the cost of roughly 0.5-1.5 seconds extra loading on the next raid on an SSD.\nSafety: High (live-switchable; active on both client and FIKA Headless). Default: ON. Recommended: Keep ON (turn OFF only if running from a slow mechanical HDD and replaying the same map back-to-back).",
+      "translation_display_name": "레이드 종료 후 아이템·탄약 풀 캐시 해제",
+      "translation_description": "레이드가 끝난 뒤에도 남아 있는 아이템·탄약 오브젝트 풀 및 연결된 텍스처·번들 캐시를 정리해 메뉴 메모리 사용을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Enable menu, stash, and trader speedups",
+      "source_display_name": "Enable menu, stash, and trader speedups",
+      "source_description": "Master switch for fixing menu, stash, trader, flea market, and inventory freezes and stutters. In testing, these cut max menu hitches by over 50% and dropped menu garbage allocations by ~50-80%.\nImpact: Menu/UI CPU and stutters (much faster trader screens, stash scrolling, flea browsing, and item moving).\nSafety: Very high (fully compatible with UI and inventory mods like Foldables and UIFixes).\nDefault: ON. Recommended: Keep ON.",
+      "translation_display_name": "메뉴·보관함·상인 처리 가속 활성화",
+      "translation_description": "메뉴, 보관함, 상인, 벼룩시장, 인벤토리에서 불필요한 CPU 연산·갱신을 줄여 멈춤과 끊김을 완화합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Speed up item ID parsing and trader category checks",
+      "source_display_name": "Speed up item ID parsing and trader category checks",
+      "source_description": "Every item in the game has a 24-character hex ID. Vanilla reads these using slow text-splitting code that creates throwaway memory thousands of times when opening traders or filtering items, and checks trader categories one by one.\nWhat it changes: Uses a fast direct ID reader with zero temporary memory and an instant lookup table for trader categories.\nImpact: Menu/UI CPU (snappier trader, flea, and stash loading).\nSafety: Lossless (exact same item IDs and categories). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "아이템 ID 파싱·상인 카테고리 검사 가속",
+      "translation_description": "24자리 16진수 아이템 ID를 처리하는 느린 문자열 파싱과 반복되는 상인 분류 검사를 최적화합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Speed up loading item data from server",
+      "source_display_name": "Speed up loading item data from server",
+      "source_description": "When loading your stash, traders, or flea market results from the SPT server, vanilla creates fresh data-reading objects and re-inspects item layouts from scratch for every single item.\nWhat it changes: Caches item property maps and reuses data readers safely per thread.\nImpact: Menu/UI CPU (faster stash load, flea searches, and trader refreshes, with much less memory churn).\nSafety: Lossless (produces identical item objects). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "서버에서 아이템 데이터 불러오기 가속",
+      "translation_description": "보관함·상인·벼룩시장 데이터를 불러올 때 반복 생성되는 객체와 역직렬화 비용을 줄여 로딩 속도를 개선합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Fix wishlist slowdown when browsing many items",
+      "source_display_name": "Fix wishlist slowdown when browsing many items",
+      "source_description": "Every visible item icon listens for wishlist updates. Vanilla stores those listeners in a giant chain that has to be copied from scratch whenever an icon appears or scrolls off screen, turning large stashes and traders into a snowballing freeze that gets worse the more items you have.\nWhat it changes: Replaces that slow chain with a fast direct list.\nImpact: Menu/UI CPU (major reduction in trader/stash scroll freezes).\nSafety: Lossless (wishlist stars and notifications work identically). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "아이템이 많을 때 위시리스트 처리 지연 수정",
+      "translation_description": "보이는 아이템 아이콘의 위시리스트 변경 알림을 비효율적으로 관리해 발생하는 느려짐을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Speed up item category and handbook lookups",
+      "source_display_name": "Speed up item category and handbook lookups",
+      "source_description": "Filtering and sorting items constantly checks whether an item belongs to a parent category in the Handbook, creating throwaway memory on every check.\nWhat it changes: Walks parent categories with zero throwaway memory and remembers non-matching checks so it does not repeat them.\nImpact: Menu/UI CPU (faster stash sorting, flea filters, and trader tabs).\nSafety: Lossless (identical category matching). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "아이템 카테고리·핸드북 조회 가속",
+      "translation_description": "아이템 정렬·필터링 때 핸드북의 상위 카테고리를 반복 검색하는 연산을 최적화합니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Speed up stash, flea, and trader filter tabs",
+      "source_display_name": "Speed up stash, flea, and trader filter tabs",
+      "source_description": "Filter category tabs repeatedly run slow type checks, create throwaway lists while building tabs, and redundantly refresh button states even when nothing changed.\nWhat it changes: Caches type checks, indexes handbook filter tabs for instant lookup, and skips redundant button refreshes.\nImpact: Menu/UI CPU (faster switching between trader and stash filter tabs).\nSafety: Lossless (all filter tabs behave identically). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "보관함·벼룩시장·상인 필터 탭 가속",
+      "translation_description": "필터 탭의 반복 타입 검사, 임시 목록 생성, 불필요한 갱신을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Skip redundant trader and wishlist icon redraws",
+      "source_display_name": "Skip redundant trader and wishlist icon redraws",
+      "source_description": "Trader and wishlist item grids repeatedly re-apply unchanged text, icon sizes, transparency, and visibility flags on every refresh, forcing Unity to rebuild UI layouts over and over.\nWhat it changes: Checks if a visual property actually changed before writing it, and combines multi-pass visibility checks into one pass.\nImpact: Menu/UI CPU (smoother trader and wishlist scrolling).\nSafety: Lossless (prices, icons, and badges look identical). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "상인·위시리스트 아이콘의 중복 갱신 생략",
+      "translation_description": "변경되지 않은 텍스트·아이콘 크기·투명도·표시 상태를 반복 대입하지 않아 UI 재계산을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Speed up bag and rig size calculations",
+      "source_display_name": "Speed up bag and rig size calculations",
+      "source_description": "Calculating the grid size of weapons with attachments or foldable stocks creates throwaway memory every time you hover or drag an item.\nWhat it changes: Reuses a single scratch list and checks attachment slots directly with zero throwaway memory.\nImpact: Menu/UI CPU (smoother dragging and hovering over modded guns and rigs).\nSafety: Lossless (fully compatible with Foldables and custom attachment mods). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "가방·전술 조끼 크기 계산 가속",
+      "translation_description": "부착물이 있는 무기나 접이식 개머리판이 포함된 장비의 그리드 크기를 계산할 때 발생하는 임시 메모리 사용을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "6. Menu and UI Performance",
+      "key": "Speed up UI event listeners in menus",
+      "source_display_name": "Speed up UI event listeners in menus",
+      "source_description": "Five heavily used UI notifications (item examine, item selection, item closing, screen resize, and general menu updates) suffer the same slow list-copying problem as the wishlist whenever hundreds of item tiles are created or closed.\nWhat it changes: Upgrades those five notifications to fast direct lists with zero extra memory when only one thing is listening.\nImpact: Menu/UI CPU (cuts hitches when opening large containers, traders, and post-raid screens).\nSafety: Lossless (all UI updates fire in exact order). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "메뉴 UI 이벤트 수신 처리 가속",
+      "translation_description": "아이템 조사·선택·닫기, 화면 크기 변경 등 자주 발생하는 UI 이벤트의 수신 처리 비용을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "7. Troubleshooting and Benchmarks",
+      "key": "Disable all fixes (A/B test)",
+      "source_display_name": "Disable all fixes (A/B test)",
+      "source_description": "Temporarily switches off every EngineFixes optimization live (except pausing hidden menu videos) and restores vanilla engine code and settings so you can compare FPS or test whether EngineFixes is causing an issue.\nImportant: Always resets back to OFF automatically on game restart so you cannot accidentally leave the mod disabled.\nImpact: Instant live ON vs OFF comparison.\nSafety: High. Default: OFF. Recommended: Leave OFF during normal play.",
+      "translation_display_name": "모든 수정 기능 비활성화(A/B 비교)",
+      "translation_description": "대부분의 EngineFixes 최적화를 실시간으로 끄고 원래 성능과 비교합니다. 숨겨진 메뉴 영상 일시 중지 등 일부 기능은 예외일 수 있습니다. 문제를 비교 진단할 때 사용하세요.",
+      "values": []
+    },
+    {
+      "section": "7. Troubleshooting and Benchmarks",
+      "key": "Write detailed startup diagnostics to log",
+      "source_display_name": "Write detailed startup diagnostics to log",
+      "source_description": "Writes extra technical details (native patch addresses, build verification hashes, and MipStreaming budget details) into BepInEx/LogOutput.log for bug reports.\nImpact: None on FPS (only logs during startup and major transitions).\nSafety: Lossless. Default: OFF. Recommended: Leave OFF unless requested for a bug report.",
+      "translation_display_name": "시작 진단 상세 로그 기록",
+      "translation_description": "네이티브 패치 주소, 빌드 검증 해시, 텍스처 스트리밍 등 자세한 기술 정보를 로그에 기록합니다. 일반 플레이에서는 로그 증가를 피하도록 필요할 때만 켜세요.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Enable raid loading and bot spawn speedups",
+      "source_display_name": "Enable raid loading and bot spawn speedups",
+      "source_description": "Master switch for removing avoidable waiting and repeated work while a raid loads, and for bot spawn stutter fixes during the raid.\nImpact: Loading time + CPU (shorter raid loading and fewer frame spikes while bots spawn).\nSafety: High (every change restores vanilla behavior when switched off, including in the middle of a load).\nDefault: ON. Recommended: Keep ON.",
+      "translation_display_name": "레이드 로딩·봇 스폰 가속 활성화",
+      "translation_description": "맵 로딩 중 불필요한 대기·반복 작업과 봇 생성 지연을 줄이는 기능을 통합 제어합니다. 기본값: 켜짐.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Raid job scheduler budget (ms per frame, 0 for vanilla)",
+      "source_display_name": "Raid job scheduler budget (ms per frame, 0 for vanilla)",
+      "source_description": "While a bot spawns, the game's internal job scheduler re-runs its queue several times per frame for up to half a frame (4 ms at 120 FPS), mostly re-checking whether the bot's files have finished loading.\nWhat it changes: Stops those repeat passes during the raid (not while loading) once this many milliseconds of the frame have passed. The first pass and the game's own frame-time rules are unchanged; work left over waits for the next frames first pass. Values between 0 and 0.25 use 0.25.\nImpact: CPU (shorter scheduler spin while bots spawn; not measured yet).\nSafety: High (live-switchable; not used on Fika Headless). Default: 1.0 ms. Recommended: 1.0 ms (0 restores vanilla).",
+      "translation_display_name": "레이드 작업 스케줄러 예산(ms/프레임, 0: 기본값)",
+      "translation_description": "봇 스폰 중 게임 작업 큐를 한 프레임에서 처리할 수 있는 최대 시간을 지정합니다. 0이면 원래 게임의 처리량을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Background loading priority during raid load",
+      "source_display_name": "Background loading priority during raid load",
+      "source_description": "Temporarily raises Unity's background loading priority while the map loads (and optionally while loot files load), then restores the previous priority.\nImpact: Loading time (more of each loading frame goes to integrating loaded assets).\nSafety: High (the previous priority is restored when loading ends, fails, or is cancelled). Default: High (map and loot). Recommended: High (map and loot).",
+      "translation_display_name": "레이드 로딩 중 백그라운드 로딩 우선순위",
+      "translation_description": "맵과 선택적으로 전리품을 로딩하는 동안 Unity의 백그라운드 작업 우선순위를 올립니다. Vanilla는 원본, Normal/High는 대상과 우선순위에 따라 다릅니다.",
+      "values": [
+        {
+          "source": "Vanilla",
+          "translation": "기본값"
+        },
+        {
+          "source": "NormalMapOnly",
+          "translation": "보통(맵만)"
+        },
+        {
+          "source": "Normal (map only)",
+          "translation": "보통(맵만)"
+        },
+        {
+          "source": "NormalMapAndLoot",
+          "translation": "보통(맵·전리품)"
+        },
+        {
+          "source": "Normal (map and loot)",
+          "translation": "보통(맵·전리품)"
+        },
+        {
+          "source": "HighMapOnly",
+          "translation": "높음(맵만)"
+        },
+        {
+          "source": "High (map only)",
+          "translation": "높음(맵만)"
+        },
+        {
+          "source": "HighMapAndLoot",
+          "translation": "높음(맵·전리품)"
+        },
+        {
+          "source": "High (map and loot)",
+          "translation": "높음(맵·전리품)"
+        }
+      ]
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Raid loading frame limit (FPS, 0 for vanilla)",
+      "source_display_name": "Raid loading frame limit (FPS, 0 for vanilla)",
+      "source_description": "Turns VSync off and sets this frame limit while the map loads, then restores your own frame limit and VSync. Values between 1 and 59 use 60.\nImpact: Loading time (the game's loading work runs once per frame, so a low frame cap slows loading).\nSafety: High (your settings are restored when loading ends; settings you change during loading are kept). Default: 240. Recommended: 240 (0 restores vanilla).",
+      "translation_display_name": "레이드 로딩 중 프레임 제한(FPS, 0: 기본값)",
+      "translation_description": "맵 로딩 중에만 VSync를 끄고 지정한 프레임 제한을 적용한 뒤 사용자의 원래 VSync·FPS 설정을 복원합니다. 0이면 원래 동작을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Extra map scenes loading at once (0 for vanilla)",
+      "source_display_name": "Extra map scenes loading at once (0 for vanilla)",
+      "source_description": "Vanilla loads the scenes of each map part strictly one after another. This lets up to this many additional scenes load at the same time and activates each one as soon as it is ready, keeping the original order for the first scene.\nImpact: Loading time.\nSafety: High. Default: 2. Recommended: 2 (0 restores vanilla).",
+      "translation_display_name": "동시에 로딩할 추가 맵 구역 수(0: 기본값)",
+      "translation_description": "맵 구역을 순차적으로 불러오는 대신 추가 구역을 함께 로딩할 수 있도록 합니다. 0이면 원래 게임 로딩 방식을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Use unbounded parallel scene loading (experimental)",
+      "source_display_name": "Use unbounded parallel scene loading (experimental)",
+      "source_description": "Experimental: Switches on the game's own unused parallel scene loader, which starts all scenes of a map part at once. Only used when Extra map scenes loading at once is 0.\nImpact: Loading time (unmeasured).\nWhat to know: Changes the order in which scenes activate; meant for testing only.\nSafety: Medium. Default: OFF. Recommended: Keep OFF.",
+      "translation_display_name": "무제한 병렬 맵 구역 로딩 사용(실험적)",
+      "translation_description": "원래 게임에 존재하지만 사용하지 않는 병렬 로더를 활성화해 여러 맵 구역을 동시에 처리합니다. 실험적 기능으로 RAM·디스크 부담과 로딩 문제를 유발할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Skip redundant raid loading work",
+      "source_display_name": "Skip redundant raid loading work",
+      "source_description": "Removes three kinds of wasted work during raid loading: requests for scene files that are built into the game and do not exist as separate files, repeated whole-map searches for bot zones while spawn points are created, and a forced memory cleanup inside the game's loading memory diagnostics.\nImpact: Loading time + CPU.\nSafety: Lossless (identical scenes, spawn points, and loading cleanups; the diagnostic reports memory without forcing a cleanup). Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "레이드 로딩 중 중복 작업 생략",
+      "translation_description": "내장된 맵 파일에 대한 불필요한 요청 등 레이드 로딩 중 반복되는 처리를 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Remove bot spawn waits and disk checks",
+      "source_display_name": "Remove bot spawn waits and disk checks",
+      "source_description": "Removes two bot spawn delays: the fixed 500 ms wait between each initial batch of bot profiles while the raid starts (now 1 ms; requests stay in order), and a disk check for a developer-only DebugBotData.txt file on every bot hostility check (1-3 ms per spawn).\nImpact: Loading time + CPU (shorter raid start, fewer bot spawn spikes).\nWhat to know: The missing debug file is remembered until the game restarts or this setting is switched off.\nSafety: Lossless. Default: ON. Recommended: Keep ON.",
+      "translation_display_name": "봇 스폰 대기·디스크 검사 제거",
+      "translation_description": "초기 봇 프로필 배치 사이의 고정 500ms 대기와 불필요한 디스크 확인을 제거해 봇 생성 지연을 줄입니다. 기본값은 원본 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Audio loading batch size (300 for vanilla)",
+      "source_display_name": "Audio loading batch size (300 for vanilla)",
+      "source_description": "Number of baked audio records the game reads per frame while the map loads. Vanilla reads 300 and then waits for the next frame.\nImpact: Loading time.\nSafety: Lossless (identical audio data and order; only used while the map loads). Default: 1200. Recommended: 1200 (300 restores vanilla).",
+      "translation_display_name": "오디오 로딩 배치 크기(기본: 300)",
+      "translation_description": "맵 로딩 시 한 프레임에서 읽을 오디오 레코드 수입니다. 늘리면 로딩이 빠를 수 있지만 프레임 부담도 커질 수 있습니다. 원래 게임의 기본값은 300입니다.",
+      "values": []
+    },
+    {
+      "section": "8. Raid Loading and Bot Spawns",
+      "key": "Sound clip loading",
+      "source_display_name": "Sound clip loading",
+      "source_description": "Vanilla loads many sound clips the first time they play, which stalls the frame (for example the first shot of each weapon).\nBackground: Loads those clips on Unity's background loading thread instead.\nBackground and weapon preload (default): Also starts loading a weapon's sounds when the weapon is first set up, before the first shot.\nImpact: CPU + stutters (fewer first-play hitches). Weapon preload uses some extra RAM for loaded weapon sounds.\nSafety: High (not used on Fika Headless). Default: Background and weapon preload. Recommended: Background and weapon preload.",
+      "translation_display_name": "사운드 클립 로딩 방식",
+      "translation_description": "효과음을 첫 재생 때 불러와 발생하는 끊김을 줄이기 위한 로딩 방식을 선택합니다. Vanilla는 기본, Background는 백그라운드 로딩, Background and weapon preload는 무기를 준비할 때 효과음도 미리 불러옵니다. 무기 사전 로딩은 RAM을 더 사용할 수 있습니다.",
+      "values": [
+        {
+          "source": "Vanilla",
+          "translation": "기본값"
+        },
+        {
+          "source": "Background",
+          "translation": "백그라운드"
+        },
+        {
+          "source": "BackgroundAndWeaponPreload",
+          "translation": "백그라운드·무기 사전 로드"
+        },
+        {
+          "source": "Background and weapon preload",
+          "translation": "백그라운드·무기 사전 로드"
+        }
+      ]
+    }
+  ]
+}

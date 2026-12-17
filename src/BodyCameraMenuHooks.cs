@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace SPT.ModKoreanAddon
 {
-    // BodyCamera 1.0.0 F8 settings menu only. Never patch BodyCamOverlay,
+    // BodyCamera 1.1.0 F8 settings menu only. Never patch BodyCamOverlay,
     // mutate BodyCamMenuText arrays, ConfigEntry keys/values, or button actions.
     internal static class BodyCameraMenuHooks
     {
@@ -16,7 +16,7 @@ namespace SPT.ModKoreanAddon
         private const string PluginTypeName = "BodyCamera.Plugin";
         private const string MenuTypeName = "BodyCamera.BodyCamMenu";
         private const string PluginGuid = "BodyCamera";
-        private const string PluginVersion = "1.0.0";
+        private const string PluginVersion = "1.1.0";
         private const string ProfileId = "BodyCamera";
         private const string Channel = "small_ui";
         private const BindingFlags PrivateStatic = BindingFlags.NonPublic | BindingFlags.Static;

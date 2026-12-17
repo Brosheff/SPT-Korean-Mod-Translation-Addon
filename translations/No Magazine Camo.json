@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.mybutthasarash.nomagazinecamo",
+  "mod_name": "No Magazine Camo",
+  "mod_version": "1.3.2",
+  "channels": {
+    "ui_literals": [
+      {
+        "id": "panel_magazine",
+        "source": "Magazine",
+        "translation": "탄창",
+        "match_mode": "exact"
+      },
+      {
+        "id": "panel_keep_clean",
+        "source": "Keep clean",
+        "translation": "도색하지 않음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "panel_stick",
+        "source": "Stick",
+        "translation": "도색 유지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "panel_clean_tooltip",
+        "source": "This weapon's magazine is never painted.",
+        "translation": "이 무기의 탄창에는 도색이 적용되지 않습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "panel_stick_tooltip",
+        "source": "This weapon's camo stays on its magazine through a reload.",
+        "translation": "재장전 중에도 이 무기의 위장무늬가 탄창에 유지됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "panel_follow_f12",
+        "source": "Following the F12 setting.",
+        "translation": "F12 설정을 따릅니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "panel_weapon_override",
+        "source": "Set on this weapon.",
+        "translation": "이 무기에 지정된 설정입니다.",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

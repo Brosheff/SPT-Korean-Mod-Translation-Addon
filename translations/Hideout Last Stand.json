@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "jrs.hideoutsiege",
   "mod_name": "Tushonka: Hideout Last Stand",
-  "mod_version": "0.1.3",
+  "mod_version": "1.0.2",
   "channels": {
     "locale": [
       {
@@ -36,8 +36,8 @@
       },
       {
         "key": "5c0a5f6c86f774753654890e Description",
-        "source": "Your stash. Take what you need: what you take out and lose is gone from it. Whatever you put in here is in your real stash afterwards.",
-        "translation": "내 보관함입니다. 필요한 물품을 꺼내 사용할 수 있지만, 꺼낸 뒤 잃어버린 물품은 실제 보관함에서도 사라집니다. 이곳에 넣어 둔 물품은 방어전이 끝난 뒤에도 실제 보관함에 남습니다.",
+        "source": "Your stash box for this siege. Whatever you put in here is in your real stash afterwards, if the hideout holds.",
+        "translation": "이 방어전에서 사용하는 보관함입니다. 은신처 방어에 성공하면 여기에 넣은 물품이 실제 보관함에 보관됩니다.",
         "match_mode": "exact",
         "display_type": "item_description"
       }
@@ -679,6 +679,54 @@
         "id": "hls_r003_decor_004",
         "source": "Barbed wire",
         "translation": "철조망",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-001",
+        "source": "Blast shield",
+        "translation": "방폭 방패",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-002",
+        "source": "Security camera",
+        "translation": "감시 카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-003",
+        "source": "Security shutter",
+        "translation": "보안 셔터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-004",
+        "source": "Security monitor (wall)",
+        "translation": "보안 모니터 (벽걸이)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-005",
+        "source": "Security monitor (desk)",
+        "translation": "보안 모니터 (탁상형)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-006",
+        "source": "Automated sentry",
+        "translation": "자동 포탑",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-007",
+        "source": "Automated sentry (you have none: Prapor sells them at loyalty level 2)",
+        "translation": "자동 포탑 (보유 수량 없음: 프라퍼 충성도 2레벨에서 판매)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hls102-hi-r042-008",
+        "source": "Security camera (bracket)",
+        "translation": "감시 카메라 (벽 부착형)",
         "match_mode": "exact"
       }
     ],

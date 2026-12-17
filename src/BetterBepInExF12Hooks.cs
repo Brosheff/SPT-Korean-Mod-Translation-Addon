@@ -18,6 +18,7 @@ namespace SPT.ModKoreanAddon
         private const string PluginTypeName = "BetterBepInEx.BetterBepInExPlugin";
         private const string SupportedVersion = "1.0.4";
         private const string SupportedGuid = "com.mybutthasarash.betterbepinex";
+        private const string BodyCameraGuid = "BodyCamera";
         private static readonly object Gate = new object();
         private static readonly HashSet<Assembly> Patched = new HashSet<Assembly>();
         private static Harmony harmony;
@@ -269,7 +270,13 @@ namespace SPT.ModKoreanAddon
                     if (string.IsNullOrWhiteSpace(guid) || !(Read(page, "Sections") is IEnumerable sections)) continue;
                     foreach (var section in sections)
                     {
-                        if (Read(section, "IsHiddenGroup") is bool hidden && hidden) continue;
+                        // BetterBepInEx combines hidden entries from every original category into
+                        // one special section. Only BodyCamera has a verified hidden-settings
+                        // F12 profile here. Read each row's real ConfigDefinition below, but
+                        // never change the shared hidden-section heading or hidden state.
+                        var hiddenGroup = Read(section, "IsHiddenGroup") is bool hidden && hidden;
+                        if (hiddenGroup && !string.Equals(guid, BodyCameraGuid, StringComparison.Ordinal))
+                            continue;
                         var sectionName = Read(section, "Name") as string ?? string.Empty;
                         if (!(Read(section, "Rows") is IEnumerable rows)) continue;
                         string translatedCategory = null;
@@ -350,7 +357,9 @@ namespace SPT.ModKoreanAddon
                                 Set(row, "Haystack", originalHaystack + "\n" + string.Join("\n", aliases).ToLowerInvariant());
                             }
                         }
-                        if (!string.IsNullOrEmpty(translatedCategory))
+                        // Hidden groups contain rows from multiple original categories;
+                        // a single translated category cannot label the whole group.
+                        if (!hiddenGroup && !string.IsNullOrEmpty(translatedCategory))
                         {
                             var oldLabel = Read(section, "Label") as GUIContent;
                             if (oldLabel != null)

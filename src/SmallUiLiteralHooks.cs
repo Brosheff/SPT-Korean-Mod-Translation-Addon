@@ -18,6 +18,11 @@ namespace SPT.ModKoreanAddon
     internal static class SmallUiLiteralHooks
     {
         private const string Channel = "small_ui";
+        private const string UseItemsAnywhereProfileId = "smallui.useitemsanywhere";
+        private const string UseItemsAnywhereAssemblyName = "UseItemsAnywhere";
+        // Accessibility Indicators 2.2.0: version-error-only F12 CustomDrawer.
+        private const string AccessibilityIndicatorsProfileId = "com.acidphantasm.accessibilityindicators";
+        private const string AccessibilityIndicatorsAssemblyName = "acidphantasm-accessibilityindicators";
         private const string WttCagProfileId = "com.wtt.cag";
         private const string WttCagAssemblyName = "WTT-CAG";
         private const string ArenaProfileId = "com.maschine.ArenaMode";
@@ -193,6 +198,13 @@ namespace SPT.ModKoreanAddon
             new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.EditBuildScreenShowPatch", "Postfix", 2),
             new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.EditBuildScreenClosePatch", "Postfix", 1),
             new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.TraderModdingUtils", "UpdateBuildCost", 0),
+            // ChooChoo 2.2.0: these methods only supply visible TMP labels.
+            // Keep source IDs, button state, trader offers, money and sort enums unchanged.
+            new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.TraderModdingUtils", "UpdateQuickBuyLabel", 0),
+            new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.BuildCostPanelStyle", "AddCaptionAndFrame", 2),
+            new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.ModStats", "HintText", 0),
+            new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.ModStats", "SortModeName", 1),
+            new Target("ChooChoo.TraderModding", "ChooChoo-TraderModding", "TraderModding.ModStats", "StatName", 1),
 
             new Target("ItemPreviewQoL", "JBOBYH_ItemPreviewQoL", "JBOBYH_ItemPreviewQoL.Patches.ItemSpecifications_Show_Patch", "Postfix", 2),
             new Target("mod_b776e1dd87a1", "Trenchfoot-BeltSlot", "BeltSlot.Helpers.UI_Mappings", "setBeltSlot_Settings", 1),
@@ -252,6 +264,8 @@ namespace SPT.ModKoreanAddon
             new Target("smallui.useitemsanywhere", "UseItemsAnywhere", "UseItemsAnywhere.UI.RuntimeUiService", "GetSlotName", 1),
             new Target("smallui.wttcommonlib", "WTT-ClientCommonLib", "WTTClientCommonLib.Helpers.ZoneUiHelpers", "*", -1, false),
             new Target("mod_700ec7e0d1d4", "C11-TN4-Client", "C11_TN4_Client.amp_arms.AmpArmsEditor", "DrawHud", 0),
+            // True North AMP editor: the six part names come from the exact display-only property.
+            new Target("mod_700ec7e0d1d4", "C11-TN4-Client", "C11_TN4_Client.amp_arms.HelmetSlotTuner", "get_PartLabel", 0),
             // MODS.zip phase 3: hard-coded ammo attribute labels live in compiler-generated lambdas
             // under this audited extension type. Include only its direct generated nested types.
             new Target("smallui.munitionsexpert", "IcyClawz.MunitionsExpert", "IcyClawz.MunitionsExpert.AmmoTemplateExtensions", "*", -1, true),
@@ -532,6 +546,26 @@ namespace SPT.ModKoreanAddon
                 total += PatchTarget(assembly, target);
             }
 
+            // "Sort" also names the upstream sorting GameObjects: change only the final TMP label.
+            if (profiles.HasRules("ChooChoo.TraderModding", Channel) &&
+                assemblies.TryGetValue("ChooChoo-TraderModding", out var chooChooAssembly))
+                total += PatchChooChooSortLabel(chooChooAssembly);
+
+            // 2.1.6 F12 CustomDrawer: its five button captions are stored in the
+            // ConfigurableSlots data tuples, not in EquipmentSlotListDrawer's IL literals.
+            // Replace only DrawSlotToggle's GUILayout.Toggle display call; leave the
+            // equipment slot enum, selected set, and serialized configuration intact.
+            if (profiles.HasRules(UseItemsAnywhereProfileId, Channel) &&
+                assemblies.TryGetValue(UseItemsAnywhereAssemblyName, out var useItemsAnywhereAssembly))
+            {
+                total += PatchUseItemsAnywhereSlotToggle(useItemsAnywhereAssembly);
+                total += PatchUseItemsAnywhereVersionErrorDrawer(useItemsAnywhereAssembly);
+            }
+
+            if (profiles.HasRules(AccessibilityIndicatorsProfileId, Channel) &&
+                assemblies.TryGetValue(AccessibilityIndicatorsAssemblyName, out var accessibilityIndicatorsAssembly))
+                total += PatchAccessibilityIndicatorsVersionErrorDrawer(accessibilityIndicatorsAssembly);
+
             // Unlike literal notifications, SOF audio subtitles are loaded from external
             // JSON at runtime. Patch only its explicit ResolveText(string,string) result.
             if (profiles.HasRules(IsbSfProfileId, Channel) &&
@@ -648,6 +682,7 @@ namespace SPT.ModKoreanAddon
             // dictionary entry, not a locally cached TMP label.
             RefreshUnderFireRegisteredDisplayName();
             ArenaModeUiHooks.RefreshLanguage();
+            RefreshChooChooUi();
             EditableProfiles data;
             TrackedGeneratedLabel[] generatedLabels;
             TrackedTextPropertyLabel[] textPropertyLabels;
@@ -888,7 +923,13 @@ namespace SPT.ModKoreanAddon
                 // for the same exact-target late-load registration.
                 var isSkipper = string.Equals(assemblyName, "terkoiz-skipper", StringComparison.OrdinalIgnoreCase);
                 var isWttCag = string.Equals(assemblyName, WttCagAssemblyName, StringComparison.OrdinalIgnoreCase);
-                if (!isWttCag && !isSkipper && !isDoomArcade && !isQuartermaster && !isArmorExpert && !isIsbNotifier && !isIsbSubtitle && !isAishiWardrobe && !isUnderFire && !isArenaMode && !isManimalTerminal && !isBackpackSlot && !isRippersCasino && !isTransmog && !isFiveModPlate && !isFiveModForecast) return;
+                var isUseItemsAnywhere = string.Equals(assemblyName, UseItemsAnywhereAssemblyName,
+                    StringComparison.OrdinalIgnoreCase);
+                var isAccessibilityIndicators = string.Equals(assemblyName, AccessibilityIndicatorsAssemblyName,
+                    StringComparison.OrdinalIgnoreCase);
+                var isChooChoo = string.Equals(assemblyName, "ChooChoo-TraderModding",
+                    StringComparison.OrdinalIgnoreCase);
+                if (!isChooChoo && !isAccessibilityIndicators && !isUseItemsAnywhere && !isWttCag && !isSkipper && !isDoomArcade && !isQuartermaster && !isArmorExpert && !isIsbNotifier && !isIsbSubtitle && !isAishiWardrobe && !isUnderFire && !isArenaMode && !isManimalTerminal && !isBackpackSlot && !isRippersCasino && !isTransmog && !isFiveModPlate && !isFiveModForecast) return;
 
                 EditableProfiles data;
                 lock (Gate)
@@ -897,6 +938,15 @@ namespace SPT.ModKoreanAddon
                     if (earlyUnderFireOnly && !isUnderFire) return;
                     data = profiles;
                 }
+
+                if (isUseItemsAnywhere && data.HasRules(UseItemsAnywhereProfileId, Channel))
+                {
+                    PatchUseItemsAnywhereSlotToggle(assembly);
+                    PatchUseItemsAnywhereVersionErrorDrawer(assembly);
+                }
+
+                if (isAccessibilityIndicators && data.HasRules(AccessibilityIndicatorsProfileId, Channel))
+                    PatchAccessibilityIndicatorsVersionErrorDrawer(assembly);
 
                 if (isWttCag)
                 {
@@ -951,6 +1001,8 @@ namespace SPT.ModKoreanAddon
                         !data.HasRules(target.ProfileId, Channel)) continue;
                     PatchTarget(assembly, target);
                 }
+                if (isChooChoo && data.HasRules("ChooChoo.TraderModding", Channel))
+                    PatchChooChooSortLabel(assembly);
 
                 if (isArenaMode && data.HasRules(ArenaProfileId, Channel))
                     ArenaModeUiHooks.Patch(assembly);
@@ -2072,6 +2124,255 @@ namespace SPT.ModKoreanAddon
         // their values for rendering, while PageNames is also used by performance
         // logs. Translating the shared arrays would modify source-owned state.
 
+        // Use Items Anywhere 2.1.6: DrawSlotToggle loads option.DisplayName from a
+        // (EquipmentSlot, string) tuple supplied by Configuration.ConfigurableSlots.
+        // There is no ldstr inside this method to translate via the usual Target list.
+        // Intercept only its GUILayout.Toggle(bool,string,GUILayoutOption[]) call.
+        private static int PatchUseItemsAnywhereSlotToggle(Assembly assembly)
+        {
+            if (assembly == null || profiles == null || !profiles.HasRules(UseItemsAnywhereProfileId, Channel))
+                return 0;
+            var type = assembly.GetType("UseItemsAnywhere.Configuration", false);
+            var method = type?.GetMethod("DrawSlotToggle",
+                BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.DeclaredOnly);
+            var parameters = method?.GetParameters();
+            if (method == null || method.ReturnType != typeof(bool) || parameters == null ||
+                parameters.Length != 2 || !parameters[0].ParameterType.IsGenericType ||
+                parameters[0].ParameterType.GetGenericTypeDefinition() != typeof(ValueTuple<,>) ||
+                parameters[0].ParameterType.GetGenericArguments()[1] != typeof(string) ||
+                !parameters[1].ParameterType.IsGenericType ||
+                parameters[1].ParameterType.GetGenericTypeDefinition() != typeof(ISet<>))
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("UseItemsAnywhere:SlotToggleSignature",
+                    () => "Use Items Anywhere F12 slot toggle translation skipped: 2.1.6 signature not found.");
+                return 0;
+            }
+
+            lock (Gate)
+            {
+                if (!enabled || harmony == null || !PatchedMethods.Add(method)) return 0;
+            }
+            try
+            {
+                harmony.Patch(method, transpiler: new HarmonyMethod(
+                    typeof(SmallUiLiteralHooks).GetMethod(nameof(TranslateUseItemsAnywhereSlotToggleCall),
+                        BindingFlags.NonPublic | BindingFlags.Static)) { priority = Priority.Last });
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                lock (Gate) PatchedMethods.Remove(method);
+                SPT.EditableTranslations.MinimalLog.WarnOnce("UseItemsAnywhere:SlotTogglePatch",
+                    () => "Use Items Anywhere F12 slot toggle patch skipped: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static IEnumerable<CodeInstruction> TranslateUseItemsAnywhereSlotToggleCall(
+            IEnumerable<CodeInstruction> instructions)
+        {
+            var original = typeof(GUILayout).GetMethod(nameof(GUILayout.Toggle),
+                new[] { typeof(bool), typeof(string), typeof(GUILayoutOption[]) });
+            var replacement = typeof(SmallUiLiteralHooks).GetMethod(
+                nameof(DrawTranslatedUseItemsAnywhereSlotToggle),
+                BindingFlags.NonPublic | BindingFlags.Static);
+            foreach (var instruction in instructions)
+            {
+                if (original != null && replacement != null &&
+                    (instruction.opcode == OpCodes.Call || instruction.opcode == OpCodes.Callvirt) &&
+                    instruction.operand is MethodInfo called && called.Equals(original))
+                {
+                    // Retain CodeInstruction labels/exception blocks on the callsite.
+                    instruction.opcode = OpCodes.Call;
+                    instruction.operand = replacement;
+                }
+                yield return instruction;
+            }
+        }
+
+        private static bool DrawTranslatedUseItemsAnywhereSlotToggle(
+            bool selected, string englishLabel, GUILayoutOption[] options)
+        {
+            // Only the renderer's text argument is localized. The returned bool and
+            // original selection/serialization logic are entirely unchanged.
+            return GUILayout.Toggle(selected,
+                TranslateRuntime(englishLabel, UseItemsAnywhereProfileId), options);
+        }
+
+        // Use Items Anywhere 2.1.6: on an incompatible EFT build, VersionChecker
+        // binds a special F12 CustomDrawer before Plugin.Awake throws. Its description
+        // is also used in dependency errors/logs, so translate only the TWO rendered
+        // GUILayout.Label arguments, never the ConfigEntry or error-message source.
+        private static int PatchUseItemsAnywhereVersionErrorDrawer(Assembly assembly)
+        {
+            if (assembly == null || profiles == null ||
+                !profiles.HasRules(UseItemsAnywhereProfileId, Channel)) return 0;
+            var plugin = assembly.GetType("UseItemsAnywhere.Plugin", false);
+            var versionField = plugin?.GetField("PluginVersion", BindingFlags.Public | BindingFlags.Static);
+            if (versionField == null || !versionField.IsLiteral ||
+                !string.Equals(versionField.GetRawConstantValue() as string, "2.1.6", StringComparison.Ordinal))
+                return 0;
+
+            var checker = assembly.GetType("DrakiaXYZ.VersionChecker.VersionChecker", false);
+            var method = checker?.GetMethod("ErrorLabelDrawer", BindingFlags.Static | BindingFlags.NonPublic,
+                null, new[] { typeof(BepInEx.Configuration.ConfigEntryBase) }, null);
+            if (method == null || method.ReturnType != typeof(void)) return 0;
+
+            lock (Gate)
+            {
+                if (!enabled || harmony == null || !PatchedMethods.Add(method)) return 0;
+            }
+            try
+            {
+                harmony.Patch(method, transpiler: new HarmonyMethod(
+                    typeof(SmallUiLiteralHooks).GetMethod(nameof(TranslateUseItemsAnywhereVersionErrorLabels),
+                        BindingFlags.NonPublic | BindingFlags.Static)) { priority = Priority.Last });
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                lock (Gate) PatchedMethods.Remove(method);
+                SPT.EditableTranslations.MinimalLog.WarnOnce("UseItemsAnywhere:VersionErrorDrawerPatch",
+                    () => "Use Items Anywhere version error F12 translation skipped: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static IEnumerable<CodeInstruction> TranslateUseItemsAnywhereVersionErrorLabels(
+            IEnumerable<CodeInstruction> instructions)
+        {
+            var codes = instructions.ToList();
+            var source = typeof(GUILayout).GetMethod(nameof(GUILayout.Label),
+                new[] { typeof(string), typeof(GUIStyle), typeof(GUILayoutOption[]) });
+            var translator = typeof(SmallUiLiteralHooks).GetMethod(
+                nameof(DrawTranslatedUseItemsAnywhereVersionErrorLabel),
+                BindingFlags.NonPublic | BindingFlags.Static);
+            if (source == null || translator == null ||
+                !codes.Any(code => code.opcode == OpCodes.Ldstr &&
+                    string.Equals(code.operand as string, "Plugin has been disabled!", StringComparison.Ordinal)) ||
+                codes.Count(code => (code.opcode == OpCodes.Call || code.opcode == OpCodes.Callvirt) &&
+                    code.operand is MethodInfo called && called.Equals(source)) != 2)
+                throw new InvalidOperationException("Use Items Anywhere 2.1.6 version error drawer IL shape changed.");
+            foreach (var code in codes)
+            {
+                if ((code.opcode == OpCodes.Call || code.opcode == OpCodes.Callvirt) &&
+                    code.operand is MethodInfo called && called.Equals(source))
+                {
+                    code.opcode = OpCodes.Call;
+                    code.operand = translator;
+                }
+                yield return code;
+            }
+        }
+
+        private static void DrawTranslatedUseItemsAnywhereVersionErrorLabel(
+            string english, GUIStyle style, GUILayoutOption[] options)
+        {
+            var visible = english;
+            try { visible = TranslateRuntime(english, UseItemsAnywhereProfileId); }
+            catch (Exception ex)
+            {
+                // Translation must never prevent the original error notice from rendering.
+                SPT.EditableTranslations.MinimalLog.WarnOnce("UseItemsAnywhere:VersionErrorDrawerText",
+                    () => "Use Items Anywhere version error text kept unchanged: " + ex.Message);
+            }
+            GUILayout.Label(visible, style, options);
+        }
+
+        // Accessibility Indicators 2.2.0: CheckEftVersion constructs a diagnostic
+        // string before Plugin.Awake throws. Translate only the two F12 draw calls,
+        // never the ConfigDescription, dependency error, logger or version check.
+        private static int PatchAccessibilityIndicatorsVersionErrorDrawer(Assembly assembly)
+        {
+            if (assembly == null || profiles == null ||
+                !profiles.HasRules(AccessibilityIndicatorsProfileId, Channel)) return 0;
+            var plugin = assembly.GetType("AccessibilityIndicators.Plugin", false);
+            if (plugin == null) return 0;
+
+            // BepInPlugin metadata is the verified release identifier, not
+            // AssemblyName.Version (the original project disables assembly info).
+            var is220 = CustomAttributeData.GetCustomAttributes(plugin).Any(attribute =>
+                attribute.AttributeType.FullName == "BepInEx.BepInPlugin" &&
+                attribute.ConstructorArguments.Count == 3 &&
+                string.Equals(attribute.ConstructorArguments[0].Value as string,
+                    "com.acidphantasm.accessibilityindicators", StringComparison.Ordinal) &&
+                string.Equals(attribute.ConstructorArguments[1].Value as string,
+                    "acidphantasm-AccessibilityIndicators", StringComparison.Ordinal) &&
+                string.Equals(attribute.ConstructorArguments[2].Value as string,
+                    "2.2.0", StringComparison.Ordinal));
+            if (!is220) return 0;
+
+            var checker = assembly.GetType("AccessibilityIndicators.VersionChecker", false);
+            var method = checker?.GetMethod("ErrorLabelDrawer",
+                BindingFlags.NonPublic | BindingFlags.Static, null,
+                new[] { typeof(BepInEx.Configuration.ConfigEntryBase) }, null);
+            if (method == null || method.ReturnType != typeof(void)) return 0;
+
+            lock (Gate)
+            {
+                if (!enabled || harmony == null || !PatchedMethods.Add(method)) return 0;
+            }
+            try
+            {
+                harmony.Patch(method, transpiler: new HarmonyMethod(
+                    typeof(SmallUiLiteralHooks).GetMethod(
+                        nameof(TranslateAccessibilityIndicatorsVersionErrorLabels),
+                        BindingFlags.NonPublic | BindingFlags.Static)) { priority = Priority.Last });
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                lock (Gate) PatchedMethods.Remove(method);
+                SPT.EditableTranslations.MinimalLog.WarnOnce("AccessibilityIndicators:VersionErrorDrawerPatch",
+                    () => "Accessibility Indicators 2.2.0 F12 error translation skipped: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static IEnumerable<CodeInstruction> TranslateAccessibilityIndicatorsVersionErrorLabels(
+            IEnumerable<CodeInstruction> instructions)
+        {
+            var codes = instructions.ToList();
+            var original = typeof(GUILayout).GetMethod(nameof(GUILayout.Label),
+                new[] { typeof(string), typeof(GUIStyle), typeof(GUILayoutOption[]) });
+            var replacement = typeof(SmallUiLiteralHooks).GetMethod(
+                nameof(DrawTranslatedAccessibilityIndicatorsVersionErrorLabel),
+                BindingFlags.NonPublic | BindingFlags.Static);
+            // Fail closed if the upstream drawer changes: do not translate
+            // only part of an otherwise unknown error screen.
+            if (original == null || replacement == null ||
+                !codes.Any(i => i.opcode == OpCodes.Ldstr &&
+                    string.Equals(i.operand as string, "Plugin has been disabled!", StringComparison.Ordinal)) ||
+                codes.Count(i => (i.opcode == OpCodes.Call || i.opcode == OpCodes.Callvirt) &&
+                    i.operand is MethodInfo called && called.Equals(original)) != 2)
+                throw new InvalidOperationException(
+                    "Accessibility Indicators 2.2.0 ErrorLabelDrawer IL shape changed.");
+
+            foreach (var code in codes)
+            {
+                if ((code.opcode == OpCodes.Call || code.opcode == OpCodes.Callvirt) &&
+                    code.operand is MethodInfo called && called.Equals(original))
+                {
+                    code.opcode = OpCodes.Call;
+                    code.operand = replacement;
+                }
+                yield return code;
+            }
+        }
+
+        private static void DrawTranslatedAccessibilityIndicatorsVersionErrorLabel(
+            string english, GUIStyle style, GUILayoutOption[] options)
+        {
+            var visible = english;
+            try { visible = TranslateRuntime(english, AccessibilityIndicatorsProfileId); }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("AccessibilityIndicators:VersionErrorDrawerText",
+                    () => "Accessibility Indicators version error text kept unchanged: " + ex.Message);
+            }
+            GUILayout.Label(visible, style, options);
+        }
+
         private static int PatchTarget(Assembly assembly, Target target)
         {
             var rootType = assembly.GetType(target.TypeName, false);
@@ -2141,6 +2442,99 @@ namespace SPT.ModKoreanAddon
             }
 
             return patched;
+        }
+
+        // ChooChoo 2.2.0's EnsureDropdownHint uses "Sort" twice: as an object-name prefix
+        // ("SortName") and a visible TMP label. The ordinary literal transpiler would rename
+        // the GameObject. Patch only this exact writer's visible child after creation instead.
+        private static int PatchChooChooSortLabel(Assembly assembly)
+        {
+            var type = assembly?.GetType("TraderModding.TraderModdingUtils", false);
+            var method = type?.GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static)
+                .SingleOrDefault(m => m.Name == "EnsureDropdownHint" && m.ReturnType == typeof(void) &&
+                    m.GetParameters().Length == 2);
+            if (method == null) return 0;
+            lock (Gate)
+            {
+                if (!enabled || harmony == null || !PatchedMethods.Add(method)) return 0;
+            }
+            try
+            {
+                harmony.Patch(method, postfix: new HarmonyMethod(
+                    typeof(SmallUiLiteralHooks).GetMethod(nameof(AfterChooChooEnsureDropdownHint),
+                        BindingFlags.Static | BindingFlags.NonPublic)));
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                lock (Gate) PatchedMethods.Remove(method);
+                SPT.EditableTranslations.MinimalLog.WarnOnce("ChooChoo:SortLabelHook", () =>
+                    "ChooChoo sort text hook skipped: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static void AfterChooChooEnsureDropdownHint(object[] __args)
+        {
+            if (__args == null || __args.Length != 2 || profiles == null) return;
+            try
+            {
+                var menu = __args[0] as Component;
+                if (menu == null) return;
+                var root = menu.transform.Find("TraderModdingDropdownHint");
+                if (root == null) return;
+                SetChooChooText(root, "SortRow/Label", "Sort");
+            }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("ChooChoo:SortLabel", () =>
+                    "ChooChoo sort label kept unchanged: " + ex.Message);
+            }
+        }
+
+        private static void SetChooChooText(Transform root, string path, string source)
+        {
+            var label = root?.Find(path)?.GetComponent<TextMeshProUGUI>();
+            if (label == null) return;
+            label.text = TranslateRuntime(source, "ChooChoo.TraderModding");
+        }
+
+        // Source-audited display-only refresh. Upstream continues to own all button actions,
+        // sorting enums and build-cost calculations. Never rerun screen creation.
+        private static void RefreshChooChooUi()
+        {
+            if (profiles == null || !profiles.HasRules("ChooChoo.TraderModding", Channel)) return;
+            try
+            {
+                var assembly = AppDomain.CurrentDomain.GetAssemblies().FirstOrDefault(a =>
+                    a != null && string.Equals(a.GetName().Name, "ChooChoo-TraderModding",
+                        StringComparison.OrdinalIgnoreCase));
+                var globals = assembly?.GetType("TraderModding.Globals", false);
+                var utils = assembly?.GetType("TraderModding.TraderModdingUtils", false);
+                if (globals == null || utils == null) return;
+                const BindingFlags flags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static;
+                if (!(globals.GetField("isOnModdingScreen", flags)?.GetValue(null) is bool active) || !active)
+                    return;
+                utils.GetMethod("UpdateQuickBuyLabel", flags, null, Type.EmptyTypes, null)
+                    ?.Invoke(null, null);
+                utils.GetMethod("UpdateDropdownHint", flags, null, Type.EmptyTypes, null)
+                    ?.Invoke(null, null);
+                var panel = globals.GetField("buildCostPanelGO", flags)?.GetValue(null) as GameObject;
+                if (panel != null)
+                    SetChooChooText(panel.transform, "Caption/Text", "BUILD COST");
+                var hint = globals.GetField("dropdownHint", flags)?.GetValue(null) as TextMeshProUGUI;
+                if (hint == null) return;
+                var root = hint.transform.parent;
+                SetChooChooText(root, "SortRow/Label", "Sort");
+                SetChooChooText(root, "SortRow/SortName/Text", "NAME");
+                SetChooChooText(root, "SortRow/SortPrice/Text", "PRICE");
+                SetChooChooText(root, "SortRow/SortGame/Text", "GAME");
+            }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("ChooChoo:RefreshLanguage", () =>
+                    "ChooChoo existing UI refresh skipped: " + ex.Message);
+            }
         }
 
         private static int PatchStatTrack(Assembly assembly)
@@ -2300,7 +2694,8 @@ namespace SPT.ModKoreanAddon
                             // Keep preset.Name exactly as SAIN supplied it. Only the section heading and
                             // preset description are localized while these methods render their Toggle rows.
                             patched += PatchSainMethod(assembly, presetType, method,
-                                nameof(BeforeSainPresetList), nameof(AfterSainPresetList), nameof(TranslateSainLiterals));
+                                nameof(BeforeSainPresetList), nameof(AfterSainPresetList),
+                                nameof(TranslateSainLiterals), nameof(RestoreSainPresetOnException));
                         }
                     }
                 }
@@ -2449,8 +2844,14 @@ namespace SPT.ModKoreanAddon
 
             var sourceOptions = __1;
             var displayOptions = TranslateSainStringArray(sourceOptions);
+            // If two distinct tabs resolve to the same display label, the original grid
+            // cannot distinguish them by string. Keep the original tab labels/identifiers
+            // rather than changing which tab a click selects.
+            if (!SainTabLabelsAreUnique(displayOptions))
+                displayOptions = sourceOptions;
             var displayTooltips = TranslateSainStringArray(__7);
-            var displaySelected = string.IsNullOrEmpty(__2) ? __2 : profiles.Translate(SainProfileId, Channel, __2);
+            var displaySelected = ReferenceEquals(displayOptions, sourceOptions) || string.IsNullOrEmpty(__2)
+                ? __2 : profiles.Translate(SainProfileId, Channel, __2);
 
             var optionsChanged = !ReferenceEquals(sourceOptions, displayOptions);
             var tooltipsChanged = !ReferenceEquals(__7, displayTooltips);
@@ -2476,6 +2877,15 @@ namespace SPT.ModKoreanAddon
                 __result = source[i];
                 return;
             }
+        }
+
+        private static bool SainTabLabelsAreUnique(string[] labels)
+        {
+            if (labels == null) return true;
+            var seen = new HashSet<string>(StringComparer.Ordinal);
+            foreach (var label in labels)
+                if (!seen.Add(label ?? string.Empty)) return false;
+            return true;
         }
 
         private static string[] TranslateSainStringArray(string[] source)
@@ -2516,7 +2926,8 @@ namespace SPT.ModKoreanAddon
             catch { }
 
             return PatchSainMethod(assembly, editorType, method,
-                nameof(BeforeSainCreateTopBarOptions), nameof(AfterSainCreateTopBarOptions), nameof(TranslateSainLiterals));
+                nameof(BeforeSainCreateTopBarOptions), nameof(AfterSainCreateTopBarOptions),
+                nameof(TranslateSainLiterals), nameof(RestoreSainTopBarOnException));
         }
 
         private static int PatchSainLiteralMethod(Assembly assembly, Type type, string name, int parameterCount)
@@ -2530,7 +2941,7 @@ namespace SPT.ModKoreanAddon
         }
 
         private static int PatchSainMethod(Assembly assembly, Type type, MethodInfo method,
-            string prefixName, string postfixName, string transpilerName)
+            string prefixName, string postfixName, string transpilerName, string finalizerName = null)
         {
             lock (Gate)
             {
@@ -2548,7 +2959,11 @@ namespace SPT.ModKoreanAddon
                 var transpiler = string.IsNullOrEmpty(transpilerName) ? null : new HarmonyMethod(
                     typeof(SmallUiLiteralHooks).GetMethod(transpilerName, BindingFlags.Static | BindingFlags.NonPublic))
                     { priority = Priority.Last };
-                harmony.Patch(method, prefix: prefix, postfix: postfix, transpiler: transpiler);
+                var finalizer = string.IsNullOrEmpty(finalizerName) ? null : new HarmonyMethod(
+                    typeof(SmallUiLiteralHooks).GetMethod(finalizerName, BindingFlags.Static | BindingFlags.NonPublic))
+                    { priority = Priority.Last };
+                harmony.Patch(method, prefix: prefix, postfix: postfix, transpiler: transpiler,
+                    finalizer: finalizer, ilmanipulator: null);
                 return 1;
             }
             catch (Exception ex)
@@ -2739,6 +3154,14 @@ namespace SPT.ModKoreanAddon
             if (sainPresetListDepth > 0) sainPresetListDepth--;
         }
 
+        private static Exception RestoreSainPresetOnException(Exception __exception)
+        {
+            // Normal calls use the postfix; Harmony skips it when the target throws.
+            // Do not let an IMGUI exception keep preset-name protection active globally.
+            if (__exception != null) AfterSainPresetList();
+            return __exception;
+        }
+
         private static void BeforeSainCreateTopBarOptions(out string __state)
         {
             __state = null;
@@ -2766,10 +3189,34 @@ namespace SPT.ModKoreanAddon
             catch { }
         }
 
+        private static Exception RestoreSainTopBarOnException(Exception __exception, string __state)
+        {
+            if (__exception != null) AfterSainCreateTopBarOptions(__state);
+            return __exception;
+        }
+
         private static void AfterSainUnsavedValuesString(ref string __result)
         {
             if (string.IsNullOrEmpty(__result) || profiles == null) return;
-            __result = profiles.Translate(SainProfileId, Channel, __result);
+            // ConfigEditingTracker returns a display-only snapshot. Its dictionary keys are
+            // also used for change tracking, so translate only this returned string.
+            var translated = profiles.Translate(SainProfileId, Channel, __result);
+            var lines = translated.Split('\n');
+            for (var i = 1; i < lines.Length; i++)
+            {
+                var line = lines[i];
+                var hasCr = line.EndsWith("\r", StringComparison.Ordinal);
+                var content = hasCr ? line.Substring(0, line.Length - 1) : line;
+                if (content.Length == 0) continue;
+                var colon = content.IndexOf(": ", StringComparison.Ordinal);
+                // The source tracker writes "setting name: value" for floats/bools and
+                // "setting name" for other types. Leave the value and punctuation alone.
+                var englishName = colon >= 0 ? content.Substring(0, colon) : content;
+                var koreanName = profiles.Translate(SainProfileId, Channel, englishName);
+                if (string.Equals(koreanName, englishName, StringComparison.Ordinal)) continue;
+                lines[i] = koreanName + content.Substring(englishName.Length) + (hasCr ? "\r" : string.Empty);
+            }
+            __result = string.Join("\n", lines);
         }
 
         private static IEnumerable<CodeInstruction> TranslateSainLiterals(IEnumerable<CodeInstruction> instructions)
@@ -2926,18 +3373,19 @@ namespace SPT.ModKoreanAddon
             return patched;
         }
 
-        // WTT-CAG 1.1.0: only the final legacy Text writer, not the thermal mode state or log.
+        // WTT-CAG 1.2.0: instance SetText(Text, string) is the final HUD label writer.
+        // Do not intercept device mode state, zoom, compass, timers or any renderer controls.
         private static int PatchWttCagHud(Assembly assembly)
         {
             try
             {
                 var version = assembly.GetName().Version;
-                if (version == null || version.Major != 1 || version.Minor != 1 || version.Build != 0) return 0;
+                if (version == null || version.Major != 1 || version.Minor != 2 || version.Build != 0) return 0;
                 var type = assembly.GetType("WTT_CAG.Client.Content.Thermals.Fusion.FusionThermalHud", false);
                 if (type == null) return 0;
-                var method = type.GetMethod("SetText", BindingFlags.Static | BindingFlags.NonPublic,
+                var method = type.GetMethod("SetText", BindingFlags.Instance | BindingFlags.NonPublic,
                     null, new[] { typeof(UnityEngine.UI.Text), typeof(string) }, null);
-                if (method == null || method.ReturnType != typeof(void)) return 0;
+                if (method == null || method.IsStatic || method.ReturnType != typeof(void)) return 0;
                 return PatchExactPrefix(assembly, type, method, nameof(BeforeWttCagHudText));
             }
             catch (Exception ex)

@@ -9,7 +9,7 @@ using SPTarkov.Server.Core.Models.Spt.Tables;
 
 namespace SPT_Mod_Korean_Server;
 
-// K9 Companion 1.5.0 registers Dr. Yang and quest locale transformers at
+// K9 Companion 1.5.3 registers Dr. Yang and quest locale transformers at
 // Preload+3/+4, cloned items/gear at Preload+1/+2, and new adoption-paper
 // items/roster holder at Preload+6. The supplied K9Lang.Locales() has no
 // Korean entries. Register only source-verified Korean locale transformers
@@ -23,7 +23,7 @@ public sealed class K9CompanionLocales(
     IReadOnlyList<SptMod> installedMods) : IOnLoad
 {
     private const string ModId = "jrs.k9companion";
-    private const string SourceVersion = "1.5.0";
+    private const string SourceVersion = "1.5.3";
     private const string ProfileName = "K9Companion.json";
     private const string ModName = "K9Companion";
     private sealed record Rule(string Source, string Translation, string DisplayType, bool SeedMissing);
@@ -98,7 +98,7 @@ public sealed class K9CompanionLocales(
         }
         catch (Exception ex)
         {
-            logger.Warning("[K9 Korean] Optional 1.5.0 locale integration skipped; other translations unaffected: " + ex.Message);
+            logger.Warning("[K9 Korean] Optional 1.5.3 locale integration skipped; other translations unaffected: " + ex.Message);
         }
         return Task.CompletedTask;
     }

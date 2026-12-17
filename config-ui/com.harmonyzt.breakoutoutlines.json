@@ -3,8 +3,8 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.harmonyzt.breakoutoutlines",
   "plugin_name": "Breakout Outlines",
-  "mod_version": "1.2.0",
-  "_note": "SOURCE3 source-audited SPT 4.1.6 F12 Configuration Manager display-only Korean translation. Config keys and saved values are not modified.",
+  "mod_version": "1.3.1",
+  "_note": "SPT 4.1.6 F12 display-only Korean translation: release archive BreakoutOutline-1.3.1.zip; source BepInPlugin 1.3.0 and AssemblyVersion 1.7.0 differ. Config keys and saved values are unchanged; game display unverified.",
   "categories": [
     {
       "source": "1. General",
@@ -71,6 +71,15 @@
     },
     {
       "section": "1. General",
+      "key": "Skill-Based Outlines",
+      "source_display_name": "Skill-Based Outlines",
+      "source_description": "Your radius for outlines will be tied to your Perception skill (with formula behind it).",
+      "translation_display_name": "인지력 숙련도 기반 윤곽선",
+      "translation_description": "활성화하면 인지력 숙련도에 따라 윤곽선 표시 거리가 결정됩니다. 일반 윤곽선 표시 거리 설정 대신 숙련도 기반 계산식을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
       "key": "Outline Empty Containers",
       "source_display_name": "Outline Empty Containers",
       "source_description": "Should we outline empty containers too?",
@@ -109,18 +118,36 @@
       "section": "2. Visuals",
       "key": "Item Color",
       "source_display_name": "Item Color",
-      "source_description": "Outline color for loose items",
+      "source_description": "Loose item highlight color. Alpha controls only the outline.",
       "translation_display_name": "아이템 색상",
-      "translation_description": "개별 전리품 윤곽선의 색상을 설정합니다.",
+      "translation_description": "개별 전리품의 강조 색상을 설정합니다. 알파값은 윤곽선에만 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Visuals",
+      "key": "Wishlist Color",
+      "source_display_name": "Wishlist Color",
+      "source_description": "Tint for loose items on your personal wishlist. Uses the Item Color outline alpha.",
+      "translation_display_name": "위시리스트 아이템 색상",
+      "translation_description": "위시리스트에 등록한 개별 전리품의 강조 색상을 설정합니다. 윤곽선의 알파값은 아이템 색상 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "2. Visuals",
+      "key": "Quest Color",
+      "source_display_name": "Quest Color",
+      "source_description": "Tint for loose quest items, including matches from All Quests Checkmarks or Lightweight Quest Checkmarks. Uses the Item Color outline alpha.",
+      "translation_display_name": "퀘스트 아이템 색상",
+      "translation_description": "퀘스트에 필요한 개별 전리품의 강조 색상을 설정합니다. All Quests Checkmarks 또는 Lightweight Quest Checkmarks에서 확인된 아이템도 포함하며, 윤곽선의 알파값은 아이템 색상 설정을 따릅니다.",
       "values": []
     },
     {
       "section": "2. Visuals",
       "key": "Container Color",
       "source_display_name": "Container Color",
-      "source_description": "Outline color for containers",
+      "source_description": "Container highlight color. Alpha controls only the outline.",
       "translation_display_name": "컨테이너 색상",
-      "translation_description": "컨테이너 윤곽선의 색상을 설정합니다.",
+      "translation_description": "컨테이너의 강조 색상을 설정합니다. 알파값은 윤곽선에만 적용됩니다.",
       "values": []
     },
     {
@@ -130,6 +157,24 @@
       "source_description": "Outline thickness in pixels (distance-independent)",
       "translation_display_name": "윤곽선 두께",
       "translation_description": "거리에 관계없이 적용되는 윤곽선 두께를 픽셀 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Visuals",
+      "key": "Interior Tint",
+      "source_display_name": "Interior Tint",
+      "source_description": "Steady fill opacity for loose items and containers, using their outline color.",
+      "translation_display_name": "내부 채움 불투명도",
+      "translation_description": "개별 전리품과 컨테이너의 윤곽선 색상을 사용해 내부를 일정하게 채우는 효과의 불투명도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Visuals",
+      "key": "Interior Shimmer",
+      "source_display_name": "Interior Shimmer",
+      "source_description": "Extra opacity at the crest of a slow moving highlight. Set to zero for a steady tint.",
+      "translation_display_name": "내부 반짝임 불투명도",
+      "translation_description": "천천히 움직이는 강조 효과의 가장 밝은 부분에 추가할 불투명도를 설정합니다. 0으로 설정하면 내부 채움 효과가 일정하게 유지됩니다.",
       "values": []
     },
     {
@@ -145,9 +190,9 @@
       "section": "3. Performance",
       "key": "Limit Opacity With Night Vision",
       "source_display_name": "Limit Opacity With Night Vision",
-      "source_description": "Cap loose loot and container outline alpha at half while night vision is active to prevent bleeding/excessive bloom of outlines",
+      "source_description": "While night vision is active, cap outline alpha at 0.5 and halve interior tint and shimmer opacity.",
       "translation_display_name": "야간투시경 사용 시 불투명도 제한",
-      "translation_description": "야간투시경 사용 중 개별 전리품과 컨테이너 윤곽선의 알파값을 절반으로 제한해 번짐과 과도한 광원을 방지합니다.",
+      "translation_description": "야간투시경 사용 중 윤곽선 알파값을 최대 0.5로 제한하고, 내부 채움과 반짝임 효과의 불투명도를 각각 절반으로 줄입니다.",
       "values": []
     },
     {

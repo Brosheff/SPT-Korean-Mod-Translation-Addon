@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "com.shinniuwu.questsbackport",
   "mod_name": "Shinni's 1.0 QuestsBackport",
-  "mod_version": "0.4.2",
+  "mod_version": "0.4.6",
   "channels": {
     "locale": [
       {
@@ -7291,7 +7291,10 @@
         "source": "Locate the debtor on Streets of tarkov",
         "translation": "타르코프 시내(Streets of Tarkov)에서 채무자 찾기",
         "match_mode": "exact",
-        "display_type": "quest_objective"
+        "display_type": "quest_objective",
+        "source_variants": [
+          "Locate the debtor on Streets of Tarkov"
+        ]
       },
       {
         "key": "6a5b8db01dc53f0f3ec7f0d9",
@@ -7339,6 +7342,1581 @@
         "key": "66aba85403e0ee3101042878",
         "source": "Locate the passage leading to The Lab on Streets of Tarkov (In one raid)",
         "translation": "타르코프 시내(Streets of Tarkov)에서 연구소(The Lab)로 이어지는 통로 찾기 (한 레이드 내에)",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "5936d90786f7742b1420ba5b description",
+        "source": "Hello there, soldier. I got a job that's a little too easy for my guys. But you'll do fine. Hey, don't get pissy, I don't know you that well yet to give you a normal job! The streets are crawling with lowlife bandits. They don't bother me much, but they're still a nuisance all the same. Calm down, say, five of them. I think that'll be enough for you. Dismissed, soldier!",
+        "translation": "왔나, 병사? 우리 부하들한테 맡기기엔 너무 시시한 일이 하나 있는데, 자네라면 충분히 해낼 거야. 이봐, 기분 상해하지 말라고. 아직 자네를 제대로 알지도 못하는데 중요한 일을 맡길 수는 없잖나! 거리에 질 낮은 도적 떼가 들끓고 있어. 내 일에 큰 지장을 주는 놈들은 아니지만, 그래도 성가신 건 마찬가지지. 한 다섯 놈 정도 처리해. 자네 실력을 알아보기엔 그 정도면 충분할 거야. 그럼 가 봐, 병사!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59674cd986f7744ab26e32f2 description",
+        "source": "Still alive, soldier? Atta boy. Means you know a thing or two if you haven't gotten yourself killed yet. I've got another job for you. Some important people have business to take care of in certain parts of Tarkov. Trouble is, the local scum's getting in their way. Can you believe those bastards actually think they own the place? According to my intel, there are around a dozen of them, maybe more. Take care of enough, and the rest will scatter on their own. A seasoned soldier like you shouldn't have any trouble handling a job like this. Get to work.",
+        "translation": "아직 살아 있군, 병사? 잘했어. 지금까지 목숨을 부지했다는 건 그래도 뭘 좀 안다는 뜻이겠지. 새로운 일이 하나 있어. 중요한 사람들이 타르코프의 몇몇 지역에서 볼일을 처리해야 하는데, 그곳의 쓰레기 같은 놈들이 방해하고 있다더군. 그 자식들은 아주 그 땅이 자기들 것인 줄 알아! 정보에 따르면 열두 놈쯤 있다고 하는데, 더 많을 수도 있어. 적당히 쓸어 버리면 나머지는 알아서 흩어질 거야. 자네처럼 경험 있는 병사라면 어렵지 않을 거다. 어서 시작해.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59689ee586f7740d1570bbd5 description",
+        "source": "Good afternoon, young man. I'm glad you were the one who came. I have an urgent and extremely important task for you. It concerns everyone still living in Tarkov. You know where the chemical plant is, don't you? I have strong reason to believe that something hazardous from that facility is seeping into the groundwater. This is a critical issue for us, especially since humanitarian aid deliveries are constantly being disrupted. We all rely on that water. Do you understand? Even filtration is no longer enough. If this isn't addressed soon, it could cost all of us our lives. To determine exactly what's happening, I need readings from a gas analyzer. You can find one at the plant. Leave the device in the laboratory there, and my people will retrieve it afterward.",
+        "translation": "안녕하세요. 마침 와 주셔서 다행이에요. 아주 급하고 중요한 부탁이 있습니다. 아직 타르코프에 남아 있는 모든 사람의 생존과 관련된 일이에요. 화학 공장이 어디 있는지는 아시죠? 그 시설에서 흘러나온 유해 물질이 지하수로 스며들고 있다고 의심할 만한 근거가 있습니다. 인도주의적 구호 물자 수송마저 계속 방해받고 있는 상황이라 더욱 심각한 문제예요. 우리 모두가 그 물에 의지해 살아가고 있습니다. 무슨 뜻인지 아시겠어요? 이제는 여과만으로 해결할 수 없습니다. 서둘러 대응하지 않으면 모두가 목숨을 잃을 수도 있어요. 정확한 상황을 파악하려면 가스 분석기의 측정값이 필요합니다. 공장에서 분석기를 찾으실 수 있을 거예요. 장비를 그곳 실험실에 남겨 두시면 제 사람들이 나중에 회수하겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59689fbd86f7740d137ebfc4 description",
+        "source": "Good afternoon, young man. You came at just the right time. I have a job with a very generous payout. Interested? I'm sure you are aware that our region has a serious drinking water problem. It was recently discovered that the aquifers have been contaminated. But do not worry, my team and I are already working on a solution. I need you for something else. Certain people have decided to profit from everyone else's misfortune. I know one gang has stockpiled all the clean water they could get their hands on in the Dorms area. I'm sure you know where that is. Now they are selling it behind my back while innocent people suffer! Bring me that water.",
+        "translation": "안녕하세요. 아주 적절한 때에 오셨군요. 보수가 넉넉한 일을 하나 맡아 주시겠어요? 관심 있으실 거라 믿습니다. 이 지역에 식수 문제가 심각하다는 건 잘 아시겠죠. 최근 대수층이 오염됐다는 사실이 밝혀졌습니다. 하지만 걱정하지 마세요. 저와 제 팀이 이미 해결책을 찾고 있으니까요. 부탁드릴 일은 따로 있습니다. 어떤 사람들이 다른 이들의 불행을 이용해 돈을 벌기로 했더군요. 한 무리가 기숙사 일대에서 구할 수 있는 깨끗한 물을 모조리 사재기했다는 걸 알아냈습니다. 기숙사가 어디인지는 아시겠죠. 무고한 사람들이 고통받는 와중에 그들은 제 눈을 피해 물을 팔고 있어요! 그 물을 제게 가져다주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5968eb3186f7741dde183a4d description",
+        "source": "My people recently uncovered those responsible for manipulating the clean water supply at a time when the city needed it most. Under different circumstances, we would have settled this through the proper legal channels. Unfortunately, those are no longer available to us. The gang that profited from the water crisis operates out of the customs territory. They need to be reminded that the well-being of others should come before personal gain. Regrettably, force is the only language they're likely to understand. Teach them that lesson, so no one else comes to believe this is an acceptable way to do business in Tarkov.",
+        "translation": "최근 제 사람들이 도시에서 깨끗한 물이 가장 절실했던 때에 식수 공급을 조작한 자들을 찾아냈습니다. 상황이 달랐다면 정당한 법적 절차로 해결했겠지요. 하지만 이제는 그런 방법을 쓸 수 없게 됐습니다. 식수 위기로 이익을 챙긴 일당은 세관 구역을 근거지로 삼고 있습니다. 그들에게 개인의 이익보다 다른 사람들의 안녕이 우선이라는 사실을 일깨워 줘야 해요. 유감스럽지만 그들이 알아들을 언어는 무력뿐인 것 같습니다. 다시는 타르코프에서 그런 짓으로 돈을 벌어도 된다고 생각하는 사람이 없도록 따끔하게 가르쳐 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5969f90786f77420d2328015 description",
+        "source": "Young man, I have a task for you. By now, you've likely realized that I continue to support the civilians who were unable to make it beyond the cordon. Unlike many of your colleagues who come to see me, you haven't lost your humanity yet. That is why I would like to ask for your help. I need adrenaline injectors, strictly for medical purposes. I have no intention of selling it to anyone. I took an oath, and I will continue helping people for as long as I live. I've been informed that a large number of syringes have been spotted in vehicles around the city, but my people haven't been able to reach them. Please obtain at least a few for me.",
+        "translation": "부탁드릴 일이 있습니다. 이제 제가 봉쇄선을 벗어나지 못한 민간인들을 계속 돕고 있다는 사실은 아시겠지요. 저를 찾아오는 많은 동료분들과는 달리, 당신은 아직 인간성을 잃지 않으셨어요. 그래서 도움을 청하려고 합니다. 아드레날린 주사기가 필요합니다. 어디까지나 의료 목적으로만 사용할 거예요. 누구에게도 팔 생각은 없습니다. 저는 선서를 했고, 살아 있는 동안 사람들을 계속 도울 겁니다. 시내 곳곳의 차량에서 주사기가 다량 발견됐다는 보고를 받았지만, 제 사람들은 그곳까지 가지 못했습니다. 몇 개라도 구해다 주시겠어요?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "596a1e6c86f7741ddc2d3206 description",
+        "source": "Hello again. I have a temporary shortage of lasting foods in the form of canned meat. Can you help? I need a reserve of 15 cans of beef. And I know a couple of places where we could get them. From our Scav friends, of course. They used to have a storeroom at the gas station near the Factory - maybe there's still something left. Another food storage was somewhere in the dormitories, with more than canned goods there. But now I’m only interested in them, so you’re free to take the rest for yourself. Deal? I know that these two gangs are allied, but to prevent theft from the warehouses by their own people, their leaders have exchanged keys from each other's warehouses. So it should be pretty easy for you, I think.",
+        "translation": "또 오셨군요. 보존하기 좋은 육류 통조림이 일시적으로 부족합니다. 도와주실 수 있을까요? 소고기 통조림 15개를 비축해야 합니다. 구할 만한 곳도 두 군데 알고 있어요. 물론 우리 스캐브 친구들이 차지한 곳이죠. 예전에 공장 근처 주유소에 창고가 있었는데, 아직 물자가 남아 있을지도 모릅니다. 기숙사 어딘가에도 식량 창고가 있어요. 그곳에는 통조림 말고도 여러 물건이 있겠지만, 지금 제게 필요한 건 통조림뿐이니 나머지는 가져가셔도 됩니다. 어떠세요? 두 패거리가 서로 손을 잡고 있다는 건 알고 있습니다. 다만 부하들이 창고 물건을 훔치지 못하도록 양쪽 우두머리가 서로 창고 열쇠를 교환했다고 하더군요. 그러니 그리 어려운 일은 아닐 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "596b43fb86f77457ca186186 description",
+        "source": "Kinda busy right now! Although... Hang on a sec. There is an urgent matter. There was a firefight about an hour ago in the garages across the river. Just where my errand boy was headed. To hell with him, he was a total moron anyway. But he had with him one particular key. A mighty complex key, I might add. To the door that can be freaking anywhere, you know? This clown was delivering one very valuable thing to me. The bastard hid it somewhere and locked it with this arsetormenting key and came to me to talk up the price. What a bitch! I even raised the pay a little for the smart move, but this wanker still hasn’t told me where it was and went to get it for himself. And I’m almost sure he’s got done in there. Find the key, and then find me that package even if you have to check all doors from the center to the port.",
+        "translation": "지금 좀 바쁜데! 아니, 잠깐만. 급한 일이 하나 있어. 한 시간쯤 전에 강 건너 차고에서 총격전이 벌어졌대. 마침 내 심부름꾼이 가던 곳이지. 그 멍청이는 어떻게 되든 상관없어. 문제는 그놈한테 특별한 열쇠가 하나 있었다는 거야. 아주 복잡한 열쇠라는데, 도대체 어디에 있는 문을 여는 건지도 모르겠군. 그 얼간이는 나한테 엄청 값진 물건을 가져오던 중이었어. 물건을 어딘가에 숨겨 두고 그 빌어먹을 열쇠로 잠근 다음, 내게 와서 값을 올려 달라고 흥정했지. 망할 자식! 잔머리를 굴린 게 기특해서 보수를 조금 올려 줬더니, 끝내 물건 위치는 말하지 않고 직접 가지러 갔어. 아마 거기서 뒈졌을 거야. 열쇠를 찾아. 그다음엔 시내 중심부터 항구까지 모든 문을 뒤져서라도 내 물건을 가져와.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "596b455186f77457cb50eccb description",
+        "source": "Ah, it's you again. Decided to stick around and do more business with me, eh? Fair enough, mate. I've got a bit of a situation I need sorted out around the region. There's always some random lot getting in the way, firing shots, taking valuable gear off my lads, and putting them down without a second thought. Doesn't exactly fit with my, let's say, business model. So I need them to understand they've stepped into something serious. Thin their numbers out with pistols and let them know there's professionals working around here. I'll pay you for every head you bring down.",
+        "translation": "어이, 또 자네군. 나랑 거래를 더 해 볼 생각인가? 좋아. 이 일대에서 좀 처리해야 할 문제가 생겼어. 어디서 튀어나온 건지 모를 놈들이 자꾸 내 일에 끼어들고, 총을 쏴 대고, 우리 애들 장비를 털고, 눈 하나 깜짝 안 하고 죽여 버린단 말이지. 그런 건 내 사업 방식에 전혀 맞지 않아. 그러니 그놈들이 얼마나 큰일에 발을 들였는지 알게 해 줘야겠어. 권총으로 놈들 수를 줄여서 이 바닥에 전문가가 있다는 걸 보여 줘. 한 놈 처리할 때마다 돈을 주지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5979eee086f774311955e614 description",
+        "source": "Alright, you little criminal! I've got this one bloke who didn't like my terms and tried to get smart with me. I put him in his place once, but now he's gotten far too cocky. Time to teach him a lesson. Simple job. There's a group of Scavs holed up at the Factory. One of their top dogs is some bloke called Uruguay. What a bloody stupid nickname! Best put an end to his little adventure. But that's only half the job. He's got a supposedly lucky gold-plated Zibbo, he keeps fiddling with it all the time. Even came by my place, couldn't stop clicking the fucking thing. Bring it to me. Alright, rere's the plan... Stop by the dorms, get inside this fucker's room 303, grab the golden Zibbo and stash a regular Zibbo in its place. Got it? Write it down if you need to. Now get out there and get to work!",
+        "translation": "좋아, 이 꼬마 범죄자야! 내 거래 조건이 마음에 안 든다며 잔꾀를 부린 놈이 하나 있어. 한 번 혼쭐을 냈더니 이제는 아주 기고만장해졌군. 다시 버릇을 고쳐 줄 때야. 간단한 일이지. 공장에 스캐브 무리가 틀어박혀 있는데, 그중 우두머리 하나가 우루과이라는 놈이야. 별 거지 같은 별명이지! 그놈의 장난질을 끝내 버리는 게 좋겠어. 하지만 일은 그걸로 끝이 아니야. 놈한테는 행운을 가져다준다는 금도금 지포 라이터가 있어. 항상 손에 쥐고 만지작거린다지. 내 가게에 와서도 그 망할 라이터를 계속 딸깍거려 댔어. 그걸 가져와. 자, 계획을 말해 주지. 기숙사에 가서 그 자식의 303호실에 들어가. 금도금 지포를 챙기고, 대신 평범한 지포를 하나 숨겨 놔. 알아들었나? 기억 못 할 것 같으면 적어 둬. 이제 가서 일이나 해!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5979f8bb86f7743ec214c7a6 description",
+        "source": "The bum from Polikhim? What am I, the bloody king of every stray in Tarkov now?! Alright, I know who you're talking about, same as everyone else who's lived here. He wasn't a bad bloke, but he lost the plot when all this mess kicked off. You're looking for him, are you? I can help you out, but not out of the goodness of my heart. The Scavs have been getting under my feet lately, making things difficult. Go give them a proper scare, and then I'll tell you what I know. Here's the list of places that need clearing.",
+        "translation": "폴리힘의 부랑자? 내가 타르코프의 떠돌이들을 전부 관리하는 왕이라도 되는 줄 알아?! 좋아, 무슨 사람을 말하는지는 알아. 여기서 살아 본 사람이라면 다 알지. 나쁜 사람은 아니었는데, 이 난리가 터진 뒤로 정신이 나가 버렸어. 그를 찾는다고? 도와줄 수는 있지. 하지만 순전히 호의로 그러는 건 아니야. 요즘 스캐브들이 자꾸 내 일에 끼어들어 골치를 썩이고 있거든. 가서 놈들에게 본때를 보여 줘. 그러면 내가 아는 걸 알려 주지. 정리해야 할 장소 목록은 여기 있어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59c124d686f774189b3c843f description",
+        "source": "Hello there, drifter! Good timing. I've been scratching my head over a little problem. Word came in about a job: scout out an area where there might still be some fuel left. You know how valuable that stuff is. Not exactly something I'd trust just anyone with. Anyway, you've worked with strobe markers before, right? Couldn't be simpler. Stick it somewhere out of sight, press the button, and walk away. Got it? All that's left is to find one of the fuel tankers and mark it. Here, take a beacon. Think of it as a little bonus for working with me. Just don't lose it. If you need more, you'll be paying for them.",
+        "translation": "어이, 떠돌이! 때맞춰 잘 왔군. 한 가지 문제로 골머리를 앓던 참이야. 연료가 남아 있을지도 모르는 지역을 정찰해 달라는 의뢰가 들어왔어. 요즘 그게 얼마나 귀한지 알잖나. 아무한테나 맡길 일은 아니지. 아무튼 섬광 표식기 정도는 써 봤겠지? 아주 간단해. 눈에 잘 띄지 않는 곳에 붙이고 버튼을 누른 다음 떠나면 돼. 알겠나? 이제 유조차를 하나 찾아서 표시만 하면 된다. 자, 여기 비컨을 하나 가져가. 나와 일하는 보너스라고 생각해. 잃어버리진 말고. 더 필요하면 직접 돈을 내야 할 테니까.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59c50c8886f7745fed3193bf description",
+        "source": "Hey there, soldier. My pals are definitely up to something. Soon as you finished off those Scavs last time, they started blowing up my phone. And you know what? Sounds like they're putting on some kind of show over there. Taking bets, making money. Anyway, they want you to thin out the Scavs again, only this time you'll be working on the military base, and you'll have to use Russian-made weapons. Hell if I know what kind of spectacle they're cooking up, but they're offering good money. So, you in?",
+        "translation": "왔나, 병사. 내 친구들이 무슨 일을 꾸미는 게 틀림없어. 지난번에 자네가 스캐브들을 처리하자마자 전화가 빗발치더군. 들어 보니 그쪽에서 무슨 구경거리를 벌이는 모양이야. 내기를 걸고 돈을 번다나. 아무튼 스캐브들을 다시 좀 줄여 달라는군. 이번엔 군사 기지에서 러시아제 무기만 써야 해. 도대체 무슨 판을 벌이려는 건지는 나도 모르겠지만, 보수는 짭짤해. 어때, 해 보겠나?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59c9392986f7742f6923add2 description",
+        "source": "Good afternoon, young man. Tarkov has endured a humanitarian crisis for far too many years. I'm sure you understand that civilians need places where they can shelter from both Scavs and mercenaries. I've done everything I can to help them, but lately that has become increasingly difficult. Could you obtain the keys to several locations I have identified? My people will be able to establish safe havens there for those in need.",
+        "translation": "안녕하세요. 타르코프에서는 너무나 오랫동안 인도주의적 위기가 이어지고 있습니다. 민간인에게는 스캐브와 용병 양쪽의 위협을 피할 수 있는 피난처가 필요하다는 걸 잘 아시겠지요. 저도 그들을 돕기 위해 할 수 있는 일은 다 했지만, 최근에는 갈수록 어려워지고 있어요. 제가 선정해 둔 몇몇 장소의 열쇠를 구해 주시겠어요? 그러면 제 사람들이 도움이 필요한 이들을 위한 안전한 대피소를 마련할 수 있을 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59ca1a6286f774509a270942 description",
+        "source": "Hey there, tourist. How's life in Tarkov treating you? I figured your kind would be softer than this. Ah, never mind, let's get to business.\n\nEverything's piling up on me at once. I'm out of grenades, and my clients are being a pain in the ass. I need your help. Show those idiots that the GP-25 underbarrel grenade launcher really gets the job done. And while you're at it, gather me some grenades. Our grenades, domestic Soviet ones.",
+        "translation": "왔나, 관광객 양반. 타르코프 생활은 좀 어떤가? 자네 같은 부류는 진작에 나가떨어질 줄 알았는데. 아, 됐고, 일 얘기나 하지.\n\n문제가 한꺼번에 몰려들고 있어. 수류탄은 바닥났고, 거래처 놈들은 성가시게 굴지. 자네 도움이 필요해. GP-25 총열 하부 유탄발사기가 얼마나 쓸 만한 물건인지 그 멍청이들에게 보여 줘. 그러는 김에 유탄도 좀 모아 오게. 우리 쪽 물건, 소련제 유탄 말이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59ca264786f77445a80ed044 description",
+        "source": "Oh yeah, your last Scav massacre was something else! People keep coming up to me asking what the hell's going on. Turns out my buddies struck a deal with the locals and are putting together some kind of staged fights. Gladiator-style, you could say. Anyway, you're basically their... what's the word... test guy. They come up with ideas, watch how you handle them, then tweak things based on what they see. And now they want to keep it going. This time the jobs are a bit tougher. Hunt down Scavs wearing chest rigs and take them out with an SVD or a TKPD. Bring me their knives as trophies, too. So, what do you say, soldier?",
+        "translation": "그래, 지난번 스캐브 소탕은 정말 볼만했어! 사람들이 자꾸 찾아와서 대체 무슨 일이냐고 묻더군. 알고 보니 내 친구들이 현지인들과 손잡고 일종의 연출된 싸움판을 벌이고 있었어. 검투사 경기 같은 거지. 자네는 말하자면 그놈들의… 뭐라고 하더라… 시험 대상인 셈이야. 놈들이 아이디어를 내면 자네가 어떻게 해내는지 지켜보고, 결과에 맞춰 방식을 바꾸는 거지. 이제 계속해 보고 싶다는군. 이번 일은 조금 더 어려워. 전술 조끼를 입은 스캐브들을 찾아 SVD나 TKPD로 처리해. 전리품으로 놈들의 칼도 가져오고. 어때, 병사?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59ca29fb86f77445ab465c87 description",
+        "source": "The Masters — that's what my friends have started calling themselves — are moving on to the next stage. Now they need gear for this whole gladiator business. I'd help them myself, but I've got more important things to deal with. So you find what they need, and I'll make sure it gets to them in your name. Oh, one more thing: they wanted to see how good machine guns look in action... I'm sure you've already figured out what that means. Good luck out there, warrior!",
+        "translation": "내 친구들이 스스로를 '마스터즈'라고 부르기 시작했는데, 그놈들이 다음 단계로 넘어가려는 모양이야. 검투사 놀음에 필요한 장비를 구해 달라는군. 내가 직접 도와주고 싶어도 더 중요한 일이 산더미야. 그러니 자네가 필요한 물건을 찾아오게. 자네 이름으로 그놈들에게 전달해 주지. 아, 그리고 한 가지 더. 기관총이 실전에서 얼마나 멋지게 쓰이는지도 보고 싶다더군… 무슨 뜻인지는 벌써 알아들었겠지. 행운을 비네, 전사!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "59ca2eb686f77445a80ed049 description",
+        "source": "Hey, soldier. You know... I think I'm done with these jobs from the Masters. The PMCs have teamed up with the local bosses and started putting the squeeze on them. And they're not just trying to shut them down... They want to take over! Getting caught in the middle of that is way too risky. So this is my last job for them. After this, I'm done. This time they want us to thin out the PMCs across the whole region. Thirty kills should satisfy them. Use machine guns, 9x39 weapons, SVD, TKPD, AKS-74U series, or AKM series, so everyone who needs to gets the message. They also want proof this time. Bring me ten PMC dogtags, any faction, and I'll make sure they end up where they're supposed to.",
+        "translation": "이봐, 병사. 있잖나… 난 이제 마스터즈의 일을 그만 맡으려고 해. PMC들이 현지 보스들과 손을 잡고 그놈들을 압박하기 시작했거든. 단순히 일을 막으려는 게 아니야… 아예 판을 빼앗으려는 거지! 그 사이에 끼어드는 건 너무 위험해. 그래서 이번이 마지막 의뢰다. 이 일이 끝나면 손을 뗄 거야. 이번에는 지역 전체에서 PMC들의 수를 줄여 달라는군. 서른 명 정도면 만족하겠지. 기관총, 9×39 무기, SVD, TKPD, AKS-74U 계열이나 AKM 계열로 처리해. 그래야 소식을 들어야 할 놈들에게 확실히 전해지지. 이번엔 증거도 요구하더군. 진영은 상관없으니 PMC 인식표 열 개를 가져와. 내가 제자리에 전달해 주겠네.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a03153686f77442d90e2171 description",
+        "source": "Hello. Things have been going very well between us. That is why I would like to involve you in one... complicated task. My men attempted to pass through the Factory, but they were not allowed through. They all died. Now I must fill out a great deal of paperwork and request reinforcements... And we must also punish those responsible. I do not know exactly who was responsible for the deaths of my men, so engage everyone you encounter. And make your shots count, headshots only. I want the enemy to understand that this was not a coincidence.",
+        "translation": "안녕하십니까. 그동안 우리의 협력은 매우 순조로웠습니다. 그래서 이번에는 조금… 복잡한 일을 맡기고 싶습니다. 제 부하들이 공장을 통과하려 했지만, 통과를 허용받지 못했습니다. 전원이 사망했지요. 이제 저는 산더미 같은 서류를 작성하고 증원도 요청해야 합니다… 물론 책임자들에게 응징도 가해야겠지요. 제 부하들을 누가 죽였는지 정확히 모르니, 마주치는 자는 모두 교전 대상으로 삼으십시오. 다만 한 발 한 발 정확히 쏴야 합니다. 반드시 머리를 맞히십시오. 적들이 이것을 우연한 사고로 여기지 않게 해야 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a0327ba86f77456b9154236 description",
+        "source": "Sometimes I think back to how the locals welcomed us when we first entered Tarkov. We thought the mission would be brief, but things did not go according to plan. We are currently facing shortages of supplies and fuel-related materials. Our deliveries have been disrupted, and the locals are no longer willing to assist us. We need your help, mercenary.",
+        "translation": "가끔 우리가 타르코프에 처음 진입했을 때 현지인들이 우리를 환영하던 모습이 떠오릅니다. 임무가 금방 끝날 줄 알았지만, 계획대로 흘러가지 않았지요. 지금은 보급품과 연료 관련 물자가 부족합니다. 보급로는 끊겼고, 현지인들도 더는 우리를 도우려 하지 않습니다. 용병, 당신의 도움이 필요합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a03296886f774569778596a description",
+        "source": "What can you even expect when things have gotten this bad, kurwa! Our local generators have failed. My men are experiencing interruptions with electricity, and that is not acceptable. After all, time is money. But I am already working on it. Many people were conducting their operations in the Resort before us. Search for functional generators. Most likely, they are inside locked rooms on the second floor of both wings. Once you find them, simply report the room numbers to me. We also need fuel cans so the generators can keep running. That should be much easier.",
+        "translation": "상황이 이 지경인데 뭘 더 바라겠습니까, 젠장! 우리 지역 발전기들이 고장 났습니다. 부하들이 전력 공급 중단을 겪고 있는데, 이런 상태는 용납할 수 없습니다. 시간은 곧 돈이니까요. 물론 해결책은 이미 찾고 있습니다. 우리보다 먼저 리조트에서 활동하던 사람들이 많았습니다. 아직 작동하는 발전기를 찾아보십시오. 동관과 서관의 2층에 있는 잠긴 방에 있을 가능성이 큽니다. 발견하면 방 번호만 알려 주시면 됩니다. 발전기를 계속 돌리려면 연료통도 필요합니다. 그쪽은 훨씬 쉬울 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a0449d586f77474e66227b7 description",
+        "source": "Hello, how are you? I know, probably not exactly amazing. These are difficult times. My men have discovered several interesting rooms inside the Health Resort, but unfortunately they are locked. They used to be occupied by USEC soldiers. Their keys were kept at the checkpoint, inside the concrete bunker northwest of the Resort. They evacuated in a hurry, so they may have left something behind. Bring me the keys to those rooms.",
+        "translation": "안녕하십니까. 잘 지내십니까? 아, 이런 상황에서 그럴 리 없겠군요. 어려운 시기입니다. 제 부하들이 보건 리조트에서 흥미로운 방 몇 곳을 발견했는데, 안타깝게도 모두 잠겨 있습니다. 예전에는 USEC 병사들이 사용하던 방이지요. 열쇠는 리조트 북서쪽의 콘크리트 벙커에 있는 검문소에 보관했다고 합니다. 급히 철수했으니 뭔가 남겨 뒀을지도 모릅니다. 그 방들의 열쇠를 가져와 주십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27b75b86f7742e97191958 description",
+        "source": "Good day, mercenary. My name is Peacekeeper, and I was referred to you by Skier. Let us not waste time and get straight to business. I need to deliver certain equipment to certain people. I am going to provide you with everything required. Your task is to leave the goods in a designated location. On the coast, next to one of the... what is the Russian word?.. Ah! Breakwaters. There is a boat there. Leave everything inside.",
+        "translation": "좋은 하루입니다, 용병. 저는 피스키퍼라고 합니다. 스키어에게 당신을 소개받았습니다. 시간 낭비하지 말고 바로 일 얘기를 하지요. 특정한 사람들에게 장비를 전달해야 합니다. 필요한 물건은 제가 모두 제공하겠습니다. 당신은 지정된 장소에 물건을 두기만 하면 됩니다. 해안가의… 러시아어로 뭐라고 하더라… 아, 방파제 말입니다. 그 근처에 보트가 한 척 있습니다. 물건을 그 안에 두십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27b7a786f774579c3eb376 description",
+        "source": "Okay, here's the next deal. Russia kindly supplied the UN peacekeeping mission with several Tigr vehicles. The mission has now been almost completely withdrawn, and those vehicles have been left sitting idle. I need you to find any one of them on Customs and mark it with a beacon. There are still plenty of valuable components left inside that can be removed and sold to American intelligence. I suggest searching along the main road. Unfortunately, I do not have any beacons available at the moment, so you will have to sort that out yourself.",
+        "translation": "좋습니다. 다음 거래를 말씀드리지요. 러시아는 UN 평화유지 임무를 위해 티그르 차량 몇 대를 제공했습니다. 임무 병력은 이제 거의 철수했고, 차량들은 쓰이지 않은 채 남아 있습니다. 세관에서 그중 아무 차량이나 한 대 찾아 비콘으로 표시해 주십시오. 차 안에는 떼어 내어 미국 정보기관에 팔 수 있는 값비싼 부품들이 아직 많이 남아 있습니다. 큰길을 따라 찾아보시는 게 좋겠습니다. 안타깝게도 지금 제게는 비콘이 없으니, 그건 직접 마련하셔야 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27b9de86f77464e5044585 description",
+        "source": "You know, I don't work only with you. I have one very useful and resourceful informant, but he has not checked in for quite some time. The last information I received from him mentioned a strange glow and mysterious voices near the old village. He said he would investigate what was happening, and then disappeared. Find him, or at least find out what may have happened to him.",
+        "translation": "아시다시피 제가 거래하는 사람이 당신뿐인 건 아닙니다. 아주 유능하고 수완 좋은 정보원이 하나 있는데, 한동안 연락이 끊겼습니다. 마지막으로 받은 보고에는 옛 마을 근처에서 기묘한 빛과 수수께끼 같은 목소리가 들린다는 내용이 있었습니다. 조사해 보겠다더니 그대로 사라졌지요. 그를 찾아 주십시오. 적어도 무슨 일이 있었는지는 알아내 주셨으면 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27ba1c86f77461ea5a3c56 description",
+        "source": "Recently, my men came across some strange occult symbols. After conducting a small investigation, we discovered that this cult is sacrificing weapons to their own deities. You know, in Tarkov, weapons are almost as valuable as oil. My people are currently occupied with other assignments. Can you locate these cultist circles and mark them for us?",
+        "translation": "최근 제 부하들이 기이한 주술 문양들을 발견했습니다. 간단히 조사해 보니 어떤 광신도 집단이 자기네 신들에게 무기를 제물로 바치고 있더군요. 아시다시피 타르코프에서 무기는 석유만큼이나 값진 물건입니다. 하지만 제 사람들은 지금 다른 임무로 바쁩니다. 그 광신도들의 의식 장소를 찾아 우리를 위해 표시해 주시겠습니까?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27bafb86f7741c73584017 description",
+        "source": "Hello again, friend. There are many people in Tarkov who are in need of my assistance. For example, a local chemist recently asked me to provide him with a hose for his equipment. This is too easy of a task for my men, and they simply do not have the time. Could you help this local from customs?",
+        "translation": "다시 만나 반갑습니다, 친구. 타르코프에는 제 도움이 필요한 사람이 많습니다. 이를테면 최근 현지의 한 화학자가 자기 장비에 쓸 호스를 구해 달라고 부탁했지요. 제 부하들이 맡기에는 너무 간단한 일이기도 하고, 지금은 시간도 없습니다. 세관에 있는 그 사람을 좀 도와주시겠습니까?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27bb1e86f7741f27621b7e description",
+        "source": "We have established a solid presence in Tarkov. You have helped us tremendously, mercenary. The Blue Helmets are now working closely with the locals in all areas. But as you say, time for business. You've most likely already visited the collapsed tunnel on the shore. TerraGroup attempted to move a certain shipment through there. They failed, and it is currently being held in storage temporarily, but its location is unknown. The company's temporary operational coordination headquarters was moved to the Resort. There is no one there anymore. However, they definitely did not manage to remove everything. We may be able to recover valuable information. The computer coordination center was located somewhere on the third floor of the east wing of the Resort. Find any information you can.",
+        "translation": "우리는 타르코프에 확고한 거점을 마련했습니다. 용병, 당신이 큰 도움을 주셨지요. 이제 블루 헬멧 대원들은 각 지역에서 현지인들과 긴밀하게 협력하고 있습니다. 하지만 말씀대로 일 얘기를 할 때군요. 해안에 무너진 터널을 이미 가 보셨을 겁니다. TerraGroup은 그 터널로 특정 화물을 운송하려 했지만 실패했고, 지금은 어딘가에 임시 보관하고 있습니다. 문제는 그 위치를 모른다는 겁니다. 회사의 임시 작전 조정 본부는 리조트로 옮겨졌습니다. 지금은 아무도 없지만 모든 자료를 치우지는 못했을 겁니다. 귀중한 정보를 찾아낼 수도 있지요. 컴퓨터 조정실은 리조트 동관 3층 어딘가에 있었습니다. 찾을 수 있는 정보는 모두 확보해 주십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27bb3d86f77411ea361a21 description",
+        "source": "Hello, my friend! I have a task for you. My men found some information about a TerraGroup shipment. According to the documents, it contains two parts. One is somewhere on the first floor of the east wing of the Health Resort, and the second is in the basement of the west wing. My men are currently occupied with other matters, so there is no one available to go there. So, go there and find both parts of the shipment.",
+        "translation": "안녕하십니까, 친구. 맡길 일이 있습니다. 제 부하들이 TerraGroup 화물에 관한 자료를 찾았습니다. 문서에 따르면 화물은 두 부분으로 나뉩니다. 하나는 보건 리조트 동관 1층 어딘가에 있고, 다른 하나는 서관 지하에 있다고 합니다. 제 부하들은 지금 다른 일로 바빠서 현장에 보낼 사람이 없습니다. 그곳으로 가서 두 화물을 모두 찾아 주십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27bb5986f7741dfb660900 description",
+        "source": "We have studied the documents you brought, mercenary. Well, the manifest said that the second part of the cargo is somewhere in the basement, and locked tight. Search the resort and notify me when you find it.",
+        "translation": "용병, 가져오신 서류를 검토했습니다. 적하목록에 따르면 화물의 두 번째 부분은 지하 어딘가에 있으며, 단단히 잠겨 있다고 합니다. 리조트를 수색하고 발견하면 제게 알려 주십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27bb8386f7741c770d2d0a description",
+        "source": "Hello, good to see you! It is good to see you are still alive, haha. As you can see, my men and I have established the strongest presence on the coast. This is also where we communicate with our partners and buyers. We have managed to use the local meteorological equipment to transmit signals. However, scavengers, and not only them, keep trying to damage or destroy our antennas. We regularly deal with communication issues, and we even had to install surveillance cameras. But, as we know, vandals only understand force. Make it clear that the weather station and the entire shore are not places where people can damage our property without consequences. Show them exactly who they are interfering with. Use Blue Helmet equipment.",
+        "translation": "안녕하십니까. 무사히 살아 계셔서 반갑군요, 하하. 보시다시피 저와 부하들은 해안에서 가장 확고한 거점을 마련했습니다. 이곳은 거래처와 구매자들에게 연락을 취하는 장소이기도 합니다. 현지 기상 관측 장비를 이용해 신호를 송신하는 데 성공했지요. 그런데 스캐브뿐 아니라 다른 놈들까지 자꾸 안테나를 훼손하거나 파괴하려 듭니다. 통신 장애가 빈번해 감시 카메라까지 설치해야 했습니다. 하지만 아시다시피 이런 파괴범들에게는 힘으로 보여 주는 수밖에 없습니다. 기상 관측소와 해안 전체에서 우리 재산을 건드리고도 무사할 수는 없다는 걸 알려 주십시오. 자신들이 누구를 방해하고 있는지 똑똑히 보여 주십시오. 블루 헬멧 장비를 사용하십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27bc1586f7741f6d40fa2f description",
+        "source": "My partners are very interested in our new venture. The Blue Helmets inspected the location you mentioned and discovered that some kind of fisherman lived there. It appears he has been dead for quite some time, and the people with the cameras were his friends. We know he was acquainted with someone named Artyom, who was often seen driving a yellow sedan. Their shared activities were somehow connected to the Russian military. Now you understand why this could be interesting? Most likely, Artyom's vehicle is still somewhere on the road along the shore. Search for it based on the description and mark it. The Blue Helmets will immediately search the area. This way, we can find out who Artyom really is.",
+        "translation": "제 거래처들이 이번 새 사업에 상당한 관심을 보이고 있습니다. 블루 헬멧 대원들이 당신이 알려 준 장소를 조사해 보니, 그곳에는 어부로 보이는 사람이 살았더군요. 죽은 지는 꽤 오래된 것 같고, 카메라를 갖고 있던 사람들은 그 어부의 친구였던 모양입니다. 어부는 아르툠이라는 사람과 알고 지냈는데, 그 사람은 노란색 세단을 타고 다니는 모습이 자주 목격됐습니다. 두 사람이 함께하던 일은 러시아군과 어떤 식으로든 연관되어 있었지요. 이제 왜 흥미로운 일인지 이해하시겠습니까? 아르툠의 차는 아마 아직 해안 도로 어딘가에 있을 겁니다. 설명에 맞는 차량을 찾아 표시해 주십시오. 블루 헬멧 대원들이 즉시 주변을 수색할 겁니다. 그러면 아르툠의 정체를 알아낼 수 있겠지요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27bc8586f7741b543d8ea4 description",
+        "source": "Hello, my dear friend. It seems we really are close to an interesting deal. On the drive, we found part of the blueprints for a submarine missile engine from the Akula class, which supposedly is no longer being produced. There was also a detailed dossier on a sailor who served in the Baltic Fleet. He is currently somewhere in Tarkov and has connections to the naval command. According to the data, he occasionally trades with Scavs. We cannot approach him directly. We will have to operate covertly, from an ambush position. We only have one opportunity. It is important not to make a mistake and lose such a chance. You cannot imagine how important this is. You are an excellent fighter, but I want to be certain that you are equally capable in stealth operations. I need a sniper, and a sufficiently experienced one. Prove your skills.",
+        "translation": "반갑습니다, 친애하는 친구. 이제 정말 흥미로운 거래에 가까워진 것 같군요. 그 저장 장치에서, 더는 생산되지 않는 것으로 알려진 아쿨라급 잠수함의 미사일 엔진 설계도 일부를 발견했습니다. 발트 함대에서 복무한 한 선원의 상세한 신상 자료도 있었지요. 그는 현재 타르코프 어딘가에 있으며 해군 지휘부와 연줄이 있다고 합니다. 자료에 따르면 가끔 스캐브와 거래하기도 한답니다. 직접 접근할 수는 없습니다. 매복 위치에서 은밀하게 작전을 벌여야 합니다. 기회는 단 한 번뿐입니다. 실수로 이 기회를 놓쳐서는 안 됩니다. 얼마나 중요한 일인지 상상도 못 하실 겁니다. 당신이 뛰어난 전투원이라는 건 압니다. 하지만 은밀한 작전에도 그만큼 능숙한지 확인하고 싶습니다. 숙련된 저격수가 필요합니다. 실력을 증명해 주십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac23c6186f7741247042bad description",
+        "source": "Hello, mercenary. Let's get straight to it. I've got clients requesting some rather specific weapon builds. Lately, the orders have been piling up, and to make matters worse, my PLC100 programmer has broken down. I'm completely out of time. You know your way around firearms, so I could use your help. Take this MP-133 shotgun. I need it modified to meet the following requirements: ergonomics at least 45, a laser sight, magazine tube capacity over 5, and combined recoil below 850. Keep it compact - no more than 4 slots. Bring it back when you're done, and I'll pay you for the work.",
+        "translation": "안녕하십니까, 용병. 바로 본론으로 들어가죠. 무기 개조에 꽤 까다로운 요구 사항을 내거는 고객들이 있습니다. 최근 주문이 밀려들고 있는데 설상가상으로 PLC100 프로그래머까지 고장 났습니다. 시간이 전혀 없군요. 당신은 총기를 잘 다루니 도움을 받을 수 있겠습니다. 이 MP-133 산탄총을 가져가십시오. 인체공학 수치 45 이상, 레이저 조준기 장착, 튜브 탄창 용량 5발 초과, 반동 합계 850 미만으로 개조해 주십시오. 크기도 작아야 합니다. 차지하는 칸은 4칸 이하여야 하죠. 다 마치면 가져오십시오. 작업 대가를 지불하겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac2426c86f774138762edfe description",
+        "source": "Hello, mercenary. I need your help. I've been flooded with orders for custom weapon builds, and I simply can't keep up with them all on my own. I could use an extra pair of hands. Interested in making some money? Take this AKS-74U. I need it fitted with a Zenit B-11 handguard, a 60-round extended magazine, ergonomics at least 56, combined recoil below 550, and a sighting range of at least 100. One more thing: it must weigh no more than 3.5 kg and take up no more than 6 slots. That's all. Don't keep me waiting.",
+        "translation": "안녕하십니까, 용병. 도움이 필요합니다. 주문 제작 무기 의뢰가 쏟아져서 혼자서는 도저히 감당할 수 없군요. 일손을 좀 빌려주시겠습니까? 돈을 벌 생각이 있으신가요? 이 AKS-74U를 가져가십시오. 제니트 B-11 총열덮개와 60발 확장 탄창을 장착하고, 인체공학 수치 56 이상, 반동 합계 550 미만, 조준 사거리 100 이상으로 만들어 주십시오. 조건이 하나 더 있습니다. 무게는 3.5kg 이하, 차지하는 칸은 6칸 이하여야 합니다. 이상입니다. 오래 기다리게 하지 마십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac2428686f77412450b42bf description",
+        "source": "New clients mean new weapon builds, and I've only got two hands... I'd also like to sleep every now and then. If you're looking to make some money, you could help me out. Right now I need an MP5 with a 50-round extended magazine, a suppressor, a tactical flashlight, and a sighting range above 200. Ergonomics at or above 45, combined recoil at or below 240, and a weight of no more than 4 kg. I'll provide the MP5. Everything else is up to you. Bring it back when it's ready.",
+        "translation": "고객이 새로 늘어나면 개조할 무기도 늘어나는데, 제게는 손이 두 개뿐이죠… 가끔은 잠도 자고 싶습니다. 돈을 벌고 싶다면 저를 좀 도와주십시오. 지금 필요한 건 50발 확장 탄창, 소음기, 전술 손전등을 장착하고 조준 사거리가 200을 초과하는 MP5입니다. 인체공학 수치는 45 이상, 반동 합계는 240 이하, 무게는 4kg 이하여야 합니다. MP5는 제가 제공하겠습니다. 나머지는 당신에게 맡기죠. 완성되면 가져오십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac242ab86f77412464f68b4 description",
+        "source": "I’ve said too much last time. It happens when I’m alone with my thoughts for a while. A lot of stuff comes to mind while I sit here calibrating the sights. That M4 turned out splendid, got taken off my hands in a moment. A BEAR dropped by recently, goes by the name of Sniper or something. He needs a Lobaev DVL sniper rifle, with a scope and multi-laser device. With recoil sum less than 450, ergonomics above 36, and weight below 6.7 kg. He said it needs to be a 2000m shot. The guy is serious, so do your best to make a solid build.",
+        "translation": "지난번에는 말을 너무 많이 했군요. 혼자 생각에 잠겨 오래 있다 보면 그럴 때가 있습니다. 여기 앉아서 조준기를 조정하다 보면 별생각이 다 들거든요. 그 M4는 아주 훌륭하게 나왔습니다. 금세 팔려 나갔죠. 최근에 BEAR 대원 하나가 들렀는데, 저격수인가 하는 이름으로 불리더군요. 그 사람이 로바예프 DVL 저격소총을 찾습니다. 조준경과 다중 레이저 장치를 장착하고 반동 합계는 450 미만, 인체공학 수치는 36 초과, 무게는 6.7kg 미만이어야 합니다. 2,000m 거리에서 사격할 수 있어야 한다고 하더군요. 진지한 고객이니 제대로 된 무기를 만들어 주십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac244c486f77413e12cf945 description",
+        "source": "Are you good at hiding? Not good enough for Sniper not to find you, I think. I don't envy the guy, what’s his name, Brendan I think. Interesting, all those heroes of the past who we admired so much, where have they all gone? Why has everybody become so empty? Why now, with this chaos around, such folk as Sniper became heroes for us? Why have we been ignoring such war dogs, and now we’re looking forward to being friends with them? What do you think? I have another order, for an R11 RSASS. With a sighting range of 1500 or above. Weight 6.7 kg or less. Also needs a silencer, ergonomics more than 17, and recoil sum less than 300.",
+        "translation": "숨는 데 자신 있으십니까? 저격수에게 들키지 않을 만큼은 아닐 것 같군요. 브렌던이었나, 그 사람 처지가 부럽지는 않습니다. 참 이상하죠. 우리가 그토록 우러러보던 옛 영웅들은 다 어디로 간 걸까요? 어째서 모두 이렇게 속이 텅 비어 버린 걸까요? 그리고 왜 하필 이런 혼란 속에서 저격수 같은 인물들이 우리에게 영웅이 된 걸까요? 예전에는 그런 전쟁꾼들을 거들떠보지도 않다가 이제는 그들과 친구가 되고 싶어 하는 이유가 뭘까요? 당신은 어떻게 생각하십니까? 주문이 하나 더 있습니다. R11 RSASS가 필요하죠. 조준 사거리 1,500 이상, 무게 6.7kg 이하로 만들어 주십시오. 소음기도 필요하고, 인체공학 수치는 17 초과, 반동 합계는 300 미만이어야 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac244eb86f7741356335af1 description",
+        "source": "I need the help of someone who really knows their way around firearms. You're the perfect fit. People who used to hold a lot of influence in Tarkov stop by from time to time. Funny how everything's been turned upside down - now they're the ones asking me for help. One of them recently ordered an M4. It needs a suppressor, a 60-round magazine, ergonomics at or above 37, combined recoil below 300, a weight of no more than 3.8 kg, and a sighting range above 800.",
+        "translation": "총기를 정말 잘 아는 사람의 도움이 필요합니다. 당신이 적임자죠. 예전에는 타르코프에서 상당한 영향력을 행사하던 사람들이 가끔 찾아옵니다. 세상이 완전히 뒤집혔다는 게 재미있지 않습니까? 이제는 그들이 제게 도움을 청하니까요. 최근 그중 한 사람이 M4를 주문했습니다. 소음기와 60발 탄창을 장착하고, 인체공학 수치 37 이상, 반동 합계 300 미만, 무게 3.8kg 이하, 조준 사거리 800 초과라는 조건입니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae3267986f7742a413592fe description",
+        "source": "Hello. Right on time, as always. I've got a job for you. A fellow stopped by not long ago with a lightning bolt symbol tattooed across his face. Nervous type, kept looking over his shoulder. At first I thought he was bringing trouble to my doorstep, but it turned out to be nothing. That's just... the way he is. He asked me to modify a Remington Model 870 with a laser device, a Magpul MOE handguard, and a tactical foregrip. It needs ergonomics at or above 60 and combined recoil below 500. He practically begged me to hurry, said someone was after him. Think you can handle it?",
+        "translation": "안녕하십니까. 이번에도 딱 맞춰 오셨군요. 맡길 일이 있습니다. 얼마 전 얼굴에 번개 모양 문신을 한 사람이 들렀습니다. 신경이 잔뜩 곤두서서 자꾸 뒤를 돌아보더군요. 처음에는 제게 골칫거리를 몰고 온 줄 알았는데 별일은 없었습니다. 그냥… 원래 그런 사람인 모양입니다. 그 사람이 레밍턴 Model 870을 개조해 달라고 했습니다. 레이저 장치, 맥풀 MOE 총열덮개, 전술 앞손잡이를 장착하고 인체공학 수치는 60 이상, 반동 합계는 500 미만이어야 합니다. 누군가 자기를 쫓고 있다면서 서둘러 달라고 거의 애원하더군요. 맡아 주시겠습니까?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae3270f86f77445ba41d4dd description",
+        "source": "Good day, mercenary. I've got another job for you. One of my regular clients is looking for an AKM fitted with a Fortis Shift foregrip, a suppressor, and a 30-round Magpul magazine. It also needs ergonomics at or above 25, combined recoil below 400, and a sighting range of at least 800. Think you can handle it? There's no rush, but I'd rather not keep the client waiting too long.",
+        "translation": "안녕하십니까, 용병. 또 맡길 일이 있습니다. 단골 고객 하나가 포르티스 시프트 앞손잡이, 소음기, 30발 맥풀 탄창을 장착한 AKM을 원합니다. 인체공학 수치 25 이상, 반동 합계 400 미만, 조준 사거리 800 이상이라는 조건도 있습니다. 할 수 있겠습니까? 급한 일은 아니지만 고객을 너무 오래 기다리게 하고 싶지는 않군요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae3277186f7745973054106 description",
+        "source": "Hello. I won't keep you tied up with a long explanation. I've got an order for an AKS-74N with Zenitco parts. It needs ergonomics at or above 52, combined recoil below 275, and must take up no more than 10 slots. The most important part is that it has to include a B-30 handguard, B-33 dust cover, DTK-1 muzzle brake, RK-0 vert grip, RK-3 pistol grip, PT-3 stock, new-gen AK-12 magazine, a Klesch-2IKS device, and any other Zenit parts you can find. I assume it's meant as a gift for some former Saint Petersburg resident.",
+        "translation": "안녕하십니까. 길게 설명하지는 않겠습니다. 제니트코 부품으로 꾸민 AKS-74N 주문이 들어왔습니다. 인체공학 수치는 52 이상, 반동 합계는 275 미만이어야 하고, 차지하는 칸은 10칸 이하여야 합니다. 가장 중요한 건 B-30 총열덮개, B-33 먼지덮개, DTK-1 총구제퇴기, RK-0 수직손잡이, RK-3 권총손잡이, PT-3 개머리판, 신형 AK-12 탄창, Klesch-2IKS 장치, 그리고 구할 수 있는 다른 제니트 부품까지 모두 장착해야 한다는 점입니다. 아마 예전에 상트페테르부르크에 살던 사람에게 선물하려는 모양입니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae327c886f7745c7b3f2f3f description",
+        "source": "Ah, it's you. Hello. I've got a job that suits you. One of my new clients needs a new weapon, but I'm currently tied up with other issues. Build me an AK-105 with a suppressor and a 60-round magazine. The requirements are: a sighting range above 800, ergonomics at or above 21, combined recoil below 500, and a weight of 4.8 kg or less. And don't forget about compactness - no more than 8 slots.",
+        "translation": "아, 당신이군요. 안녕하십니까. 딱 맞는 일이 있습니다. 새 고객 한 사람이 무기를 필요로 하는데 저는 지금 다른 문제로 바쁩니다. 소음기와 60발 탄창을 장착한 AK-105를 만들어 주십시오. 조건은 조준 사거리 800 초과, 인체공학 수치 21 이상, 반동 합계 500 미만, 무게 4.8kg 이하입니다. 휴대하기 편하도록 크기도 신경 써 주십시오. 차지하는 칸은 8칸 이하여야 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae3280386f7742a41359364 description",
+        "source": "I've got a new order and no way to complete it myself. Help me out, and I'll share part of the reward with you. Build me an AS VAL with a GL-SHOCK stock, AN/PEQ-15 laser, NSPU-M night scope, and a 30-round magazine. Ergonomics at or above 27 and combined recoil below 220. Come back when it's finished.",
+        "translation": "새 주문이 들어왔는데 혼자서는 처리할 수가 없습니다. 도와주시면 보수 일부를 나누겠습니다. GL-SHOCK 개머리판, AN/PEQ-15 레이저, NSPU-M 야간 조준경, 30발 탄창을 장착한 AS VAL을 만들어 주십시오. 인체공학 수치는 27 이상, 반동 합계는 220 미만이어야 합니다. 완성되면 돌아오십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639872f9decada40426d3447 description",
+        "source": "I've got a new order from a client who's apparently a former hunter. You into hunting yourself? If you are, you'd probably get along with him... Though I can't tell you who he is. You understand - anonymity is essential in this line of work. He needs a modernized Simonov carbine with a suppressor and an optic. It also needs a magazine with at least 20-round capacity, ergonomics at or above 35, and combined recoil below 350. I've already prepared the carbine. The rest is up to you.",
+        "translation": "전직 사냥꾼이라는 고객에게서 새 주문이 들어왔습니다. 당신도 사냥을 즐기십니까? 그렇다면 그 사람과 잘 맞을지도 모르겠군요… 다만 정체를 알려드릴 수는 없습니다. 이 업계에서는 익명성이 중요하다는 걸 아시겠죠. 그 고객은 소음기와 광학 조준경을 장착한 현대화 시모노프 카빈을 원합니다. 장탄수 20발 이상의 탄창, 인체공학 수치 35 이상, 반동 합계 350 미만도 필요합니다. 카빈은 이미 준비해 두었습니다. 나머지는 당신에게 맡기겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639872fa9b4fb827b200d8e5 description",
+        "source": "Oh, hey. I've got an unusual request this time. I don't often get orders for sidearms, but this is a special case. Bring me a SIG P226R with a Stainless Elite Wooden grip, a Stainless Elite slide, an extended magazine, and a flashlight. Ergonomics no lower than 77, combined recoil no higher than 610. A weapon for true enthusiasts.",
+        "translation": "아, 오셨군요. 이번에는 좀 특이한 주문입니다. 권총 개조 의뢰는 자주 들어오지 않지만, 이번은 특별한 경우죠. 스테인리스 엘리트 목제 손잡이와 스테인리스 엘리트 슬라이드, 확장 탄창, 손전등을 장착한 SIG P226R을 가져와 주십시오. 인체공학 수치는 77 이상, 반동 합계는 610 이하여야 합니다. 진정한 애호가를 위한 무기군요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639872fc93ae507d5858c3a6 description",
+        "source": "You're right on time, mercenary. If you've got the time, help me with a custom build. A high-profile client placed an order for a KRISS Vector submachine gun chambered in 9x19. It must have a Mk.5 Modular Rail, a Tactical Dynamics Skeletonized Foregrip, an optic or iron sights with an effective range of 300 meters, at least 33-round mag, and a suppressor. Ergonomics no lower than 48, combined recoil below 240. Once it's ready, I'll pay you.",
+        "translation": "때맞춰 오셨군요, 용병. 시간이 된다면 주문 제작을 좀 도와주십시오. 영향력 있는 고객이 9x19 탄종을 사용하는 KRISS Vector 기관단총을 주문했습니다. Mk.5 모듈식 레일과 택티컬 다이내믹스 스켈레톤 수직손잡이, 유효 사거리 300m인 광학 조준경 또는 기계식 조준기, 장탄수 33발 이상의 탄창, 소음기를 갖춰야 합니다. 인체공학 수치는 48 이상, 반동 합계는 240 미만입니다. 완성되면 보수를 드리겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639872fe8871e1272b10ccf6 description",
+        "source": "Hello. A new order came in for an imported HK 416A5 rifle, the black variant. I spent some time thinking about who to assign it to, and realized you're the only one who can handle it right now. From now on, I'll be giving you more challenging jobs. The client wants the rifle built using tan or FDE-colored components: a SureFire SOCOM556-RC2 suppressor, Magpul RVG foregrip, EOTech EXPS3-0 holographic sight, Magpul MOE pistol grip, Magpul UBR GEN2 stock, an LA-5B/PEQ tactical device, and a magazine with a capacity of at least 30 rounds. It needs at least 50 ergonomics, no more than 310 total recoil, and must weigh under 4 kilograms. Just like something you'd see in the hands of some SOF guys, right? One more thing: try to find a rifle that hasn't been beaten to hell. Its durability must be at least 80%.",
+        "translation": "안녕하십니까. 검은색 HK 416A5 소총을 주문받았습니다. 누구에게 맡길지 한참 고민했는데 지금 이 일을 처리할 수 있는 사람은 당신뿐이라는 결론이 나왔습니다. 앞으로는 더 어려운 일도 맡기겠습니다. 고객은 황갈색 또는 사막색(FDE) 부품으로 무기를 구성해 달라고 합니다. 슈어파이어 SOCOM556-RC2 소음기, 맥풀 RVG 수직손잡이, 이오텍 EXPS3-0 홀로그래픽 조준기, 맥풀 MOE 권총손잡이, 맥풀 UBR GEN2 개머리판, LA-5B/PEQ 전술 장치, 그리고 장탄수 30발 이상의 탄창이 필요합니다. 인체공학 수치는 50 이상, 반동 합계는 310 이하, 무게는 4kg 미만이어야 합니다. 특수작전부대 대원들이 쓸 법한 구성이지 않습니까? 조건이 하나 더 있습니다. 너무 낡지 않은 소총을 구해 주십시오. 내구도가 80% 이상이어야 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639873003693c63d86328f25 description",
+        "source": "Hi, I have a job for you. I need an SVDS in the following config: black Magpul UBR GEN2 buttstock, SAG MK1 chassis, black Magpul MOE pistol grip, March Tactical 3-24x42 FFP scope and a suppressor. Ergonomics should be at least 10 and the recoil sum no higher than 500.",
+        "translation": "안녕하십니까. 맡길 일이 있습니다. 검은색 맥풀 UBR GEN2 개머리판, SAG MK1 섀시, 검은색 맥풀 MOE 권총손잡이, 마치 택티컬 3-24x42 FFP 조준경, 소음기를 장착한 SVDS가 필요합니다. 인체공학 수치는 10 이상, 반동 합계는 500 이하여야 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae448bf86f7744d733e55ee description",
+        "source": "Back in the day, Ultra was always packed: moms with their kids, couples, random people just wandering around. I always liked that kind of energy! But now... Ah, forget the reminiscing. Time to get things done. I don't like how Scavs and everyone else stroll into Ultra like they own the place, hauling off anything that isn't nailed down. Head over there and remind them it isn't their territory. Once you've cleared things up, I'll send my boys in to bring a little life back to the place.",
+        "translation": "예전에는 울트라가 언제나 사람들로 북적였지. 아이를 데리고 온 엄마들, 연인들, 그저 구경하러 돌아다니는 사람들까지. 난 그런 활기가 참 좋았어! 하지만 지금은... 아, 옛날얘기는 그만하자. 할 일이 있으니까. 스캐브를 비롯한 온갖 놈들이 울트라를 제집처럼 드나들며 뜯어 갈 수 있는 건 모조리 챙겨 가는 꼴이 영 마음에 안 들어. 그곳에 가서 자기들 구역이 아니라는 걸 똑똑히 알려 줘. 상황을 정리해 주면 내 사람들을 보내서 그곳에 다시 활기를 좀 불어넣을 생각이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae448f286f77448d73c0131 description",
+        "source": "Hey there, brother! Mechanic stopped by recently. Grumpy and quiet as always, but I've gotten used to it. He's asking for fuel, and wouldn't you know it, I'm completely out! But I always know where to find more. I heard there are some tanker trucks near Ultra with German flags on them. Find them and mark them with beacons so my guys don't waste time searching.",
+        "translation": "어서 와, 형제! 얼마 전에 메카닉이 다녀갔어. 언제나처럼 퉁명스럽고 말도 없었지만, 이제 익숙하지. 연료가 필요하다더군. 그런데 하필 내 재고가 완전히 동난 거 있지! 그래도 어디서 구할지는 늘 알고 있어. 울트라 근처에 독일 국기가 그려진 유조차들이 있다는 얘기를 들었거든. 그 차들을 찾아서 신호기로 표시해 줘. 내 사람들이 찾느라 시간을 허비하지 않게 말이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae4493486f7744efa289417 description",
+        "source": "Oh, hey, partner! I was just thinking: it’d be damn useful to have some intel on the shipments at Ultra. What was delivered, where it went, and in what quantities. You probably won't find stuff like that for the small stores, and honestly, that's not the kind of catch worth putting in all this effort for. I'm aiming bigger. Search Goshan, OLI, and IDEA for the records. They’re probably somewhere in the offices. Find them and bring them back.",
+        "translation": "어이, 형씨! 마침 생각하고 있었는데, 울트라의 화물 운송 기록을 확보하면 정말 유용하겠더라고. 뭘 들여왔는지, 어디로 갔는지, 수량은 얼마나 되는지 말이야. 작은 상점의 기록은 찾기도 힘들겠지만, 솔직히 그 정도 물건 때문에 이런 수고를 할 가치는 없어. 난 더 큰 걸 노리고 있거든. 고샨, 올리, 이데아에서 기록을 찾아봐 줘. 아마 사무실 어딘가에 있을 거야. 찾아서 내게 가져와.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae4493d86f7744b8e15aa8f description",
+        "source": "Hey, brother! I was looking through some of the Ultra shipment records recently and noticed that a major shipment went missing somewhere along the way. According to the manifest, it was carrying batteries. Pretty useful stuff in our situation, if you catch my drift. The logistics department usually handles this kind of thing. Can you head to their office, dig around for the shipment routes and its current status? I won't forget the favor! The office was probably locked up. No idea where the key ended up, but you're a smart guy. I believe in you.",
+        "translation": "어이, 형제! 얼마 전에 울트라의 화물 운송 기록을 뒤져 봤는데, 대량의 화물이 운송 도중 사라졌더라고. 적하 목록을 보니 배터리가 실려 있었어. 지금 같은 상황에 꽤 쓸모 있는 물건이지. 무슨 말인지 알겠지? 이런 일은 보통 물류부에서 처리하니까 그쪽 사무실에 가서 운송 경로와 현재 화물이 어떻게 됐는지 알아봐 줄래? 이 은혜는 잊지 않을게! 아마 사무실은 잠겨 있을 거야. 열쇠가 어디로 갔는지는 모르지만, 넌 똑똑하잖아. 믿고 맡길게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae4495086f77443c122bc40 description",
+        "source": "Hey, brother! I really need a big backpack, the purple one called the Pilgrim. I also need one of those fleece ski mask hats.\n\nBut it's not that simple. No middlemen, everything has to be found yourself. Take it off a body if you want, I don't care. Can't tell you why, sorry.",
+        "translation": "형제! 큰 배낭 하나가 꼭 필요해. 필그림이라고 부르는 보라색 배낭 말이야. 플리스 소재 스키 마스크 모자도 하나 필요하고.\n\n그런데 그냥 구해 오면 되는 게 아냐. 중간 상인을 거치지 말고 전부 네 손으로 직접 찾아야 해. 시체에서 벗겨 와도 상관없어. 왜 필요한지는 말해 줄 수 없어. 미안해.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae4495c86f7744e87761355 description",
+        "source": "Barev! I haven't seen such a decicated dude like you in a long time. Seriously, brother, I'm not joking!\n\nThis time I need a Trooper plate carrier and a Gzhel armor. You've heard of those, right? Popular items. The condition doesn't matter, I'll put everything to good use. And I promised I'd tell you why I need all this. I was thinking it'd be great to start making my own stuff. I've already found a few good tailors, and they're studying the samples right now. But not a word to anyone, got it? I don't want competitors trying to copy me.",
+        "translation": "바레브! 이렇게 성실한 친구는 정말 오랜만이야. 진심이야, 형제. 농담하는 거 아니라고!\n\n이번에는 트루퍼 플레이트 캐리어와 그젤 방탄복이 필요해. 들어 봤지? 인기 있는 물건들이잖아. 상태는 상관없어. 다 쓸 데가 있으니까. 왜 이런 물건들을 모으는지 알려 주기로 했었지? 나도 직접 물건을 만들어 보면 좋겠다는 생각이 들었거든. 솜씨 좋은 재단사 몇 명을 이미 구했고, 지금 견본을 연구하고 있어. 하지만 아무한테도 말하지 마. 알았지? 경쟁자들이 베끼는 건 사양이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae4496986f774459e77beb6 description",
+        "source": "I would've been completely swamped without you, seriously. My idea is working, and the first prototypes are already being tested. We'll mostly be making stuff for civilians, so I doubt you'll be interested in our products, haha. Now, back to business. I need a 6B43 armor vest, the full package. We want to figure out how everything is put together inside. Can you bring me one? And some plates for it. I'll make it worth your while.",
+        "translation": "네가 없었으면 일이 감당이 안 됐을 거야. 정말이야. 내 구상이 제대로 돌아가고 있고, 첫 시제품들도 벌써 시험 중이야. 주로 민간인용 물건을 만들 거라 네가 관심 가질 만한 제품은 별로 없겠지만, 하하. 자, 다시 일 얘기로 돌아가자. 이번에는 6B43 방탄복이 필요해. 완전한 한 벌로 말이야. 내부가 어떻게 구성되어 있는지 알아보려거든. 하나 가져다줄 수 있겠어? 방탄판도 몇 장 부탁해. 보수는 넉넉히 챙겨 줄게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae4497b86f7744cf402ed00 description",
+        "source": "I need your help again, brother. You really came through for me with that backpack and mask. This time, I need some specific rigs. I want to test a few things before releasing my own versions... Ahem, alright, I won't bore you with the details. I'll tell you later, don't want to jinx it!",
+        "translation": "형제, 다시 한번 도와줘야겠어. 지난번 배낭과 마스크 건은 네 덕분에 잘 해결됐지. 이번에는 특정 전술 조끼들이 필요해. 우리 제품을 내놓기 전에 몇 가지 시험을 해 보려고... 흠, 됐어. 자세한 얘기로 지루하게 하지는 않을게. 나중에 알려 줄게. 미리 떠벌리면 일이 틀어질지도 모르잖아!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae449c386f7744bde357697 description",
+        "source": "Come on in, brother! I've got a job for you. There's been some kind of messy power struggle going on at Ultra lately. I don't get too involved in that stuff, I just need to get in and get out. That's all I care about. But because of all this chaos, nobody really knows what's happening with the exits. Go check them all out for me, yeah?",
+        "translation": "들어와, 형제! 맡길 일이 있어. 요즘 울트라에서 세력 다툼이 꽤 지저분하게 벌어지고 있나 봐. 난 그런 일에 깊이 끼어들고 싶진 않아. 들어갔다가 무사히 나오는 것, 그게 나한테는 전부야. 그런데 이렇게 난장판이 되니 탈출구들이 어떻게 됐는지 아무도 제대로 모르더라고. 네가 모든 탈출구를 확인해 줘. 알겠지?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae449d986f774453a54a7e1 description",
+        "source": "Good day, brother! I've got a job for you. Have you seen how many cash registers at Ultra are locked up? You can't just break into them. I've got a feeling there's still something valuable left inside. If you can help me get the keys, I'll give you access to some better gear. And of course, I'll share the loot. Look for the keys somewhere near the cash registers, they might've been left behind there. My guys are too busy right now to dig around themselves. Leave those keys somewhere nearby, please.",
+        "translation": "좋은 날이야, 형제! 일 하나 맡기려고. 울트라에 잠긴 금전등록기가 얼마나 많은지 봤어? 그렇다고 그냥 부술 수는 없잖아. 아직 안에 값나가는 게 남아 있을 것 같단 말이지. 열쇠를 구해 주면 더 좋은 장비를 이용할 수 있게 해 줄게. 물론 안에 든 물건도 나눠 갖고. 열쇠는 금전등록기 근처에 있을 거야. 누군가 거기에 두고 갔을 수도 있지. 내 사람들은 지금 너무 바빠서 직접 뒤질 시간이 없거든. 열쇠는 근처 어딘가에 놔둬 줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b47891f86f7744d1b23c571 description",
+        "source": "Howdy, I've got a nice little job for you. A guy came to me recently, says he used to know Reshala. Real high roller dude. Nice suit, signet ring the size of a bottle cap. I ran into him once before during a business dispute, think he drove a black BMW. He says war is war, but he still wants to decorate his place... his hideout, to be exact. Bring me as much jewelry and as many fancy trinkets as you can. I'll pass them along to him. Golden horse statues, cats, lions, anything like that will do. And see if you can find a gold Roler watch too. That'll be a little bonus. Trust me, brother, it's better to stay on good terms with people like him. Don't let me down, or it'll be bad for both of us.",
+        "translation": "어이, 괜찮은 일거리 하나 있어. 얼마 전에 어떤 남자가 찾아왔는데, 예전에 르샬라와 알고 지냈다는 거야. 돈 좀 굴리는 양반이지. 고급 양복에 병뚜껑만 한 인장 반지까지 끼고 있었어. 예전에 사업 문제로 한 번 마주친 적도 있는데, 아마 검은색 BMW를 몰았을 거야. 전쟁은 전쟁이고, 그래도 자기 거처만큼은 꾸미고 싶다더군. 정확히는 은신처 말이야. 보석이든 값비싼 장식품이든 최대한 많이 가져와. 그 사람에게 전달할게. 금으로 만든 말·고양이·사자 조각상 같은 거라면 뭐든 좋아. 금장 롤러 시계도 찾을 수 있으면 찾아봐. 그건 덤이야. 믿어 봐, 형제. 그런 사람들과는 좋은 관계를 유지하는 게 나아. 날 실망시키면 너도 나도 곤란해질 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b478b1886f7744d1b23c57d description",
+        "source": "Hey, brother! You're an experienced fighter, you can stop by my place without a second thought. But my other clients aren't so lucky. One of them was found lying in a pool of blood at the gas station. Looks like someone had been watching him. Now the rest are spooked and don't want to be seen carrying cash. Seems like someone's keeping an eye on anyone who looks like they've got money. My clients don't want to expose themselves anymore, so they stay out of sight. Doesn't hurt business, though. If you don't come to the goods, the goods will come to you! Do me a favor, brother. Get the gear my guys need and stash it on Interchange. Leave one set consisting of a 6B47 helmet and a Peltor ComTac 2 headset in the trash at Avokado. Then stash one gray Gzhel armor in the trash near the outdoor stage, right across from Ultra's main entrance. I won't forget the favor, trust me.",
+        "translation": "어이, 형제! 넌 싸움에 익숙하니 내 가게에 드나드는 것도 별일 아니겠지. 하지만 다른 손님들은 그렇지 않아. 손님 하나가 주유소에서 피투성이로 쓰러진 채 발견됐거든. 누군가 그 사람을 지켜보고 있었던 모양이야. 그 뒤로 다들 겁을 먹고 현금을 들고 다니는 모습을 보이기 싫어해. 돈 좀 있어 보이는 사람은 누군가 감시하는 것 같단 말이지. 그래서 내 손님들이 모습을 감추고 있어. 장사에는 별 지장 없지만. 손님이 물건을 찾아오지 않으면 물건이 손님을 찾아가면 되니까! 부탁 하나 할게, 형제. 내 사람들이 필요한 장비를 구해서 인터체인지에 숨겨 줘. 6B47 헬멧과 펠터 컴택 2 헤드셋을 한 세트로 아보카도 매장 쓰레기통에 넣어 둬. 그리고 울트라 정문 맞은편 야외 무대 근처 쓰레기통에는 회색 그젤 방탄복 한 벌을 숨겨 줘. 이 은혜는 잊지 않을게. 정말이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c10f94386f774227172c572 description",
+        "source": "Howdy, brother! How you been? Alright, we'll chat later. Business first! I found out there are some fuel stashes in the forest, not far from the cliffs. At the very least, there are barrels out there. Worth checking! Fuel is never a bad thing to have, especially with a buyer as hungry as Mechanic. He bought my entire last shipment. So, go look for those barrels and mark them with beacons. I heard about three stashes. That'll be enough for me.",
+        "translation": "어이, 형제! 잘 지냈어? 좋아, 수다는 나중에 떨자. 우선 일부터! 숲속 절벽에서 그리 멀지 않은 곳에 연료 비축 장소가 있다는 걸 알아냈어. 적어도 연료통은 남아 있다더군. 확인해 볼 만하지! 특히 메카닉처럼 연료를 잔뜩 사 가는 손님이 있으면 연료는 언제나 돈이 되지. 지난 물량도 전부 그 사람이 사 갔거든. 그러니 그 연료통들을 찾아서 신호기로 표시해 줘. 비축 장소는 세 군데쯤 된다고 들었어. 그 정도면 충분해.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c112d7e86f7740d6f647486 description",
+        "source": "Listen brother, I've got a job for you. You know I'm pretty much the only guy who deals in all kinds of nylon. Well, I was. Lately, some competition has started popping up... I can't afford to lose my edge. And wouldn't you know it, one of my shipments is fucking delayed! Can you go around Tarkov and bring me some stuff to sell? I really need this, brother! Don't worry, I'll pay you for the goods. Here's the list of what I need.",
+        "translation": "잘 들어, 형제. 맡길 일이 있어. 내가 각종 나일론 제품을 다루는 거의 유일한 상인이라는 건 알지? 적어도 예전에는 그랬어. 요즘 경쟁자가 슬슬 나타나기 시작해서... 이대로 경쟁력을 잃을 수는 없거든. 그런데 하필 내 화물 하나가 빌어먹게도 늦어지고 있어! 타르코프를 돌아다니며 팔 만한 물건을 좀 가져다줄래? 정말 급해, 형제! 걱정 마. 물건값은 제대로 쳐 줄게. 필요한 물건 목록은 여기 있어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c1141f386f77430ff393792 description",
+        "source": "Hey, brother! There's only one true connoisseur left in all of Tarkov. My favorite client! And now he's decided it's time to expand his collection. He's looking for antique vases and teapots. Between you and me, I can understand the vases, but why anyone would need that many collectible teapots is beyond me... Still, an order's an order, and he pays well. Everything has to be found by your own hand, as pristine as antiques can possibly be, so get out there and track them down yourself.",
+        "translation": "어이, 형제! 타르코프에 진짜 수집가라고 할 만한 사람은 이제 딱 한 명 남았어. 내가 가장 아끼는 손님이지! 그런데 그 양반이 수집품을 더 늘리고 싶다더군. 골동품 꽃병과 찻주전자를 찾고 있어. 우리끼리 하는 말인데, 꽃병은 이해하겠어도 수집용 찻주전자를 그렇게 많이 모아서 뭘 하려는지는 모르겠단 말이지... 그래도 주문은 주문이고, 돈도 잘 주니까. 물건은 네가 직접 찾아야 해. 골동품답게 가능한 한 온전한 상태여야 하고. 그러니 직접 돌아다니며 찾아와 줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5e383a6386f77465910ce1f3 description",
+        "source": "Oh, brother, come in. Wanna get something cool? I have some new clothes in store for you, but it's rare and not cheap. Bring me these things, and make sure they're pristine, no traders. My supplies are completely out and I'm overwhelmed with orders. You can check Ultra, they used to sell those materials there back in the day, but the looters probably took it all over Tarkov. Let me make a list for you, I need a lot of stuff.",
+        "translation": "어이, 형제. 들어와. 멋진 물건 하나 갖고 싶어? 너한테 어울릴 새 옷이 있는데, 귀하고 값도 만만치 않아. 내가 말하는 물건들을 가져와. 상태도 좋아야 하고, 상인에게서 산 건 안 돼. 지금 재고가 완전히 떨어졌는데 주문은 산더미처럼 밀려 있거든. 울트라에 가 봐. 예전에는 거기서 그런 원단을 팔았지만, 지금은 약탈자들이 타르코프 곳곳으로 가져갔을지도 모르지. 목록을 적어 줄게. 필요한 게 꽤 많아.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5e4d515e86f77438b2195244 description",
+        "source": "So, here's another list of the stuff I need. As soon as you have it - bring it here, and make sure it's in good condition. No traders and all, well, you know the deal. I'm thinking about some new outfits for you, something recognizable, warming the Russian heart. I have no idea what's the business between you and the yanks, but these days your life is as shitty as theirs. Shit happens. Anyway, good luck to you.",
+        "translation": "자, 이번에도 필요한 물건 목록이 있어. 구하는 대로 가져와. 상태가 좋아야 한다는 것도 잊지 말고. 상인에게서 구하면 안 된다는 건 이미 알고 있지? 너한테 새 옷을 몇 벌 만들어 줄 생각이야. 누가 봐도 알아볼 만하고 러시아인의 마음을 따뜻하게 해 줄 그런 옷 말이야. 네가 미국 놈들과 무슨 관계인지는 모르겠지만, 요즘 네 인생도 그놈들만큼 엉망이잖아. 뭐, 살다 보면 그럴 때도 있지. 아무튼 행운을 빌게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "608974af4b05530f55550c21 description",
+        "source": "Come on in, brother! I've got a job for you. There's a couple soldier barracks at the Reserve base, and according to regulations, they should have armories and storage rooms inside. I need to know what's left in there, whether it's worth putting together a serious team or if someone's already cleaned the place out. Can you head over there and scout it out? And just so I'm not taking your word for nothing, bring me something from there. I'll take a look.",
+        "translation": "어서 와, 형제! 일이 하나 있어. 리저브 기지에는 병영 건물이 몇 동 있는데, 규정대로라면 안에 무기고와 창고가 있어야 해. 거기에 뭐가 남았는지, 제대로 된 인원을 꾸려서 뒤질 가치가 있는지, 아니면 이미 누군가 싹 털어 갔는지 알고 싶어. 거기로 가서 정찰해 줄래? 그리고 네 말만 듣고 판단할 수는 없으니까, 거기서 물건 하나를 가져와 봐. 직접 확인해 볼게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "60e71dc0a94be721b065bbfc description",
+        "source": "Barev, brother! I need your help, and I need it quick. I sent my guys to Ultra to pick up some gear, but a group of PMCs cornered them there. My boys had no choice but to pull out empty-handed. I've got a business to run here, deliveries to make, important people waiting! Brother, deal with those fuckers for me. I'll owe you one!",
+        "translation": "바레브, 형제! 급하게 도와줘야겠어. 내 사람들을 울트라에 장비 가지러 보냈는데, PMC 무리가 놈들을 몰아붙였어. 결국 빈손으로 철수할 수밖에 없었다고. 난 여기서 장사를 해야 하고, 배송도 보내야 하고, 중요한 손님들도 기다리고 있어! 형제, 그 개자식들 좀 처리해 줘. 신세 하나 질게!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a68667486f7742607157d28 description",
+        "source": "Good day, young man. The degree of your deftness never ceases to leave me in admiration, but you shouldn't stop there. You understand that training must be continuous, don't you? Especially when surviving in Tarkov. Physical exertion has never harmed anyone. Try pushing yourself to the peak of your abilities. You may record your times and results for me, but that is entirely optional.",
+        "translation": "안녕하세요, 젊은이. 당신의 솜씨에는 늘 감탄하게 되지만, 여기서 멈춰서는 안 됩니다. 훈련은 꾸준히 해야 한다는 걸 잘 알고 계시지요? 특히 타르코프에서 살아남으려면 더욱 그렇습니다. 적절한 신체 활동은 누구에게나 도움이 됩니다. 자신의 능력을 한계까지 끌어올려 보세요. 걸린 시간과 결과를 기록해서 제게 보여 주셔도 좋지만, 반드시 그럴 필요는 없습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a68669a86f774255929b4d4 description",
+        "source": "Blood is a good source of information. Not as good as proper paperwork of course, but still good enough. It’s been a while since I did my last research. I was assisting an intern virologist with his thesis. Feels like it was yesterday, and at the same time so long ago. When the Internet was invented, it made it much easier to exchange information, even with colleagues from other countries. I miss this opportunity now to sift through the Scopus database, I am pretty sure that it has the answers to my questions, emerged after that blood sample research. Where could one possibly find access to the web now, you ask? To address this issue, I was advised to contact the one going by the name of Mechanic. As it turned out, he has access to the Internet, and it’s even relatively fast. I’ve asked him to look up the necessary articles for me. He asked for a small fee for his services, in the form of gunpowder, for whatever reason. It looks like he’s supplying someone with ammunition or something like that, but I am not really interested in that. Most importantly, he will provide the information we need. Find what he asks for, and leave it at the specified spot in the Factory. The place is swarmed with Scavs in the daytime, so it’s best to do it at night.",
+        "translation": "혈액은 좋은 정보원입니다. 물론 제대로 된 연구 문헌만큼은 아니지만, 그래도 충분히 쓸모가 있지요. 마지막으로 연구를 한 지도 꽤 오래됐군요. 당시에는 수련 중인 바이러스학 연구자의 학위 논문을 도와주고 있었습니다. 바로 어제 일 같은데, 한편으로는 아주 먼 옛날처럼 느껴집니다. 인터넷이 등장한 뒤로는 다른 나라 동료들과도 정보를 훨씬 쉽게 주고받을 수 있었지요. 지금은 Scopus 데이터베이스에서 자료를 찾아볼 수 없다는 게 아쉽습니다. 당시 혈액 시료 연구 이후 생겨난 의문에 대한 답도 분명 거기에 있을 텐데요. 지금 어디서 인터넷을 쓸 수 있겠냐고요? 그 문제로 메카닉이라는 사람을 찾아가 보라는 조언을 들었습니다. 알아보니 인터넷 접속이 가능하고 속도도 꽤 빠르더군요. 필요한 논문을 찾아 달라고 부탁했더니, 이유는 모르겠지만 화약을 소정의 대가로 요구했습니다. 누군가에게 탄약을 공급하는 듯하지만, 제 관심사는 아닙니다. 중요한 건 우리가 필요한 정보를 얻을 수 있다는 점이지요. 그가 요구한 화약을 구해서 공장 안의 지정된 장소에 두고 오세요. 낮에는 스캐브가 들끓으니 밤에 가는 편이 좋겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0d0f1886f77457b8210226 description",
+        "source": "I've got a little side job lined up, and your help would come in handy. Need you to gather a few bits and pieces and pass them on to someone who knows what they're doing. Not directly into his hands, obviously. Don't be daft. Just leave everything in the agreed spot.",
+        "translation": "작은 부업이 하나 생겼는데, 자네가 도와주면 좋겠군. 필요한 물건 몇 가지를 모아서 그쪽 일을 잘 아는 사람에게 전달해 줘야 하네. 물론 직접 손에 쥐여 주라는 얘기는 아니야. 그렇게 어리석게 굴지는 말게. 약속된 장소에 물건을 전부 놓고 오면 되네.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0d1c4cd0928202a02a6f5c description",
+        "source": "I have a delicate matter for you. There is quite a commotion around the laboratories at the moment. My people continue to investigate these areas and recover anything that may be useful for civilians and others who need it. On top of that, these scum keep attacking groups associated with me. Almost as if they're doing it deliberately. I want you to teach them a lesson. Perhaps these misguided individuals can still find their way back to the right path. However, there is one condition: you must wear a chemical respirator or gas mask while doing so. They need to understand exactly who is eliminated their people, so make sure you deal with them at close range.",
+        "translation": "당신에게 조심스러운 부탁을 하나 드리겠습니다. 요즘 연구소 주변이 무척 소란스럽습니다. 제 사람들은 민간인을 비롯해 도움이 필요한 이들에게 쓸 만한 물자를 찾으려고 그 지역을 계속 조사하고 있습니다. 그런데 그 불한당들이 제 사람들과 관련된 일행을 자꾸 공격하고 있군요. 마치 일부러 그러는 것 같습니다. 그들에게 교훈을 주었으면 합니다. 어쩌면 그릇된 길로 들어선 자들도 다시 올바른 길을 찾을 수 있겠지요. 다만 조건이 하나 있습니다. 반드시 화학용 방독면이나 가스 마스크를 착용하세요. 자기 동료들을 누가 처치했는지 똑똑히 알 수 있도록, 가까운 거리에서 상대해 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0d4e61d09282029f53920e description",
+        "source": "Come in, I have a high-paying assignment for you. Some important people from outside the region... require the services of a professional guide. Someone who can lead a group to their destination, provide cover, and not ask unnecessary questions. They are willing to pay very well for this. Do you think you are suitable for the job? Prove yourself, and I will vouch for you.",
+        "translation": "들어오게. 보수가 좋은 의뢰가 하나 있네. 지역 밖의 중요한 인사들이... 전문 안내인의 도움이 필요하다고 하더군. 일행을 목적지까지 안내하고, 엄호도 해 주면서, 쓸데없는 질문은 하지 않는 사람 말이야. 보수는 아주 후하게 주겠다고 하네. 자네가 적임자라고 생각하나? 실력을 증명해 보게. 그러면 내가 자네를 보증해 주지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5edaba7c0c502106f869bc02 description",
+        "source": "Good afternoon, young man. Let's get straight to the point. I recently lost some of my people on the Shoreline. Naturally, that was unfortunate, but there is still a new source of medical supplies operating there. I've decided we need to approach this source from a different angle. No more attempts to take anything by force. I learned from one of the locals that this source is known as Sanitar. He is a doctor who performs surgeries out in the open and leaves his instruments nearby, inside buildings. Retrieve his medical tools for me. I believe he will be much more willing to discuss future supplies once he understands that we can reach him at any moment without him even noticing.",
+        "translation": "안녕하세요, 젊은이. 바로 본론으로 들어가겠습니다. 최근 해안선에서 제 사람 몇 명을 잃었습니다. 유감스러운 일이지만, 그 지역에는 아직 의료 물자를 공급할 만한 새로운 공급원이 활동하고 있습니다. 그쪽에 접근하는 방식을 바꿔야겠다고 판단했지요. 더는 무력으로 빼앗으려 해서는 안 됩니다. 현지인에게 듣기로 그 공급원은 사니타르라고 불린다고 합니다. 야외에서 수술을 하고, 수술 도구는 근처 건물 안에 두는 의사라고 하더군요. 그의 의료 도구를 가져와 주세요. 자신도 모르는 사이에 우리가 언제든 접근할 수 있다는 사실을 깨닫는다면, 앞으로의 물자 공급에 관해 훨씬 적극적으로 이야기하려 들 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "60896888e4a85c72ef3fa300 description",
+        "source": "Alright, mate! Picked up a little rumour that, before all this kicked off, some foreign lot tried to smuggle out something valuable through a rat. Didn't go too well, obviously. The thing got stuck somewhere at the Reserve base. Fancy taking a trip over there and having a look? Bring it back here and I'll make it worth your while.",
+        "translation": "좋아, 친구! 흥미로운 소문을 하나 들었네. 이 모든 사태가 벌어지기 전에 외국인 무리가 끄나풀을 통해 값비싼 물건을 몰래 빼돌리려 했다고 하더군. 물론 잘 풀리지는 않았지. 물건이 리저브 기지 어딘가에 남아 버린 모양이야. 그쪽으로 가서 한번 찾아볼 생각 없나? 찾아서 가져오면 보수는 넉넉히 챙겨 주겠네.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "60e71c9ad54b755a3b53eb66 description",
+        "source": "You know, I have foreign partners who are working on evacuating important assets from Tarkov. They are especially interested in Reserve and the laboratory beneath the city. But recently, they have encountered some competition... Can you help and eliminate these obstacles?",
+        "translation": "알다시피 타르코프에서 중요한 자산을 반출하려는 해외 협력자들이 있네. 그들은 리저브와 도시 지하의 연구소에 특히 관심이 많지. 그런데 최근 경쟁자가 나타난 모양이야... 방해되는 자들을 제거하는 데 협조해 주겠나?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6179aff8f57fb279792c60a1 description",
+        "source": "Mercenary, I have a job for you. At the former USEC base belonging to your associates in the chalet area at Cape Dalniy, a large amount of valuable equipment and information was left behind after the conflict. This could help fund our operations. But there is one problem: the entire area is currently under enemy control. We need to eliminate them permanently, or at least temporarily remove the threat. While you are there, search the location for documents and bring them to me. That is your task, my friend. Naturally, everything you have heard will remain between us. I await your report.",
+        "translation": "용병, 자네에게 맡길 일이 있네. 케이프 달니의 샬레 지역에는 자네 동료들이 사용하던 옛 USEC 기지가 있지. 충돌이 벌어진 뒤 그곳에 값비싼 장비와 정보가 상당량 남겨졌네. 우리 작전 자금을 마련하는 데 도움이 될 물건들이야. 하지만 문제가 하나 있지. 지금은 적들이 그 일대를 완전히 장악하고 있네. 놈들을 완전히 제거하거나, 적어도 당분간 위협을 없애야 해. 그곳에 간 김에 문서도 찾아서 내게 가져오게. 그게 이번 임무야, 친구. 물론 여기서 들은 얘기는 우리 둘만의 비밀로 남아야 하네. 보고를 기다리지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6179b4d1bca27a099552e04e description",
+        "source": "Ah, mercenary, just when I needed you. You've probably already seen all the military machinery in the USEC operational base area? My clients are willing to provide a reward for materials extracted from those vehicles. According to our information, part of the vehicles should be inside the base itself, while other vehicles have been seen somewhere along the main road. I want you to identify the exact location of this machinery and mark it for my subordinates. We need at least one Stryker and one BRDM car. Have fun, mercenary.",
+        "translation": "아, 용병. 마침 자네가 필요하던 참이네. USEC 작전 기지 주변에 군용 차량들이 있는 건 이미 봤겠지? 내 의뢰인들은 그 차량에서 확보한 자료에 보수를 지불할 용의가 있네. 우리 정보에 따르면 일부 차량은 기지 안에 있고, 나머지는 주요 도로 어딘가에서 목격됐다고 하더군. 정확한 위치를 알아내서 내 부하들이 찾을 수 있도록 표시해 주게. 스트라이커 장갑차와 BRDM 차량을 각각 적어도 한 대씩 확인해야 하네. 그럼 잘 다녀오게, 용병.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "61958c366726521dd96828ec description",
+        "source": "My men discovered a TerraGroup shipment hidden inside a secret wall at the Resort, but it does not fully match the manifests in our possession. We have theories about where this shipment was delivered to the Resort from, but for now, this information is completely classified. Your task in this operation is to find evidence of a TerraGroup shipment on Cape Dalniy, near the sandy shore. I believe it would be best to begin your search from the tunnel side. Also, clear the areas of Reserve and Lighthouse using our equipment. Keep in touch, my friend.",
+        "translation": "내 부하들이 리조트의 비밀 벽 안에 숨겨진 테라그룹 화물을 발견했네. 그런데 우리가 가진 적하 목록과 내용이 완전히 일치하지 않더군. 그 화물이 어디에서 리조트로 운반됐는지 나름의 추측은 있지만, 지금은 기밀로 해 두겠네. 이번 작전에서는 케이프 달니의 모래 해안 근처에서 테라그룹 화물이 지나간 흔적을 찾아 주게. 터널 쪽부터 수색하는 게 좋을 거야. 그리고 우리 장비를 이용해 리저브와 등대 지역도 정리해 주게. 계속 연락하도록 하지, 친구.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64f3176921045e77405d63b5 description",
+        "source": "Young man, I have a task that suits your area of expertise. A friend of mine, a paramedic still early in his career, recently told me a disturbing story. Just before the catastrophe, he was transporting patients with unexplained symptoms, almost as if there had been an outbreak of a new disease. At the hospitals, unfamiliar individuals would take them away and transfer them to private wards. The young man managed to photograph their observation logs while they were collecting another patient. However, in the midst of the catastrophe, he dropped his smartphone containing all the data. He says they were on their way to pick up another patient near the Concordia residential complex. For everyone's sake, please find this phone for me. The paramedic will be waiting for you under the protection of my people, inside an SUV on Primorsky Avenue, and he will confirm its authenticity. I sincerely hope I can count on you, young man.",
+        "translation": "젊은이, 당신의 전문성을 살릴 만한 일이 있습니다. 아직 경력이 길지 않은 구급대원인 제 지인이 최근 불길한 이야기를 들려주었습니다. 참사가 일어나기 직전, 그가 원인을 알 수 없는 증상을 보이는 환자들을 이송하고 있었다고 합니다. 마치 새로운 질병이 퍼진 것 같았지요. 병원에 도착하면 낯선 사람들이 환자들을 데려가 사설 병동으로 옮겼다고 합니다. 그 구급대원은 사람들이 다른 환자를 데려가는 사이 관찰 기록을 사진으로 남겼습니다. 하지만 재난의 혼란 속에서 그 자료가 모두 들어 있는 스마트폰을 떨어뜨리고 말았다고 합니다. 당시 콩코르디아 주거 단지 부근에서 또 다른 환자를 태우러 가던 중이었다는군요. 모두를 위해 그 휴대전화를 찾아 주세요. 구급대원은 프리모르스키 대로에 세워 둔 SUV 안에서 제 사람들의 보호를 받으며 당신을 기다릴 겁니다. 그가 자료의 진위를 확인해 줄 것입니다. 부디 도와주시길 바랍니다, 젊은이.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64f731ab83cfca080a361e42 description",
+        "source": "In these difficult times, finding the necessary chemicals has become extremely challenging. For a long time now, I've been taking whatever I can find without being selective, but even with that approach, our options are becoming more and more limited. I recently sent my people into the city to check several locations where supplies might still remain, but they weren't able to reach them. You, however... I believe you're capable of handling this task. Head downtown and search several locations: pharmacies, the vet clinic, and the workplace of a radiologist. There may still be something left there. Bring whatever you find back to me, and I'll purchase it from you. And remember, by doing this, you're helping the civilians who have suffered so much.",
+        "translation": "이렇게 어려운 시기에는 필요한 화학 물질을 구하기가 무척 힘듭니다. 오래전부터 종류를 가리지 않고 구할 수 있는 것은 모조리 받아 왔지만, 그렇게 해도 선택지는 점점 줄어들고 있습니다. 얼마 전 제 사람들을 시내로 보내 아직 물자가 남아 있을 만한 장소들을 확인하게 했지만, 그곳까지 도달하지 못했습니다. 하지만 당신이라면... 해낼 수 있을 거라 믿습니다. 시내로 가서 약국, 동물병원, 방사선과 의사가 일하던 곳 등 몇 군데를 수색해 주세요. 아직 쓸 만한 물건이 남아 있을지 모릅니다. 발견한 것은 무엇이든 가져오세요. 제가 사들이겠습니다. 그리고 잊지 마세요. 이 일은 큰 고통을 겪은 민간인들에게 도움이 될 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "657315ddab5a49b71f098853 description",
+        "source": "Greetings, young man. I need you to complete a quick assignment for me. Nothing too extraordinary yet, we have only just begun working together. There are still civilians in the city, and they're trying to get out. The best place to organize an evacuation would be the Emercom checkpoint: it should have both the vehicles and the necessary equipment. At least, I hope so. I haven't been to that part of the city very often, so I don't know exactly where the checkpoint is located. Find it for me. Once you do, I'll send my people to inspect the area. And one more thing. I'm in need of supplies for my medical duty. I can't exactly import them to Tarkov anymore, so we have to look for what we can find. It doesn't matter what you bring: consumables, medicine, stimulants. Anything useful will do. I'll be waiting.",
+        "translation": "안녕하세요, 젊은이. 간단한 일을 하나 부탁드리겠습니다. 아직 함께 일하기 시작한 지 얼마 되지 않았으니 그리 특별한 임무는 아닙니다. 시내에는 여전히 탈출하려는 민간인들이 남아 있습니다. 대피를 조직하기에 가장 좋은 곳은 EMERCOM 검문소일 겁니다. 차량과 필요한 장비가 모두 있을 테니까요. 적어도 그러길 바랍니다. 저는 그쪽에 자주 가 보지 않아 검문소가 정확히 어디 있는지 모릅니다. 먼저 찾아봐 주세요. 위치가 확인되면 제 사람들을 보내 주변을 조사하게 하겠습니다. 그리고 한 가지 더 있습니다. 의료 업무에 사용할 물자가 필요합니다. 이제는 타르코프로 들여올 수도 없으니 남아 있는 것을 찾아야 합니다. 소모품이든 약품이든 각성제든 상관없습니다. 도움이 될 만한 것은 무엇이든 가져와 주세요. 기다리겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "669fa3a3ad7f1eac2607ed48 description",
+        "source": "Hello, young man. We have come a long way together following the trail of the residents who died under mysterious circumstances. I have received new information. The bodies of several workers were discovered at the factory. There were no signs of violent death. These could be our... patients, so to speak. We need to conduct an analysis of their blood samples. Also, please look for a LEDX device.",
+        "translation": "안녕하세요, 젊은이. 우리는 원인을 알 수 없는 상황에서 숨진 주민들의 흔적을 따라 먼 길을 함께 걸어왔습니다. 새로운 정보를 입수했습니다. 공장에서 노동자 몇 명의 시신이 발견됐다고 합니다. 폭력에 의한 사망 흔적은 없었습니다. 어쩌면 그들이 우리가 찾던... 환자일지도 모르겠습니다. 혈액 시료를 분석해야 합니다. 그리고 LEDX 장비도 찾아 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "66aa58245ab22944110db6e9 description",
+        "source": "Hello, mercenary. My partners urgently need to move something important through the city center. You know how isolated the districts have become and how dangerous the main roads are. We need you to scout a route from TerraGroup Headquarters to the Rodina Cinema. My men noticed that some bandits have found a shortcut between the districts. It would allow us to reach several different locations in a single raid. Make sure the route is safe.",
+        "translation": "용병, 안녕한가. 내 협력자들이 급히 중요한 물건을 시내 중심부로 운반해야 하네. 구역마다 서로 고립되어 있고 주요 도로가 얼마나 위험한지는 자네도 알겠지. 테라그룹 본부에서 로디나 영화관까지 이어지는 경로를 정찰해 주게. 내 부하들이 구역 사이를 가로지르는 지름길을 발견한 도적 무리가 있다는 걸 알아냈네. 그 길을 이용하면 한 번의 레이드에서 여러 장소에 도달할 수 있을 거야. 길이 안전한지 확인해 주게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6744a9dfef61d56e020b5c4a description",
+        "source": "How are the negotiations progressing? I mean, I understand that Prapor needs to mull it over first, but I'm running out of time! Gotta survive somehow while you're building bridges. No complaints against you, obviously. I don't even have any spare batteries now, and electronics can go to shit at any moment. I could even do with a tank battery right now, I might be able to make it work with my BTR. You think you can find one of those? Because without it, it's over for me.",
+        "translation": "협상은 어떻게 돼 가고 있나? 프라퍼가 먼저 생각할 시간이 필요하다는 건 나도 알아. 하지만 난 시간이 없다고! 자네가 중간에서 다리를 놓는 동안 나도 어떻게든 살아남아야 하잖아. 물론 자네를 탓하는 건 아니야. 지금은 여분의 배터리 하나 없어서 전자장비가 언제 고장 나도 이상하지 않아. 당장 전차 배터리라도 있으면 좋겠어. 내 BTR에 맞춰 어떻게든 써 볼 수 있을지도 모르거든. 그런 걸 하나 구해 줄 수 있겠나? 그게 없으면 난 끝장이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "675c03d1f7da9792a405549a description",
+        "source": "Good afternoon. I have recently received information regarding a suspicious TerraGroup shipment. Based on its description, it may still contain important records, and perhaps even biological samples.\n\nShipments of this nature were supposed to be evacuated as a matter of highest priority, yet for some reason this one was left behind near the customs terminal. We need to determine what is inside, but first we have to locate the cargo.\n\nCould I ask for your assistance? You'll recognize the correct shipment by the boxes bearing the TerraGroup logo.",
+        "translation": "안녕하세요. 최근 테라그룹의 수상한 화물에 관한 정보를 입수했습니다. 설명을 보면 중요한 기록이나 생물학적 시료가 아직 들어 있을 가능성이 있습니다.\n\n이런 종류의 화물은 최우선적으로 대피시켰어야 하는데, 어째서인지 세관 터미널 근처에 남겨졌다고 합니다. 안에 무엇이 들었는지 알아내야 하지만, 우선 화물을 찾아야 합니다.\n\n도움을 부탁드려도 될까요? 테라그룹 로고가 있는 상자를 보면 해당 화물이라는 걸 알아볼 수 있을 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67a09673972c11a3f507731d description",
+        "source": "Have you heard the stories about the serial killer who was operating in the city? The first rumors about the \"Tarkov Butcher\" appeared during the Contract Wars. But because of the conflict, the investigation was abandoned. An acquaintance of mine has taken an interest in this case and is looking for traces left by the Butcher. To track him down, we need to understand his motives and what drove him. The documents we managed to recover from the police department state that the Butcher worked as a driver for one of the meat processing plants. The victims' bodies were discovered in refrigerated trucks used for transporting meat… If you can find anything that could help with the investigation, I would be grateful. And one more thing: my acquaintance requires certain medications. Deliver him a chemical container with everything he needs.",
+        "translation": "도시에서 활동하던 연쇄살인범에 관한 이야기를 들어 보셨나요? '타르코프 도살자'라는 소문이 처음 돌기 시작한 건 계약 전쟁 때였습니다. 하지만 전쟁 때문에 수사는 중단되고 말았지요. 제 지인 한 명이 그 사건에 관심을 갖고 도살자가 남긴 흔적을 찾고 있습니다. 그를 추적하려면 범행 동기와 그를 그런 행동으로 몰아간 이유를 알아야 합니다. 경찰서에서 확보한 문서에 따르면, 도살자는 한 육류 가공 공장의 운전기사로 일했다고 합니다. 희생자들의 시신은 고기 운반용 냉장 트럭에서 발견됐고요... 수사에 도움이 될 만한 것을 찾으면 고맙겠습니다. 그리고 한 가지 더 있습니다. 제 지인에게는 특정 약품이 필요합니다. 필요한 물건을 모두 담은 화학 물질 용기를 그에게 전달해 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5bc4826c86f774106d22d88b description",
+        "source": "As Sniper likes to say: \"The best tool against a sniper is another sniper\". It is not a rare case in combat, but you have to keep in mind that the enemy is a well-trained and well-prepared shooter. They are smart, will take up tricky positions, and try to deceive you. Even if they're not a professional military man, but a former gamekeeper or so. You need to \"tie down\" the enemy sniper, make them show themself - then, they're all yours. Well, these are recommendations I was asked to give you. Scavs just find rifles with scopes and climb up on the roofs or rocks, thinking they're actual snipers. Those are the ones you have to eliminate.",
+        "translation": "스나이퍼가 늘 하는 말이 있지. \"저격수에 맞설 최고의 수단은 또 다른 저격수다.\" 전투에서 드문 일은 아니지만, 상대가 충분히 훈련받고 준비한 사수라는 사실을 잊어선 안 돼. 놈들은 머리를 쓰고, 교묘한 위치를 차지한 뒤 자네를 속이려 들 거야. 정규군 출신이 아니라 예전에 사냥터지기로 일한 사람이라 해도 말이지. 적 저격수를 견제해서 모습을 드러내게 만들어야 해. 그러면 그다음은 자네 몫이지. 뭐, 이런 조언을 자네에게 전해 달라는 부탁을 받았어. 스캐브들은 조준경 달린 소총만 주우면 자기가 진짜 저격수라도 된 양 지붕이나 바위 위로 올라가곤 해. 자네가 제거해야 할 놈들은 바로 그런 녀석들이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d24b81486f77439c92d6ba8 description",
+        "source": "Well, hello there! I could use your help right now. We're still barely acquainted, so I won't ask you to handle anything too serious just yet. I'm a solitary man, as you've probably already noticed. I try to live by my own principles and keep Tarkov clean. That takes time and effort, and sometimes my supplies run out. Usually when I least expect it. Could you find me some provisions? I don't need anything special, anything will do. The only requirement is that it's edible.",
+        "translation": "오, 왔군! 마침 자네 도움이 필요하던 참이야. 우린 아직 서로를 잘 모르는 사이니까, 당장은 너무 중한 일을 맡기지 않겠네. 자네도 눈치챘겠지만 난 혼자 사는 사람이야. 내 원칙대로 살면서 타르코프를 깨끗하게 지키려고 하지. 그러려면 시간도 품도 들고, 가끔은 비축해 둔 물자가 떨어져. 꼭 예상하지 못한 순간에 말이야. 먹을거리 좀 구해다 줄 수 있겠나? 특별한 건 필요 없어. 먹을 수 있는 거라면 뭐든 괜찮네.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d25e2b486f77409de05bba0 description",
+        "source": "I've heard there's trouble brewing at the chemical plant these days. Looters are crawling all over the place, carrying off anything they can get their hands on. And I know every inch of that place. I worked security there myself for half a year, before TerraGroup showed up. None of this sits right with me. Those bandits need to be taught a lesson. Make them forget the road to that factory, if only for a little while.",
+        "translation": "요즘 화학 공장에 소란이 끊이지 않는다는 얘길 들었네. 약탈자들이 떼로 몰려와 손에 잡히는 대로 가져간다는군. 난 그곳 구석구석을 잘 알아. 테라그룹이 나타나기 전에는 반년 동안 직접 경비 일을 했거든. 그런 꼴을 보고만 있을 수는 없지. 그 도적들에게 본때를 보여 줘야겠어. 잠시라도 그 공장으로 가는 길을 잊게 만들어 주게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d25e2c386f77443e7549029 description",
+        "source": "I've got a hunting job for you, kid... There's this cockroach around here they call Reshala. I'm sure you've heard of him already, haven't you? Walks around with a golden pistol, showing it off like some kind of king. He's been interfering with me and my work for a long time, dragging his gang along with him. A lot of good people have ended up dead because of him. As for him, he's nothing but a coward, always hiding behind his guards. Help me get rid of him, and Tarkov will breathe a little easier. While you're at it, bring me his pistol. It'll make a fine gift for the Mechanic. Just be extremely careful. Good hunting, warrior.",
+        "translation": "젊은이, 자네에게 사냥감을 하나 맡기겠네... 이 주변에 레샬라라고 불리는 바퀴벌레 같은 놈이 있어. 벌써 들어 봤겠지? 황금 권총을 차고 다니면서 무슨 왕이라도 된 양 뽐내는 놈이지. 오래전부터 부하들을 몰고 다니며 나와 내 일을 방해했어. 그놈 때문에 선량한 사람들이 여럿 목숨을 잃었지. 정작 놈은 경호원 뒤에 숨기만 하는 겁쟁이고. 놈을 없애 주게. 그러면 타르코프도 조금은 숨통이 트일 거야. 그리고 그 권총도 가져오게. 메카닉에게 좋은 선물이 될 테니까. 다만 각별히 조심하게. 사냥에 행운을 빌겠네, 전사여.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d25e43786f7740a212217fa description",
+        "source": "Good to see you, kid. Have you ever tracked prey during a hunt? When all this chaos started in Tarkov, I've seen all kinds of things. Those who were supposed to uphold the law became even worse than the criminals they were meant to stop. Some of them didn't even bother changing out of their uniforms, can you believe that? I have my own reasons for wanting them gone. Deal with the remaining members of Reshala's crew. They'll be wearing police uniforms, so you won't have any trouble recognizing them. And bring me one of their armor vests as a trophy.",
+        "translation": "반갑네, 젊은이. 사냥하면서 먹잇감의 흔적을 쫓아 본 적 있나? 타르코프에 이 혼란이 시작된 뒤로 별의별 꼴을 다 봤어. 법을 지켜야 할 자들이 오히려 자신들이 잡아야 할 범죄자보다 더 악랄해졌지. 믿기 힘들겠지만, 어떤 놈들은 제복조차 벗지 않았어. 그들을 없애고 싶은 데에는 나름의 이유가 있네. 레샬라 일당의 남은 놈들을 처리해 주게. 경찰 제복을 입고 있을 테니 알아보긴 어렵지 않을 거야. 그리고 그놈들이 입은 방탄 조끼 하나를 전리품으로 가져오게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d25e44f86f77443e625e385 description",
+        "source": "Come in, have a seat. I've got a special job for you. You know the military base south of the customs terminal? There's a man holed up there, a former Marine. Even before everything fell apart in Tarkov, he had already turned to crime. His people had connections everywhere: law enforcement, customs, the whole lot. When it all went to hell, the gang fell apart, except for him... He gathered a circle of trusted men, fellow former soldiers, and dug in at the base. Now he's selling off military stockpiles on the black market and doesn't take kindly to visitors. Worse still, I've heard he's smuggling goods beyond the region. That has to end. Rid Tarkov of him and his crew. And one more thing: bring me a few trophies from them.",
+        "translation": "어서 들어와 앉게. 특별한 일을 하나 맡기고 싶군. 세관 터미널 남쪽에 있는 군사기지를 아나? 거기에 전직 해병대원 하나가 틀어박혀 있어. 타르코프가 이 지경이 되기도 전부터 범죄에 손을 댄 놈이지. 그 일당은 경찰부터 세관까지 사방에 연줄을 뻗치고 있었어. 모든 게 무너지자 조직은 와해됐지만, 그놈만은 살아남았지... 믿을 만한 옛 군인 동료들을 모아 기지에 자리를 잡았어. 이제는 군용 비축 물자를 암시장에 내다 팔면서 방문객은 거칠게 쫓아낸다는군. 더 나쁜 건, 지역 밖으로 물건을 밀수하고 있다는 소문까지 들린다는 거야. 이 일은 끝내야 하네. 그놈과 부하들을 타르코프에서 쓸어버리게. 그리고 한 가지 더, 놈들에게서 전리품 몇 개를 가져오게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d25e45e86f77408251c4bfa description",
+        "source": "When life goes to hell, you find out real quick who people really are. Who stays human, and who doesn't. Not everyone manages to hold on to their conscience. Word reached me that a new force has appeared in the region. All they care about is looting and taking whatever isn't nailed down. They call themselves the Raiders. Former soldiers and mercenaries, gathering into squads and putting key locations under their own \"protection\". Folks say they've got an influential patron somewhere beyond the border. Put those bandits down.",
+        "translation": "삶이 엉망이 되고 나면 사람의 진짜 모습이 금세 드러나지. 누가 인간다움을 지키고, 누가 그러지 못하는지 말이야. 누구나 양심을 끝까지 지키는 건 아니거든. 최근 이 지역에 새로운 세력이 나타났다는 소식이 들렸네. 놈들은 약탈밖에 모르고, 못이 박히지 않은 물건이면 무엇이든 훔쳐 가려 하지. 자신들을 레이더라고 부르더군. 전직 군인과 용병들이 분대를 이루어 요충지를 자기네가 '보호'한다며 점거하고 있어. 국경 너머에 힘 있는 뒷배가 있다는 말도 들리지. 그 도적들을 처치해 주게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d25e46e86f77409453bce7c description",
+        "source": "Greetings. Here's the thing: you can see for yourself how far out in the wilderness I live. Things happen out here. Sometimes I find a good person clinging to life, and there's nothing I can do to help. I've had people breathe their last right in my arms. I want to put together a small medical kit, something with the essentials always close at hand. Will you help me?",
+        "translation": "반갑네. 보다시피 난 사람 사는 곳에서 한참 떨어진 황야에 살고 있어. 이곳에서도 별일이 다 일어나지. 가끔은 선량한 사람이 죽어 가는 걸 발견해도 내가 해 줄 수 있는 게 아무것도 없어. 내 품 안에서 마지막 숨을 거둔 사람도 있었네. 그래서 꼭 필요한 물품을 언제든 손 닿는 곳에 둘 수 있도록 작은 구급함을 마련하려고 해. 도와주겠나?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d25e4ca86f77409dd5cdf2c description",
+        "source": "Come in, have a seat. Want some tea? Well, suit yourself. Listen, I've got a bit of a situation. I'll be having guests before long, and I can't exactly take them hunting with worn-out old rifles, can I? I've got a couple of fine foreign bolt-action rifles, but they still need to be sighted in. Then it occurred to me... why not kill two birds with one stone? Break in the rifles and thin out the ranks of those gang leaders at the same time. Don't worry kid, I'll make it worth your while.",
+        "translation": "어서 들어와 앉게. 차 한잔하겠나? 뭐, 싫다면 어쩔 수 없지. 실은 좀 곤란한 일이 생겼어. 머지않아 손님들이 찾아올 텐데, 낡고 닳아 빠진 소총을 들려서 사냥에 데려갈 수는 없지 않겠나? 괜찮은 외국제 볼트액션 소총이 두 자루 있는데, 아직 영점을 잡지 못했어. 그러다 문득 생각이 들더군... 한 번에 두 가지 일을 해결하면 어떨까? 소총도 길들이고, 동시에 그 갱단 두목들 수도 줄이는 거지. 걱정 말게, 젊은이. 수고한 만큼 보답하겠네.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "600302d73b897b11364cd161 description",
+        "source": "Greetings, kid. We've seen a sudden surge of activity in four different parts of the city recently... It needs to be dealt with. If you aren't afraid, lend me a hand. Get rid of this filth that's poisoning our city.",
+        "translation": "반갑네, 젊은이. 최근 도시의 서로 다른 네 구역에서 갑자기 활동이 늘어났어... 이대로 둘 수는 없지. 겁나지 않는다면 힘을 보태 주게. 우리 도시를 병들게 하는 이 오물 같은 놈들을 쓸어버리게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "60e729cf5698ee7b05057439 description",
+        "source": "We've come a long way, haven't we? You've learned a great deal. Now you can teach the newcomers of Tarkov a thing or two yourself. Show them that without armor, they shouldn't even think about stepping outside their hiding place.",
+        "translation": "우리가 참 멀리도 왔군, 그렇지 않나? 자네는 많은 걸 배웠어. 이제 타르코프의 신참들에게도 한두 가지 가르쳐 줄 수 있을 정도지. 방탄복도 없이 은신처 밖으로 나설 생각조차 해서는 안 된다는 걸 그들에게 보여 주게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "626bdcc3a371ee3a7a3514c5 description",
+        "source": "Good day to you, soldier. Though what's so good about it? You know what a wise man once said? \"People were made to torment one another\". When I first read that, I thought it couldn't be true. Now I remember those words, and my heart aches. We've got a new gang stirring up trouble in the city. I sent one of my men to talk to them, to try and bring them to their senses. They sent his head back to me. The letter I had asked him to deliver, they stuffed it into his mouth... They're not from around here. All of them came out of USEC, though they've long since turned their backs on their own. They need to be tracked down and wiped out, every last one of them. This is our land. There'll be no more talking with them.",
+        "translation": "좋은 날일세, 전사여. 아니, 뭐가 그리 좋은 날이겠나? 어떤 현자가 이런 말을 했다는 걸 아나? \"사람은 서로를 괴롭히기 위해 만들어졌다.\" 처음 그 글을 읽었을 땐 그럴 리 없다고 생각했지. 하지만 이제 그 말을 떠올리면 가슴이 아프네. 도시에서 새로운 갱단이 말썽을 부리고 있어. 난 부하 하나를 보내 놈들을 설득하고 정신을 차리게 해 보려 했지. 놈들은 그 부하의 머리를 잘라 내게 돌려보냈어. 내가 전하라고 했던 편지는 그의 입에 쑤셔 넣었더군... 놈들은 이 지역 출신이 아니야. 모두 USEC 출신이지만, 오래전에 옛 동료들에게 등을 돌렸지. 한 놈도 남기지 말고 찾아내 없애야 하네. 여기는 우리 땅이야. 놈들과 더는 대화하지 않겠어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639136df4b15ca31f76bc31f description",
+        "source": "In our line of work, we can't afford to rest or slow down. Evil won't be defeated that way. So here's my next task for you. I've been told that something suspicious is happening at the Reserve base, around the loading area. Head there and deal with whatever filth has gathered there. And don't forget to fire the signal flare first, so I know you've begun your work. I'll take care of anyone who tries to run.",
+        "translation": "우리 같은 일을 하는 사람은 쉬거나 속도를 늦출 여유가 없어. 그래서는 악을 몰아낼 수 없지. 그러니 다음 일을 맡기겠네. 리저브 군사기지의 하역장 주변에서 수상한 일이 벌어지고 있다는 소식을 들었어. 그리로 가서 모여든 오물 같은 놈들을 처리해 주게. 그리고 일을 시작했다는 걸 내가 알 수 있도록, 반드시 먼저 신호탄을 쏘는 걸 잊지 말게. 도망치려는 놈들은 내가 처리하지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64e7b971f9d6fa49d6769b44 description",
+        "source": "I recently came across a family in the woods, a father and his son. Both were exhausted, and the boy had taken a bullet. I brought them back to my place, patched the kid up, and fed them both. The father told me they didn't make it out during the evacuation. Later, some bandits took them in like livestock. Forced them to work at an auto shop, with a bullet to the head as the alternative. Their leader goes by Kaban. Apparently, he's a respected man among them. The two of them escaped during the night and somehow made it through the gunfire into the woods, where I found them. The boy's wound was too severe. He didn't make it through the night. So, to the point. If another gang of criminals has taken root in this city, then you and I need to deal with them. Avenge that father's loss, and make sure something like this doesn't happen to anyone else again.",
+        "translation": "얼마 전 숲에서 부자지간을 만났네. 아버지와 아들 모두 지쳐 있었고, 아들은 총상을 입었더군. 집으로 데려와 아이의 상처를 돌보고 두 사람에게 먹을 것도 줬지. 아버지 말로는 대피할 때 미처 빠져나가지 못했다더군. 나중에는 도적들이 그들을 가축처럼 붙잡아 놓고 자동차 정비소에서 강제로 일하게 했대. 일을 거부하면 머리에 총알을 박겠다고 협박하면서 말이야. 두목은 카반이라고 불렸는데, 놈들 사이에서는 제법 존경받는 모양이더군. 부자는 밤중에 탈출했고, 총격 속을 뚫고 어떻게든 숲까지 도망쳐 내가 발견한 거야. 하지만 아이의 상처가 너무 깊었어. 그날 밤을 넘기지 못했지. 그러니 본론으로 들어가겠네. 이 도시에 또 다른 범죄 조직이 뿌리를 내렸다면 자네와 내가 처리해야 해. 그 아버지가 겪은 상실의 복수를 해 주고, 다시는 누구에게도 이런 일이 일어나지 않도록 해 주게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6578eb36e5020875d64645cd description",
+        "source": "Come in, sit by the fire. We need to talk. Tarkov needs to be cleansed. Our next target is a former cop known as Kollontay. He was causing trouble even before everything fell apart, and now he's only gotten worse. Find him and deal with him. They say he's holed up in the MVD academy downtown.",
+        "translation": "들어와 불가에 앉게. 이야기할 게 있네. 타르코프를 정화해야 해. 다음 표적은 콜론타이라는 전직 경찰이야. 이 혼란이 시작되기 전부터 말썽을 일으키던 놈인데, 지금은 더 악랄해졌지. 놈을 찾아 처리해 주게. 시내의 내무부(MVD) 아카데미에 틀어박혀 있다는군.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "669fa3979b0ce3feae01a130 description",
+        "source": "My friend and I were talking about you yesterday. About capable young folks... Then he told me about a couple of soldiers who went down into some catacombs. One panicked and fired off a shot for no reason, the other botched a grenade throw. My friend ended up having to disarm one of his own tripwires on the way back, never got to use it because of this embarrassment. If you don't want to end up making the same kind of mistakes, grab whatever weapon suits you and head into those \"dungeons\" beneath the Factory. If you can handle your enemies in a place like that, cramped spaces will become your ally.",
+        "translation": "어제 친구와 자네 이야기를 했네. 솜씨 좋은 젊은이들에 관한 이야기였지... 그러다 친구가 지하 묘지 같은 곳으로 내려간 군인 둘에 대한 이야기를 들려줬어. 한 놈은 공포에 질려 이유도 없이 총을 쏴 댔고, 다른 놈은 수류탄을 잘못 던졌지. 친구는 돌아오는 길에 자기가 설치한 인계철선 하나를 해제해야 했어. 그 망신스러운 소동 탓에 써 보지도 못했다는군. 자네도 그런 실수를 되풀이하고 싶지 않다면 손에 익은 무기를 들고 공장 아래의 그 '지하 감옥'으로 내려가 보게. 그런 비좁은 공간에서도 적을 제압할 수 있다면, 좁은 장소가 오히려 자네 편이 될 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5a27c99a86f7747d2c6bdd8e description",
+        "source": "So, ready for some serious work? Long story short, the tourists have started getting on my nerves. They're sticking their noses everywhere, taking ou my lads, messing with my supply routes. I don't like it one bit. I'll pay you nicely if you give them a proper shake-up.",
+        "translation": "그래, 이제 좀 제대로 된 일을 할 준비는 됐나? 길게 말할 것 없이, 그 관광객 놈들이 슬슬 신경을 거슬리게 하고 있어. 여기저기 코를 들이밀고, 내 부하들을 해치고, 보급로까지 방해하고 있거든. 아주 마음에 안 들어. 놈들에게 호되게 본때를 보여 주면 보수는 두둑이 챙겨 주지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b478eca86f7744642012254 description",
+        "source": "Alright, you're here at the right time. Got a sixth sense or something? Never mind, listen up. Word on the street is there's some new merchandise making the rounds. Some weird stuff in these fancy-looking chemical containers. Looks a bit like your gun suppressor, just bigger. No clue what's inside: some new narcotic, or bloody vitamin B or something. That's what we need to find out. The containers showed up at the Factory. Get them for me. I've already got a couple of eggheads lined up to examine them. Oh, and one more thing: they asked me to throw in a few respirators and some blood transfusion kits.",
+        "translation": "좋은 때에 왔군. 무슨 육감이라도 있나? 됐고, 잘 들어. 요즘 새로운 물건이 돌아다닌다는 소문이 있어. 번듯하게 생긴 화학 약품 용기에 담긴 수상한 물건이지. 네 총에 다는 소음기랑 좀 닮았는데, 크기는 더 커. 안에 뭐가 들었는지는 몰라. 신종 마약인지, 빌어먹을 비타민 B인지 뭔지 말이야. 그걸 알아내야 해. 용기는 공장에 나타났다고 하니, 찾아서 가져와. 분석해 줄 똑똑한 놈들도 몇 명 구해 놨거든. 아, 한 가지 더. 그 친구들이 방진 마스크 몇 개와 수혈 키트도 같이 구해 달라는군.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b478ff486f7744d184ecbbf description",
+        "source": "Alright, tourist, you're here at the right time. Got a sixth sense or something? Never mind, listen up. Word on the street is there's some new merchandise making the rounds. Some weird stuff in these fancy-looking chemical containers. Looks a bit like your gun suppressor, just bigger. No clue what's inside: some new narcotic, or bloody Omega-3 or something. That's what we need to find out. The containers showed up at Customs, in the med lab. Get them for me. I've already got a couple of eggheads lined up to examine them. Oh, and one more thing: they asked me to throw in a few respirators and some blood transfusion kits.",
+        "translation": "잘 왔어, 관광객 양반. 타이밍이 딱 맞네. 무슨 육감이라도 있나? 됐고, 잘 들어. 요즘 새로운 물건이 돌아다닌다는 소문이 있어. 번듯하게 생긴 화학 약품 용기에 담긴 수상한 물건이지. 네 총에 다는 소음기처럼 생겼는데, 훨씬 커. 안에 뭐가 들었는지는 몰라. 신종 마약인지, 빌어먹을 오메가-3인지 뭔지 말이야. 그걸 알아내야 해. 용기는 세관의 의료 연구실에 나타났다고 하니, 찾아서 가져와. 분석해 줄 똑똑한 놈들도 몇 명 구해 놨어. 아, 한 가지 더. 그 친구들이 방진 마스크 몇 개와 수혈 키트도 같이 구해 달라는군.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b47926a86f7747ccc057c15 description",
+        "source": "Oh, Hey! Come here, lemme tell you something. Seems live I've settled into the region pretty well but I still can't shake this feeling you know? No confidence about what tomorrow's gonna bring. Ah forget it. Getting all gloomy for no reason... Anyway, I'd like to have a decent picture of what's going on around here. Makes things a lot safer. I've got a couple of sketchy spots in mind where we should stick some smart cameras. Need you to watch two locations: put one camera near the pier by the sawmill in the woods. Place it right on the boards along the slope. Then set up the second one across from the entrance to Kiba. That's the shop in Ultra. You can probably get the cameras from Mechanic, I heard he was dealing them.",
+        "translation": "오, 이봐! 이리 와, 할 얘기가 있어. 이 지역에 꽤 자리를 잡긴 했는데도 영 찜찜한 기분이 가시질 않아. 내일 무슨 일이 터질지 모르겠거든. 아, 됐어. 괜히 우울한 소릴 하고 있군... 아무튼 주변 상황을 제대로 파악하고 싶어. 그래야 훨씬 안전하지. 수상한 장소 몇 군데에 감시 카메라를 달 생각이야. 두 곳을 맡아 줘. 첫 번째 카메라는 삼림의 제재소 근처 선착장에 설치해. 비탈을 따라 놓인 나무판 위에 달면 돼. 두 번째는 ULTRA에 있는 키바 매장 입구 맞은편에 설치하고. 카메라는 메카닉한테 구할 수 있을 거야. 그 친구가 취급한다는 얘길 들었거든.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b4794cb86f774598100d5d4 description",
+        "source": "Hello again! Modern warfare is a really high-tech enterprise. My men have spotted drones operating in Tarkov. They were shot down, but we were unable to recover them. Search the Woods for them. If you find the controller or any other components, bring them to me. You will be well compensated.",
+        "translation": "또 만났군! 현대전은 첨단 기술 없이는 돌아가지 않지. 내 부하들이 타르코프에서 운용 중인 드론들을 목격했어. 격추하는 데는 성공했지만 잔해를 회수하지 못했지. 삼림을 수색해서 드론을 찾아 줘. 조종 장치나 다른 부품이 있으면 내게 가져와. 보수는 확실히 챙겨 주겠어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0bbaa886f7746941031d82 description",
+        "source": "I found myself a little rat in my own circle. Muppet was leaking info about my hideouts and supply routes. My lads put a bit of pressure on him and found out he'd been snitching to some gang. I want to feed them some fake intel about a shipment. They'll be waiting at the agreed spot and get thinned out a bit. Need you to slip the fake info in quietly, like you belong there, you get me? Take the flash drive and stash it near the lighthouse along with the AXMC sniper rifle and a Roler watch. That's the arrangement. Just make sure not to mess with any of the Rogues or their leaders, got it?",
+        "translation": "내 식구들 사이에 쥐새끼 한 마리가 숨어 있었어. 머펫이라는 놈이 내 은신처와 보급로 정보를 흘리고 다녔지. 부하들이 좀 다그쳐 보니 어느 갱단에 밀고하고 있었다더군. 그래서 그놈들에게 가짜 화물 정보를 먹일 생각이야. 약속된 장소에서 화물을 기다리다가 놈들 숫자가 좀 줄어들겠지. 네가 그곳에 원래 있던 사람처럼 조용히 가짜 정보를 심어 줘야 해. 무슨 말인지 알겠지? USB 메모리를 가지고 등대 근처에 숨겨 둬. AXMC 저격소총과 롤러 시계도 함께 말이야. 그렇게 약속을 해 놨어. 대신 로그(Rogue)들이나 그 두목들하고는 절대로 시비 붙지 마. 알았어?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c1234c286f77406fa13baeb description",
+        "source": "Alright, mater. Heard what the Scav are arguing about lately? Proper war going on between them. Wouldn't be a problem, except my lads keep getting caught in the middle of it. They ain't exactly helpless, but a bit of backup wouldn't hurt. Here's what I came up with: those idiots have their own dress code. The big shots walk around showing off in ushankas, Scav vests, and those bloody JayPC carriers. What a bunch of clowns, eh? You dress up like one of them, grab their weapons, and start dropping PMCs left and right. Doesn't matter who exactly, just make sure they end up blaming those idiots. You get what I'm saying, yeah?",
+        "translation": "좋아, 친구. 요즘 스캐브 놈들이 뭘 가지고 싸우는지 들었나? 놈들끼리 아주 전쟁을 벌이고 있어. 자기들끼리 치고받는 건 상관없는데, 내 부하들까지 자꾸 휘말린단 말이지. 우리 애들이 약한 건 아니지만 지원군이 좀 있으면 좋겠어. 그래서 생각해 낸 게 있어. 그 멍청이들은 자기들끼리 옷차림을 맞춰 입거든. 잘나가는 놈들은 우샨카 모자에 스캐브 조끼, 그 빌어먹을 JayPC 방탄복까지 걸치고 으스대지. 아주 광대들이 따로 없어, 안 그래? 네가 놈들처럼 차려입고 놈들 무기를 들고서 PMC들을 닥치는 대로 쓰러뜨려. 누구인지는 상관없어. 다만 놈들이 저 멍청이들 짓이라고 믿게 만들어야 해. 내 말 알아들었지?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6089743983426423753cd58a description",
+        "source": "Oh, there you are! Good timing, I could use your help. My lads tried to \"borrow\" a few supplies from the Reserve base, but things went to shit. Some serious bandits have dug in there. And I reckon we won't be able to search the place properly until someone gives them a proper scare. I couldn't care less about the whole base, but that underground storage? That's where my interest is. You fancy going over there and lending a hand? And if you can, bring me the keys to the underground section too.",
+        "translation": "오, 마침 잘 왔군! 네 도움이 좀 필요했어. 내 부하들이 리저브 기지에서 물자를 몇 개 '빌리려다' 일이 아주 꼬였거든. 꽤 위험한 도적놈들이 그곳에 자리 잡았어. 누가 놈들을 제대로 겁주지 않는 한 기지를 마음대로 뒤지기 어렵겠지. 기지 전체야 관심 없지만, 지하 보관 구역은 얘기가 달라. 그쪽에 내가 원하는 게 있거든. 가서 좀 도와줄 생각 있나? 가능하면 지하 구역 열쇠도 함께 가져와 줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639135c3744e452011470807 description",
+        "source": "Alright, my dear overseas employee. I've got a bit of a problem on my hands. Someone's been taking out my lads. Whole groups just disappearing. I started making some enquiries, and then I got a little note from Seva \"Shket\". Says he was being held in some kind of lockup, somewhere in the residential blocks. Back in the day, all sorts of businessmen used to stash their rivals there. Looks like someone else has taken over the place now. Shket was the only one from his group who managed to get out, but now he's keeping his head down and won't answer calls. Didn't even bother telling us where the rest of the boys are, the sniveling little rat. I took him in, gave him work, and the prick bailed the moment things got difficult. Find him and make him answer for everything he owes me. Oh, and find my lads while you're at it.",
+        "translation": "좋아, 나의 해외 출신 일꾼 양반. 골치 아픈 일이 생겼어. 누군가 내 부하들을 죽이고 다니거든. 몇 명씩 뭉쳐 다니던 놈들이 통째로 사라져. 여기저기 알아보던 중에 세바 '슈케트'라는 놈에게서 쪽지가 왔어. 주택가 어딘가에 있는 감금 시설에 갇혀 있었다는군. 예전엔 사업가라는 놈들이 경쟁 상대를 거기에 가둬 놓곤 했지. 그런데 이제 다른 놈들이 그곳을 차지한 모양이야. 슈케트는 자기 일행 중 유일하게 빠져나왔지만, 지금은 숨어서 전화도 받지 않아. 나머지 애들이 어디 있는지 말 한마디 없이 말이야. 이 비겁한 쥐새끼 같으니. 내가 거둬서 일자리까지 줬더니 일이 꼬이자마자 도망쳤어. 놈을 찾아서 내게 진 빚을 톡톡히 갚게 만들어. 그리고 기왕이면 내 부하들도 찾아 줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "639dbaf17c898a131e1cffff description",
+        "source": "Looking for a bit of extra work, mate? There's this bloke who owes me a proper stack. Flash little tosser, always throwing his weight around, but when it's time to pay up, he's vanished. Been overdue for ages. Find him and have a proper word with him. You're good at that sort of thing. Last they saw the muppet, he was holed up in the downtown hotel on the second floor. Oh, one more thing. I need you to check out the flat that used to belong to the warden of the local \"private\" prison. You're heading that way anyway, so swing by while you're at it. And see if you can dig up the key to the cells as well.",
+        "translation": "여윳돈 좀 벌고 싶나, 친구? 내게 큰돈을 빚진 놈이 하나 있어. 잘난 척하며 힘자랑이나 하던 자식인데, 갚을 때가 되니 감쪽같이 사라졌지. 기한도 한참 지났어. 놈을 찾아가서 단단히 얘기 좀 해 줘. 그런 건 네가 잘하잖아. 마지막으로 목격된 곳은 시내 호텔 2층이야. 거기에 처박혀 있었다더군. 아, 하나 더. 예전에 그 지역의 '사설' 감옥을 관리하던 소장이 살던 아파트도 확인해 줘. 어차피 그쪽에 갈 테니 들러 보라고. 감방 열쇠도 찾아낼 수 있으면 좋겠어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64f5e20652fc01298e2c61e3 description",
+        "source": "Right, we'll put you to work then, since you're just hanging around here doing nothing. We've got this lad in our crew who's an absolute wizard with a spoon, his cooking is bloody incredible! I want to get him a little gift, show him some appreciation for looking after the lads. There's a fancy restaurant on Klimov Street downtown, supposedly the best chefs around and all that. Head over there, have a look around, see what you can find. Maybe you'll come across some secret recipe or something.",
+        "translation": "좋아, 여기서 빈둥거리고 있으니 일이나 하나 맡아. 우리 패거리 중에 요리를 기가 막히게 하는 친구가 있어. 숟가락만 쥐여 주면 마법을 부린다니까! 애들 밥을 챙겨 주는 게 고마워서 작은 선물이라도 해 주고 싶거든. 시내 클리모프 거리에는 요리사가 아주 훌륭하다는 고급 식당이 있어. 거기로 가서 둘러보고 건질 만한 게 있나 찾아봐. 비밀 요리법 같은 게 나올지도 모르잖아.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64f6aafd67e11a7c6206e0d0 description",
+        "source": "I recently got my hands on some sort of diary connected to food development. It's got all sorts of addresses, deliveries, and some weird shit being moved out of TerraGroup offices. Long story short, to make their fancy grub taste so good, those fuckers were adding some unknown ingredient from the labs. And it was addictive, so more people would keep coming back and handing them their money. Made them easier to deal with too... Proper dodgy stuff. Go check what they were hauling out of those offices. Maybe there's still something left behind. The notes keep mentioning some kind of red vial.",
+        "translation": "얼마 전에 식품 개발과 관련된 일기장 비슷한 걸 손에 넣었어. 주소며 배송 내역이며, 테라그룹 사무실에서 반출한 정체불명의 물건들이 잔뜩 적혀 있더군. 간단히 말하면, 그 자식들은 자기네 고급 음식 맛을 좋게 하려고 연구소에서 가져온 정체불명의 재료를 섞었어. 게다가 중독성까지 있어서 손님들이 자꾸 돌아와 돈을 쓰게 만들었지. 다루기도 더 쉬워졌고 말이야... 아주 수상쩍은 짓이지. 그 사무실에서 뭘 실어 날랐는지 알아봐. 아직 남은 게 있을지도 몰라. 기록에 붉은색 약병 같은 게 계속 언급되더군.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6572e876dc0d635f633a5714 description",
+        "source": "Well-well, look who showed up. Right on time, like you knew I needed you! I've got a proper movie-style job for us. We're robbing banks! Well, ATMs, to be precise. There used to be loads of them scattered around the city. Most of them were on Klimov Street and in the Klimov Mall. Head over there and have a look around. Maybe not all of them have been cleaned out yet.",
+        "translation": "허허, 누가 오셨나 했더니. 딱 맞춰 왔네, 내가 널 찾고 있는 줄 알았나 봐? 영화에서나 볼 법한 일거리가 있어. 은행을 터는 거야! 정확히는 ATM이지. 예전에는 도시 여기저기에 잔뜩 있었거든. 대부분 클리모프 거리와 클리모프 몰에 있었어. 그쪽에 가서 한 번 둘러봐. 아직 누가 싹 털어 가지 않은 기계도 있을지 모르잖아.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "657315e270bb0b8dba00cc48 description",
+        "source": "Looking for a job, you say? I have a little thing to take care of... I got a buddy who drives people around in his SUV from the city center, where that blue boom happened. For cash, obviously! You have to whisper something in his ear, but do it during your trip, so that no scum can overhear you. I won't trust you with anything very secret, don't even dream of it, but I don't want any rumors to spread. Job's easy enough, I'll even give you the money for the ride. You up for it?",
+        "translation": "일거리를 찾는다고? 처리할 일이 하나 있긴 해... 시내 한복판, 그 푸른 폭발이 났던 곳에서 SUV로 사람들을 태워 주는 친구가 있거든. 물론 돈을 받고 말이지! 그 친구 귀에 할 말이 있어. 다만 쓰레기 같은 놈들이 엿듣지 못하게 차를 타고 가는 도중에 전해 줘. 아주 중요한 기밀을 맡기겠다는 건 아니니까 꿈도 꾸지 마. 그래도 소문이 퍼지는 건 싫거든. 쉬운 일이야. 차비도 내가 내 줄게. 해 볼래?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "658027799634223183395339 description",
+        "source": "Let's skip the small talk and get straight to business. My mates have set up shop at the coast and Interchange, moving all sorts of contraband. Useful lads. A couple of days back they had to clear out of their base and leave everything behind. No idea what happened, and we're not exactly close enough to share every little detail with each other. Anyway, now some randoms have started poking around those bases, taking whatever they can get their hands on. Go over there and explain to these newcomers that they shouldn't stick their noses where they weren't invited. Just clean up the area around the bases. They'll get the message.",
+        "translation": "잡담은 그만하고 바로 본론으로 가지. 내 친구들이 해안선과 인터체인지에 거점을 차려 놓고 온갖 밀수품을 옮기고 있어. 꽤 쓸모 있는 놈들이지. 그런데 며칠 전에 갑자기 기지를 비우고 물건을 전부 남겨 두고 떠나야 했다는군. 무슨 일이 있었는지는 몰라. 서로 모든 사정을 털어놓을 만큼 가까운 사이는 아니거든. 어쨌든 지금은 웬 뜨내기들이 그 거점에 들락거리면서 손에 잡히는 대로 물건을 집어 가고 있어. 가서 그 신참들에게 불청객이 함부로 코를 들이밀면 안 된다는 걸 알려 줘. 거점 주변만 정리하면 돼. 알아서 알아먹겠지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "675c3582f6ddc329a90f9c6d description",
+        "source": "Opachki, would you look at this little character. You got any ibuprofen? My noggin's fucking killing me. What, something wrong, princess? Yes, I got hammered last night, so what? It was a major league game! They wouldn't let a twat like you anywhere near that table. Sometimes we get together to test our luck, but yesterday clearly wasn't my day. Not only did I lose a shitload of money, but also my fucking wallet. You're here for work, ye? Here, I'll give you a fucking job. Find my wallet. And don't even try any bullshit, I'd recognize mine with my eyes closed. We were at Warehouse 17 near the customs terminal, that's where I last seen it. Second floor, mate.",
+        "translation": "어이쿠, 이게 누구야. 이부프로펜 좀 있냐? 머리가 빌어먹게 깨질 것 같아. 왜, 뭐 문제 있어, 공주님? 그래, 어젯밤에 술을 진탕 마셨다. 그래서 어쩌라고? 엄청 큰 판이었거든! 너 같은 얼간이는 그 테이블 근처에도 못 가. 가끔 모여서 운을 시험하는데 어제는 영 내 날이 아니었지. 돈도 엄청 잃고, 빌어먹을 지갑까지 잃어버렸거든. 일하러 왔냐? 좋아, 그럼 일을 주지. 내 지갑을 찾아와. 잔꾀 부릴 생각은 꿈에도 하지 마. 눈을 감고도 내 지갑은 알아보니까. 마지막으로 지갑을 본 곳은 세관 터미널 근처 17번 창고야. 2층이었다고, 친구.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6764174c86addd02bc033d68 description",
+        "source": "I've got some special supply channels. Hell, I can even get certain bits shipped in from Finland! My contact over there has set up a route for some seriously dangerous toys. This isn't some TOZ or VPO, you know. But I can't just sell stuff like that to anyone. I've learned that the hard way. A bunch of clumsy idiots can ruin the reputation of even the best product in the world. So I came up with a little scheme. I want to start a rumor first. Make people believe there's a bloke roaming Tarkov who's not just some fighter, but a proper master, yeah? Shoots with deadly accuracy, leaves nothing but piles of dead PMCs behind him. And nobody can even spot him because he's a professional, using bolt-action rifles with electronic scopes. Then, bam! The guy shows up with my gear in his hands. Everyone will understand that the best operators come to me for their kit. I reckon you're the right man for it. Make people afraid to even step outside at night, and I'll sort you out with these hot new imports. First batch is on me!",
+        "translation": "내게는 특별한 보급 경로가 좀 있어. 핀란드에서 물건을 들여올 수도 있다고! 그쪽 거래처가 아주 위험한 장비를 들여오는 경로를 확보했거든. 평범한 TOZ나 VPO 따위가 아니야. 하지만 그런 물건을 아무에게나 팔 수는 없어. 전에 호되게 배웠지. 손재주도 없는 멍청이들이 쓰면 아무리 좋은 물건이라도 평판이 망가지거든. 그래서 계획을 하나 세웠어. 먼저 소문을 퍼뜨리는 거야. 타르코프에 그저 싸움 좀 하는 수준이 아니라 진짜 고수가 돌아다닌다고 말이지. 쏘는 족족 정확히 맞혀서 PMC 시체만 산더미처럼 쌓아 놓는 사내. 전자식 조준경이 달린 볼트액션 소총을 다루는 전문가라서 누구도 모습을 찾아내지 못하는 거야. 그다음 짠! 그 사내가 내 장비를 들고 나타나는 거지. 그러면 최고의 실력자들이 장비를 구하려고 누구를 찾아오는지 모두 알게 될 거야. 네가 딱 적임자인 것 같군. 밤에 밖에 나가는 것조차 무서워하게 만들어 줘. 그러면 막 들여온 이 물건들을 마련해 주지. 첫 물량은 내가 쏜다!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67af4c1405c58dc6f7056667 description",
+        "source": "I've got an opportunity on the table right now, and it could be seriously profitable. But I need a reliable partner, and you could be just the bloke for it. I got talking with one commander, his squad is made up entirely of veterans. But the lads were abroad when all this shit kicked off. They still want to work though, and they say they've got a lead on an abandoned USEC base somewhere in the region. The problem is, some bunch of nobodies have already taken over the place. If we do this properly, Luka and his lads will be able to keep supplying us with gear and other hard-to-find stuff on a regular basis. They want to go in for reconnaissance at night, so we don't cause a stir. You know how it is, those are quiet areas and there's too much attention we don't need. But the lads don't have any thermal optics, so they asked me to get some from here, that way nobody can trace it back to them. If you want in on this business, now's the time!",
+        "translation": "아주 큰돈이 될 만한 기회가 하나 생겼어. 그런데 믿을 만한 동업자가 필요하거든. 네가 제격일지도 모르지. 얼마 전에 어떤 지휘관과 얘기했는데, 그 부대원들이 전부 참전 경험이 있는 베테랑이더군. 하지만 이 난리가 터졌을 때 그 친구들은 해외에 있었어. 그래도 계속 일할 생각이래. 이 지역 어딘가에 버려진 USEC 기지에 관한 정보를 손에 넣었다더군. 문제는 이름도 모를 잡놈들이 벌써 그 기지를 차지했다는 거야. 우리가 일을 제대로 해내면 루카와 그 부하들이 앞으로 장비와 구하기 어려운 물건들을 정기적으로 공급해 줄 수 있을 거야. 괜한 소동을 일으키지 않으려고 밤에 정찰을 나가겠대. 알잖아, 조용한 지역에 쓸데없이 사람들 이목을 끌 순 없으니까. 그런데 그 친구들에겐 열상 조준경이 없어. 추적당하지 않으려면 여기서 구해 달라더군. 이 거래에 끼고 싶다면 지금이 기회야!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67af4c169d95ad16e004fd86 description",
+        "source": "I've got an opportunity on the table right now, and it could be seriously profitable. But I need a reliable partner, and you could be just the bloke for it. I got talking with one commander, his squad is made up entirely of veterans. But the lads were abroad when all this kicked off. And they still want to work. They say they've got a lead on an abandoned USEC base somewhere in the region. The problem is, some bunch of nobodies have already taken over the place. To take the base back, the lads need proper protection. They won't risk it otherwise. Buying gear like that on the outside would attract way too much attention. If you're interested in growing our little enterprise, get me some Zhuk armor and Vulkan helmets. Luka also asked for something else... Says he needs a helmet just like Killa's. They need to take the base quickly before the military catches on. A bit of extra intimidation never hurts, and everyone in the criminal world has heard of Killa by now. If we convince them that Killa and his lads are operating in the region, they'll run for it straight away.",
+        "translation": "아주 큰돈이 될 만한 기회가 하나 생겼어. 그런데 믿을 만한 동업자가 필요하거든. 네가 제격일지도 모르지. 얼마 전에 어떤 지휘관과 얘기했는데, 그 부대원들이 전부 참전 경험이 있는 베테랑이더군. 하지만 이 난리가 터졌을 때 그 친구들은 해외에 있었어. 그래도 계속 일할 생각이래. 이 지역 어딘가에 버려진 USEC 기지에 관한 정보를 손에 넣었다더군. 문제는 이름도 모를 잡놈들이 벌써 그 기지를 차지했다는 거야. 기지를 되찾으려면 제대로 된 방호 장비가 필요하대. 그렇지 않으면 위험을 감수할 생각이 없다는군. 외부에서 그런 장비를 구입하면 너무 눈에 띄겠지. 우리 사업을 키우는 데 관심 있다면 Zhuk 방탄복과 Vulkan 헬멧을 구해 줘. 루카가 하나 더 부탁했어... 킬라가 쓰는 것과 똑같은 헬멧이 필요하대. 군대가 알아채기 전에 기지를 서둘러 차지해야 하거든. 위협적인 모습을 보여 줘서 나쁠 건 없지. 범죄자들 사이에서 킬라를 모르는 놈은 없잖아. 킬라와 그 부하들이 이 지역에서 활동한다고 믿게 만들면 놈들이 바로 달아날 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67af4c17f4f1fb58a907f8f6 description",
+        "source": "So, how's your training going? I didn't think you still had so much to learn about warfare. That old saying ain't bullshit, ye? Luka and his squad could use a lesson. He said they got burned on the far side, had to retreat. Now the buggers at the base know they got competition, and they've tightened their defenses. They won't be able to take the base by surprise. That's why Luka asked to throw them some proper weapons to kill the c***s for sure. Everything they need is on the list right here. The cache must be real tough if those pricks aren't scared of even the military. Perhaps they got protection watching over them from the big land. But that protection ain't gonna reach us.",
+        "translation": "그래, 훈련은 잘돼 가나? 네가 전투에 관해 아직 배울 게 그렇게 많은 줄 몰랐는데. 배움에는 끝이 없다는 말이 괜히 나온 게 아니지, 응? 루카와 그 부하들한테도 한 수 가르쳐 줘야겠어. 기지 반대쪽에서 호되게 당하고 후퇴했다더군. 이제 기지를 차지한 놈들도 경쟁자가 있다는 걸 알아채고 방어를 강화했어. 기습으로 기지를 빼앗기는 어려워졌지. 그래서 루카가 놈들을 확실히 처리할 수 있는 제대로 된 무기를 구해 달라고 했어. 필요한 건 전부 이 목록에 있어. 군대조차 무서워하지 않을 정도면 그놈들 방어가 꽤 단단한 모양이군. 외부 본토에서 누군가 뒤를 봐주고 있을지도 모르지. 하지만 그 뒷배의 손길이 여기까지 닿진 않을 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67af4c1a6c3ebfd8e6034916 description",
+        "source": "Luka and his boys repelled those thugs, he said it was a tough fight. And guess what, there's still no sign of the military, the thugs were definitely in on it with them. I guess you can find someone like our Prapor even beyond the cordon, huh? The only issues left are the good ones. They're ready to send a shipment from the other side, but it doesn't fit any of the old schemes. It's a wagonload of equipment! To get it all out, my mate demands a special fee, all in advance. The risks are too fucking high, so we have to pay. This bastard's got a bitcoin farm over there, I reckon.",
+        "translation": "루카와 그 부하들이 폭력배들을 물리쳤어. 꽤 힘겨운 싸움이었다더군. 그런데 말이야, 군대는 아직도 코빼기도 안 비쳤어. 그 폭력배들이 군대와 한패였다는 게 분명하지. 봉쇄선 너머에도 우리 프라퍼 같은 놈이 있나 보군, 응? 이제 남은 건 반가운 골칫거리뿐이야. 반대편에서 화물을 보낼 준비가 됐는데 기존 운송 방식으로는 감당이 안 된대. 장비가 운송 차량 한 대를 가득 채울 양이거든! 전부 빼내려면 내 거래처가 특별 수수료를 요구하는데, 그것도 전액 선불이야. 위험이 빌어먹게 크니 어쩔 수 없이 내야지. 이 자식, 저쪽에 비트코인 채굴장이라도 차렸나 봐.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67af4c1d8c9482eca103e477 description",
+        "source": "Luka hasn't been answering for over a week. Those motherfuckers screwed us both over like a pair of bloody idiots. I've looked into every option, and there's no way we're getting our hands on those pricks. We both sank a serious amount of money into this whole thing. Need to save what's left of our position, and this time without any of those useless idiots involved. Just you and me. I've got a lead on the lab. My lads spotted Raiders moving a bunch of gear around. Looks like they were evacuating one of their own stashes and hid it somewhere in the lab until they could find somewhere better. You'd never track down a hideout like that on your own, but I've got specialists who know exactly what to look for. The main thing is keeping them safe. Clear the lab out. My lads will need more than a day to search the whole place. Doubt you'll find anything useful for yourself in there, but I'll think of something to make it worth your while.",
+        "translation": "루카가 벌써 일주일 넘게 연락을 안 받아. 그 개자식들이 우리 둘을 아주 멍청이로 만들었어. 별 방법을 다 알아봤지만 놈들에게 손을 댈 방법이 없어. 우리 둘 다 이 일에 거액을 쏟아부었잖아. 이제 남은 손해라도 만회해야 해. 이번에는 그 쓸모없는 놈들 없이, 너하고 나 둘이서만 말이야. 연구소 쪽에서 단서를 하나 잡았어. 내 부하들이 레이더들이 장비를 잔뜩 옮기는 걸 봤거든. 자기네 은닉처 하나를 비우고 더 나은 곳을 찾을 때까지 물건을 연구소 어딘가에 숨겨 둔 모양이야. 혼자서는 그런 은닉처를 절대 못 찾겠지만, 뭘 찾아야 하는지 잘 아는 전문가들이 내게 있어. 중요한 건 그 친구들의 안전이지. 연구소를 깨끗이 정리해 줘. 부하들이 연구소 전체를 수색하려면 하루 이상은 걸릴 거야. 거기서 네가 직접 챙길 만한 건 별로 없겠지만, 수고에 대한 보상은 내가 알아서 마련해 볼게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac345dc86f774288030817f description",
+        "source": "Someone decided to crash the market recently. Dumped a massive batch of bitcoins, enough for TARGox to start filling orders at ten times below the usual market price. You could watch the order queue disappearing in real time. I barely managed to grab a couple hundred coins before it was over. And today the price is back where it was before. If the market is going to stay this heavily manipulated, we need to move fast while the opportunity is still there. There are control panels in the Polikhim factory, marked by red emergency lights. Take a couple of toolkits and repair the panels while I deal with the cooling system. Do that, and you'll get a share of the profits.",
+        "translation": "최근 누군가 시세를 무너뜨리려고 작정한 모양입니다. 비트코인을 엄청난 양으로 쏟아내는 바람에 TARGox의 매수 주문이 평소 시세보다 열 배나 낮은 가격에 체결되기 시작했죠. 주문 대기열이 실시간으로 사라지는 게 보일 정도였습니다. 끝나기 직전에 겨우 동전 몇백 개를 확보했는데, 오늘은 가격이 다시 원래대로 돌아왔군요. 시장이 이렇게 심하게 조작된다면 기회가 있을 때 신속하게 움직여야 합니다. 폴리힘 공장에는 붉은 비상등으로 표시된 제어반이 있습니다. 제가 냉각 장치를 손보는 동안 공구 세트 두 개를 챙겨 가서 그 제어반을 수리해 주세요. 성공하면 수익의 일부를 나눠 드리겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac3464c86f7741d651d6877 description",
+        "source": "Yesterday, while I was mounting a red dot on an M4, I noticed someone on one of my monitors who looked like he was praying. He had covered the walls with strange symbols, drawn a circle on the floor, and started placing weapons inside it. Oddly enough... it made sense to me. That's how religion works, isn't it? You offer your gods the things that matter most to you. Seems those cultists think the same way. You've probably run into them already. Anyway, back to business. I've got enough electrical capacity for now. Go find me some more graphics cards and cooling fans.",
+        "translation": "어제 M4에 도트 사이트를 장착하던 중, 모니터 하나에서 기도하는 것처럼 보이는 사람을 발견했습니다. 그 사람은 벽을 이상한 기호로 가득 채우고 바닥에 원을 그린 다음, 그 안에 무기들을 늘어놓기 시작하더군요. 묘하게도… 그 행동이 이해됐습니다. 종교란 원래 그런 것 아닙니까? 자신에게 가장 소중한 것을 신에게 바치는 거죠. 그 광신도들도 비슷하게 생각하는 모양입니다. 아마 당신도 그들과 마주친 적이 있겠죠. 아무튼 본론으로 돌아가겠습니다. 당장은 전력이 충분합니다. 그래픽카드와 냉각 팬을 좀 더 구해다 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac3467986f7741d6224abc2 description",
+        "source": "Ah, it's you. Good. Your help will come in handy. Someone's been jamming my communications lately. I managed to work around the interference without tipping them off, but that's only half the job. Now we need to find the source and shut it down. I've already traced it to the coast line. A setup like that would require some serious antennas, probably satellite dishes. Find them and install signal jammers.",
+        "translation": "아, 오셨군요. 잘됐습니다. 당신 도움이 필요할 것 같습니다. 요즘 누군가 제 통신을 계속 방해하고 있습니다. 상대에게 들키지 않고 간섭을 우회할 방법은 찾아냈지만, 그건 절반만 해결한 셈입니다. 이제 발신지를 찾아 장비를 멈춰야 합니다. 신호는 이미 해안선 쪽까지 추적해 뒀습니다. 그런 규모의 설비라면 대형 안테나가 필요할 겁니다. 아마 위성 접시 안테나겠죠. 안테나를 찾아 신호 교란기를 설치해 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac346a886f7744e1b083d67 description",
+        "source": "Hello. You know, a few days ago I caught myself thinking that Tarkov had somehow become... quieter. At least for me. Then yesterday I realized that feeling was misleading. Someone's been deliberately jamming signals in my area of operation. I don't like it, but I don't want to scare them off just yet. You understand why, they could always come back with something more sophisticated. So first I'm going to try a little trick to work around the jammers without alerting whoever's behind them. To do that, I'll need a few components... Here's the list.",
+        "translation": "안녕하세요. 며칠 전 문득 타르코프가 어쩐지… 조용해졌다는 생각이 들었습니다. 적어도 제게는 그랬죠. 하지만 어제 그 느낌이 착각이란 걸 깨달았습니다. 누군가 제 활동 구역의 신호를 의도적으로 교란하고 있더군요. 불쾌하지만 아직 상대를 놀라게 하고 싶지는 않습니다. 이유는 아시겠죠? 놈들이 더 정교한 장비를 들고 다시 나타날 수도 있으니까요. 우선 배후에 들키지 않고 교란을 우회할 작은 방법을 시험해 보려고 합니다. 그러려면 부품이 몇 가지 필요합니다. 목록은 여기 있습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b47749f86f7746c5d6a5fd4 description",
+        "source": "Quite long ago, I once met the owner of KIBA Arms, we even went to a sauna together then, though I’m not particularly into it. He even broke his leg trying to jump-dive from the pier that day. Jolly fellow dreamt of setting up an airsoft field all the time. It seems his wish came true in Tarkov, the best and largest airsoft field in the world, with an only minor difference: here, you die and lose everything from a single stray bullet. Put together an AK-102, with a Ferfrans CRD Concussion Reduction Device, Magpul AFG OD tactical grip, Zenit Klesch-2U flashlight, RPK-16 buffer tube, and the Circle 10 magazine. Ergonomics should be over 53, recoil sum less than 300, sighting range 800 or more. Make sure it doesn’t take up more than 8 slots.",
+        "translation": "오래전에 KIBA Arms의 주인을 만난 적이 있습니다. 별로 좋아하지는 않지만 그날 함께 사우나에도 갔었죠. 그 친구는 부두에서 뛰어들려다가 다리까지 부러뜨렸습니다. 참 유쾌한 사람이었는데, 언제나 에어소프트 경기장을 만들고 싶어 했습니다. 타르코프에서 그 꿈이 이루어진 셈이군요. 세계에서 가장 크고 훌륭한 에어소프트 경기장 말입니다. 사소한 차이가 하나 있다면, 여기서는 빗나간 총알 한 발에도 목숨과 모든 걸 잃는다는 점이겠죠. AK-102를 한 정 조립해 주세요. Ferfrans CRD 충격 감소 장치, 맥풀 AFG OD 전술 손잡이, 제니트 Klesch-2U 전술 손전등, RPK-16 버퍼 튜브, Circle 10 탄창이 필요합니다. 인체공학 수치는 53 초과, 반동 합계는 300 미만, 조준 거리는 800 이상이어야 합니다. 차지하는 공간은 8칸을 넘지 않도록 해 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b47799d86f7746c5d6a5fd8 description",
+        "source": "A guy came by recently looking for the right weapon to settle a score with Reshala from the dorms. I don't particularly like that... person, so I agreed to help. But I don't have enough hands to do everything myself. That's where you come in. Build an MPX with a Tactical Dynamics Skeletonized pistol grip, Annihilator flash hider, and a Steiner LAS/TAC 2 flashlight. It needs a sighting range above 300, ergonomics at or above 47, a weight below 4 kg, and combined recoil below 225. Don't tell anyone what this is for. Rumors spread quickly in Tarkov, and Reshala definitely won't be happy if word gets out.",
+        "translation": "얼마 전 누군가 찾아와 기숙사의 레샬라와 원한을 갚는 데 쓸 무기를 부탁했습니다. 저도 그… 사람을 썩 좋아하진 않아서 도와주기로 했습니다. 하지만 모든 걸 혼자 처리하기엔 손이 부족하군요. 그래서 당신에게 부탁하는 겁니다. MPX 한 정을 제작해 주세요. Tactical Dynamics 스켈레톤형 권총손잡이, Annihilator 소염기, Steiner LAS/TAC 2 전술 손전등을 장착해야 합니다. 조준 거리는 300 초과, 인체공학 수치는 47 이상, 무게는 4kg 미만, 반동 합계는 225 미만이어야 합니다. 이 무기가 어디에 쓰일지는 아무에게도 말하지 마세요. 타르코프에서는 소문이 빠르게 퍼지니까요. 레샬라가 알게 된다면 분명 좋아하지 않을 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b477b6f86f7747290681823 description",
+        "source": "I want to try teaching Lusya to tell if someone's lying, if the result will be at least 90% accurate, it will be interesting to listen to all those politicians and TerraGroup whales, who’ve been expatiating upon their ideals and noble goals just yesterday, assured of the benefits of our economic zone and a bright future ahead. How much of this was a concentrated lie? I think, all of it. There’s a request for a Magpul edition AKMN. I.e. the handguard, stock, and pistol grip have to be Magpul. All in black. Additionally, a Rotor 43 muzzle brake, black Magpul M-LOK AFG Tactical grip, and EOTech HHS-1 hybrid sight. Recoil sum lower than 380, ergonomics above 40, and weight of 5 kg or less with sighting range of 500.",
+        "translation": "루샤에게 사람의 거짓말을 알아보는 법을 가르쳐 보고 싶습니다. 정확도가 90% 이상만 된다면, 바로 어제까지도 이상과 숭고한 목표를 장황하게 떠들어 대며 우리 경제특구의 혜택과 밝은 미래를 확신하던 정치인과 테라그룹 거물들의 이야기를 다시 들어 보는 재미가 있겠죠. 그중 얼마나 많은 게 새빨간 거짓말이었을까요? 제 생각에는 전부입니다. 맥풀 사양의 AKMN을 주문받았습니다. 총열덮개, 개머리판, 권총손잡이가 전부 맥풀 제품이어야 한다는 뜻입니다. 색상은 모두 검은색으로 맞춰 주세요. 여기에 Rotor 43 총구제퇴기, 검은색 맥풀 엠락 AFG 전술 손잡이, EOTech HHS-1 하이브리드 조준경을 추가해야 합니다. 반동 합계는 380 미만, 인체공학 수치는 40 초과, 무게는 5kg 이하, 조준 거리는 500이어야 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5b47825886f77468074618d3 description",
+        "source": "What do you think, how much does human life cost? Not much, I guess. But what’s even more surprising for me, it’s the contemporary art market. The value of art pieces by renowned artists grows every year. They are definitely talented, but the more you look at it, the more it seems that anything can be art. It can be a Rothko painting, a displaced urinal, or a bunch of garbage. However, in my opinion, the most amazing pieces of art are weapons, starting from the melee - which is already universally recognized as such and can be found in many museums - to an old AK or M4, which are beautiful as they are. But a weapon only transcends to true art when it becomes unique, one-of-a-kind, in the hands of someone who knows how to use it, who modifies it for his own needs, creating a masterpiece worthy of being displayed in the best of museums. Bring me one such masterpiece, an M4A1 with a KAC QDSS NT-4 (FDE) silencer, Alexander Arms MK10 rifle-length handguard, REAP-IR thermal scope, and a 60-round magazine. Ergonomics should be not less than 40, the recoil sum less than 280, and the weight of 5 kg or less.",
+        "translation": "사람 목숨의 값이 얼마나 된다고 생각하십니까? 별로 비싸지는 않을 겁니다. 하지만 제게 그보다 더 놀라운 건 현대 미술 시장입니다. 유명 예술가들의 작품값은 해마다 오르죠. 재능이야 의심할 수 없지만, 보다 보면 무엇이든 예술이 될 수 있겠다는 생각이 듭니다. 로스코의 그림이든, 제자리가 아닌 곳에 놓인 소변기든, 쓰레기 더미든 말입니다. 하지만 제 생각에 가장 놀라운 예술 작품은 무기입니다. 이미 수많은 박물관에서 예술로 인정받은 냉병기부터, 그 자체로 아름다운 오래된 AK나 M4까지요. 무기는 사용법을 아는 사람이 자기 필요에 맞춰 개조하고 세상에 단 하나뿐인 물건으로 만들어 낼 때 비로소 진정한 예술이 됩니다. 최고급 박물관에 전시할 만한 걸작이 되는 거죠. 그런 걸작을 하나 가져와 주세요. KAC QDSS NT-4(FDE) 소음기, Alexander Arms MK10 소총 길이 총열덮개, REAP-IR 열상 조준경, 60발 탄창을 장착한 M4A1입니다. 인체공학 수치는 40 이상, 반동 합계는 280 미만, 무게는 5kg 이하로 맞춰 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0bde0986f77479cf22c2f8 description",
+        "source": "You know what separates a professional sniper from an amateur? The ability to approach a task from the right angle. Take eliminating several highly trained fighters in an unconventional situation, for example... It's not just about the choice of weapon and attachments, there are other factors to consider as well. My friend Dima thinks you could become a capable sniper. He just wants to make sure. If you're not afraid, complete his assignment.",
+        "translation": "숙련된 저격수와 아마추어의 차이가 뭔지 아십니까? 상황에 알맞은 접근법을 찾아내는 능력입니다. 이를테면 특수한 상황에서 고도로 훈련된 전투원 여러 명을 제거해야 할 때가 그렇죠. 무기와 부착물을 고르는 것만으로 해결되지 않습니다. 고려할 다른 요소도 많습니다. 제 친구 디마는 당신이 유능한 저격수가 될 수 있다고 생각하더군요. 다만 확신을 얻고 싶어 합니다. 겁나지 않는다면 그가 내준 과제를 완수해 보세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0be13186f7746f016734aa description",
+        "source": "Hello, mercenary. I had an acquaintance named Dima. He worked as a sniper in many hot zones. Once he told me: \"Anyone can pull a trigger, but only a few can become a true Sniper\". Even if that's true, knowing how to work with bolt-action rifles won't hurt in Tarkov. And I don't mind encouraging you to develop that skill. Take out your opponents, and I'll reward you for it.",
+        "translation": "안녕하세요, 용병. 제게는 디마라는 지인이 있었습니다. 여러 격전지에서 저격수로 복무한 사람이죠. 그가 언젠가 이런 말을 했습니다. \"방아쇠는 누구나 당길 수 있지만, 진정한 저격수가 되는 사람은 극소수다.\" 그 말이 사실이든 아니든, 타르코프에서 볼트액션 소총을 다룰 줄 알아서 손해 볼 일은 없겠죠. 그런 실력을 키우는 데 보탬이 되는 것도 나쁘지 않을 것 같습니다. 적들을 처치해 보세요. 보상은 준비하겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c139eb686f7747878361a6f description",
+        "source": "I came across some interesting devices recently. The first one is clearly a storage unit, and the second appears to be an RFID reader. Nothing like this has ever been seen in Tarkov before. Most likely, they're either from new shipments that bypassed the usual channels, or they were recovered from a sealed storage facility. Either way, both options won't stay available for long, so deliver one of each device to my people. Don't bring them directly to me - it's too risky while we don't know where these devices came from.",
+        "translation": "최근 흥미로운 장비 몇 개를 발견했습니다. 첫 번째는 분명 저장 장치이고, 두 번째는 RFID 판독기인 것 같습니다. 타르코프에서는 전에 본 적 없는 물건들입니다. 일반 유통망을 거치지 않은 신규 화물이거나, 봉인된 보관 시설에서 반출된 물건일 가능성이 높습니다. 어느 쪽이든 구할 수 있는 기간은 길지 않을 테니 두 장비를 하나씩 제 부하들에게 전달해 주세요. 출처를 모르는 물건이니 제게 직접 가져오지는 마세요. 위험이 너무 큽니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6089736efa70fc097863b8f6 description",
+        "source": "Word reached me that there's some kind of underground exit at the Reserve military base. Doesn't sound all that unusual on its own, except it has to be activated from the outside. From where exactly? That's what I need you to figure out. That extraction would be extremely useful to me. Reserve is full of military equipment that could come in handy for my work. I'd rather not send my own people - they're not as well prepared as you are. Find out how the extraction works, then come back and tell me. Your payment will be waiting.",
+        "translation": "리저브 군사기지에 지하 탈출구가 있다는 소식을 들었습니다. 그 자체로는 별로 이상할 게 없지만, 외부에서 작동시켜야 한다는 점이 특이하군요. 정확히 어디서 작동시키는지는 당신이 알아봐 줘야 합니다. 그 탈출구를 쓸 수 있다면 제게 매우 유용할 겁니다. 리저브에는 제 작업에 도움이 될 만한 군용 장비가 가득하니까요. 제 사람들을 보내고 싶지는 않습니다. 그들은 당신만큼 준비가 잘되어 있지 않거든요. 탈출구가 어떻게 작동하는지 알아낸 다음 돌아와 알려 주세요. 보수는 준비해 두겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "60e71d6d7fcf9c556f325055 description",
+        "source": "Hello. I have a client who urgently needs a new optic, but all my usual couriers are tied up with other jobs. If you can deliver the package to the designated location, I'll make it worth your while. Here, take the optic. Head to the newer gas station on the customs territory. You'll find a set of dumpsters there - leave it there. Once you're done, come back for your payment.",
+        "translation": "안녕하세요. 급하게 새 조준경이 필요한 고객이 있는데, 평소 이용하던 운반책들이 모두 다른 일을 맡고 있습니다. 지정된 장소까지 물건을 가져다주면 후하게 보상하겠습니다. 자, 여기 조준경입니다. 세관 구역의 새 주유소로 가세요. 그곳에 쓰레기 수거함들이 있을 겁니다. 그 안에 물건을 놓아두세요. 일을 마치면 돌아와 보수를 받아 가시면 됩니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "657315e4a6af4ab4b50f3459 description",
+        "source": "Hello, mercenary. I've got a lot of work, so I'll be brief. TerraGroup sent a USEC task force after one of their employees. He was accused of leaking information and they wanted him removed. I don't know if they succeeded or not, which is why you need to investigate this. Check the TerraGroup complex in the city center, look for traces of both the squad and the employee. I used to work with him, so I want to know what happened in the end. He almost always carried a drive with his important data on it, so if you find it, bring it to me.",
+        "translation": "안녕하세요, 용병. 일이 많으니 짧게 말씀드리겠습니다. 테라그룹이 정보 유출 혐의를 받은 직원 한 명을 제거하려고 USEC 기동 부대를 보냈습니다. 성공했는지는 저도 모릅니다. 그래서 당신이 조사해야 합니다. 도심의 테라그룹 단지를 수색해서 그 부대와 직원이 남긴 흔적을 찾아보세요. 예전에 함께 일했던 사람이어서 결국 어떻게 됐는지 알고 싶습니다. 그 직원은 중요한 자료가 담긴 저장 장치를 거의 늘 가지고 다녔습니다. 발견하면 제게 가져와 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "65733403eefc2c312a759ddb description",
+        "source": "Hello, mercenary. Before all the chaos happened in the city, there was this Russian software company. Can't remember the name anymore, only that they made the best software in their niche. I still use some of their work to this day. It wasn't a large company, which is exactly why I can't understand how they managed to deliver such high-quality software so quickly. They had to be hiding something, and I'd very much like to know what it was. Would you satisfy my curiosity? Find their office and take a look around.",
+        "translation": "안녕하세요, 용병. 도시에 혼란이 닥치기 전 러시아의 소프트웨어 회사 하나가 있었습니다. 지금은 이름도 기억나지 않지만, 자기 분야에서는 최고 수준의 소프트웨어를 만들었죠. 그 회사의 프로그램 일부는 지금도 제가 사용하고 있습니다. 대기업도 아닌데 어떻게 그렇게 짧은 시간에 고품질 소프트웨어를 만들었는지 아직도 이해가 안 됩니다. 분명 뭔가 감추고 있었을 텐데, 그 비밀을 꼭 알고 싶군요. 제 호기심을 풀어 주시겠습니까? 사무실을 찾아가 주변을 조사해 주세요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6573382e557ff128bf3da536 description",
+        "source": "Hello. Before everything happened in the city, there was this software company. I can't remember its name anymore, only that they made the best software in their niche. I still use some of their work to this day. It wasn't a large company, and I still can't figure out how they managed to produce such high-quality software in so little time. They had to be hiding something, and I'd like to know what it was. See if you can uncover their secret. Maybe you'll notice something that wouldn't stand out to someone who grew up here.",
+        "translation": "안녕하세요. 도시에 무슨 일이 터지기 전, 소프트웨어 회사가 하나 있었습니다. 이름은 이제 기억나지 않지만 해당 분야에서 최고 수준의 제품을 만들었죠. 지금도 그 회사의 소프트웨어를 일부 사용하고 있습니다. 작은 회사였는데도 그렇게 짧은 시간에 뛰어난 제품을 개발할 수 있었던 이유를 모르겠습니다. 분명 뭔가 비밀이 있었을 겁니다. 그게 무엇인지 알고 싶군요. 비밀을 밝혀낼 수 있는지 살펴봐 주세요. 이 도시에서 자란 사람이라면 지나쳤을 법한 것을 당신은 눈치챌 수도 있습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6578ec473dbd035d04531a8d description",
+        "source": "Greetings. I have a job for you. There are several weather stations scattered throughout the Priozersk forest. Back when things were still normal, they monitored atmospheric conditions. To keep them running continuously, they were equipped with independent power supplies. Now they're just sitting there, rusting away. I doubt anyone will object if I put those power supplies to better use. There's just one problem: nobody knows exactly where all the stations are. You spend plenty of time in that forest, so find one and mark it with a strobe marker. I'll pay you for the work, don't worry.",
+        "translation": "안녕하세요. 부탁할 일이 있습니다. 프리오제르스크 숲 곳곳에 기상 관측소가 몇 군데 있습니다. 모든 것이 정상적으로 돌아가던 시절에는 그곳에서 대기 상태를 관측했죠. 장시간 쉬지 않고 가동할 수 있도록 독립 전원 장치가 설치돼 있었습니다. 지금은 그냥 방치된 채 녹슬어 가고 있겠죠. 제가 그 전원 장치를 더 유용하게 쓴다고 해서 반대할 사람은 없을 겁니다. 문제는 관측소들이 정확히 어디에 있는지 아무도 모른다는 겁니다. 당신은 그 숲에 자주 가니 관측소 한 곳을 찾아 섬광 표식기로 표시해 주세요. 보수는 충분히 드리겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "669fa39b91b0a8c9680fc467 description",
+        "source": "Hello, mercenary. I've been asking myself the same question all day: why does no one notice the obvious patterns in platinum price fluctuations? A crisis is coming, and they keep calling me a pessimist... That's alright. We'll see how much they're willing to pay for platinum once the prices go through the roof. I need to prepare. There are old heat exchangers scattered across Tarkov, and they still contain Soviet-era corrugated tubing with platinum inserts. Would you help me replenish my reserves? Just mark the heat exchangers with strobes, and I'll pay you well.",
+        "translation": "안녕하세요, 용병. 오늘 종일 같은 의문이 들었습니다. 백금 가격의 변동에 뚜렷한 패턴이 보이는데 왜 아무도 눈치채지 못하는 걸까요? 위기가 오고 있는데 사람들은 저를 비관론자라고 부르기만 합니다… 괜찮습니다. 가격이 치솟으면 사람들이 백금을 사려고 얼마까지 지불하는지 보게 되겠죠. 미리 대비해야겠습니다. 타르코프 곳곳에 낡은 열교환기들이 있고, 그 안에는 백금 삽입물이 들어간 소련 시대의 주름관이 아직 남아 있습니다. 제 비축량을 늘릴 수 있게 도와주시겠습니까? 열교환기를 섬광 표식기로 표시만 해 주세요. 보수는 후하게 드리겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "66aa74571e5e199ecd094f18 description",
+        "source": "Hello. You couldn't have shown up at a better time. I went through my list of contacts, and you're the best person for this job. Word reached me through my usual channels that someone found a rare ultrasonic thickness gauge at the customs territory, along with several other valuable pieces of equipment. You know how things are these days - opportunities like that can't be wasted. I need you to head to Customs, recover everything of value, and move it to Polikhim, where my people are waiting. One more thing. Back in peacetime, when I worked at Polikhim, we had a shortcut... Mostly for moving equipment onto the factory grounds that would've otherwise sat in customs for months. An old mushroom picker showed it to me years ago. See if you can find and use it. It may come in handy in the future.",
+        "translation": "안녕하세요. 정말 좋은 때에 오셨습니다. 연락처를 쭉 살펴봤는데 이번 일에는 당신이 가장 적합하겠군요. 평소 연락망을 통해 세관 구역에서 누군가 희귀한 초음파 두께 측정기와 다른 값비싼 장비 몇 점을 발견했다는 소식을 들었습니다. 요즘 세상에 그런 기회를 놓칠 수는 없죠. 세관으로 가서 값나가는 물건을 모두 회수한 다음 제 사람들이 기다리는 폴리힘으로 옮겨 주세요. 한 가지 더 있습니다. 평화롭던 시절 제가 폴리힘에서 일할 때 지름길 하나를 이용했는데… 주로 세관에서 몇 달씩 묶였을 장비를 공장 부지로 들여오는 길이었습니다. 오래전 한 버섯 채집꾼이 알려준 길이죠. 그 길을 찾아 실제로 이용할 수 있는지 확인해 주세요. 나중에 유용할지도 모릅니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "676529af9c90953d090882e7 description",
+        "source": "Hello. Do you ever find yourself crossing paths with a classmate decades after high school and hardly recognizing them? Although, I'd likely shock some of the folks from my class myself. Recently, a certain guy from my school days reached out to me. After school, he went into the army, wanting to join the special forces... It was clear even then that he had a peculiar, uh, aptitude for that job. Somehow he found me here and asked me for a favor. He wants to remember his early years in basic training. I'm not a big fan of that sort of hospitality, plus I've got heaps of work to do. But let me put it this way: he was, um, very insistent. I don't need any more trouble, so I agreed to his deal, hoping you'd help me sort it all out. People say this kind of equipment used to be somewhat standard issue at his job: ORSIS T-5000, Vityaz and a Glock 17. All with the special mods, of course. The rifle was equipped with an ATACR 7-35x56 34mm scope, Harris bipod, and a suppressor, I can't recall which exact one... Well, probably doesn't matter. Just get any suitable silencer, that'll work. For Vityaz I need the Micro T-1 red dot with a spacer, Zenit RK-6 front grip and RK-3 pistol grip, PT-3 Klassika buttstock... I also need a PEQ-15, Klesch-2P flashlight, and, as you probably guessed, a suppressor, the standard Vityaz one. Ergonomics no less than 49, recoil sum no more than 400, and at least a 30-round magazine. The Glock is simple. You need to replace the barrel with the Double Diamond with their thread protector, add a Pachmayr Grip Glove, Klesch-2P flashlight, and a 21-round extendo mag. I think that's everything.",
+        "translation": "안녕하세요. 고등학교를 졸업하고 수십 년 만에 동창을 우연히 만나서는 알아보기 힘들었던 적이 있습니까? 물론 제 동창들도 지금의 저를 보면 꽤 놀라겠죠. 얼마 전 학창 시절 알던 남자가 연락해 왔습니다. 졸업 후 군에 들어가 특수부대에 지원하고 싶어 했던 친구입니다… 그때부터 그 일에 어울리는 좀 독특한… 소질이 있어 보이긴 했죠. 어떻게 여기 있는 저를 찾아내서는 부탁을 하나 하더군요. 신병훈련 시절을 다시 떠올리고 싶답니다. 그런 식의 접대는 제 취향도 아니고 처리해야 할 일도 산더미지만, 말하자면… 그 친구가 아주 끈질겼습니다. 더 골치 아픈 일은 피하고 싶어서 결국 승낙했고, 당신이 해결을 도와주기를 바라고 있습니다. 그가 복무하던 곳에서는 ORSIS T-5000, 비탸즈, Glock 17 같은 장비가 제법 표준적으로 지급됐다고 합니다. 물론 전부 특수 개조를 한 상태였죠. 소총에는 ATACR 7-35x56 34mm 조준경과 Harris 양각대, 소음기가 달려 있었다고 합니다. 소음기의 정확한 모델은 기억나지 않는군요… 뭐, 중요한 건 아니겠죠. 호환되는 소음기라면 아무거나 괜찮습니다. 비탸즈에는 스페이서가 달린 Micro T-1 도트 사이트, 제니트 RK-6 전방 손잡이, RK-3 권총손잡이, PT-3 클래시카 개머리판이 필요합니다… PEQ-15, Klesch-2P 손전등, 짐작하셨겠지만 표준 비탸즈 소음기도 있어야 합니다. 인체공학 수치는 49 이상, 반동 합계는 400 이하, 탄창 용량은 최소 30발이어야 합니다. 글록은 간단합니다. 총열을 Double Diamond 제품으로 바꾸고 해당 제품의 나사산 보호캡을 달아 주세요. Pachmayr Grip Glove와 Klesch-2P 손전등, 21발 확장 탄창도 장착해야 합니다. 이 정도면 전부인 것 같습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0bd94186f7747a727f09b2 description",
+        "source": "Greetings, soldier! Here's the situation. I ordered a batch of imported rifles from Mechanic for some clients. Personally, I still prefer our own weapons. Homegrown gear's always been closer to an old soldier's heart, you know? Anyway, it's an SR-25 fitted with a Hybrid 46 suppressor and a Schmidt & Bender PM II 1-8x24 scope. I need it properly field-tested. And don't waste your time shooting Scavs. I want to know how it performs against fighters who can actually shoot back. I'll issue you one. Put it through its paces, then come back and tell me what you think.",
+        "translation": "왔나, 병사! 상황을 설명하지. 고객 몇 명에게 납품할 수입 소총을 메카닉에게 주문해 뒀어. 나는 여전히 우리나라 무기가 더 좋지만 말이야. 늙은 군인에게는 국산 장비가 정겹거든. 아무튼 Hybrid 46 소음기와 Schmidt & Bender PM II 1-8x24 조준경을 장착한 SR-25다. 이 녀석을 제대로 실전 시험해야겠어. 스캐브를 쏘는 데 시간을 낭비하지 마라. 총을 쏘며 맞서 싸울 줄 아는 상대에게 얼마나 통하는지 알고 싶거든. 한 정 지급해 줄 테니 실전에서 충분히 써 보고 돌아와서 소감을 보고해.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c0d190cd09282029f5390d8 description",
+        "source": "Greetings, warrior. How's life on the front lines? I've heard plenty about your skill with firearms, and I've tested you myself more than once. But when it comes to grenades, that's a different story. You need intuition, and you need brains, unless you want to catch your own shrapnel by accident. So show me what you can do with grenades and underbarrel launchers. Go make some noise in Tarkov.",
+        "translation": "왔나, 전사. 전선 생활은 어떤가? 네 사격 솜씨는 소문도 많이 들었고, 내가 직접 여러 번 시험해 봤지. 하지만 수류탄은 이야기가 달라. 직감도 필요하고 머리도 써야 해. 그러지 않으면 자기 수류탄의 파편에 얻어맞기 십상이거든. 자, 수류탄과 총열 부착형 유탄발사기로 뭘 할 수 있는지 보여 줘라. 타르코프를 시끄럽게 만들어 봐.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5c12452c86f7744b83469073 description",
+        "source": "Hey there, come in. Well, as you can see, it's rough times now, you can trust nobody. There are traitors and moles in every corner possible, but as far as I can see you are a good soldier, proven in action, so I can count on you. Now, I need to send some info from time to time and I need an appropriate person for this, someone who's trusted not only by me but by everyone else too. Speak with other traders, earn their trust. Will be beneficial for both of us.",
+        "translation": "어서 들어와. 보다시피 요즘 세상에는 누구도 쉽게 믿을 수 없지. 배신자와 첩자가 사방에 널렸으니까. 하지만 넌 실전에서 능력을 증명한 훌륭한 병사니 믿고 맡길 수 있겠어. 나는 가끔 중요한 정보를 전달해야 하는데, 나뿐 아니라 다른 사람들에게도 신뢰받는 사람이 필요해. 다른 상인들과 이야기하고 그들의 신뢰를 얻어라. 너한테도 나한테도 도움이 될 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ede55112c95834b583f052a description",
+        "source": "Greetings, warrior. I'll get straight to the point. Word is they've uncovered an entrance to an underground bunker beneath our reserve military base. Where the hell it came from, I've got no idea, but the place ought to be interesting. I'm not sending my own boys into the unknown, they're more useful to me alive. So head over there and take a look around, search for entrances and exits as well. If it turns out this bunker wasn't built for grunts, but for the top brass, report back to me.",
+        "translation": "왔나, 전사. 곧장 본론으로 가지. 우리 리저브 군사기지 지하에 벙커로 통하는 입구가 발견됐다는 소문이 있어. 대체 언제 생긴 건지는 나도 모르지만, 흥미로운 장소인 건 분명하지. 정체도 모르는 곳에 내 부하들을 들여보낼 생각은 없어. 살아 있어야 쓸모가 있으니까. 네가 가서 내부를 살펴보고 출입구도 찾아봐라. 그 벙커가 일반 병사들이 아니라 고위 장교들을 위해 지어진 곳이라면 돌아와서 보고해.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5fd9fad9c1ce6b1a3b486d00 description",
+        "source": "Hey there, warrior! One of my squads has been radio silent for a while now. When all this mess started, I sent them out near the Priozersk forest to move an important shipment. I'm afraid they got hit: last time we managed to get through, they reported USECs closing in on them from the hills. Go check it out, see if anyone's still alive. The convoy definitely had a BRDM car, a Bukhanka, and some truck, can't remember which one. Chances are the USECs have dug in somewhere nearby, so keep your head on a swivel. Oh, and so you don't get yourself lost among the scary square kilometer of trees, I'm issuing you a compass. Dismissed.",
+        "translation": "왔나, 전사! 내 분대 하나가 꽤 오랫동안 무전 연락을 끊었어. 이 난리가 시작됐을 때 중요한 화물을 옮기라고 프리오제르스크 숲 근처로 보낸 녀석들이지. 습격당한 게 아닐까 걱정이야. 마지막으로 연락됐을 때는 언덕 쪽에서 USEC들이 접근한다고 보고했거든. 가서 확인하고, 살아남은 사람이 있는지 살펴봐. 호송대에는 BRDM 장갑차 한 대와 부한카 한 대, 그리고 차종이 기억나지 않는 트럭 한 대가 있었어. USEC 놈들이 근처에 진지를 구축했을 수도 있으니 경계를 늦추지 마라. 아, 나무가 빼곡한 그 무시무시한 1제곱킬로미터 숲에서 길을 잃지 말라고 나침반 하나 지급하겠다. 이상!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "60e71b62a0beca400d69efc4 description",
+        "source": "Greetings, warrior. Get over here, I've got a job for you. As you know, I deal in gear and supplies, and I've got my boys searching every corner of Tarkov for useful loot. Problem is, order are piling up, and sending them out without protection is asking for trouble. That's where you come in. Keep my boys safe along their route. Make those former PMC mercs think twice before taking a shot at them. I'll show you the route on the map. Got it? Good. Here's the catch: you've got to do it all in only a couple runs maximum. My boys won't sit around waiting if something happens to you. Don't let me down, soldier.",
+        "translation": "왔나, 전사. 이리 와 봐. 맡길 일이 있어. 알다시피 나는 장비와 보급품을 취급하고, 부하들을 타르코프 구석구석에 보내 쓸 만한 물건을 찾게 하지. 문제는 주문이 밀려드는데 호위도 없이 녀석들을 내보냈다가는 큰일 난다는 거야. 그래서 네가 필요해. 이동 경로를 따라 내 부하들을 안전하게 지켜 줘. 전직 PMC 용병 놈들이 함부로 총을 겨누지 못하게 해라. 지도에 이동 경로를 표시해 주지. 알겠나? 좋아. 다만 조건이 하나 있어. 최대 두 번의 출격 안에 모든 일을 끝내야 한다. 네게 무슨 일이 생겨도 부하들은 마냥 기다리지 않을 테니까. 실망시키지 마라, 병사.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6179ac7511973d018217d0b9 description",
+        "source": "Greetings, soldier. Got an assignment for you, and I'd advise against putting it off. You know the water treatment plant out on the coast? No, not the one by the resort. The one out on the cape. There's a military MI-8 sitting somewhere on the grounds. From what I've heard, it might even still be operational. If things ever go completely to hell in this city, you could probably try using it to get out of here. But that's not why I'm interested in it. According to my sources, there's enough valuable gear around that bird to make your head spin. Take this marker, tag the helicopter, then clear the area so my boys can move in safely.",
+        "translation": "안녕한가, 병사. 맡길 임무가 있으니 미루지 않는 게 좋을 거야. 해안의 정수장을 알지? 리조트 근처에 있는 곳 말고, 곶에 자리한 정수장 말이야. 그 부지 어딘가에 군용 Mi-8 헬리콥터가 한 대 있어. 듣자 하니 아직 작동할 수도 있다더군. 도시 상황이 완전히 엉망이 되면 그걸 타고 탈출해 볼 수도 있겠지. 하지만 내가 관심 있는 건 헬기가 아니야. 정보에 따르면 그 주변에 눈이 돌아갈 만큼 값진 장비가 쌓여 있거든. 이 표식기를 가져가서 헬기에 표시하고, 내 부하들이 안전하게 진입할 수 있도록 주변을 정리해 줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "626bd75c71bd851e971b82a5 description",
+        "source": "Warrior, I've got an important job for you. Dangerous too, no point sugarcoating that. Not everyone would risk their neck that close to the Rogues. Heh, I can already see that look in your eyes! Yeah, I know, you've taken on worse than this before. I need to know what the Rogues' defenses look like. Head to the Water Treatment Plant, get up on at least one rooftop, and inspect their mounted weapons. Pay attention to everything, even the little things that don't seem important. You understand the mission?",
+        "translation": "전사, 중요한 임무가 있어. 위험한 일이라는 것도 숨기지 않겠어. 로그 놈들 코앞까지 접근할 배짱이 있는 사람은 많지 않지. 허, 눈빛을 보니 알겠군! 그래, 네가 이보다 험한 일도 해 봤다는 건 알아. 내가 알고 싶은 건 로그 놈들의 방어 태세야. 정수장으로 가서 적어도 옥상 한 곳에 올라가 설치된 고정 화기들을 살펴봐. 사소해 보이는 것까지 하나도 놓치지 마라. 임무를 이해했나?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "63a5cf262964a7488f5243ce description",
+        "source": "Greetings, soldier! Got a rather specific job for you. I need a close-quarters weapon put through a proper field test. True combat conditions only. I reckon you know exactly where to find those, eh? Some of my customers aren't convinced this little beauty can get the job done... Think you can persuade them? Oh, one more thing: if you lose the gun, you can get a new one from Mechanic.",
+        "translation": "왔나, 병사! 좀 특별한 임무가 있어. 근접전용 무기를 제대로 실전 시험해야 하거든. 어디까지나 실제 전투 상황에서 말이야. 그런 곳을 어디서 찾을지는 잘 알겠지? 손님들 중에는 이 작은 녀석이 제 몫을 할 수 있을지 의심하는 사람이 있어… 네가 그들을 설득해 줄 수 있겠나? 아, 그리고 총을 잃어버리면 메카닉에게서 새로 받을 수 있어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "63a9ae24009ffc6a551631a5 description",
+        "source": "Alright, soldier! I've got a mission for you from the Motherland! Need you to wipe out a gang or two of looters. Think that'll be easy? Don't get cocky. Keep your head down and get the job done. And don't forget to report back when it's over. No report, no reward.",
+        "translation": "좋아, 병사! 조국을 위한 임무가 하나 있어! 약탈자 무리 한두 패를 소탕해 줘야겠어. 쉬울 것 같나? 자만하지 마라. 몸을 낮추고 맡은 일을 확실히 끝내. 끝나면 반드시 돌아와 보고하고. 보고가 없으면 보상도 없다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64e7b9bffd30422ed03dad38 description",
+        "source": "Another job for you, warrior. Ever heard of the Cardinal residential complex? That's where you'll be headed. I want to send my boys in, but first we've gotta clear out all the local trash. Think of yourself as the neighborhood cop crashing a rowdy house party.",
+        "translation": "전사, 또 맡길 일이 있어. 카디널 주거단지라고 들어 봤나? 이번에는 거기로 가야 해. 내 부하들을 들여보내고 싶은데, 그 전에 그 동네 쓰레기부터 싹 치워야겠어. 시끄러운 집들이 파티에 들이닥친 동네 경찰이라고 생각해라.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64f5aac4b63b74469b6c14c2 description",
+        "source": "Greetings, soldier! I've got an urgent job for you. Back before all this, I had an old friend, name was Oleg. We lost touch somewhere along the way, though I know he stayed in Tarkov. Then the other night... I had a bad feeling. Call it a dream, call it a gut instinct. I need you to look for him downtown. Check his apartment and the place where he worked. I can't remember the exact addresses anymore, but you should be able to figure it out. Just look for anything with a Soviet touch. Oleg was a true patriot.",
+        "translation": "왔나, 병사! 급한 일이 있어. 이 모든 사태가 터지기 전에 올레그라는 오랜 친구가 있었지. 살다 보니 연락이 끊겼지만, 그 친구가 타르코프에 남아 있었다는 건 알아. 그런데 며칠 전 밤에… 영 불길한 예감이 들더군. 꿈이었는지, 직감이었는지는 모르겠어. 시내에서 그 친구를 찾아봐 줘. 아파트와 일하던 곳을 조사해. 정확한 주소는 이제 기억나지 않지만, 단서를 찾으면 알아낼 수 있을 거야. 소련의 흔적이 남아 있는 곳을 살펴봐. 올레그는 진정한 애국자였거든.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "64f5deac39e45b527a7c4232 description",
+        "source": "No shortage of patriots... I had a conversation with a group of BEARs the other day, we chatted about domestic weapons. Always nice to meet people who know their stuff! Just got a brand-new Kalashnikov in, and it needs a proper field test... Hmm, maybe somewhere with a mix of urban and open terrain? Yeah, that would be perfect. Here's the build. Go put it through its paces.",
+        "translation": "애국자라면 부족할 게 없지… 얼마 전 BEAR 몇 명과 국산 무기를 주제로 이야기를 나눴어. 무기를 제대로 아는 사람들을 만나면 언제나 반갑지! 마침 새 칼라시니코프가 들어왔는데, 제대로 실전 시험을 해야 해… 흠, 시가지와 개활지가 적당히 섞인 곳이면 좋겠군. 그래, 딱 좋겠어. 여기 무기 구성이다. 가져가서 성능을 충분히 시험해 봐.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "657315df034d76585f032e01 description",
+        "source": "Greetings! I hear you're looking for a little extra cash. That's perfect, because I have a job for you... I know that the city center is where AGSs and KORDs were deployed during the hottest fights. Find me one of each and report back. Also, sweep the area around them, make sure no one gets to the firing positions before my guys do. I think five bodies will be enough. Scavs, PMCs, whatever. Less trespassers, less chance of an ambush, you know?",
+        "translation": "왔나! 돈을 좀 더 벌고 싶다는 소문이 들리더군. 잘됐어. 마침 맡길 일이 있거든… 시내 중심부의 치열한 교전에서는 AGS와 KORD가 배치됐었다고 해. 각각 한 문씩 찾아서 내게 보고해. 화기 주변도 수색해서 내 부하들이 도착하기 전에 아무도 사격 진지에 들어가지 못하게 해라. 다섯 명쯤 처리하면 충분하겠지. 스캐브든 PMC든 상관없어. 무단 침입자가 줄어들수록 매복당할 가능성도 낮아지는 법이니까.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6574e0dedc0d635f633a5805 description",
+        "source": "Howdy, soldier! I got a new toy in, been wondering where to try it out. And here you are, just in time for this. Take this RPD, go to some outdoorsy areas, and let it rip.",
+        "translation": "왔나, 병사! 새 장난감이 들어왔는데 어디서 시험할지 고민하고 있었지. 마침 네가 딱 맞춰 나타났군. 이 RPD를 가지고 야외 지역으로 나가서 실컷 쏴 봐.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "669fa3a40c828825de06d6a1 description",
+        "source": "Greetings, soldier! I've got something for you. Just got a new rifle build in to sell. Lightweight, comfortable, a real pleasure to shoot. But you know how it is — I can't just throw it on the market without testing it first. Take it out around Tarkov. Run it on Lighthouse, Reserve... really put it through its paces. Then come back and tell me how it handled.",
+        "translation": "왔나, 병사! 네게 맡길 게 있어. 판매할 새 소총 구성이 들어왔거든. 가볍고 다루기 편해서 쏘는 맛이 아주 좋은 녀석이지. 하지만 시험도 안 해 보고 시장에 내놓을 수는 없잖아. 타르코프를 돌아다니며 써 봐. 등대와 리저브에서도 시험해 보고… 성능을 제대로 확인해 줘. 돌아와서 사용감이 어땠는지 보고하고.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "675c1ff1a757ddd00404f0aa description",
+        "source": "Soldier! I've got a new job that's right up your alley. I've come across something interesting. A new piece of weaponry. Nobody in Tarkov has seen anything like it before! How'd I get it? Trade secret. But I'll tell you this: the weapon definitely has potential. Still, you know as well as I do that all those specs and proving-ground reports don't mean shit until the thing gets tested in the field. So if you're interested in getting your hands on a truly unique weapon, we can help each other out. We'll sort out the payment. I won't leave you hanging.",
+        "translation": "병사! 네게 딱 맞는 새 임무가 있어. 흥미로운 물건을 하나 손에 넣었거든. 새로운 무기인데, 타르코프에서는 아무도 본 적 없는 물건이야! 어떻게 구했냐고? 영업 비밀이지. 하지만 가능성이 큰 무기라는 건 장담할 수 있어. 너도 알겠지만 제원표나 시험장 보고서가 아무리 좋아도 실전에서 써 보기 전까지는 아무 소용 없어. 정말 독특한 무기를 손에 넣고 싶다면 우리 둘이 서로 도울 수 있겠지. 보수도 잘 챙겨 주마. 손해 보게 하진 않겠어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67b45467814ab0ffa000c7e7 description",
+        "source": "Hey there, soldier! I recently worked out a deal to get my hands on a new kind of weapon. Same family as grenades, only a whole lot nastier. This isn't the sort of thing you hand out to just anyone. It takes discipline, good judgment. Plus the stock's limited. So if you want to buy this kind of serious hardware from me, prove you know how to put explosives on target. No shortcuts. I'd rather not have you blowing yourself up or turning one of your own into a casualty. Use whatever gets the job done. Underbarrel launchers, homemade grenades, doesn't matter to me. I only care about the results.",
+        "translation": "어이, 병사! 얼마 전 거래가 성사돼서 새로운 종류의 무기를 들여올 수 있게 됐어. 수류탄과 같은 계열이지만 훨씬 더 고약한 물건이지. 이런 걸 아무에게나 내줄 수는 없어. 절제력과 올바른 판단이 필요하거든. 재고도 많지 않고. 그러니 내게서 이런 본격적인 무기를 사고 싶다면 폭발물을 정확히 목표에 맞힐 줄 안다는 걸 증명해 봐. 편법은 없어. 네가 폭발에 휘말리거나 아군을 다치게 하는 꼴은 보고 싶지 않거든. 총열 부착형 유탄발사기든 수제 수류탄이든, 방법은 상관없어. 내겐 결과만 중요하니까.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "69c2740bdbeade0b8e55eeea",
+        "source": "Mark the transit to Lighthouse with an MS2000 Marker on Woods",
+        "translation": "삼림에서 등대로 이어지는 이동 경로에 MS2000 마커 설치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "69c27887c921a0bbeb1889f5",
+        "source": "Hand over the item: Bottle of Fierce Hatchling moonshine",
+        "translation": "맹렬한 도끼런 밀주 병 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "69c278f14dc0363079d5bb40",
+        "source": "Hand over the item: Salty Dog beef sausage",
+        "translation": "솔티 독 소고기 소시지 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "69c278fff569bda0e2652705",
+        "source": "Hand over the item: Bottle of Tarkovskaya vodka",
+        "translation": "타르코프스카야 보드카 병 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "69c27909f96f171f6982c4c7",
+        "source": "Hand over the item: Rye croutons",
+        "translation": "호밀 크루통 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a5f419a91369c05ae763827",
+        "source": "Locate the hermetic door leading to the hospital (White Bishop) on Reserve",
+        "translation": "리저브의 병원(화이트 비숍)으로 이어지는 밀폐문 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a5f419cca7ba5dbb6dfec49",
+        "source": "Locate one of the two hermetic doors leading to the academy building (Black Bishop) on Reserve",
+        "translation": "리저브의 아카데미 건물(블랙 비숍)로 이어지는 두 밀폐문 중 하나 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a5f419eae9bbeb8ca0c46d0",
+        "source": "Locate one of the two hermetic doors leading to barracks #1 (Black Pawn) on Reserve",
+        "translation": "리저브의 1번 막사(블랙 폰)로 이어지는 두 밀폐문 중 하나 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a5f41a021f78bafb63c3d47",
+        "source": "Locate one of the two hermetic doors leading to barracks #2 (White Pawn) on Reserve",
+        "translation": "리저브의 2번 막사(화이트 폰)로 이어지는 두 밀폐문 중 하나 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a5f41bf54a91e0d977db806",
+        "source": "Locate the hermetic door leading to the air control center building (King) on Reserve",
+        "translation": "리저브의 항공관제센터 건물(킹)로 이어지는 밀폐문 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a61fc7472fae1c698d421eb",
+        "source": "Place a Signal jammer on the first signal source",
+        "translation": "첫 번째 신호 발신지에 전파 방해기 설치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a61fc76ed2d982d9dea238d",
+        "source": "Place a Signal jammer on the second signal source",
+        "translation": "두 번째 신호 발신지에 전파 방해기 설치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a576ccec23300f0309ab511",
+        "source": "Stash a Gas analyzer in the med lab on Daytime Factory",
+        "translation": "주간 공장의 의료 연구실에 가스 분석기 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a5cd1942858d1ede4317068",
+        "source": "Locate the hidden TerraGroup cargo in the Health Resort on Shoreline",
+        "translation": "해안선의 헬스 리조트에서 숨겨진 테라그룹 화물 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a5de9b9fee6abb95244f018",
+        "source": "Mark Artyom's car with an MS2000 Marker",
+        "translation": "아르티옴의 차량에 MS2000 마커 설치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a6072ab2b1e6883ea9d9311",
+        "source": "Locate and mark the fourth ambulance with an MS2000 Marker on Shoreline",
+        "translation": "해안선에서 네 번째 구급차에 MS2000 마커 설치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a60aaba4566667d4c8eefad",
+        "source": "Stash the IDEA cash register key at Register #9 on Interchange",
+        "translation": "인터체인지의 9번 계산대에 IDEA 금전등록기 열쇠 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a60aabcecee1ccc0876e5e6",
+        "source": "Stash the OLI cash register key at Register #7-8 on Interchange",
+        "translation": "인터체인지의 7~8번 계산대에 OLI 금전등록기 열쇠 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a64ac7ac5943cb1fead70c9",
+        "source": "Stash a Virtex programmable processor inside the makeshift lab on Lighthouse",
+        "translation": "등대의 임시 연구소 안에 Virtex 프로그래밍 가능한 프로세서 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a64ac8f1865f0af52cee545",
+        "source": "Stash a Military COFDM Wireless Signal Transmitter inside the makeshift lab on Lighthouse",
+        "translation": "등대의 임시 연구소 안에 군용 COFDM 무선 신호 송신기 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7ae35b2dbf91eb050af95e",
+        "source": "Hand over the found in raid item: P22 (Product 22) stimulant injector",
+        "translation": "레이드에서 발견한 P22(프로덕트 22) 자극제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7ae35b2dbf91eb050af960",
+        "source": "Hand over the found in raid item: xTG-12 antidote injector",
+        "translation": "레이드에서 발견한 xTG-12 해독제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7ae5f20bc48d094a928d3d",
+        "source": "Stash any Obdolbos cocktail injector in the med bay at the upper Rogue chalet on Lighthouse",
+        "translation": "등대의 상부 로그 별장 의무실에 옵돌보스 칵테일 주사기(종류 무관) 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7ae5f45e291533cfe8bafa",
+        "source": "Stash any Obdolbos cocktail injector in the guest hall supplies at the upper Rogue chalet on Lighthouse",
+        "translation": "등대의 상부 로그 별장 손님용 홀의 보급품 구역에 옵돌보스 칵테일 주사기(종류 무관) 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7ae5f66e0065c75adca672",
+        "source": "Stash any Obdolbos cocktail injector in the ammo stockpile at the lower Rogue chalet on Lighthouse",
+        "translation": "등대의 하부 로그 별장 탄약 저장고에 옵돌보스 칵테일 주사기(종류 무관) 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7af0a1ab2c638179e73c4c",
+        "source": "Locate and obtain the cargo package at the Rogue chalets on Lighthouse",
+        "translation": "등대의 로그 별장에서 화물 꾸러미 찾아 획득하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7b0e38c6bb6d4b1474bf8a",
+        "source": "Locate and obtain the first smuggler case in the ZB-014 bunker on Woods",
+        "translation": "삼림의 ZB-014 벙커에서 첫 번째 밀수꾼 상자 찾아 획득하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7b0e6d485bcb39de7288de",
+        "source": "Stash the first case in the guard booth near the Woods transit on Reserve",
+        "translation": "리저브에서 삼림으로 향하는 지역 이동 지점 근처 경비 초소에 첫 번째 상자 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7b0e8a60e1bf7f0ccd78cf",
+        "source": "Locate and obtain the second smuggler case behind the shack at the USEC checkpoint on Woods",
+        "translation": "삼림의 USEC 검문소 오두막 뒤에서 두 번째 밀수꾼 상자 찾아 획득하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a7b0ea2a83358328235f137",
+        "source": "Stash the second case in the railcar with the Ural truck at the train platform on Lighthouse",
+        "translation": "등대 기차 승강장에서 우랄 트럭이 실린 화차에 두 번째 상자 숨기기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a95a97feb132a2cf1471563",
+        "source": "Find the item in raid: Simple wallet",
+        "translation": "레이드에서 평범한 지갑 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a95a999c1c0c4c29c9b3f99",
+        "source": "Find the item in raid: WZ Wallet",
+        "translation": "레이드에서 WZ 지갑 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "5a27ba9586f7741b543d8e85 description",
+        "source": "Our partnership has been quite fruitful lately, it's great -- and I want to trust you more. After all, reliable people are valuable. It's time I let you in on a delicate operation I'm running at the resort. However, first, I would like you to prove your loyalty to me, bring me an ear necklace. Haha! Just kidding about the ears, but seriously. If you want in on this operation you'll need to prove your loyalty to me, but not necessarily with blood, if you know what I mean.",
+        "translation": "최근 들어 우리의 협력이 꽤 좋은 성과를 거두고 있습니다. 아주 좋군요. 그래서 당신을 좀 더 믿어 보고 싶습니다. 믿을 수 있는 사람은 귀한 법이니까요. 이제 리조트에서 진행 중인 민감한 작전에 당신을 참여시킬 때가 된 것 같습니다. 다만 그 전에 충성심을 증명해 주셨으면 합니다. 귀로 만든 목걸이를 가져다주시겠습니까? 하하! 귀 이야기는 농담입니다. 하지만 작전에 참여하고 싶다면 충성심을 증명해야 한다는 말은 진심입니다. 그렇다고 꼭 피를 볼 필요는 없겠지요. 무슨 뜻인지 아시겠습니까?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ac3479086f7742880308199 description",
+        "source": "I don't like to pretend, although we all do. Sometimes in order to survive, and sometimes because we’re just afraid. You know, I'm not exactly much of a talker, especially with strangers, but you seem like a nice guy. If you managed to earn my trust, I think you'll come to terms with just about anyone. After all, only personal relationships will help us survive now. Speaking with Pavel Yegorovich, if he trusts you, perhaps I will be able to set up the supply of gunpowder.",
+        "translation": "저는 가식 떠는 걸 좋아하지 않아요. 물론 우리 모두가 때로는 가식적으로 행동하죠. 살아남기 위해서일 때도 있고, 그저 두렵기 때문일 때도 있어요. 아시겠지만 저는 원래 말이 많은 편이 아니에요. 특히 낯선 사람 앞에서는요. 그래도 당신은 괜찮은 사람 같군요. 제 신뢰를 얻을 수 있다면 누구와도 좋은 관계를 맺을 수 있을 거예요. 지금은 결국 사람 사이의 관계가 우리를 살아남게 해 주니까요. 파벨 예고로비치와 이야기해 보세요. 그가 당신을 신뢰한다면 저도 화약 공급을 마련할 수 있을 것 같아요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5ae448a386f7744d3730fff0 description",
+        "source": "Good day to you, merc! Wanna become a respected member of Tarkov's fine society? Then you'll have to do some business with me, Wanna do some trading, perhaps? Or you can help me out with a few little tasks. There's always work to be found. Well, I'll do my best to find some for you, at least.",
+        "translation": "어서 와, 용병! 타르코프의 번듯한 사회에서 존경받는 사람이 되고 싶어? 그럼 나랑 거래부터 해야지. 물건 좀 사고팔아 볼래? 아니면 내가 부탁하는 자잘한 일 몇 개를 도와줘도 좋고. 일거리는 언제나 있는 법이야. 뭐, 적어도 내가 일거리를 찾아주려고 노력은 해 볼게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "5d6fbc2886f77449d825f9d3 description",
+        "source": "How's life treating you, mercenary? Maybe you will be interested, a friend of mine is exceptionally skilled at shooting sniper rifles. But I'm afraid that his services are not cheap. He worked as a PMC, but now he has retired and is mentoring people for cash. If you decide, I think I could arrange a meeting for you.",
+        "translation": "요즘은 어떻게 지내십니까, 용병? 관심이 있으실지도 모르겠군요. 제 지인 중에 저격소총 사격에 대단히 능숙한 사람이 있습니다. 다만 그 사람의 지도는 값이 만만치 않습니다. 예전에는 PMC로 일했지만 지금은 은퇴해서 돈을 받고 사람들을 가르치고 있지요. 마음이 있으시다면 제가 만날 자리를 마련해 보겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "68341a0b2f0e2a7eb90b62d4 name",
+        "source": "Balancing - Part 2 [PVE ZONE]",
+        "translation": "밸런스 조정 - 파트 2 [PvE 구역]",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "68341b407559f4e6d50bc0ce name",
+        "source": "Surprise [PVE ZONE]",
+        "translation": "깜짝 선물 [PvE 구역]",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "68341c4babec72d95d0c1260 name",
+        "source": "Create a Distraction - Part 1 [PVE ZONE]",
+        "translation": "주의 돌리기 - 파트 1 [PvE 구역]",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6834254f2f0e2a7eb90b62ef name",
+        "source": "Decisions, Decisions [PVE ZONE]",
+        "translation": "선택의 기로 [PvE 구역]",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "666314a50aa5c7436c00908a name",
+        "source": "Old Patterns",
+        "translation": "오래된 방식",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "67af4c1991ee75c6d7060a16 name",
+        "source": "Get a Foothold",
+        "translation": "교두보 확보",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "683425dd8f5b18d29a05d9d1 name",
+        "source": "Between Two Fires [PVE ZONE]",
+        "translation": "두 불길 사이에서 [PvE 구역]",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "68341a0b2f0e2a7eb90b62d7",
+        "source": "Eliminate PMC operatives while wearing a PACA Soft Armor on any location",
+        "translation": "지역 제한 없이 PACA 소프트 방탄복을 착용하고 PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "68341b407559f4e6d50bc0d1",
+        "source": "Hand over the found in raid items: Class 4 or higher ballistic plates",
+        "translation": "레이드에서 발견한 4등급 이상 방탄판 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "68341c4babec72d95d0c1263",
+        "source": "Plant TP-200 TNT bricks on the second floor of the cafe on Ground Zero",
+        "translation": "그라운드 제로의 카페 2층에 TP-200 TNT 블록 설치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6834254f2f0e2a7eb90b62f1",
+        "source": "Locate and obtain the compromising information on Ref",
+        "translation": "레프에 관한 약점 자료를 찾아 입수하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6834254f2f0e2a7eb90b62f2",
+        "source": "Hand over the found info",
+        "translation": "찾은 정보 자료 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "69789660b2187365e70bb94d",
+        "source": "Eliminate any target on any location (originally: Eliminate enemies in Arena)",
+        "translation": "지역 제한 없이 PMC 처치하기 (원래 목표: 아레나에서 적 처치)",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6978907718bd6d7cbd0e8b91",
+        "source": "Eliminate any target on any location (originally: Eliminate enemies in Arena)",
+        "translation": "지역 제한 없이 PMC 처치하기 (원래 목표: 아레나에서 적 처치)",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af70d60ef31f2d26f1a4d5",
+        "source": "Hand over the item: SJ6 TGLabs combat stimulant injector",
+        "translation": "SJ6 TGLabs 전투 자극제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af70e894e1096f325b8050",
+        "source": "Hand over the item: Obdolbos 2 cocktail injector",
+        "translation": "옵돌보스 2 칵테일 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af70f3cfdf90b749b5eb36",
+        "source": "Hand over the item: Propital regenerative stimulant injector",
+        "translation": "프로피탈 재생 자극제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af70fe8c503a010078afd0",
+        "source": "Hand over the item: M.U.L.E. stimulant injector",
+        "translation": "M.U.L.E. 자극제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af710c5662b533d9f5b9ca",
+        "source": "Hand over the item: eTG-change regenerative stimulant injector",
+        "translation": "eTG-change 재생 자극제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af7117f8c948d02b632085",
+        "source": "Hand over the item: SJ9 TGLabs combat stimulant injector",
+        "translation": "SJ9 TGLabs 전투 자극제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af7121aeed86a73d8653be",
+        "source": "Hand over the item: SJ12 TGLabs combat stimulant injector",
+        "translation": "SJ12 TGLabs 전투 자극제 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67af712cf5f86ab56db8f198",
+        "source": "Hand over the item: Meldonin injector",
+        "translation": "멜도닌 주사기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "683425dd8f5b18d29a05d9d4",
+        "source": "Return to the old champion's hideout on Customs",
+        "translation": "세관에 있는 전 챔피언의 은신처로 돌아가기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "683425dd8f5b18d29a05d9d6",
+        "source": "Locate and obtain the compromising information on Ref",
+        "translation": "레프에 관한 약점 자료를 찾아 입수하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "683425dd8f5b18d29a05d9d8",
+        "source": "Hand over the found info",
+        "translation": "찾은 정보 자료 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "5fd8aa3206fb3a6b8154a2c3",
+        "source": "Locate and neutralize Shturman with a headshot from over 40 meters away while using an M700 sniper rifle with the specified scope",
+        "translation": "40m 이상 거리에서 지정된 조준경을 장착한 허용 무기로 지정된 보스 및 특수 적 20명 처치하기",
         "match_mode": "exact",
         "display_type": "quest_objective"
       }

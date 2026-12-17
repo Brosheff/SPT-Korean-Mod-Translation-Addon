@@ -3,15 +3,23 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.dmnv.bettertacticaldeviceshandling",
   "plugin_name": "Dmnv-BetterTacticalDevicesHandling",
-  "mod_version": "1.0.0",
+  "mod_version": "1.2.0",
   "categories": [
+    {
+      "source": "1. General",
+      "translation": "일반"
+    },
     {
       "source": "Wheel",
       "translation": "전술 장비 휠"
     },
     {
+      "source": "Tactical key",
+      "translation": "전술 장비 키"
+    },
+    {
       "source": "Inspect window",
-      "translation": "무기 검사 창"
+      "translation": "아이템 검사 창"
     },
     {
       "source": "Debug",
@@ -20,12 +28,57 @@
   ],
   "entries": [
     {
+      "section": "1. General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Master switch for the whole mod. Off removes all of its patches, closes the wheel and the inspect panels right away; on brings them back.",
+      "translation_display_name": "모드 활성화",
+      "translation_description": "모드 전체를 켜거나 끕니다. 끄면 이 모드의 모든 패치가 해제되고 열려 있는 장비 휠과 검사 패널이 즉시 닫힙니다. 다시 켜면 기능이 복원됩니다.",
+      "values": []
+    },
+    {
       "section": "Wheel",
       "key": "Wheel key",
       "source_display_name": "Wheel key",
-      "source_description": "Opens the device wheel while a weapon is in your hands; press again or Esc to close. Clear it to turn the wheel off. Middle mouse is also the game's free look key by default.",
+      "source_description": "Opens the device wheel for the weapon in your hands and your helmet's devices (column on the right); press again or Esc to close. Clear it to turn the wheel off. Middle mouse is also the game's free look key by default.",
       "translation_display_name": "휠 단축키",
-      "translation_description": "무기를 손에 들고 있을 때 전술 장비 휠을 엽니다. 다시 누르거나 Esc 키를 누르면 닫습니다. 단축키를 해제하면 휠 기능이 꺼집니다. 마우스 가운데 버튼은 게임의 기본 자유 시점 조작에도 사용됩니다.",
+      "translation_description": "손에 든 무기와 헬멧에 부착된 장비(휠 오른쪽 열)를 제어하는 휠을 엽니다. 다시 누르거나 Esc 키를 누르면 닫힙니다. 단축키를 해제하면 휠을 사용할 수 없습니다. 마우스 가운데 버튼은 게임의 기본 자유 시점 조작 키이기도 합니다.",
+      "values": []
+    },
+    {
+      "section": "Wheel",
+      "key": "Activation",
+      "source_display_name": "Activation",
+      "source_description": "Toggle: press the wheel key to open, click tiles, press it again (or Esc / right mouse / left click outside the tiles) to close. Hold: hold the wheel key, point at a tile and release the key to apply it.",
+      "translation_display_name": "활성화 방식",
+      "translation_description": "토글 방식: 휠 단축키를 눌러 열고 항목을 클릭합니다. 단축키를 다시 누르거나 Esc 키, 마우스 오른쪽 버튼, 항목 바깥쪽 왼쪽 클릭으로 닫습니다. 누르고 있기 방식: 단축키를 누른 채 항목을 가리키고 키를 놓으면 적용됩니다.",
+      "values": [
+        {
+          "source": "Toggle",
+          "translation": "토글 방식"
+        },
+        {
+          "source": "Hold",
+          "translation": "누르고 있기 방식"
+        }
+      ]
+    },
+    {
+      "section": "Wheel",
+      "key": "Move while open",
+      "source_display_name": "Move while open",
+      "source_description": "Keep walking, sprinting, crouching, jumping and leaning while the wheel is open. Mouse look stays blocked, so the mouse picks tiles.",
+      "translation_display_name": "휠을 연 상태에서 이동 허용",
+      "translation_description": "휠이 열린 동안에도 걷기, 전력 질주, 웅크리기, 점프, 몸 기울이기를 할 수 있습니다. 휠 항목을 마우스로 선택할 수 있도록 마우스 시점 조작은 차단됩니다.",
+      "values": []
+    },
+    {
+      "section": "Tactical key",
+      "key": "T restores wheel setup",
+      "source_display_name": "T restores wheel setup",
+      "source_description": "The tactical device key switches between all off and the last setup you made in the wheel or inspect panel, per weapon. Without a remembered setup it works as in the base game. Ctrl+T is not changed.",
+      "translation_display_name": "T키로 휠 설정 복원",
+      "translation_description": "전술 장비 키를 누르면 무기별로 모든 장비를 끈 상태와 휠 또는 검사 패널에서 마지막으로 지정한 장비 설정을 전환합니다. 기억된 설정이 없으면 기본 게임과 동일하게 작동합니다. Ctrl+T 동작은 변경하지 않습니다.",
       "values": []
     },
     {
@@ -34,16 +87,25 @@
       "source_display_name": "Show device panel",
       "source_description": "Show the device switches in the 3D preview of a weapon's inspect window.",
       "translation_display_name": "장비 조작 패널 표시",
-      "translation_description": "무기 검사 창의 3D 미리보기에 전술 장비 전환 버튼을 표시합니다.",
+      "translation_description": "무기 및 헬멧의 검사 창 3D 미리보기에 전술 장비 전환 버튼을 표시합니다.",
       "values": []
     },
     {
       "section": "Debug",
-      "key": "Log device modes",
-      "source_display_name": "Log device modes",
-      "source_description": "Log the parts found in each device mode the first time a device type shows up in the wheel (to check modded devices).",
-      "translation_display_name": "장비 모드 로그 기록",
-      "translation_description": "장비 종류가 휠에 처음 나타날 때 각 작동 모드에서 감지된 구성 요소를 로그에 기록합니다(모드로 추가된 장비 확인용).",
+      "key": "Verbose logging",
+      "source_display_name": "Verbose logging",
+      "source_description": "Log details for bug reports: the parts found in each device mode the first time a device type shows up, and the state of every device and beam when the wheel opens or the lights change.",
+      "translation_display_name": "상세 로그 기록",
+      "translation_description": "버그 제보용 상세 정보를 기록합니다. 장비 종류가 처음 나타날 때 각 장비 모드에서 발견한 부품과, 휠을 열거나 조명 상태가 바뀔 때 모든 장비 및 광선의 상태를 로그로 남깁니다.",
+      "values": []
+    },
+    {
+      "section": "Debug",
+      "key": "Profiling",
+      "source_display_name": "Profiling",
+      "source_description": "Time the mod's work and log the averages every 10 seconds (ms per frame, ms per call, max). Adds a little overhead while on.",
+      "translation_display_name": "성능 측정",
+      "translation_description": "모드의 처리 시간을 측정하고 10초마다 평균값(프레임당 밀리초, 호출당 밀리초, 최댓값)을 로그에 기록합니다. 활성화하면 약간의 성능 부담이 발생합니다.",
       "values": []
     }
   ]

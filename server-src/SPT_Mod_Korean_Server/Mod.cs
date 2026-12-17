@@ -62,9 +62,12 @@ public sealed class Mod(ISptLogger<Mod> logger, TradersTable tradersTable) : IOn
 
 
             EnableServerMessageHooks(logger);
+            var hideoutLastStandNative = HideoutLastStandNativeLocales.Enable(
+                System.IO.Path.Combine(sptRoot, "BepInEx", "plugins", "SPT_Mod_Korean_Addon"));
+            logger.Info("Hideout Last Stand verified-version server locale hooks: " + hideoutLastStandNative + " installed (optional).");
             PitFireTeamMailHooks.Enable(translator, logger);
             IsbWebUiHooks.Enable(translator);
-            logger.Info("SPT Mod Korean Server 1.0.7 loaded" + (SPT.EditableTranslations.MinimalLog.HasWarnings ? " (with warnings)." : "."));
+            logger.Info("SPT Mod Korean Server 1.0.8 loaded" + (SPT.EditableTranslations.MinimalLog.HasWarnings ? " (with warnings)." : "."));
         }
         catch (Exception ex)
         {

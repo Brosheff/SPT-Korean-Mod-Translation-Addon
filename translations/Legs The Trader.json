@@ -1,0 +1,1452 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.house16.legs",
+  "mod_name": "Legs The Trader",
+  "mod_version": "3.0.1",
+  "channels": {
+    "locale": [
+      {
+        "key": "6748edbcb936f1098d4303e4 FullName",
+        "source": "Uknown",
+        "translation": "신원 미상",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748edbcb936f1098d4303e4 FirstName",
+        "source": "Legs",
+        "translation": "렉스",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748edbcb936f1098d4303e4 Nickname",
+        "source": "Legs",
+        "translation": "렉스",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748edbcb936f1098d4303e4 Location",
+        "source": "Legs' Shop",
+        "translation": "렉스의 상점",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748edbcb936f1098d4303e4 Description",
+        "source": "Welcome to Leg's",
+        "translation": "렉스의 상점에 오신 것을 환영합니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "69afb77d9bd526e56c0c34d7 Name",
+        "source": "Box of Custom Tools",
+        "translation": "주문 제작 공구 상자",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "69afb77d9bd526e56c0c34d7 ShortName",
+        "source": "Box of Custom Tools",
+        "translation": "공구 상자"
+      },
+      {
+        "key": "69afb77d9bd526e56c0c34d7 Description",
+        "source": "A hastily wrapped cardboard box. Supposedly there are tools in here.",
+        "translation": "급하게 포장한 판지 상자입니다. 안에 공구가 들어 있다고 합니다."
+      },
+      {
+        "key": "69c36c0a382b750bcdc01658 Name",
+        "source": "Soyuz-TM STM-9 Gen.2 9x19 carbine (Converted)",
+        "translation": "소유즈-TM STM-9 2세대 9x19 카빈 (개조형)"
+      },
+      {
+        "key": "69c36c0a382b750bcdc01658 ShortName",
+        "source": "STM-9 (Converted)",
+        "translation": "STM-9 (개조형)"
+      },
+      {
+        "key": "69c36c0a382b750bcdc01658 Description",
+        "source": "A PCC carbine with excellent performance already manufactured by Soyuz-TM Arms.  Accuracy, speed, comfort of recoil. Converted to handle full-auto and semi-auto.",
+        "translation": "소유즈-TM 암즈에서 제작한 고성능 권총탄 카빈(PCC)입니다. 정확도와 속도, 다루기 편한 반동이 특징입니다. 반자동과 완전자동 사격이 가능하도록 개조되었습니다."
+      },
+      {
+        "key": "6765d79148caecc924f38301 Name",
+        "source": "BEAR 5-Panel",
+        "translation": "BEAR 5패널 모자"
+      },
+      {
+        "key": "6765d79148caecc924f38301 ShortName",
+        "source": "BEAR Hat",
+        "translation": "BEAR 모자"
+      },
+      {
+        "key": "6765d79148caecc924f38301 Description",
+        "source": "5 Panel hat designed for BEAR PMCs",
+        "translation": "BEAR PMC를 위해 제작된 5패널 모자입니다."
+      },
+      {
+        "key": "679de71c3b47fe7f7537f7ff Name",
+        "source": "USEC 5-Panel",
+        "translation": "USEC 5패널 모자"
+      },
+      {
+        "key": "679de71c3b47fe7f7537f7ff ShortName",
+        "source": "USEC Hat",
+        "translation": "USEC 모자"
+      },
+      {
+        "key": "679de71c3b47fe7f7537f7ff Description",
+        "source": "5 Panel hat designed for USEC PMCs",
+        "translation": "USEC PMC를 위해 제작된 5패널 모자입니다."
+      },
+      {
+        "key": "679d31ae779c471efb063dba Name",
+        "source": "USEC Beanie",
+        "translation": "USEC 비니"
+      },
+      {
+        "key": "679d31ae779c471efb063dba ShortName",
+        "source": "USEC Beanie",
+        "translation": "USEC 비니"
+      },
+      {
+        "key": "679d31ae779c471efb063dba Description",
+        "source": "Beanie designed for USEC PMCs",
+        "translation": "USEC PMC를 위해 제작된 비니입니다."
+      },
+      {
+        "key": "67e343112c5ed0143e3c74eb Name",
+        "source": "BEAR Beanie",
+        "translation": "BEAR 비니"
+      },
+      {
+        "key": "67e343112c5ed0143e3c74eb ShortName",
+        "source": "BEAR Beanie",
+        "translation": "BEAR 비니"
+      },
+      {
+        "key": "67e343112c5ed0143e3c74eb Description",
+        "source": "Beanie designed for BEAR PMCs",
+        "translation": "BEAR PMC를 위해 제작된 비니입니다."
+      },
+      {
+        "key": "69adc1296e219c567098c450 Name",
+        "source": "Custom Remingtom 754",
+        "translation": "커스텀 레밍턴 M754"
+      },
+      {
+        "key": "69adc1296e219c567098c450 ShortName",
+        "source": "Remington M754",
+        "translation": "레밍턴 M754"
+      },
+      {
+        "key": "69adc1296e219c567098c450 Description",
+        "source": "Remington Model 700 Converted to 7.62x54. Apart of the Legs Custom Line.",
+        "translation": "레밍턴 모델 700을 7.62x54 탄약용으로 개조한 총기입니다. 렉스 커스텀 라인업의 일부입니다."
+      },
+      {
+        "key": "69adbff30148982604391644 Name",
+        "source": "M700 7.62x54 Magpul PMAG AC 10-round magazine",
+        "translation": "10발, 레밍턴 M700 맥풀 PMAG AC 7.62x54 탄창"
+      },
+      {
+        "key": "69adbff30148982604391644 ShortName",
+        "source": "7.62x54 PMAG 10R",
+        "translation": "7.62x54 PMAG 10발"
+      },
+      {
+        "key": "69adbff30148982604391644 Description",
+        "source": "M700 PMAG converted to hold 7.62x54 10 Round",
+        "translation": "레밍턴 M700용 PMAG 탄창을 7.62x54 탄약 10발이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69aee367532796ab9d09a515 Name",
+        "source": "M700 7.62x54 Magpul PMAG AC 5-round magazine",
+        "translation": "5발, 레밍턴 M700 맥풀 PMAG AC 7.62x54 탄창"
+      },
+      {
+        "key": "69aee367532796ab9d09a515 ShortName",
+        "source": "7.62x54 PMAG 5R",
+        "translation": "7.62x54 PMAG 5발"
+      },
+      {
+        "key": "69aee367532796ab9d09a515 Description",
+        "source": "M700 PMAG converted to hold 7.62x54 5-Round",
+        "translation": "레밍턴 M700용 PMAG 탄창을 7.62x54 탄약 5발이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69aee35ebcf6a0662846e1f3 Name",
+        "source": "M700 7.62x54 MDT AICS 12-round magazine",
+        "translation": "12발, 레밍턴 M700 MDT AICS 7.62x54 탄창"
+      },
+      {
+        "key": "69aee35ebcf6a0662846e1f3 ShortName",
+        "source": "7.62x54 MDT 12R",
+        "translation": "7.62x54 MDT 12발"
+      },
+      {
+        "key": "69aee35ebcf6a0662846e1f3 Description",
+        "source": "M700 MDT converted to hold 7.62x54 12-Round",
+        "translation": "레밍턴 M700용 MDT 탄창을 7.62x54 탄약 12발이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69aee35754f2cdb75b365aec Name",
+        "source": "M700 7.62x54 ProMag AA-70 10-round magazine",
+        "translation": "10발, 레밍턴 M700 ProMag AA-70 7.62x54 탄창"
+      },
+      {
+        "key": "69aee35754f2cdb75b365aec ShortName",
+        "source": "7.62x54 Pro 10R",
+        "translation": "7.62x54 Pro 10발"
+      },
+      {
+        "key": "69aee35754f2cdb75b365aec Description",
+        "source": "M700 ProMag AA-70 converted to hold 7.62x54 10-Round",
+        "translation": "레밍턴 M700용 ProMag AA-70 탄창을 7.62x54 탄약 10발이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69aee32cfb18ae06de5ba7ff Name",
+        "source": "M700 7.62x54 ProMag AA-70 20-round magazine",
+        "translation": "20발, 레밍턴 M700 ProMag AA-70 7.62x54 탄창"
+      },
+      {
+        "key": "69aee32cfb18ae06de5ba7ff ShortName",
+        "source": "7.62x54 Pro 20R",
+        "translation": "7.62x54 Pro 20발"
+      },
+      {
+        "key": "69aee32cfb18ae06de5ba7ff Description",
+        "source": "A Remington M700 sniper rifle magazine by ProMag, for the Archangel M700 stock. It accepts 7.62x54 cartridges and has a 20-round capacity.",
+        "translation": "ProMag에서 제작한 레밍턴 M700 저격소총용 탄창으로, 아크엔젤 M700 개머리판에 맞게 제작되었습니다. 7.62x54 탄약 20발을 장전할 수 있습니다."
+      },
+      {
+        "key": "69aee32208d51ae544512183 Name",
+        "source": "M700 7.62x54 Wyatt's Outdoor 10-round magazine",
+        "translation": "10발, 레밍턴 M700 와이어츠 아웃도어 7.62x54 탄창"
+      },
+      {
+        "key": "69aee32208d51ae544512183 ShortName",
+        "source": "7.62x54 Wyatt's 10R",
+        "translation": "7.62x54 Wyatt's 10발"
+      },
+      {
+        "key": "69aee32208d51ae544512183 Description",
+        "source": "A Remington M700 sniper rifle 10-round magazine by Wyatt's Outdoor, for 7.62x54 cartridges.",
+        "translation": "와이어츠 아웃도어에서 제작한 레밍턴 M700 저격소총용 10발들이 탄창으로, 7.62x54 탄약을 사용합니다."
+      },
+      {
+        "key": "69aee319e0208aa69fae51d0 Name",
+        "source": "M700 7.62x54 Wyatt's Outdoor 5-round magazine",
+        "translation": "5발, 레밍턴 M700 와이어츠 아웃도어 7.62x54 탄창"
+      },
+      {
+        "key": "69aee319e0208aa69fae51d0 ShortName",
+        "source": "7.62x54 Wyatt's 5R",
+        "translation": "7.62x54 Wyatt's 5발"
+      },
+      {
+        "key": "69aee319e0208aa69fae51d0 Description",
+        "source": "A Remington M700 sniper rifle 5-round magazine by Wyatt's Outdoor, for 7.62x54 cartridges.",
+        "translation": "와이어츠 아웃도어에서 제작한 레밍턴 M700 저격소총용 5발들이 탄창으로, 7.62x54 탄약을 사용합니다."
+      },
+      {
+        "key": "69aee31070b65513cd5325a2 Name",
+        "source": "M700 7.62x54 AI AICS 5-round magazine",
+        "translation": "5발, 레밍턴 M700 어큐러시 인터내셔널 AICS 7.62x54 탄창"
+      },
+      {
+        "key": "69aee31070b65513cd5325a2 ShortName",
+        "source": "7.62x54 AICS 5R",
+        "translation": "7.62x54 AICS 5발"
+      },
+      {
+        "key": "69aee31070b65513cd5325a2 Description",
+        "source": "A 5-round Remington M700 sniper rifle magazine by Accuracy International, for 7.62x54 cartridges.",
+        "translation": "어큐러시 인터내셔널에서 제작한 레밍턴 M700 저격소총용 5발들이 탄창으로, 7.62x54 탄약을 사용합니다."
+      },
+      {
+        "key": "69aee2f2a14a92e1ce7f8176 Name",
+        "source": "M700 7.62x54 AI AICS 10-round magazine",
+        "translation": "10발, 레밍턴 M700 어큐러시 인터내셔널 AICS 7.62x54 탄창"
+      },
+      {
+        "key": "69aee2f2a14a92e1ce7f8176 ShortName",
+        "source": "7.62x54 AICS 10R",
+        "translation": "7.62x54 AICS 10발"
+      },
+      {
+        "key": "69aee2f2a14a92e1ce7f8176 Description",
+        "source": "A 10-round Remington M700 sniper rifle magazine by Accuracy International, for 7.62x54 cartridges.",
+        "translation": "어큐러시 인터내셔널에서 제작한 레밍턴 M700 저격소총용 10발들이 탄창으로, 7.62x54 탄약을 사용합니다."
+      },
+      {
+        "key": "69aee736a0c4af2d48adaf61 Name",
+        "source": "M700 7.62x51 26 inch stainless steel barrel",
+        "translation": "레밍턴 M700 7.62x51 26인치 스테인리스강 총열"
+      },
+      {
+        "key": "69aee736a0c4af2d48adaf61 ShortName",
+        "source": "M700 Steel 26 Inch",
+        "translation": "M700 강철 26인치"
+      },
+      {
+        "key": "69aee736a0c4af2d48adaf61 Description",
+        "source": "A 26 inch (660mm) stainless steel barrel for Remington Model 700 sniper rifle chambered in 7.62x54 ammo.",
+        "translation": "7.62x54 탄약을 사용하는 레밍턴 모델 700 저격소총용 26인치(660mm) 스테인리스강 총열입니다."
+      },
+      {
+        "key": "69aee72cdb7a6bfc0f33df13 Name",
+        "source": "M700 7.62x54 20 inch threaded barrel",
+        "translation": "레밍턴 M700 7.62x54 20인치 나사산 총열"
+      },
+      {
+        "key": "69aee72cdb7a6bfc0f33df13 ShortName",
+        "source": "M700 26 Inch Threaded",
+        "translation": "M700 나사산 26인치"
+      },
+      {
+        "key": "69aee72cdb7a6bfc0f33df13 Description",
+        "source": "A 20 inch (508mm) threaded barrel for Remington Model 700 sniper rifle chambered in 7.62x54 ammo.",
+        "translation": "7.62x54 탄약을 사용하는 레밍턴 모델 700 저격소총용 20인치(508mm) 나사산 총열입니다."
+      },
+      {
+        "key": "69aee71dc974ebdbb08bb852 Name",
+        "source": "M700 7.62x54 26 inch barrel",
+        "translation": "레밍턴 M700 7.62x54 26인치 총열"
+      },
+      {
+        "key": "69aee71dc974ebdbb08bb852 ShortName",
+        "source": "M700 26 Inch",
+        "translation": "M700 26인치"
+      },
+      {
+        "key": "69aee71dc974ebdbb08bb852 Description",
+        "source": "A 26 inch (660mm) barrel for the Remington Model 700 sniper rifle chambered in 7.62x54 ammo.",
+        "translation": "7.62x54 탄약을 사용하는 레밍턴 모델 700 저격소총용 26인치(660mm) 총열입니다."
+      },
+      {
+        "key": "69aee706f98823d5d9e77510 Name",
+        "source": "M700 7.62x51 20 inch stainless steel threaded barrel",
+        "translation": "레밍턴 M700 7.62x51 20인치 스테인리스강 나사산 총열"
+      },
+      {
+        "key": "69aee706f98823d5d9e77510 ShortName",
+        "source": "M700 Steel 20 Inch",
+        "translation": "M700 강철 20인치"
+      },
+      {
+        "key": "69aee706f98823d5d9e77510 Description",
+        "source": "A 20 inch (508mm) stainless steel threaded barrel for the Remington Model 700 sniper rifle chambered in 7.62x54 ammo.",
+        "translation": "7.62x54 탄약을 사용하는 레밍턴 모델 700 저격소총용 20인치(508mm) 스테인리스강 나사산 총열입니다."
+      },
+      {
+        "key": "694335c757b4898c5ea65ce0 Name",
+        "source": "M4A1 Custom 9x39",
+        "translation": "커스텀 M4A1 9x39"
+      },
+      {
+        "key": "694335c757b4898c5ea65ce0 ShortName",
+        "source": "M4A1 C9",
+        "translation": "M4A1 C9"
+      },
+      {
+        "key": "694335c757b4898c5ea65ce0 Description",
+        "source": "9x39 chamber and refitted M4A1 put together by Legs. ",
+        "translation": "렉스가 9x39 탄약용 약실과 개조 부품을 사용해 조립한 M4A1입니다."
+      },
+      {
+        "key": "6943620e3db1f3f9f5893884 Name",
+        "source": "AR-15 Noveske Gen.3 9x39 upper receiver",
+        "translation": "AR-15 노베스키 3세대 9x39 상부 총몸"
+      },
+      {
+        "key": "6943620e3db1f3f9f5893884 ShortName",
+        "source": "Gen.3 C9",
+        "translation": "3세대 C9"
+      },
+      {
+        "key": "6943620e3db1f3f9f5893884 Description",
+        "source": "Upper Reciever for Legs' custom made 9x39 M4.",
+        "translation": "렉스가 주문 제작한 9x39 M4용 상부 총몸입니다."
+      },
+      {
+        "key": "694365bdf3fb0496b90091f5 Name",
+        "source": "M4A1 C9 10.3' Barrel",
+        "translation": "M4A1 C9 10.3' 총열"
+      },
+      {
+        "key": "694365bdf3fb0496b90091f5 ShortName",
+        "source": "C9 10.3",
+        "translation": "C9 10.3"
+      },
+      {
+        "key": "694365bdf3fb0496b90091f5 Description",
+        "source": "Barrel for the custom made M4A1 C9 from Legs.",
+        "translation": "렉스가 주문 제작한 M4A1 C9용 총열입니다."
+      },
+      {
+        "key": "69436a98627437674fea7173 Name",
+        "source": "M4A1 C9 10.3' Barrel",
+        "translation": "M4A1 C9 10.3' 총열"
+      },
+      {
+        "key": "69436a98627437674fea7173 ShortName",
+        "source": "C9 10.3",
+        "translation": "C9 10.3"
+      },
+      {
+        "key": "69436a98627437674fea7173 Description",
+        "source": "Barrel for the custom made M4A1 C9 from Legs.",
+        "translation": "렉스가 주문 제작한 M4A1 C9용 총열입니다."
+      },
+      {
+        "key": "69485dd1d0f1bdfb9a031113 Name",
+        "source": "M4C9 9x39 PMag Conversion (FDE)",
+        "translation": "M4C9 9x39 PMAG 개조 탄창 (사막색)"
+      },
+      {
+        "key": "69485dd1d0f1bdfb9a031113 ShortName",
+        "source": "9x39 PMag",
+        "translation": "9x39 PMAG"
+      },
+      {
+        "key": "69485dd1d0f1bdfb9a031113 Description",
+        "source": "A converted 5.56 PMag to hold 9x39 rounds",
+        "translation": "5.56 탄약용 PMAG 탄창을 9x39 탄약이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69adbb3795ba8ac7c3814893 Name",
+        "source": "M4C9 9x39 PMag Conversion (Black)",
+        "translation": "M4C9 9x39 PMAG 개조 탄창 (검은색)"
+      },
+      {
+        "key": "69adbb3795ba8ac7c3814893 ShortName",
+        "source": "9x39 PMag",
+        "translation": "9x39 PMAG"
+      },
+      {
+        "key": "69adbb3795ba8ac7c3814893 Description",
+        "source": "A converted 5.56 PMag to hold 9x39 rounds",
+        "translation": "5.56 탄약용 PMAG 탄창을 9x39 탄약이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69b2ed5bb047b24ba00cede2 Name",
+        "source": "AR-15 9x39 HK PM Gen.2 STANAG 30-round magazine",
+        "translation": "30발, AR-15 HK PM 2세대 STANAG 9x39 탄창"
+      },
+      {
+        "key": "69b2ed5bb047b24ba00cede2 ShortName",
+        "source": "9x39 HK Gen.2",
+        "translation": "9x39 HK 2세대"
+      },
+      {
+        "key": "69b2ed5bb047b24ba00cede2 Description",
+        "source": "A converted 5.56 HK Gen.2 Magazine to hold 9x39 rounds",
+        "translation": "5.56 탄약용 HK 2세대 탄창을 9x39 탄약이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69b2ee46777f25ea2d45101a Name",
+        "source": "AR-15 9x39 HK 30 STANAG polymer 30-round magazine",
+        "translation": "30발, AR-15 HK 30 STANAG 폴리머 9x39 탄창"
+      },
+      {
+        "key": "69b2ee46777f25ea2d45101a ShortName",
+        "source": "9x39 HK 30",
+        "translation": "9x39 HK 30"
+      },
+      {
+        "key": "69b2ee46777f25ea2d45101a Description",
+        "source": "A converted 5.56 HK 30 Magazine to hold 9x39 rounds",
+        "translation": "5.56 탄약용 HK 30 탄창을 9x39 탄약이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69b2ee4c3280c9b6e2789ff0 Name",
+        "source": "AR-15 9x39 Magpul PMAG D-60 STANAG 60-round magazine",
+        "translation": "60발, AR-15 맥풀 PMAG D-60 STANAG 9x39 드럼 탄창"
+      },
+      {
+        "key": "69b2ee4c3280c9b6e2789ff0 ShortName",
+        "source": "9x39 PMAG D-60",
+        "translation": "9x39 PMAG D-60"
+      },
+      {
+        "key": "69b2ee4c3280c9b6e2789ff0 Description",
+        "source": "A converted 5.56 PMAG D-60 Magazine to hold 9x39 rounds",
+        "translation": "5.56 탄약용 PMAG D-60 탄창을 9x39 탄약이 들어가도록 개조했습니다."
+      },
+      {
+        "key": "69b2eeb01faf8bca7b634497 Name",
+        "source": "AR-15 9x39 Magpul PMAG 30 GEN M3 STANAG 30-round magazine",
+        "translation": "30발, AR-15 맥풀 PMAG 30 GEN M3 STANAG 9x39 탄창"
+      },
+      {
+        "key": "69b2eeb01faf8bca7b634497 ShortName",
+        "source": "9x39 GEN M3",
+        "translation": "9x39 GEN M3"
+      },
+      {
+        "key": "69b2eeb01faf8bca7b634497 Description",
+        "source": "A converted 9x39 GEN M3 Magazine to hold 9x39 rounds",
+        "translation": "9x39 탄약용 GEN M3 탄창으로 개조했습니다."
+      },
+      {
+        "key": "69b2eec179172349e4fbfee1 Name",
+        "source": "AR-15 9x39 Magpul PMAG 30 GEN M3 STANAG 30-round magazine (FDE)",
+        "translation": "30발, AR-15 맥풀 PMAG 30 GEN M3 STANAG 9x39 탄창 (사막색)"
+      },
+      {
+        "key": "69b2eec179172349e4fbfee1 ShortName",
+        "source": "9x39 GEN M3(FDE)",
+        "translation": "9x39 GEN M3(FDE)"
+      },
+      {
+        "key": "69b2eec179172349e4fbfee1 Description",
+        "source": "A converted 9x39 GEN M3 Magazine to hold 9x39 rounds",
+        "translation": "9x39 탄약용 GEN M3 탄창으로 개조했습니다."
+      },
+      {
+        "key": "69b2f21c043c2dd95a6a1e34 Name",
+        "source": "AR-15 9x39 Beta C-Mag 100-round drum magazine",
+        "translation": "100발, AR-15 베타 C-Mag 9x39 드럼 탄창"
+      },
+      {
+        "key": "69b2f21c043c2dd95a6a1e34 ShortName",
+        "source": "9x39 Beta C-Mag",
+        "translation": "9x39 베타 C-Mag"
+      },
+      {
+        "key": "69b2f21c043c2dd95a6a1e34 Description",
+        "source": "A converted 9x39 Beta C-Mag Magazine to hold 9x39 rounds",
+        "translation": "9x39 탄약용 베타 C-Mag 탄창으로 개조했습니다."
+      },
+      {
+        "key": "69aef128af73d73b4e0ce546 Name",
+        "source": "Springfield Armory M14 7.62x51 rifle",
+        "translation": "스프링필드 아머리 M14 7.62x51 소총"
+      },
+      {
+        "key": "69aef128af73d73b4e0ce546 ShortName",
+        "source": "Springfield M14",
+        "translation": "스프링필드 M14"
+      },
+      {
+        "key": "69aef128af73d73b4e0ce546 Description",
+        "source": "The Springfield Armory M14 rifle is a gas-operated, 7.62×51mm NATO battle rifle adopted by the U.S. military in 1959, featuring select-fire capability (semi-automatic and full-automatic)",
+        "translation": "스프링필드 아머리 M14는 미군이 1959년에 채택한 가스 작동식 7.62x51mm NATO 전투소총으로, 반자동과 완전자동 사격을 선택할 수 있습니다."
+      },
+      {
+        "key": "6748e2752d7d27e8ae8a2835 name",
+        "source": "A Friend in Need",
+        "translation": "어려울 때 찾는 친구",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e2752d7d27e8ae8a2835 description",
+        "source": "Not many people here understand what a weapon actually is. You seem to. There's a man I trust who gets receivers and bare Kalashnikovs at a fair price. He doesn't like new faces. Prove yourself to me first, then we'll talk about him.",
+        "translation": "이곳에서 무기가 뭔지 제대로 아는 사람은 많지 않네. 자네는 좀 아는 것 같군. 내가 신뢰하는 사람이 하나 있어. 총몸과 조립 전 상태의 칼라시니코프를 합리적인 가격에 구해 주는 친구지. 다만 낯선 사람은 경계하는 편이야. 먼저 내게 실력을 증명해 보게. 그러면 그 사람 얘기를 해 주지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "69431a6e8ad919f4f85f31f5",
+        "source": "Find any Reflex Sight in raid",
+        "translation": "레이드에서 반사식 조준경 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748f0e9cc47abadc14da6d7",
+        "source": "Hand over the Reflex Sights",
+        "translation": "반사식 조준경 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e308545e854bf440430a name",
+        "source": "Introductions",
+        "translation": "첫인사",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e308545e854bf440430a description",
+        "source": "My good friend Mechanic tells me you're a fan of building weapons from the ground up. Welcome to your new home... Although, I'm going to need you to make it worth my time.",
+        "translation": "내 오랜 친구 메카닉이 그러더군. 넌 무기를 처음부터 조립하는 걸 좋아한다며? 이제 여길 새 집처럼 생각해도 좋아... 물론 내 시간을 들일 만한 사람이라는 건 먼저 증명해야겠지만.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6748f3ef4ad18386fc7e4454",
+        "source": "Find any 5.45 AK Variant in raid",
+        "translation": "레이드에서 5.45mm AK 계열 무기 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748f3ff7865e5842925387d",
+        "source": "Hand over the 5.45 AK Variant",
+        "translation": "5.45mm AK 계열 무기 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e4099cc895476789af9d name",
+        "source": "Hooligan Hunt",
+        "translation": "불량배 사냥",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e4099cc895476789af9d description",
+        "source": "Have you seen what the natives of Tarkov are up to? All they do is loot and scavenge, no respect for their old homes. I'm too old to deal with these 'Hooligans'. They continue to ravage any good spots that have a moment of peace left. Considering you brought me those AKs, I think it's high time that these hooligans find out what it means to be a real shooter... and I think you're the one who can get it done. I dont care where you find them. End them.",
+        "translation": "타르코프 토박이들이 요즘 무슨 짓을 하고 다니는지 봤어? 약탈하고 폐품이나 주워 모으면서, 제 집이었던 곳조차 존중하지 않아. 난 이제 늙어서 그런 '불량배'들을 직접 상대하기도 힘들어. 얼마 남지 않은 평온한 곳까지 모조리 망쳐 놓고 있지. 네가 AK들을 가져다준 걸 보니, 이제 그 녀석들에게 진짜 사수가 뭔지 알려줄 때가 된 것 같아. 넌 충분히 해낼 수 있겠지. 어디서 찾아내든 상관없어. 끝장내.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6748f668d8d6d3647eae9c7e",
+        "source": "Eliminate Hooligans",
+        "translation": "불량배 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e43a78404d245ab7890d name",
+        "source": "NATO 'Relations' ",
+        "translation": "NATO와의 '관계'",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e43a78404d245ab7890d description",
+        "source": "Remember when I said I might have some better stock? Now's the time to get me the goods. I need 3 AR platforms. 2 ADARs and 1 M4A1. With these, I can start recieving a steady supply.",
+        "translation": "전에 더 좋은 물건을 구할 수 있을지도 모른다고 했던 거 기억하지? 이제 그 물건을 확보할 차례야. AR 계열 총기 3정이 필요해. ADAR 2정과 M4A1 1정이지. 이 정도면 안정적인 공급선을 열 수 있어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674901d43ff0312883cf5f21",
+        "source": "Find any ADAR in raid",
+        "translation": "레이드에서 ADAR 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674901e604b7e2e9fe67411b",
+        "source": "Hand over the ADARs",
+        "translation": "ADAR 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674901f13456afba3c2e10a1",
+        "source": "Find any M4A1 in raid",
+        "translation": "레이드에서 M4A1 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674901fe0894c4450c3350c1",
+        "source": "Hand over the M4A1",
+        "translation": "M4A1 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e4de7fd8c00be6d01f60 name",
+        "source": "Need a Favor",
+        "translation": "부탁 하나만 들어줘",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e4de7fd8c00be6d01f60 description",
+        "source": "Look, I know you're an ex-PMC and all... and probably have some friends out there... but I have a guy that says he can get us some serious hardware. Do this, and he says he will see about getting us a hook-up.",
+        "translation": "봐, 네가 전직 PMC라는 건 알아... 아직 밖에 아는 사람들도 좀 있겠지. 나한테 제대로 된 무기를 구해 줄 수 있다는 사람이 있어. 이번 일을 해 주면 우리 쪽에도 물건을 대 줄 수 있을지 알아보겠다고 하더군.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674902b263d422ae62b5c50b",
+        "source": "Eliminate PMCs",
+        "translation": "PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e51ee59e81a06d7ce8f5 name",
+        "source": "Advantage of Range",
+        "translation": "거리의 이점",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e51ee59e81a06d7ce8f5 description",
+        "source": "I just got this sample of DMR product, wanna try it out? If it's good then let's get a connection going with this ex-RUAF. Says there's more where this comes from, but you can never be too safe out here. Go test the accuracy of these and let me know if they're the real deal.",
+        "translation": "DMR 시제품이 들어왔는데, 한번 시험해 볼래? 쓸 만하면 전직 RUAF 출신인 공급자와 거래를 시작할 생각이야. 같은 물건을 더 구해 줄 수 있다는데, 이 동네에선 신중해서 나쁠 게 없잖아. 명중률을 시험해 보고 정말 믿을 만한 물건인지 알려줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674903393eca038ab46b3a6d",
+        "source": "Eliminate PMCs with a headshot using a DMR ",
+        "translation": "DMR로 PMC의 머리를 맞혀 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e5a6640d73144a146840 name",
+        "source": "Hooligan Hunt - Part 2",
+        "translation": "불량배 사냥 - 2부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e5a6640d73144a146840 description",
+        "source": "Those pesky hooligans are back and it seems they are angry about those you put 5 feet under. They are threatening to take me out. Do your thing, as always, there is 5k a pop in it for you.",
+        "translation": "그 성가신 불량배들이 돌아왔어. 네가 동료들을 죽여 버린 게 꽤나 화가 났나 봐. 이번엔 날 죽이겠다고 협박하고 있어. 늘 하던 대로 처리해 줘. 한 명당 5천씩 쳐줄게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674907936bb104ed09f214e2",
+        "source": "Kill more Hooligans",
+        "translation": "불량배 추가 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e5c71faa1a042ede7d7f name",
+        "source": "Apex Predator - Part 1",
+        "translation": "최상위 포식자 - 1부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e5c71faa1a042ede7d7f description",
+        "source": "I just got word that one of the 'Big Boys' is looking for you. I guess they weren't too happy about how many you put into the dirt for me. I got some info that says he hasn't started the hunt yet. He was a crooked cop before the contract wars and is the brother of Kaban, I am sure you have heard that name at least.  Word of advice: become the predator first. Good luck. Kollontay wont be alone. I would expect to encounter some others from his time with the force. He's not just gonna roll over.\n\n We will deal with his tub of a brother later.",
+        "translation": "거물 중 하나가 널 찾고 있다는 소식이 들어왔어. 네가 내 부탁으로 그렇게 많은 놈을 묻어 버렸으니 마음에 들 리가 없겠지. 아직 사냥을 시작하진 않았다는 정보도 있어. 그놈은 계약 전쟁 전엔 부패한 경찰이었고, 카반의 형제야. 그 이름 정도는 들어봤겠지. 충고 하나 하지. 놈이 널 노리기 전에 네가 먼저 사냥꾼이 돼. 행운을 빌어. 콜론타이는 혼자 오지 않을 거야. 경찰 시절의 동료들도 데리고 나타날 수 있어. 순순히 당할 놈이 아니거든.\n\n카반이라는 그 뚱보 형제는 나중에 처리하자.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674908cd1a7e37831e2a0eef",
+        "source": "Eliminate Kollontay",
+        "translation": "콜론타이 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e688989e6e1fc75b2358 name",
+        "source": "Pistol Whip",
+        "translation": "권총으로 제압",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e688989e6e1fc75b2358 description",
+        "source": "My guy is back, the one with the PMC problem. This time he's offering Glock 17s, and he wants you to clean up a few more of his problems with one. Pistols only, shooter... Time to get up close and personal.",
+        "translation": "PMC 때문에 골치를 앓던 그 거래처 사람이 다시 찾아왔어. 이번엔 글록 17을 제공하겠대. 대신 그 권총으로 자기 골칫거리들을 좀 더 처리해 달라더군. 권총만 써야 해, 사수 양반... 이번엔 가까이 붙어서 해결할 차례야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6749092552684959ab9a7f49",
+        "source": "Eliminate PMCs using a pistol",
+        "translation": "권총으로 PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e6fe981371e7990fa7e9 name",
+        "source": "I'm Hungry",
+        "translation": "배가 고파",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e6fe981371e7990fa7e9 description",
+        "source": "Look, this request is gonna sound ridiculous, I need some instant noodles. After hearing that we've got some notoriety in the area, I wanna have a go-bag prepared just in case. I could really use some food that I can store for a while. I'll make it worth your while... trust me.",
+        "translation": "우스운 부탁처럼 들리겠지만, 인스턴트 라면이 좀 필요해. 우리 이름이 이 근방에 알려지기 시작했다니, 만일의 사태에 대비해서 비상 가방 하나 챙겨 두려고 해. 오래 보관할 수 있는 음식이 꼭 필요하거든. 수고한 만큼 보상해 줄게... 날 믿어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674909e1c7ba178e7a06d644",
+        "source": "Hand over found in raid noodles",
+        "translation": "레이드에서 발견한 인스턴트 라면 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e71f86fcde52d4f4b975 name",
+        "source": "Apex Predator - Part 2",
+        "translation": "최상위 포식자 - 2부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e71f86fcde52d4f4b975 description",
+        "source": "I got to thinking, if we're gonna keep growing my stock and business, I need to make sure that I can prove to the remaining people in Tarkov not to fuck with me. Since you already took care of Kollontay, I think I might as well hire you to take out some more of the big fish. Start with this guy... word on the street is, he goes by 'Killa'. I wont lie, the reward's not as great. I'm giving most of it up front with this kitted Mutant. I had Mechanic put it together. Happy Hunting!",
+        "translation": "생각해 봤는데, 재고와 사업을 계속 키우려면 타르코프에 남은 놈들에게 나를 함부로 건드리면 안 된다는 걸 보여줘야겠어. 이미 콜론타이를 처리했으니, 이번엔 거물 몇 놈을 더 없애 달라고 널 고용해야겠군. 우선 이 녀석부터야... 소문엔 킬라라고 불린다더라. 솔직히 이번 보상은 그리 후하지 않아. 대신 메카닉이 조립해 준 개조형 뮤턴트로 보상의 대부분을 선불로 주지. 사냥 잘하고 와!",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67490a46d1e14b5337f895eb",
+        "source": "Eliminate Killa",
+        "translation": "킬라 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e76bb7d0b1d564dec453 name",
+        "source": "Advantage of Range - Part 3",
+        "translation": "거리의 이점 - 3부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e76bb7d0b1d564dec453 description",
+        "source": "Looks like our hard work is starting to pay off. Next sample product came in for the DMRs. Here are two RSASS, fully built up. Test them out and get back to me.",
+        "translation": "그동안 고생한 보람이 슬슬 나타나는군. DMR 다음 시제품이 들어왔어. 부품까지 다 갖춰 조립한 RSASS 두 정이야. 시험해 보고 결과를 알려줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67490b8dfbcb49576320627c",
+        "source": "Eliminate PMCs with a headshot using a DMR",
+        "translation": "DMR로 PMC의 머리를 맞혀 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e81a750b046074c19db2 name",
+        "source": "Apex Predator - Part 3",
+        "translation": "최상위 포식자 - 3부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e81a750b046074c19db2 description",
+        "source": "Next on the list is Killa's brother, the psycho goes by Tagilla. He is obsessed with smashing people with a sledgehammer so watch your corners. The guy hangs around in Factory so I thought a KS-23 might do the trick. Good luck.",
+        "translation": "다음 표적은 킬라의 형제, 타길라라는 미친놈이야. 대형 망치로 사람을 때려 부수는 데 미쳐 있으니 모퉁이를 조심해. 주로 팩토리를 돌아다니는 놈이라 KS-23이 제격일 것 같더군. 행운을 빌어.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67490d1ddf1f210e8cc80f80",
+        "source": "Eliminate Tagilla",
+        "translation": "타길라 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e84fe433578fa9141589 name",
+        "source": "Apex Predator - Part 4",
+        "translation": "최상위 포식자 - 4부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e84fe433578fa9141589 description",
+        "source": "My final contact got back to me. He says there are two more targets standing between us and the best gear in Tarkov. First up is Kaban... yes, Kollontay's tub of a brother. Told you we'd deal with him later. He's holed up in that big car dealership on Streets and has turned it into his own little fortress. Word of advice: don't go in light. He's got an army in there. Good luck, You are going to need it.",
+        "translation": "마지막 거래처에서 연락이 왔어. 타르코프 최고의 장비를 손에 넣으려면 표적 두 명만 더 처리하면 된대. 첫 번째는 카반이야... 그래, 콜론타이의 그 뚱보 형제. 나중에 처리하겠다고 했지? 스트리트의 큰 자동차 판매점에 틀어박혀서 자기만의 요새로 만들어 놨다더군. 충고하자면, 가볍게 무장하고 들어가진 마. 그 안엔 부하들이 군대처럼 깔려 있어. 행운을 빌어. 이번엔 정말 필요할 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6749111ed2a07554ab825ad4",
+        "source": "Eliminate Kaban",
+        "translation": "카반 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e86e821649b1b21185fc name",
+        "source": "Apex Predator - Part 5",
+        "translation": "최상위 포식자 - 5부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e86e821649b1b21185fc description",
+        "source": "This is it, shooter... the last target. My contact says once this is done, we'll have access to the best of the best platforms available. But he's saving the hardest for last. They go by the Goon Squad: Knight, Big Pipe and Birdeye. Three men, and they don't stay in one place long, so you'll have to track them down. Word of advice: they hunt as a pack, and they're good at it. Remember what I told you before Kollontay? Become the predator first. Show them who the real Apex Predator is.",
+        "translation": "드디어 마지막이야, 사수 양반... 마지막 표적이지. 거래처 말로는 이번 일만 끝내면 최고급 무기 플랫폼을 마음껏 구할 수 있대. 하지만 가장 어려운 상대를 끝까지 남겨 뒀어. 군즈라고 불리는 세 명이야. 나이트, 빅 파이프, 버드아이. 한곳에 오래 머무르지 않는 놈들이니 직접 추적해야 할 거야. 충고하자면, 놈들은 무리 지어 사냥하고 그 솜씨도 대단해. 콜론타이를 상대하기 전에 내가 뭐라고 했지? 먼저 포식자가 되라고 했잖아. 누가 진짜 최상위 포식자인지 보여줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67491161596286bac868158e",
+        "source": "Eliminate Knight",
+        "translation": "나이트 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674911a7e7fa2956cf933c0b",
+        "source": "Eliminate Big Pipe",
+        "translation": "빅 파이프 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674911d28942a60c9472e642",
+        "source": "Eliminate Bird Eye",
+        "translation": "버드아이 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e89231391d3e98740c4c name",
+        "source": "Pistol Whip - Part 2",
+        "translation": "권총으로 제압 - 2부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e89231391d3e98740c4c description",
+        "source": "Remember those Glock 17s? My guy has something better now... Glock 18Cs. All it takes is a few more PMCs, pistols only. You know the drill, shooter.",
+        "translation": "전에 쓰던 글록 17 기억나? 내 거래처가 이제 더 좋은 물건을 구했어... 글록 18C지. PMC 몇 놈만 더 처리하면 돼. 권총만 사용해야 하고. 어떻게 하는지는 알지, 사수 양반.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6749129835bdc34fe736ebb9",
+        "source": "Eliminate PMCs with headshot using a pistol",
+        "translation": "권총으로 PMC의 머리를 맞혀 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e8ca5974253b756ff1cd name",
+        "source": "Dialed In",
+        "translation": "정밀 조준",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e8ca5974253b756ff1cd description",
+        "source": "I can't help but notice I'm missing some moddable bolt actions. Let's show my connections we can put them to good use. There's something nice about sitting in the trees and taking aim... don't you think?",
+        "translation": "생각해 보니 내 재고에 개조할 만한 볼트액션 소총이 좀 부족하더군. 우리에게도 그런 총을 잘 다룰 수 있다는 걸 거래처 사람들에게 보여주자고. 나무 사이에 자리를 잡고 목표를 조준하는 건 묘한 매력이 있잖아... 안 그래?",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674912ffc6e92a5e3296cb27",
+        "source": "Eliminate any target using a bolt action rifle over 100m",
+        "translation": "100m가 넘는 거리에서 볼트액션 소총으로 아무 대상이나 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e8e54424d92460db6840 name",
+        "source": "Dialed In - Part 2",
+        "translation": "정밀 조준 - 2부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e8e54424d92460db6840 description",
+        "source": "Looks like they're still not convinced you're one of the best shooters around. Let's push the distance to 150 meters this time. Bolt actions only.",
+        "translation": "그쪽은 아직도 네가 이 근방 최고의 사수 중 하나라는 걸 못 믿는 모양이야. 이번에는 거리를 150m까지 늘려 보자고. 볼트액션 소총만 사용해야 해.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674913ebd31302d105562f00",
+        "source": "Eliminate any target using a bolt action rifle over 150m",
+        "translation": "150m가 넘는 거리에서 볼트액션 소총으로 아무 대상이나 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e8f52e5d55a4e3e16a04 name",
+        "source": "Dialed In - Part 3",
+        "translation": "정밀 조준 - 3부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e8f52e5d55a4e3e16a04 description",
+        "source": "Alright, fuck these guys. I've given them everything they asked for, and they're still not convinced. I'm tired of their bullshit. So let's do something they could never pull off themselves... once they see that, they'll be begging to do business with us.",
+        "translation": "좋아, 그 빌어먹을 자식들은 이제 됐어. 요구하는 건 전부 들어줬는데도 아직 못 믿겠다잖아. 그놈들의 개소리엔 이제 지쳤어. 그러니 그놈들은 감히 해내지도 못할 일을 하나 보여주자고... 그걸 보고 나면 우리와 거래하겠다고 제발 부탁하게 될 거야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674915444cf73d8b41eb6dcf",
+        "source": "Eliminate any target with a headshot using a bolt action rifle over 200m",
+        "translation": "200m가 넘는 거리에서 볼트액션 소총으로 아무 대상이나 헤드샷으로 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e9cb3e2497f94dec4bb0 name",
+        "source": "Rest In Pieces",
+        "translation": "산산조각",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748e9cb3e2497f94dec4bb0 description",
+        "source": "I have always had a soft spot for a good old fashioned shotgun. They can be used for so many things... I'll let you in on a Mossberg supply if you show me you appreciate them just as much as me.",
+        "translation": "난 예전부터 제대로 된 구식 산탄총에 약했어. 써먹을 데가 얼마나 많은데... 네가 나만큼 산탄총의 가치를 아는 사람이라는 걸 보여주면 모스버그 공급처를 알려주지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67491587dbbebe2a7e605749",
+        "source": "Eliminate PMCs using a Shotgun",
+        "translation": "산탄총으로 PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748ea73925107f0a73d4d3e name",
+        "source": "Rest In Pieces - Part 2",
+        "translation": "산산조각 - 2부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748ea73925107f0a73d4d3e description",
+        "source": "You want a dedicated supply of KS-23s? Alright... I didn't know my interests took you that far. Take out some more PMCs, and I'll see if I can find a supplier.",
+        "translation": "KS-23을 꾸준히 공급받고 싶다고? 좋아... 산탄총에 그렇게까지 진심일 줄은 몰랐군. PMC를 좀 더 처리해 줘. 공급자를 구할 수 있을지 알아볼게.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674915d217e70a3ab3614b32",
+        "source": "Eliminate PMCs using a Shotgun",
+        "translation": "산탄총으로 PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67496f900bc4133ae1e2a8c3 name",
+        "source": "Rest In Pieces - Part 3",
+        "translation": "산산조각 - 3부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "67496f900bc4133ae1e2a8c3 description",
+        "source": "This is our chance to get hold of the holy grail of shotguns, shooter. The AA-12 is an ungodly amount of power. Shred some more PMCs.",
+        "translation": "사수 양반, 산탄총의 성배라고 할 만한 물건을 손에 넣을 기회가 왔어. AA-12의 화력은 터무니없을 정도지. PMC를 좀 더 갈아 버려.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67496f90959249f1aadd0189",
+        "source": "Eliminate PMCs using a Shotgun",
+        "translation": "산탄총으로 PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748eab7780a792f2819e296 name",
+        "source": "Advantage of Range - Part 2",
+        "translation": "거리의 이점 - 2부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748eab7780a792f2819e296 description",
+        "source": "This time he just needs some more PMCs out of the way. No need to be accurate, just make sure they're dead.",
+        "translation": "이번엔 그 거래처에서 PMC 몇 놈만 더 치워 달라는군. 정확하게 맞힐 필요는 없어. 확실히 죽이기만 하면 돼.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6749161d9ef49a6e5d797d22",
+        "source": "Eliminate PMCs with a headshot using a DMR",
+        "translation": "DMR로 PMC의 머리를 맞혀 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748eaec93f81646f610f3ea name",
+        "source": "Pistol Whip - Part 3",
+        "translation": "권총으로 제압 - 3부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748eaec93f81646f610f3ea description",
+        "source": "Reshala carries around a golden TT. He must think hes some slavic cowboy. Show him what a cowboy really is... Desert Eagles are the reward.",
+        "translation": "르샬라는 황금 TT를 가지고 다닌다지. 자기가 무슨 슬라브 카우보이라도 되는 줄 아나 봐. 진짜 카우보이가 어떤 사람인지 보여줘... 보상은 데저트 이글이야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67491687750b8881d9e97d4e",
+        "source": "Eliminate Reshala with a pistol",
+        "translation": "권총으로 르샬라 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748ec06294fab1ac1855a4e name",
+        "source": "Bullet Hose",
+        "translation": "총알 세례",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6748ec06294fab1ac1855a4e description",
+        "source": "There's nothing like spraying some poor soul with an entire magazine before they can even look your way. Let's get access to some submachine guns.",
+        "translation": "불쌍한 놈이 이쪽을 쳐다보기도 전에 탄창 하나를 통째로 퍼붓는 것만 한 게 없지. 기관단총을 구할 길을 열어 보자고.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67490f0e9055f651ab1a7f26",
+        "source": "Eliminate PMC with an SMG",
+        "translation": "기관단총으로 PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6749209005d6bef210e9c408 name",
+        "source": "Bullet Hose - Part 2",
+        "translation": "총알 세례 - 2부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6749209005d6bef210e9c408 description",
+        "source": "My contact has another job for us. More PMCs need to be put down, and if you get it done, he says he can get us access to Vectors.",
+        "translation": "내 거래처에서 또 일이 하나 들어왔어. PMC를 몇 놈 더 없애야 한다는데, 끝내 주면 벡터를 공급받을 수 있게 해 주겠대.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67492090b66561726ed70d00",
+        "source": "Eliminate PMCs with an SMG",
+        "translation": "기관단총으로 PMC 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6749694a6f049d5d0320be24 name",
+        "source": "Bullet Hose - Part 3",
+        "translation": "총알 세례 - 3부",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6749694a6f049d5d0320be24 description",
+        "source": "Looks like our supplier has one more SMG we could add to the arsenal. Show those PMCs what SMGs are really for.",
+        "translation": "공급자가 우리 무기고에 추가할 만한 기관단총을 하나 더 가지고 있는 모양이야. PMC 놈들에게 기관단총이 진짜 어떤 물건인지 보여줘.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6749694a11a104b398fbeaab",
+        "source": "Eliminate PMCs in the Torso with SMGs.",
+        "translation": "기관단총으로 PMC의 몸통을 맞혀 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674ab41f4744cd43c90350d3 name",
+        "source": "Apex Predator - Epilogue",
+        "translation": "최상위 포식자 - 에필로그",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674ab41f4744cd43c90350d3 description",
+        "source": "Mechanic let me know through the grapevine that a man who goes by Partisan is looking for you. After eliminating all those HVTs, you're on his radar. He's an old soldier, works alone, and knows the woods better than anyone. Word of advice: be wary. He likes to use some extraordinary techniques... watch where you step, and keep an eye out for tripwires. Get to him before he gets to you.",
+        "translation": "메카닉을 통해 소문을 들었어. 파르티잔이라는 놈이 널 찾고 있다더군. 네가 그 많은 주요 표적들을 처리했으니 놈의 눈에 띈 거지. 혼자 움직이는 노병인데, 누구보다 숲을 잘 안다고 해. 충고 하나 하지. 조심해. 놈은 평범하지 않은 수법을 쓰거든... 발밑을 잘 살피고 인계철선이 없는지 확인해. 놈이 널 찾아오기 전에 먼저 찾아가.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674ab494c52916828d216beb",
+        "source": "Eliminate Partisan",
+        "translation": "파르티잔 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67d51ed5df0ad2d00ed7f5a9 name",
+        "source": "Kill In Style",
+        "translation": "멋지게 처치하기",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "67d51ed5df0ad2d00ed7f5a9 description",
+        "source": "Since I'm setting up an organization, I thought I should get some vanity items in stock for my associates. A man's crew should look the part, don't you think? No need to find these in raid... just buy them off anyone, or hand me what you already have. I just need some inspiration.",
+        "translation": "이제 조직을 만들고 있으니 동료들이 쓸 만한 멋진 물건들도 재고에 넣어야겠어. 함께 일하는 놈들이라면 겉모습도 그럴듯해야 하지 않겠어? 꼭 레이드에서 구할 필요는 없어... 누구한테 사 오든, 이미 가진 걸 가져오든 상관없어. 아이디어를 얻을 물건 몇 개만 필요하거든.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "67d51ee076dcf114ef12c369",
+        "source": "Handover BEAR baseball cap (Any color)",
+        "translation": "BEAR 야구 모자 건네주기(색상 무관)",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67d51ee56ea77836df072097",
+        "source": "Handover USEC baseball cap (Any color)",
+        "translation": "USEC 야구 모자 건네주기(색상 무관)",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "67d5207106eb5d14cb0522b2",
+        "source": "Handover Kotton Beanie",
+        "translation": "코튼 비니 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "69afab13bad5a63af39930a8 name",
+        "source": "Snap-On",
+        "translation": "스냅온",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "69afab13bad5a63af39930a8 description",
+        "source": "I guess it's time I gave you some insight into who you're working with.\n\nThe name is Dima. Before the Contract Wars, I had a shop in downtown Tarkov, maybe a block or so from the TerraGroup office. I built custom firearms for people with deep pockets. My specialty was converting Western weapons to fire Soviet rounds... along with a few smaller jobs, like installing switches on civilian-grade guns.\n\nWhen the EMP blast went off, I knew it was time to go. I packed up as many of my tools as I could carry and made a run for it. Unfortunately, the Scavs caught me with my pants down in the office overlooking the TerraGroup courtyard, and I had to leave everything behind.\n\nIf the Scavs didn't take them, my tools should still be on the makeshift gun workbench in that office. I heard the room was turned into a machine gun post later, if that helps you find it. Good luck, shooter... I've been dreaming about those tools ever since.",
+        "translation": "이제 네가 누구와 일하고 있는지 조금 알려줄 때가 된 것 같군.\n\n내 이름은 디마야. 계약 전쟁 전에는 타르코프 시내에 가게가 하나 있었어. 테라그룹 사무실에서 한 블록쯤 떨어진 곳이었지. 돈 많은 고객들을 위해 맞춤형 총기를 제작했어. 내가 전문으로 하던 일은 서방제 무기가 소련제 탄약을 발사하도록 개조하는 거였지... 민수용 총기에 스위치를 장착하는 것처럼 사소한 일도 맡았고.\n\nEMP 폭발이 일어났을 때는 떠나야 할 때라는 걸 알았어. 들고 갈 수 있는 공구를 최대한 챙겨서 도망쳤지. 하지만 운 나쁘게도 테라그룹 안뜰이 내려다보이는 사무실에서 스캐브들에게 허를 찔리는 바람에, 모든 걸 버리고 나올 수밖에 없었어.\n\n스캐브들이 가져가지 않았다면 내 공구는 아직 그 사무실의 임시 총기 작업대 위에 있을 거야. 나중에 그 방이 기관총 진지로 바뀌었다고 들었는데, 찾는 데 도움이 될지도 모르겠군. 행운을 빌어, 사수 양반... 그때부터 내내 그 공구들을 꿈에서 봤거든.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "69afab23b168dd68a7a93e49",
+        "source": "Find the box Custom Tools",
+        "translation": "주문 제작 공구 상자 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "69afab2734c55262a2e3eb0b",
+        "source": "Handover the box of Custom Tools",
+        "translation": "주문 제작 공구 상자 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6748e2752d7d27e8ae8a2835 successMessageText",
+        "source": "Good. You did it properly, without unnecessary noise. I respect that. Here, this is how you find my friend. Say Mechanic sent you, otherwise he'll pretend he doesn't know what you're talking about.",
+        "translation": "좋습니다. 불필요한 소란 없이 일을 제대로 처리했군요. 그 점은 높이 평가합니다. 자, 이걸 보면 제 지인을 찾아갈 수 있을 겁니다. 반드시 메카닉이 보냈다고 하세요. 그렇지 않으면 무슨 말인지 모르는 척할 테니까요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e308545e854bf440430a successMessageText",
+        "source": "Now that's what I call worth my time. You bring me results like this and we'll get along just fine. Have a look around.",
+        "translation": "바로 이런 걸 보고 싶었어. 이 정도면 내 시간을 들인 보람이 있지. 앞으로도 이런 결과를 가져온다면 우리 사이도 아주 좋아질 거야. 주변 좀 둘러봐.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e4099cc895476789af9d successMessageText",
+        "source": "Have you seen them now? Scurrying back into their holes like rats when the lights come on. Took them long enough to learn some manners. I may be too old to teach these 'Hooligans' a lesson myself, but it seems Mechanic found someone who isn't... Good work.",
+        "translation": "이제 봤어? 불이 켜지자마자 쥐새끼처럼 제 굴로 달아나잖아. 예의 좀 배우는 데 참 오래도 걸렸군. 난 늙어서 그 ‘불량배’ 놈들에게 직접 본때를 보여 주긴 어렵지만, 메카닉이 아직 그럴 수 있는 녀석을 찾아낸 모양이야... 잘했어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e43a78404d245ab7890d successMessageText",
+        "source": "Two ADARs and an M4A1, exactly what I asked for. The supply line is open. Come see what I've got.",
+        "translation": "ADAR 두 정과 M4A1 한 정. 딱 내가 부탁한 대로군. 이제 공급망이 열렸어. 와서 무슨 물건이 들어왔는지 봐.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e4de7fd8c00be6d01f60 successMessageText",
+        "source": "Look, I'll be honest with you... I wasn't sure you'd come through. Ex-PMC, I figured you'd sell me out the first chance you got. But you didn't. My guy reached out this morning. The new stock is in.",
+        "translation": "솔직히 말할게... 네가 해낼 거라고 확신하진 못했어. 전직 PMC니까 기회만 생기면 날 팔아넘길 거라고 생각했지. 하지만 넌 그러지 않았어. 오늘 아침 내 쪽 사람이 연락해 왔어. 새 물건이 들어왔대.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e51ee59e81a06d7ce8f5 successMessageText",
+        "source": "Have you ever heard a soldier laugh over the phone? Not many of them do anymore. But that's what our RUAF contact did when I told him your results. He says there are crates sitting in a warehouse nobody's counted since the evacuation... and they're ours now. Careful is good, but sometimes you have to know when to say yes.",
+        "translation": "전화 너머로 군인이 웃는 소리를 들어본 적 있어? 요즘은 좀처럼 보기 힘들지. 그런데 우리 러시아군 연락책이 네 성과를 듣고 그렇게 웃더군. 철수 이후 아무도 재고를 세어 보지 않은 창고에 상자들이 쌓여 있다는데... 이제 그건 우리 거야. 신중한 건 좋지만, 때로는 언제 승낙해야 할지도 알아야 하지.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e5a6640d73144a146840 successMessageText",
+        "source": "Have you seen them now? Not so brave anymore, are they? They came back for revenge and found the same thing their friends did... a real shooter. Here's your money, 5k a pop.",
+        "translation": "이제 그놈들 봤어? 전처럼 기세등등하진 못하지? 복수하겠다고 돌아왔다가 제 친구들과 똑같은 걸 만났으니까... 진짜 사수 말이야. 여기 돈 받아. 한 놈당 5천씩이야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e5c71faa1a042ede7d7f successMessageText",
+        "source": "You know what the problem with cops is? They think the badge makes them untouchable. Even after the badge means nothing, they still walk around like they own the place. Kollontay learned the hard way... nobody owns Tarkov, yet. Kaban will be hearing about this soon. Let him sweat.",
+        "translation": "경찰 놈들의 문제가 뭔지 알아? 배지를 달았으니 아무도 자신을 못 건드릴 거라고 생각하는 거야. 그 배지가 아무 의미도 없어진 지금도 제 세상인 양 돌아다니지. 콜론타이는 뼈저리게 배웠겠군... 아직 타르코프를 차지한 놈은 없다는 걸. 카반도 곧 이 소식을 듣겠지. 실컷 불안해하라지.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e688989e6e1fc75b2358 successMessageText",
+        "source": "Look, I know it can't be easy, putting down men who used to wear the same patch as you. But this is Tarkov... nobody's on the same side for long. My guy is happy, the Glocks are ours.",
+        "translation": "예전에 너와 같은 부대 패치를 달았던 사람들을 쓰러뜨리는 게 쉽지 않다는 건 알아. 하지만 여긴 타르코프야... 누구도 오래 같은 편으로 남진 못하지. 내 거래처도 만족했고, 글록은 우리 것이 됐어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e6fe981371e7990fa7e9 successMessageText",
+        "source": "Look at this... my go-bag is finally complete. A man with my connections begging for noodles, I know. But you can't eat a rifle.",
+        "translation": "이것 좀 봐... 드디어 비상용 가방을 다 채웠군. 나 정도로 인맥이 있는 놈이 라면을 구걸하다니, 웃기지? 하지만 소총을 먹고 살 수는 없잖아.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e71f86fcde52d4f4b975 successMessageText",
+        "source": "Look at that... the tracksuit king of Interchange, put down for good.",
+        "translation": "이것 좀 보라지... 인터체인지의 트레이닝복 왕이 완전히 쓰러졌군.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e76bb7d0b1d564dec453 successMessageText",
+        "source": "Look at us now... from scrounging AKs to testing RSASS. Funny how fast things change when you have the right people. Keep this up, shooter, and I'll own this city's gun market.",
+        "translation": "우리도 참 많이 달라졌지... AK를 주워 모으던 처지에서 이제 RSASS를 시험하다니. 제대로 된 사람들과 손잡으면 일이 이렇게 빨리 달라지는군. 이대로만 해 줘, 사수 양반. 그러면 이 도시의 총기 시장은 전부 내 차지가 될 거야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e81a750b046074c19db2 successMessageText",
+        "source": "Look at you, still in one piece. Most people who meet Tagilla can't say that.",
+        "translation": "이야, 너 아직 멀쩡하네. 타길라를 만난 사람들 대부분은 그러지 못하거든.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e84fe433578fa9141589 successMessageText",
+        "source": "You know what they say about family? They stick together... even in the ground. Kollontay won't be lonely anymore. My contact's impressed. One more job and we're there.",
+        "translation": "가족이란 게 뭔지 알아? 언제나 함께하는 거지... 무덤 속에서도 말이야. 이제 콜론타이도 외롭진 않겠군. 내 거래처도 감탄했어. 한 건만 더 하면 목표에 도달할 거야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e86e821649b1b21185fc successMessageText",
+        "source": "You know, when Mechanic first sent you my way, I thought you'd be just another ex-PMC looking for a quick rouble. Look at us now. The Goons are finished, and nobody in Tarkov will ever mess with us again... Welcome to the top.",
+        "translation": "처음 메카닉이 널 보내 왔을 때는 푼돈이나 벌러 온 흔한 전직 PMC인 줄 알았어. 그런데 지금 우릴 봐. 군즈는 끝장났고, 이젠 타르코프에서 아무도 감히 우리를 건드리지 못할 거야... 정상에 오른 걸 환영해.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e89231391d3e98740c4c successMessageText",
+        "source": "Look at that... more PMCs down, and not a rifle in sight. My guy kept his word, and so did you. The 18Cs are in.",
+        "translation": "이것 좀 봐... 소총 한 자루 없이 PMC 놈들을 또 쓰러뜨렸군. 내 거래처도 약속을 지켰고, 너도 그랬어. 글록 18C가 들어왔어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e8ca5974253b756ff1cd successMessageText",
+        "source": "Good shooting out there. My connections saw the results and they're satisfied.",
+        "translation": "사격 솜씨 좋았어. 내 쪽 사람들도 결과를 봤고 만족해하더군.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e8e54424d92460db6840 successMessageText",
+        "source": "Good work. Distance doesn't seem to bother you at all. My connections are convinced now, and the next shipment is already on its way.",
+        "translation": "잘했어. 먼 거리도 너한텐 전혀 문제가 안 되는 모양이군. 내 거래처 사람들도 이제 확신했어. 다음 물량은 벌써 오는 중이야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e8f52e5d55a4e3e16a04 successMessageText",
+        "source": "That's it. Nobody can argue with that. They've finally agreed to give us their best stock.",
+        "translation": "그거야. 이 정도면 아무도 토를 달지 못하겠지. 마침내 놈들이 최고급 물량을 우리에게 넘기기로 했어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748e9cb3e2497f94dec4bb0 successMessageText",
+        "source": "You've made an old man happy. As promised, the Mossbergs are yours.",
+        "translation": "이 늙은이를 기쁘게 해 줬군. 약속대로 모스버그는 네 거야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748ea73925107f0a73d4d3e successMessageText",
+        "source": "Good work. I kept my end of the deal. I found someone who can supply KS-23s, and they'll be on my shelves soon.",
+        "translation": "잘했어. 나도 약속은 지켰지. KS-23을 공급해 줄 사람을 찾았어. 곧 내 진열대에서 볼 수 있을 거야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "67496f900bc4133ae1e2a8c3 successMessageText",
+        "source": "Good work. My supplier was impressed, and the deal is done. You'll find the AA-12s in my stock from now on.",
+        "translation": "잘했어. 내 공급업자도 감탄했고 거래는 성사됐어. 이제 내 재고에서 AA-12를 볼 수 있을 거야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748eab7780a792f2819e296 successMessageText",
+        "source": "Good work. Simple job, done right. My guy sends his thanks.",
+        "translation": "잘했어. 간단한 일을 제대로 해냈군. 내 거래처에서도 고맙다고 전해 달래.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748eaec93f81646f610f3ea successMessageText",
+        "source": "The Desert Eagles are yours, shooter.",
+        "translation": "데저트 이글은 네 거야, 사수 양반.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6748ec06294fab1ac1855a4e successMessageText",
+        "source": "That's what I wanted to see. The submachine guns are coming in, and they're available to you from now on.",
+        "translation": "바로 이런 걸 보고 싶었어. 기관단총 물량이 들어오고 있으니, 이제부터는 네게도 팔 수 있겠군.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6749209005d6bef210e9c408 successMessageText",
+        "source": "That's done. The Vectors are in.",
+        "translation": "끝났군. 벡터가 들어왔어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6749694a6f049d5d0320be24 successMessageText",
+        "source": "Good work. Our supplier was impressed, and the deal is done. You'll find P90s on my shelves from now on.",
+        "translation": "잘했어. 우리 공급업자도 감탄했고 거래는 성사됐어. 이제 내 진열대에서 P90을 볼 수 있을 거야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674ab41f4744cd43c90350d3 successMessageText",
+        "source": "Well done. Word will spread that even Partisan couldn't stop you. That's good for both of us. Thank you, shooter.",
+        "translation": "잘했어. 파르티잔조차 널 막지 못했다는 소문이 퍼질 거야. 우리 둘 다에게 좋은 일이지. 고맙다, 사수 양반.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "67d51ed5df0ad2d00ed7f5a9 successMessageText",
+        "source": "These will do nicely. My associates will look sharp, and I have plenty of ideas now.",
+        "translation": "이 정도면 딱 좋겠군. 내 동료들도 제법 멋을 낼 수 있겠어. 새로운 아이디어도 잔뜩 떠올랐고.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "69afab13bad5a63af39930a8 successMessageText",
+        "source": "My tools... I never thought I'd see them again. Thank you, shooter. Now that you know who I am, I hope you understand why this means so much to me.",
+        "translation": "내 공구들... 다시 보게 될 줄은 꿈에도 몰랐어. 고맙다, 사수 양반. 이제 내가 어떤 사람인지 알았으니, 이게 나한테 왜 그토록 소중한지 이해하겠지.",
+        "match_mode": "exact",
+        "display_type": "default"
+      }
+    ]
+  }
+}

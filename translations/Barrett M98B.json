@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.m98b.rifle",
+  "mod_name": "Barrett M98B",
+  "mod_version": "0.0.5",
+  "channels": {
+    "locale": [
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e500 Name",
+        "source": "Barrett M98B .338 Lapua Magnum bolt-action sniper rifle",
+        "translation": "바렛 M98B .338 라푸아 매그넘 볼트액션 저격소총",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e500 ShortName",
+        "source": "M98B",
+        "translation": "M98B",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e500 Description",
+        "source": "Long-range bolt-action sniper rifle chambered in .338 Lapua Magnum.",
+        "translation": "장거리 교전을 위한 .338 라푸아 매그넘 탄종의 볼트액션 저격소총입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e501 Name",
+        "source": "M98B Ghillie wrap (Green)",
+        "translation": "M98B 길리 위장포 (녹색)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e501 ShortName",
+        "source": "M98B Ghillie Green",
+        "translation": "M98B 녹색 길리",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e501 Description",
+        "source": "Ghillie wrap for the M98B. Goes in the Ghillie slot of the weapon builder.",
+        "translation": "M98B용 길리 위장포입니다. 무기 조립 화면의 길리 슬롯에 장착합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e502 Name",
+        "source": "M98B Ghillie scope cover (Green)",
+        "translation": "M98B 조준경 길리 덮개 (녹색)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e502 ShortName",
+        "source": "M98B Scope cover Green",
+        "translation": "M98B 녹색 조준경 덮개",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e502 Description",
+        "source": "Ghillie cover for the scope of the M98B. Goes in the Ghillie scope slot of the weapon builder.",
+        "translation": "M98B 조준경용 길리 위장 덮개입니다. 무기 조립 화면의 조준경 길리 슬롯에 장착합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e503 Name",
+        "source": "M98B Stock",
+        "translation": "M98B 개머리판",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e503 ShortName",
+        "source": "M98B Stock",
+        "translation": "M98B 개머리판",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e503 Description",
+        "source": "Stock for the Barrett M98B. Goes in the Stock slot of the weapon builder.",
+        "translation": "바렛 M98B용 개머리판입니다. 무기 조립 화면의 개머리판 슬롯에 장착합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e504 Name",
+        "source": "M98B Ghillie wrap (Mud)",
+        "translation": "M98B 길리 위장포 (진흙색)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e504 ShortName",
+        "source": "M98B Ghillie Mud",
+        "translation": "M98B 진흙색 길리",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e504 Description",
+        "source": "Mud-camo ghillie wrap for the M98B. Goes in the Ghillie slot of the weapon builder.",
+        "translation": "M98B용 진흙 위장무늬 길리 위장포입니다. 무기 조립 화면의 길리 슬롯에 장착합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e505 Name",
+        "source": "M98B Ghillie wrap (Winter)",
+        "translation": "M98B 길리 위장포 (겨울 위장)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e505 ShortName",
+        "source": "M98B Ghillie Winter",
+        "translation": "M98B 겨울 길리",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e505 Description",
+        "source": "Winter-camo ghillie wrap for the M98B. Goes in the Ghillie slot of the weapon builder.",
+        "translation": "M98B용 겨울 위장무늬 길리 위장포입니다. 무기 조립 화면의 길리 슬롯에 장착합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e506 Name",
+        "source": "M98B Ghillie scope cover (Mud)",
+        "translation": "M98B 조준경 길리 덮개 (진흙색)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e506 ShortName",
+        "source": "M98B Scope cover Mud",
+        "translation": "M98B 진흙색 조준경 덮개",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e506 Description",
+        "source": "Mud-camo ghillie cover for the scope of the M98B. Goes in the Ghillie scope slot of the weapon builder.",
+        "translation": "M98B 조준경용 진흙 위장무늬 길리 덮개입니다. 무기 조립 화면의 조준경 길리 슬롯에 장착합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e507 Name",
+        "source": "M98B Ghillie scope cover (Winter)",
+        "translation": "M98B 조준경 길리 덮개 (겨울 위장)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e507 ShortName",
+        "source": "M98B Scope cover Winter",
+        "translation": "M98B 겨울 조준경 덮개",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e507 Description",
+        "source": "Winter-camo ghillie cover for the scope of the M98B. Goes in the Ghillie scope slot of the weapon builder.",
+        "translation": "M98B 조준경용 겨울 위장무늬 길리 덮개입니다. 무기 조립 화면의 조준경 길리 슬롯에 장착합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e508 Name",
+        "source": "M98B muzzle brake",
+        "translation": "M98B 총구제퇴기",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e508 ShortName",
+        "source": "M98B Brake",
+        "translation": "M98B 제퇴기",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e508 Description",
+        "source": "Factory muzzle brake of the Barrett M98B.",
+        "translation": "바렛 M98B의 공장 출고형 총구제퇴기입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5a1 Name",
+        "source": "M98B Standard",
+        "translation": "5발, 바렛 M98B .338 라푸아 매그넘 탄창",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5a1 ShortName",
+        "source": "M98B Std",
+        "translation": "M98B 기본형",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5a1 Description",
+        "source": "Standard 5-round magazine for the M98B.",
+        "translation": "M98B용 기본형 5발 탄창입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5a2 Name",
+        "source": "M98B Extended",
+        "translation": "10발, 바렛 M98B .338 라푸아 매그넘 확장 탄창",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5a2 ShortName",
+        "source": "M98B Ext",
+        "translation": "M98B 확장형",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5a2 Description",
+        "source": "Extended 10-round magazine for the M98B.",
+        "translation": "M98B용 확장형 10발 탄창입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5b1 Name",
+        "source": "Magpul M-LOK Bipod Mount (M98B)",
+        "translation": "맥풀 엠락 양각대 마운트 (M98B)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5b1 ShortName",
+        "source": "M-LOK Bipod Mount",
+        "translation": "엠락 양각대 마운트",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5b1 Description",
+        "source": "Magpul M-LOK bipod mount for the M98B. Only takes the BT10 V8 Atlas bipod.",
+        "translation": "M98B용 맥풀 엠락 양각대 마운트입니다. BT10 V8 아틀라스 양각대만 장착할 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5b2 Name",
+        "source": "Vltor CASV 6\" rail (M98B)",
+        "translation": "볼터 CASV 6인치 레일 (M98B)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5b2 ShortName",
+        "source": "CASV 6 M98B",
+        "translation": "CASV 6인치 M98B",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2b0e5b7d2f4a9031c8e5b2 Description",
+        "source": "CASV rail for the M98B with a limited foregrip list.",
+        "translation": "M98B용 CASV 레일입니다. 장착할 수 있는 수직손잡이 종류가 제한됩니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "mod_ghillie",
+        "source": "Ghillie",
+        "translation": "길리 위장포",
+        "match_mode": "exact"
+      },
+      {
+        "key": "mod_ghillie_scope",
+        "source": "Ghillie scope cover",
+        "translation": "조준경 길리 덮개",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "jrs.hideoutextensions",
   "mod_name": "Hideout Extensions",
-  "mod_version": "1.3.0",
+  "mod_version": "1.5.0",
   "channels": {
     "small_ui": [
       {
@@ -323,6 +323,342 @@
         "source": "^(?<distance>[0-9]+) M$",
         "translation": "{distance}m",
         "match_mode": "regex_segment"
+      },
+      {
+        "id": "floor-ui-wall-arch",
+        "source": "WALL / ARCH",
+        "translation": "벽 / 아치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-floorplan",
+        "source": "FLOOR PLAN",
+        "translation": "평면도",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-drag-onto",
+        "source": "Drag onto a room or wall",
+        "translation": "방 또는 벽으로 끌어다 놓으세요",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-wall",
+        "source": "WALL",
+        "translation": "벽",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-door",
+        "source": "DOOR",
+        "translation": "문",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-arch",
+        "source": "ARCH",
+        "translation": "아치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-opening",
+        "source": "OPENING",
+        "translation": "개구부",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-selected",
+        "source": "Selected",
+        "translation": "선택 항목",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-turn",
+        "source": "TURN  (R)",
+        "translation": "회전  (R)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-delete",
+        "source": "DELETE  (Del)",
+        "translation": "삭제  (Del)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-undo",
+        "source": "UNDO",
+        "translation": "실행 취소",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-cancel",
+        "source": "CANCEL",
+        "translation": "취소",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-done",
+        "source": "DONE",
+        "translation": "완료",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-door-hint",
+        "source": "Drop the door on any wall, the hideout's too · it opens towards you · Right-click: cancel",
+        "translation": "은신처 벽을 포함한 아무 벽에나 문을 놓으세요 · 문은 플레이어 쪽으로 열립니다 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-opening-hint",
+        "source": "Drop the opening on any wall, the hideout's too · Right-click: cancel",
+        "translation": "은신처 벽을 포함한 아무 벽에나 개구부를 놓으세요 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-piece-hint",
+        "source": "Drop it in a room · R: turn · Right-click: cancel",
+        "translation": "방에 놓기 · R: 회전 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-drag-hint",
+        "source": "Let go to put it there · Right-click: cancel",
+        "translation": "버튼을 놓아 배치 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-main-hint",
+        "source": "Drag a piece onto a room or wall · Drag a piece to move it · Click a wall, then Delete, to knock it through",
+        "translation": "방이나 벽으로 부품을 끌어다 놓으세요 · 끌어서 이동 · 벽을 선택한 후 Delete로 철거",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-shortcuts",
+        "source": "Ctrl: fine steps · Ctrl+Z: undo · Enter: done",
+        "translation": "Ctrl: 미세 조절 · Ctrl+Z: 실행 취소 · Enter: 완료",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-problem-select",
+        "source": "Select a wall or an arch first.",
+        "translation": "먼저 벽이나 아치를 선택하세요.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-arch-door",
+        "source": "Take its doors out first: an arch has none.",
+        "translation": "먼저 해당 벽의 문을 제거하세요. 아치에는 문을 설치할 수 없습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-save",
+        "source": "Floor plan saved.",
+        "translation": "평면도를 저장했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-ui-undo-message",
+        "source": "The changes were undone.",
+        "translation": "변경 사항을 되돌렸습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-ui-tiptoe",
+        "source": "Floor plan: walls, doors and arches",
+        "translation": "평면도: 벽, 문, 아치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-ui-01",
+        "source": "Drop it on any wall.",
+        "translation": "아무 벽에나 놓으세요.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-02",
+        "source": "Drop it in a built room.",
+        "translation": "건설된 방 안에 놓으세요.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-03",
+        "source": "R: turn it",
+        "translation": "R: 회전",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-04",
+        "source": "An opening: stretch it by its ends once it's in",
+        "translation": "개구부: 배치 후 양끝을 잡아 길이를 조절하세요.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-05",
+        "source": "R after: swing it the other way",
+        "translation": "배치 후 R: 문 열림 방향 전환",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-06",
+        "source": "Drop it on any wall: yours, a room's, or the hideout's own.",
+        "translation": "직접 세운 벽, 방의 벽 또는 은신처 기본 벽에 놓으세요.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-07",
+        "source": "An opening through the wall: stretch it by its ends once it's in",
+        "translation": "벽 개구부: 배치 후 양끝을 잡아 길이를 조절하세요.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-08",
+        "source": "A door through the wall · R after: put it on the other side",
+        "translation": "벽에 낸 문 · 배치 후 R: 반대편으로 옮기기",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-09",
+        "source": "Too narrow for a doorway.",
+        "translation": "출입구를 만들기에는 너무 좁습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-10",
+        "source": "Too close to another doorway.",
+        "translation": "다른 출입구와 너무 가깝습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-11",
+        "source": "There's a doorway there already.",
+        "translation": "이미 출입구가 있습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-12",
+        "source": "A wall you've put in meets it there.",
+        "translation": "설치한 벽과 겹칩니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-13",
+        "source": "A wall · there's no stretch of it you can knock through here (pillars or corners hold the hideout up)",
+        "translation": "벽 · 기둥이나 모서리가 은신처를 지탱하고 있어 이 부분을 철거할 수 없습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-14",
+        "source": "Couldn't be cut (see the log): it moves you through",
+        "translation": "벽을 절단할 수 없습니다(로그 확인). 통과 지점이 바뀝니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-15",
+        "source": "Drag: move · arrows: move one way · end blocks: stretch · R: turn · Delete: take it out",
+        "translation": "끌기: 이동 · 화살표: 축 방향 이동 · 양끝: 길이 조절 · R: 회전 · Delete: 제거",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-16",
+        "source": "Drag: slide along the wall · end blocks: stretch · Delete: wall it up again",
+        "translation": "끌기: 벽을 따라 이동 · 양끝: 길이 조절 · Delete: 벽으로 복원",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-17",
+        "source": "Too short.",
+        "translation": "길이가 너무 짧습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-18",
+        "source": "Too close to the room's own wall.",
+        "translation": "방의 기존 벽과 너무 가깝습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-19",
+        "source": "Too close to another wall.",
+        "translation": "다른 벽과 너무 가깝습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-20",
+        "source": "It would stand in a doorway.",
+        "translation": "출입구를 가리게 됩니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-21",
+        "source": "It would block a door.",
+        "translation": "문을 막게 됩니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-22",
+        "source": "Its door wouldn't fit: move the door first.",
+        "translation": "문을 설치할 공간이 없습니다. 먼저 문을 옮기세요.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-23",
+        "source": "That wall's too short for a door.",
+        "translation": "문을 설치하기에 벽이 너무 짧습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-24",
+        "source": "Too close to another door.",
+        "translation": "다른 문과 너무 가깝습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-25",
+        "source": "A wall meets it there.",
+        "translation": "해당 위치에서 벽과 겹칩니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-26",
+        "source": "Something's built into that wall there: it holds the hideout up.",
+        "translation": "은신처를 지탱하는 구조물이 그 벽에 설치되어 있습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-27",
+        "source": "There's no wall there to go through.",
+        "translation": "관통할 벽이 없습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-28",
+        "source": "That wall's too thick to go through.",
+        "translation": "벽이 너무 두꺼워 관통할 수 없습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-29",
+        "source": "There's nothing to stand on behind that wall.",
+        "translation": "벽 뒤에 발을 디딜 바닥이 없습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-30",
+        "source": "There's only rock behind that wall.",
+        "translation": "벽 뒤쪽이 암반으로 막혀 있습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-more-ui-31",
+        "source": "A pillar or corner is in the way there: that part holds the hideout up.",
+        "translation": "기둥이나 모서리가 은신처를 지탱하고 있어 이곳을 사용할 수 없습니다.",
+        "match_mode": "segment"
+      },
+      {
+        "id": "floor-extra-no-way-in",
+        "source": "Part of the {room} has no way in: give it a door, or undo.",
+        "translation": "{room}의 일부에 들어갈 길이 없습니다. 문을 설치하거나 변경을 되돌리세요.",
+        "match_mode": "segment_template"
       }
     ],
     "notifications": [
@@ -463,6 +799,234 @@
         "source": "K9 kennels",
         "translation": "K9 견사",
         "match_mode": "segment"
+      },
+      {
+        "id": "floor-notify-save",
+        "source": "Floor plan saved.",
+        "translation": "평면도를 저장했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-notify-select",
+        "source": "Select a wall or an arch first.",
+        "translation": "먼저 벽이나 아치를 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-notify-arch",
+        "source": "Take its doors out first: an arch has none.",
+        "translation": "먼저 해당 벽의 문을 제거하세요. 아치에는 문을 설치할 수 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-notify-no-opening",
+        "source": "There's no stretch of that wall to knock through: pillars or corners hold the hideout up there.",
+        "translation": "기둥이나 모서리가 은신처를 지탱하고 있어 그 벽을 철거할 수 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-notify-rotate",
+        "source": "It can't turn there: {reason}",
+        "translation": "이 위치에서는 회전할 수 없습니다: {reason}",
+        "match_mode": "template"
+      },
+      {
+        "id": "floor-notify-undone",
+        "source": "Floor plan: {reason} The changes were undone.",
+        "translation": "평면도: {reason} 변경 사항을 되돌렸습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "floor-more-notify-01",
+        "source": "Drop it on any wall.",
+        "translation": "아무 벽에나 놓으세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-02",
+        "source": "Drop it in a built room.",
+        "translation": "건설된 방 안에 놓으세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-03",
+        "source": "R: turn it",
+        "translation": "R: 회전",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-04",
+        "source": "An opening: stretch it by its ends once it's in",
+        "translation": "개구부: 배치 후 양끝을 잡아 길이를 조절하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-05",
+        "source": "R after: swing it the other way",
+        "translation": "배치 후 R: 문 열림 방향 전환",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-06",
+        "source": "Drop it on any wall: yours, a room's, or the hideout's own.",
+        "translation": "직접 세운 벽, 방의 벽 또는 은신처 기본 벽에 놓으세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-07",
+        "source": "An opening through the wall: stretch it by its ends once it's in",
+        "translation": "벽 개구부: 배치 후 양끝을 잡아 길이를 조절하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-08",
+        "source": "A door through the wall · R after: put it on the other side",
+        "translation": "벽에 낸 문 · 배치 후 R: 반대편으로 옮기기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-09",
+        "source": "Too narrow for a doorway.",
+        "translation": "출입구를 만들기에는 너무 좁습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-10",
+        "source": "Too close to another doorway.",
+        "translation": "다른 출입구와 너무 가깝습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-11",
+        "source": "There's a doorway there already.",
+        "translation": "이미 출입구가 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-12",
+        "source": "A wall you've put in meets it there.",
+        "translation": "설치한 벽과 겹칩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-13",
+        "source": "A wall · there's no stretch of it you can knock through here (pillars or corners hold the hideout up)",
+        "translation": "벽 · 기둥이나 모서리가 은신처를 지탱하고 있어 이 부분을 철거할 수 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-14",
+        "source": "Couldn't be cut (see the log): it moves you through",
+        "translation": "벽을 절단할 수 없습니다(로그 확인). 통과 지점이 바뀝니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-15",
+        "source": "Drag: move · arrows: move one way · end blocks: stretch · R: turn · Delete: take it out",
+        "translation": "끌기: 이동 · 화살표: 축 방향 이동 · 양끝: 길이 조절 · R: 회전 · Delete: 제거",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-16",
+        "source": "Drag: slide along the wall · end blocks: stretch · Delete: wall it up again",
+        "translation": "끌기: 벽을 따라 이동 · 양끝: 길이 조절 · Delete: 벽으로 복원",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-17",
+        "source": "Too short.",
+        "translation": "길이가 너무 짧습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-18",
+        "source": "Too close to the room's own wall.",
+        "translation": "방의 기존 벽과 너무 가깝습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-19",
+        "source": "Too close to another wall.",
+        "translation": "다른 벽과 너무 가깝습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-20",
+        "source": "It would stand in a doorway.",
+        "translation": "출입구를 가리게 됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-21",
+        "source": "It would block a door.",
+        "translation": "문을 막게 됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-22",
+        "source": "Its door wouldn't fit: move the door first.",
+        "translation": "문을 설치할 공간이 없습니다. 먼저 문을 옮기세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-23",
+        "source": "That wall's too short for a door.",
+        "translation": "문을 설치하기에 벽이 너무 짧습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-24",
+        "source": "Too close to another door.",
+        "translation": "다른 문과 너무 가깝습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-25",
+        "source": "A wall meets it there.",
+        "translation": "해당 위치에서 벽과 겹칩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-26",
+        "source": "Something's built into that wall there: it holds the hideout up.",
+        "translation": "은신처를 지탱하는 구조물이 그 벽에 설치되어 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-27",
+        "source": "There's no wall there to go through.",
+        "translation": "관통할 벽이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-28",
+        "source": "That wall's too thick to go through.",
+        "translation": "벽이 너무 두꺼워 관통할 수 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-29",
+        "source": "There's nothing to stand on behind that wall.",
+        "translation": "벽 뒤에 발을 디딜 바닥이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-30",
+        "source": "There's only rock behind that wall.",
+        "translation": "벽 뒤쪽이 암반으로 막혀 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-more-notify-31",
+        "source": "A pillar or corner is in the way there: that part holds the hideout up.",
+        "translation": "기둥이나 모서리가 은신처를 지탱하고 있어 이곳을 사용할 수 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "floor-extra-no-way-in-notify",
+        "source": "Part of the {room} has no way in: give it a door, or undo.",
+        "translation": "{room}의 일부에 들어갈 길이 없습니다. 문을 설치하거나 변경을 되돌리세요.",
+        "match_mode": "template"
       }
     ]
   }

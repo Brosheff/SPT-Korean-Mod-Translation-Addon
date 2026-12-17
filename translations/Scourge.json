@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.manimal.scourge",
+  "mod_name": "Scourge",
+  "mod_version": "1.0.4",
+  "channels": {
+    "locale": [
+      {
+        "key": "6ac3bc49f3f4480654003d7a name",
+        "source": "Hidden Route",
+        "translation": "숨겨진 통로",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6ac3bc49f3f4480654003d7a description",
+        "source": "Good afternoon, young man. It seems Ref is planning to conduct some sort of operation on someone else's turf and has sent his mercenaries to the chemical plant. My people tracked their group to the main production buildings, but then lost them.\n\nConsidering the connection between the developments at Polikhim and the secret laboratory downtown, there could very well be a logistical tunnel or something similar connecting the two facilities.\n\nI believe that's the route they were looking for. My people had to withdraw to avoid an encounter with Tagilla, so now I'm counting on your professionalism. Check the plant's underground utility tunnels and try to find a way to the laboratory.",
+        "translation": "안녕하세요, 젊은이. 레프가 남의 영역에서 무슨 작전을 벌이려는 모양입니다. 용병들을 화학 공장에 보냈더군요. 제 사람들이 그 일행을 주요 생산 시설까지 추적했지만, 그 뒤로는 놓쳤습니다.\n\n폴리힘의 개발 사업과 도심의 비밀 연구소 사이에 연관성이 있다는 점을 고려하면, 두 시설을 잇는 물자 수송용 터널이나 비슷한 통로가 있을 법합니다.\n\n그들이 찾던 길도 바로 그 통로일 거라고 생각합니다. 제 사람들은 타길라와 마주치지 않으려고 철수해야 했습니다. 이제 당신의 전문성을 믿을 수밖에 없겠군요. 공장 지하의 설비 통로를 조사하고 연구소로 들어갈 길을 찾아주세요.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6ac3bc49f3f4480654003d7a successMessageText",
+        "source": "Apparently, these mercenaries were following a pre-established plan and already had a map of the plant. But what do they want to find at that laboratory? That's something we still have to determine, and I'm counting on your help.",
+        "translation": "용병들은 미리 세운 계획에 따라 움직였고, 공장 지도도 이미 갖고 있었던 모양입니다. 하지만 그 연구소에서 대체 무엇을 찾으려는 걸까요? 그건 앞으로 밝혀내야 합니다. 당신의 도움이 필요합니다."
+      },
+      {
+        "key": "6ac3c80ec2b055f6f516042d",
+        "source": "Locate the transit to The Lab on Factory",
+        "translation": "공장에서 연구소로 이어지는 이동 통로 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac607a4bdeac028c51fb8f0",
+        "source": "Mark the transit with an MS2000 Marker",
+        "translation": "MS2000 마커로 이동 통로 표시하기"
+      },
+      {
+        "key": "6ac3ca960cee4580a601b28c name",
+        "source": "A Simple Task in a Difficult Place",
+        "translation": "위험한 장소의 간단한 임무",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6ac3ca960cee4580a601b28c description",
+        "source": "We now know for certain that Ref's people went toward the laboratory. It's quite possible that Ref is hoping to steal stimulants unavailable on the market for his gladiators, or perhaps to sell them to spectators in the stands...\n\nWe mustn't waste any time. You know how dangerous this facility is, so I can't send anyone but you. Scout the area and report back to me. Most importantly, don't put this off, and be extremely careful.",
+        "translation": "레프의 부하들이 연구소로 향했다는 사실은 이제 확실해졌습니다. 레프가 검투사들에게 쓰려고 시중에서 구할 수 없는 각성제를 훔치려는 것일 수도 있고, 관중석의 사람들에게 팔려는 것일 수도 있겠지요…\n\n시간을 낭비할 수 없습니다. 그 시설이 얼마나 위험한지 당신도 잘 알 겁니다. 그러니 당신 외에는 보낼 사람이 없어요. 현장을 정찰하고 제게 보고해 주세요. 무엇보다 미루지 말고, 각별히 조심하셔야 합니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6ac3ca960cee4580a601b28c successMessageText",
+        "source": "I'm glad you went there and made it back alive. If Ref's people are still at the facility, they're either looking for something specific among TerraGroup's developments or simply trying to take as many valuable materials as they can for resale. We may still be able to take advantage of this situation.",
+        "translation": "그곳에 다녀와서 무사히 돌아오셨다니 다행입니다. 레프의 부하들이 아직 시설에 있다면, 테라그룹의 개발 성과 중 특정한 것을 찾고 있거나 값비싼 물자를 최대한 챙겨 되팔려는 것이겠지요. 우리도 이 상황을 이용할 여지가 있을 겁니다."
+      },
+      {
+        "key": "6ac3ca960cee4580a601b28e",
+        "source": "Survive and extract from The Lab",
+        "translation": "연구소에서 생존 후 탈출하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac3d88d14db1a2f3e0787bd name",
+        "source": "Extending the Operation",
+        "translation": "작전 확대",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6ac3d88d14db1a2f3e0787bd description",
+        "source": "While you were on the mission, I managed to find more information about the composition of Ref's team. He sent Arena veterans on this operation, led by a gladiator with the nickname Scourge. Other than the fact that this soldier ended up in Tarkov as part of USEC, nothing is known about him.\n\nA direct confrontation could scare them off, and then we won't be able to access the materials Ref needs.\n\nSo for now, all you need to do is disrupt their coordination and keep them occupied at the facility for a little longer as they try to regain control of the perimeter. While you're working at the laboratory, I'll try to find more information about the objectives of these mercenaries.",
+        "translation": "당신이 임무를 수행하는 동안 레프가 꾸린 팀에 대해 조금 더 알아냈습니다. 레프는 이번 작전에 아레나의 베테랑들을 보냈고, 그들은 '스커지'라는 별명으로 불리는 검투사의 지휘를 받고 있습니다. 그 군인이 USEC 소속으로 타르코프에 왔다는 사실 외에는 알려진 것이 없어요.\n\n정면으로 맞서면 그들이 겁을 먹고 철수할 수 있습니다. 그러면 레프가 필요로 하는 자료에 접근하기 어려워지겠지요.\n\n그러니 지금은 그들의 협조 체계를 무너뜨려, 경계 지역을 다시 장악하려는 동안 시설에 조금 더 오래 묶어두기만 하면 됩니다. 당신이 연구소에서 일하는 동안 저는 용병들의 작전 목표를 더 알아보겠습니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6ac3d88d14db1a2f3e0787bd successMessageText",
+        "source": "Excellent work, young man. I hope you didn't attack too openly and achieved the effect we needed. There's still a lot of work ahead.",
+        "translation": "훌륭합니다, 젊은이. 지나치게 노골적으로 공격하지 않으면서 우리가 원하던 효과를 거두셨길 바랍니다. 아직 할 일이 많습니다."
+      },
+      {
+        "key": "6ac3d88d14db1a2f3e0787c0",
+        "source": "Eliminate any target in The Lab",
+        "translation": "연구소에서 아무 대상이나 처치하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac4c1d676842fabb501d5aa name",
+        "source": "Information Trail",
+        "translation": "정보의 흔적",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6ac4c1d676842fabb501d5aa description",
+        "source": "The informant has finally made contact. However, he wasn't able to find any information about the specific developments, only about one of TerraGroup's employees. This person worked in administration, but had access to the underground facility and visited the laboratory from time to time.\n\nMy specialist confirmed that Ref was interested in this employee, his routes, access, and responsibilities. But we still don't understand exactly what we're looking for. So we'll have to act more aggressively.\n\nI want to know more about the orders Ref gave his mercenaries. Most likely, their commander, Scourge, has this information. I hope it's clear what I need you to do.",
+        "translation": "정보원과 마침내 연락이 닿았습니다. 하지만 특정 개발 물질에 관한 정보는 찾지 못했고, 테라그룹 직원 한 명에 대해서만 알아냈어요. 그 사람은 관리 부서에서 일했지만 지하 시설에 출입할 수 있었고, 가끔 연구소에도 들렀다고 합니다.\n\n제 전문가가 확인한 바에 따르면, 레프는 그 직원의 동선과 출입 권한, 담당 업무에 관심을 보였습니다. 하지만 우리가 정확히 무엇을 찾는 건지는 아직 알 수 없어요. 그러니 조금 더 적극적으로 나서야겠습니다.\n\n레프가 용병들에게 어떤 명령을 내렸는지 자세히 알고 싶습니다. 아마도 지휘관인 스커지가 그 정보를 갖고 있겠지요. 제가 무엇을 부탁하는지 아시겠죠.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6ac4c1d676842fabb501d5aa successMessageText",
+        "source": "I won't ask how you took this smartphone from its owner. We'll check the records and the latest network activity.",
+        "translation": "이 스마트폰을 주인에게서 어떻게 빼앗았는지는 묻지 않겠습니다. 기록과 최근 네트워크 활동을 확인해 보죠."
+      },
+      {
+        "key": "6ac4c1d676842fabb501d5ad",
+        "source": "Survive and extract from The Lab",
+        "translation": "연구소에서 생존 후 탈출하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac63c9fb9b4679451922566",
+        "source": "Hand over the found item",
+        "translation": "찾은 아이템 건네주기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac63cef1c65b334b31c4e1a",
+        "source": "Obtain the intel from Scourge",
+        "translation": "스커지에게서 정보 확보하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac4c42976842fabb501d5b8 name",
+        "source": "Side Hustle",
+        "translation": "부업",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6ac4c42976842fabb501d5b8 description",
+        "source": "We checked the smartphone and confirmed that Scourge definitely used some other device for communication, or the squad was operating under radio silence.\n\nHowever, an archive containing several photographs had been loaded onto the smartphone beforehand. They show various chemical containers, cargo packed in boxes, someone's case, as well as a couple of photographs of the green recreation areas located inside the laboratory.\n\nIt seems that this archive is somehow connected to that TerraGroup employee, or perhaps it was copied in its entirety from this specialist's personal device. Otherwise, where would those pictures of trees have come from...\n\nIn any case, we now understand what the mercenaries are looking for. We need to get those containers before Ref does. And just in case, look for that case or the boxes. The containers we need could be inside. And check the landscaped areas, too. Maybe they weren't included in the archive for no reason.",
+        "translation": "스마트폰을 조사해 보니 스커지는 통신에 다른 장치를 썼거나, 분대 전체가 무전 침묵을 유지했던 것이 확실합니다.\n\n그런데 스마트폰에는 사전에 여러 장의 사진이 들어 있는 압축 파일이 저장되어 있었습니다. 각종 화학물질 용기, 상자에 포장된 화물, 누군가의 가방, 그리고 연구소 안의 녹지 휴게 공간을 찍은 사진 몇 장이 있더군요.\n\n이 사진들은 그 테라그룹 직원과 관계가 있거나, 아예 그 직원의 개인 장치에서 통째로 복사된 것 같습니다. 그렇지 않다면 나무 사진이 왜 들어 있었겠습니까…\n\n어쨌든 이제 용병들이 무엇을 찾는지 알게 됐습니다. 레프보다 먼저 그 용기들을 확보해야 합니다. 만일을 대비해 사진에 나온 가방이나 상자도 찾아보세요. 필요한 용기가 그 안에 있을 수도 있습니다. 조경 구역도 살펴보시고요. 그곳 사진이 괜히 들어 있지는 않을 겁니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6ac4c42976842fabb501d5b8 successMessageText",
+        "source": "Excellent, thank you! To be honest, these look like ordinary precursors. Materials like these are used to develop or produce various drugs, including the injectors you use.\n\nIt appears the owner of the case was secretly working with someone outside TerraGroup and selling these materials without his superiors' knowledge.",
+        "translation": "잘하셨습니다. 고마워요! 솔직히 말하면 평범한 전구체 물질처럼 보이는군요. 이런 물질은 당신이 사용하는 주사제를 비롯해 여러 약물을 개발하거나 생산할 때 쓰입니다.\n\n가방의 주인은 상관들 몰래 테라그룹 밖의 누군가와 거래하면서 이 물질들을 팔았던 모양입니다."
+      },
+      {
+        "key": "6ac4c42976842fabb501d5bb",
+        "source": "Eliminate Ref's gladiators in The Lab",
+        "translation": "연구소에서 레프의 검투사 처치하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac645aa6ee6bb486cbe1ff5",
+        "source": "Locate and obtain the precursors",
+        "translation": "전구체 물질을 찾아 확보하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac645c31514d7bd08155f0d",
+        "source": "Hand over the found item",
+        "translation": "찾은 아이템 건네주기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ad0de8ce84534ff56242ea3",
+        "source": "Find a case or a box containing precursors",
+        "translation": "전구체 물질이 담긴 가방이나 상자 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac4c726a3ea5ab42a074d3a name",
+        "source": "Doxed",
+        "translation": "신상 노출",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6ac4c726a3ea5ab42a074d3a description",
+        "source": "Hey. As I understand it, you and Therapist want to intercept the remaining shipments in the city that a TerraGroup employee was selling on the side. The question is, how exactly was he delivering his goods to his customers?\n\nThis guy had a workstation at the TerraGroup headquarters. There could be records there that we're still missing: addresses of precursor drop-off points and other information used by the sender.\n\nGiven the risks he was taking, there could've been quite a few addresses and fake identities. Something like that definitely wouldn't be stored on a work PC, but on a separate storage device somewhere nearby. So look around carefully. You should search the open-plan office with the kitchen on the second floor.",
+        "translation": "안녕. 듣자 하니 너와 테라피스트가 테라그룹 직원이 몰래 팔아넘기던 물건 중 시내에 남은 물량을 가로채려는 모양이더군. 그런데 그 녀석은 고객들에게 어떻게 물건을 전달했을까?\n\n그 직원은 테라그룹 본사에 자기 작업 공간이 있었어. 거기에 우리가 놓친 기록이 있을지도 몰라. 전구체 물질을 내려놓은 장소의 주소나 발송인이 사용한 다른 정보 같은 것 말이야.\n\n그 정도 위험을 감수했다면 가짜 신분과 배송지 주소를 여러 개 썼겠지. 그런 건 업무용 PC에 저장하지 않고 근처의 별도 저장 장치에 보관했을 거야. 그러니 꼼꼼히 뒤져봐. 2층에 주방이 딸린 개방형 사무실을 찾아보라고.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6ac4c726a3ea5ab42a074d3a successMessageText",
+        "source": "Great, I think this is it. Just give me a minute to check... How were they even letting these shipments through?\n\nGet this: our \"dealer\" was sending precursors through regular mail! He disguised the chemical containers among other fragile and awkward cargo, and apparently never got caught. He traveled all over the city, sending packages under different names and from different parts of Tarkov. The good news is that he used the downtown Rus Post office quite frequently. So you still have a chance of finding the precursor boxes you need there.",
+        "translation": "좋아, 이게 맞는 것 같군. 확인 좀 할 테니 잠깐만… 대체 이런 화물이 어떻게 검사를 통과한 거지?\n\n들어봐. 그 '장사꾼'은 전구체 물질을 일반 우편으로 보냈어! 화학물질 용기를 깨지기 쉽거나 부피가 큰 다른 화물 사이에 숨겨서 보냈는데, 한 번도 들키지 않은 모양이야. 타르코프 곳곳을 돌아다니며 여러 이름으로, 도시의 여러 장소에서 소포를 발송했더군. 다행히 도심의 러시아 우체국을 자주 이용했어. 그러니 네가 필요한 전구체 물질 상자를 거기서 찾을 가능성이 아직 있어."
+      },
+      {
+        "key": "6ac660ee5cc636567e43916c",
+        "source": "Hand over the found intel",
+        "translation": "찾은 정보 건네주기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac660ff5139cd94df07174e",
+        "source": "Locate the SSD with delivery routes on Ground Zero",
+        "translation": "그라운드 제로에서 배송 경로가 담긴 SSD 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6ac4e0e576842fabb501d5d0 Name",
+        "source": "TerraGroup employee's suitcase",
+        "translation": "테라그룹 직원의 여행가방",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6ac4e0e576842fabb501d5d0 ShortName",
+        "source": "TG case",
+        "translation": "TG 가방"
+      },
+      {
+        "key": "6ac4e0e576842fabb501d5d0 Description",
+        "source": "The owner hid this case in a cache right on the laboratory premises. He probably wanted to keep its contents hidden even from his fellow TerraGroup employees.",
+        "translation": "주인은 이 가방을 연구소 부지 안의 은닉처에 숨겨 놓았습니다. 동료 테라그룹 직원들에게조차 내용물을 들키고 싶지 않았던 모양입니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6ac4eccad8aa0d51df019974 Name",
+        "source": "TerraGroup employee's package",
+        "translation": "테라그룹 직원의 소포",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6ac4eccad8aa0d51df019974 ShortName",
+        "source": "Box",
+        "translation": "상자"
+      },
+      {
+        "key": "6ac4eccad8aa0d51df019974 Description",
+        "source": "The contents are packed so they make no noise or shift around while being transported. But a sharp turn of the box makes it clear that it's packed to the brim with various food products, canned goods, and jars. It's as if someone wanted to conceal the fact that they were transporting an illegal shipment.",
+        "translation": "운반 중 내용물이 흔들리거나 소리가 나지 않도록 꼼꼼하게 포장되어 있습니다. 하지만 상자를 급격히 기울여 보면 안에 온갖 식료품과 통조림, 병이 빈틈없이 들어차 있다는 사실을 알 수 있습니다. 누군가 불법 화물을 운반한다는 사실을 감추려 했던 것 같습니다.",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6ad61d4b93495b6d53062150 name",
+        "source": "Scourging",
+        "translation": "징벌",
+        "match_mode": "exact",
+        "display_type": "achievement_title"
+      },
+      {
+        "key": "6ad61d4b93495b6d53062150 description",
+        "source": "Figure out what Ref was searching for in The Lab and complete the Scourge Incursion event task line",
+        "translation": "연구소에서 레프가 무엇을 찾고 있었는지 알아내고, 스커지 침공 이벤트의 퀘스트 연계 임무를 완료합니다.",
+        "display_type": "achievement_description"
+      }
+    ]
+  }
+}

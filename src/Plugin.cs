@@ -6,17 +6,24 @@ using HarmonyLib;
 
 namespace SPT.ModKoreanAddon
 {
-    [BepInPlugin("spt.korean.modtranslation.addon", "SPT Mod Korean Addon", "1.0.7")]
+    [BepInPlugin("spt.korean.modtranslation.addon", "SPT Mod Korean Addon", "1.0.8")]
     [BepInDependency("com.GoLani.koreanpatchfix", BepInDependency.DependencyFlags.HardDependency)]
     [BepInDependency("com.mpstark.dynamicmaps", BepInDependency.DependencyFlags.SoftDependency)]
     public sealed class Plugin : BaseUnityPlugin
     {
         private Harmony harmony;
         private Harmony displayHarmony;
+        private Harmony directorateMarkerHarmony;
         private Harmony modUiHarmony;
+        private Harmony noMagazineCamoHarmony;
+        private Harmony akulaServicesTierHarmony;
+        private Harmony telemetryHudHarmony;
+        private Harmony thatsLitUiHarmony;
         private Harmony configManagerHarmony;
         private Harmony betterBepInExUiHarmony;
         private Harmony smallUiHarmony;
+        private Harmony coti370DisplayHarmony;
+        private Harmony smokerEnergyTooltipHarmony;
         private Harmony hideoutPostersUiHarmony;
         private Harmony hideoutPostersRangeDayHarmony;
         private Harmony hideoutPostersAuxHarmony;
@@ -28,18 +35,24 @@ namespace SPT.ModKoreanAddon
         private Harmony btrSkipperUiHarmony;
         private Harmony k9LangHarmony;
         private Harmony automaticWeaponsmithHarmony;
+        private Harmony hideoutCraftTabsHarmony;
         private Harmony hawksRonShieldsUiHarmony;
         private Harmony improvedTabUiHarmony;
         private Harmony stanceOverhaulWheelHarmony;
+        private Harmony tacticalSelectorUiHarmony;
         private Harmony bodyCameraMenuHarmony;
         private Harmony betterTacticalDevicesUiHarmony;
         private Harmony hawksTheJudgeUiHarmony;
         private Harmony swagDonutsHarmony;
         private Harmony hideoutInteriorsHarmony;
+        private Harmony icebreakerDirectUiHarmony;
         private Harmony hideoutExtensionsPanelHarmony;
         private Harmony hideoutExtensionsExtraHarmony;
         private Harmony hideoutExtensionsRangeHarmony;
+        private Harmony hideoutExtensionsFloorPlanHarmony;
         private Harmony hideoutLastStandHarmony;
+        private Harmony hideoutLastStandNativeHarmony;
+        private Harmony tarkovaColaNativeHarmony;
         private Harmony kennerZombiesMenuHarmony;
         private Harmony kennerZombiesLobbyHarmony;
         private Harmony kennerZombiesGameHarmony;
@@ -94,6 +107,22 @@ namespace SPT.ModKoreanAddon
                 var addonRoot = Path.GetDirectoryName(typeof(Plugin).Assembly.Location);
                 harmony = new Harmony("spt.korean.modtranslation.addon");
                 data = new EditableProfiles(addonRoot);
+                // Tarkova-Cola 4.0.2 registers its languages in Awake. Patch its
+                // LoadFiles at our earliest safe point; late installs still enable Auto.
+                try
+                {
+                    tarkovaColaNativeHarmony = new Harmony("spt.korean.modtranslation.addon.tarkovacola-native");
+                    var installed = TarkovaColaNativeLocaleHooks.Enable(
+                        tarkovaColaNativeHarmony, AppDomain.CurrentDomain.GetAssemblies(), addonRoot);
+                    Logger.LogInfo("Tarkova-Cola 4.0.2 Korean native language hook: " + installed + " installed (optional).");
+                }
+                catch (Exception localeError)
+                {
+                    TarkovaColaNativeLocaleHooks.Disable();
+                    tarkovaColaNativeHarmony?.UnpatchSelf();
+                    tarkovaColaNativeHarmony = null;
+                    Logger.LogWarning("Tarkova-Cola Korean locale hook skipped: " + localeError.Message);
+                }
                 // Under Fire registers its one-off health-effect label in Awake, before
                 // this addon's Start-only small UI hooks. Install only that exact
                 // source-audited literal hook now; keep all other small UI hooks in Start.
@@ -189,6 +218,22 @@ namespace SPT.ModKoreanAddon
                 Logger.LogError("Display hooks disabled: " + ex.Message);
             }
 
+            // Icebreaker 1.2.5: panel progress, dev-only F9 tuner, optional Fika F7 toast.
+            // These independent display hooks do not alter objective/GUI/diagnostic actions.
+            try
+            {
+                icebreakerDirectUiHarmony = new Harmony("spt.korean.modtranslation.addon.icebreaker-direct-ui");
+                var count = ManimalIcebreakerDirectUiHooks.Enable(icebreakerDirectUiHarmony, assemblies, data);
+                Logger.LogInfo("Icebreaker direct display hooks: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                ManimalIcebreakerDirectUiHooks.Disable();
+                icebreakerDirectUiHarmony?.UnpatchSelf();
+                Logger.LogWarning("Icebreaker display translation skipped: " + ex.Message);
+            }
+
             try
             {
                 modUiHarmony = new Harmony("spt.korean.modtranslation.addon.mod-ui");
@@ -200,6 +245,21 @@ namespace SPT.ModKoreanAddon
                 ModUiLiteralHooks.Disable();
                 modUiHarmony?.UnpatchSelf();
                 Logger.LogError("Third-party mod UI hooks disabled: " + ex.Message);
+            }
+
+            // Optional No Magazine Camo IMGUI window: its panel belongs to a separate
+            // assembly and cannot be reached by Weapon Camo & Stickers literal hooks.
+            try
+            {
+                noMagazineCamoHarmony = new Harmony("spt.korean.modtranslation.addon.no-magazine-camo-ui");
+                NoMagazineCamoUiHooks.Enable(noMagazineCamoHarmony, assemblies, data);
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                NoMagazineCamoUiHooks.Disable();
+                noMagazineCamoHarmony?.UnpatchSelf();
+                Logger.LogWarning("No Magazine Camo UI translation unavailable: " + ex.Message);
             }
 
             try
@@ -215,6 +275,39 @@ namespace SPT.ModKoreanAddon
                 SmallUiLiteralHooks.Disable();
                 smallUiHarmony?.UnpatchSelf();
                 Logger.LogError("Small mod UI hooks disabled: " + ex.Message);
+            }
+
+            // COTI 3.7.0 / SPT 4.1: four verified display-state messages.
+            // Separate Harmony owner from the legacy SPT40-only D-Pad hooks.
+            try
+            {
+                coti370DisplayHarmony = new Harmony("spt.korean.modtranslation.addon.coti-370-display");
+                var installed = Coti370DisplayHooks.Enable(coti370DisplayHarmony, assemblies, data);
+                Logger.LogInfo("COTI 3.7.0 display translation hooks: " + installed + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                Coti370DisplayHooks.Disable();
+                coti370DisplayHarmony?.UnpatchSelf();
+                coti370DisplayHarmony = null;
+                Logger.LogWarning("COTI 3.7.0 display translation unavailable: " + ex.Message);
+            }
+
+            // Hideout Craft Tabs 0.4.19: 14 key-guarded text returns plus display-only labels.
+            // F12 metadata stays on the existing GUID + ConfigDefinition profile path.
+            try
+            {
+                hideoutCraftTabsHarmony = new Harmony("spt.korean.modtranslation.addon.hideout-craft-tabs-ui");
+                var count = HideoutCraftTabsUiHooks.Enable(hideoutCraftTabsHarmony, assemblies, data);
+                Logger.LogInfo("Hideout Craft Tabs optional UI text hooks: " + count + " installed.");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                HideoutCraftTabsUiHooks.Disable();
+                hideoutCraftTabsHarmony?.UnpatchSelf();
+                Logger.LogWarning("Hideout Craft Tabs UI text translation skipped: " + ex.Message);
             }
 
             // Hideout Posters 0.5.22: display-only picker and placement UI.
@@ -275,6 +368,34 @@ namespace SPT.ModKoreanAddon
                 partial = true;
                 WinterOutbreakEffectLabels.Disable();
                 Logger.LogWarning("Winter Outbreak effect labels skipped: " + ex.Message);
+            }
+
+            // Bring Back Concussion 1.4.0 + EMF 1.2.0: only the three registered
+            // effect tooltip names/descriptions, never effect state or the global health UI.
+            try
+            {
+                BringBackConcussionEffectLabels.Enable(data);
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                BringBackConcussionEffectLabels.Disable();
+                Logger.LogWarning("Bring Back Concussion effect tooltip translation skipped: " + ex.Message);
+            }
+
+            // Smoker 1.0.6: dedicated energy-drain effect hover (not notifications).
+            try
+            {
+                smokerEnergyTooltipHarmony = new Harmony("spt.korean.modtranslation.addon.smoker-energy-tooltip");
+                var count = SmokerEnergyTooltipHooks.Enable(smokerEnergyTooltipHarmony, assemblies, data);
+                Logger.LogInfo("Smoker energy effect tooltip hooks: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                SmokerEnergyTooltipHooks.Disable();
+                smokerEnergyTooltipHarmony?.UnpatchSelf();
+                Logger.LogWarning("Smoker energy tooltip translation skipped: " + ex.Message);
             }
 
             // Mercy 1.0.0: presentation-only command menu writes, before its
@@ -374,7 +495,7 @@ namespace SPT.ModKoreanAddon
                 Logger.LogWarning("Improved Tab UI optional language hooks skipped: " + ex.Message);
             }
 
-            // Stance Overhaul 0.1.1: scope only the in-raid stance wheel TMP labels.
+            // Stance Overhaul 0.2.0: scope only the in-raid stance wheel TMP labels.
             try
             {
                 stanceOverhaulWheelHarmony = new Harmony("spt.korean.modtranslation.addon.stance-overhaul-wheel");
@@ -389,7 +510,23 @@ namespace SPT.ModKoreanAddon
                 Logger.LogWarning("Stance Overhaul optional wheel translation skipped: " + ex.Message);
             }
 
-            // BodyCamera 1.0.0: translate only its F8 settings menu drawing
+            // TacticalSelector 1.2.1: translate only the IMGUI text renderer,
+            // preserving device toggle and mode-change logic.
+            try
+            {
+                tacticalSelectorUiHarmony = new Harmony("spt.korean.modtranslation.addon.tactical-selector-ui");
+                var count = TacticalSelectorUiHooks.Enable(tacticalSelectorUiHarmony, assemblies, data);
+                Logger.LogInfo("TacticalSelector 1.2.1 IMGUI text hooks: " + count + " optional hooks installed.");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                TacticalSelectorUiHooks.Disable();
+                tacticalSelectorUiHarmony?.UnpatchSelf();
+                Logger.LogWarning("TacticalSelector optional UI translation skipped: " + ex.Message);
+            }
+
+            // BodyCamera 1.1.0: translate only its F8 settings menu drawing
             // and matching text-width calculations; never patch video overlays.
             try
             {
@@ -405,13 +542,13 @@ namespace SPT.ModKoreanAddon
                 Logger.LogWarning("BodyCamera optional F8 menu translation skipped: " + ex.Message);
             }
 
-            // Better Tactical Devices Handling 1.0.0: scope translation strictly
-            // to the wheel tiles and inspect-panel labels after the mod writes them.
+            // Better Tactical Devices Handling 1.2.0: scope translations to
+            // wheel tiles/header and inspect-panel labels after the mod writes them.
             try
             {
                 betterTacticalDevicesUiHarmony = new Harmony("spt.korean.modtranslation.addon.btdh-ui");
                 var count = BetterTacticalDevicesHandlingUiHooks.Enable(betterTacticalDevicesUiHarmony, assemblies, data);
-                Logger.LogInfo("Better Tactical Devices Handling 1.0.0 wheel/inspect UI hooks: " + count +
+                Logger.LogInfo("Better Tactical Devices Handling 1.2.0 wheel/helmet/inspect UI hooks: " + count +
                     " installed (optional, pending source/version/profile match when zero).");
             }
             catch (Exception ex)
@@ -668,6 +805,21 @@ namespace SPT.ModKoreanAddon
                 Logger.LogWarning("Hideout Extensions range sign translation skipped: " + ex.Message);
             }
 
+            // Hideout Extensions 1.5.0: separately scoped floor-plan editor TMP labels and hints.
+            try
+            {
+                hideoutExtensionsFloorPlanHarmony = new Harmony("spt.korean.modtranslation.addon.hideout-extensions-floorplan");
+                var count = HideoutExtensionsFloorPlanHooks.Enable(hideoutExtensionsFloorPlanHarmony, assemblies, data);
+                Logger.LogInfo("Hideout Extensions floor-plan display hooks: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                HideoutExtensionsFloorPlanHooks.Disable();
+                hideoutExtensionsFloorPlanHarmony?.UnpatchSelf();
+                Logger.LogWarning("Hideout Extensions floor-plan display translation skipped: " + ex.Message);
+            }
+
             // Hideout Last Stand: IMGUI menu/HUD labels are a distinct display path.
             // Leave SiegeState.Banner (including the Fika payload) and menu input intact.
             try
@@ -682,6 +834,23 @@ namespace SPT.ModKoreanAddon
                 HideoutLastStandUiHooks.Disable();
                 hideoutLastStandHarmony?.UnpatchSelf();
                 Logger.LogWarning("Hideout Last Stand optional menu/HUD translation skipped: " + ex.Message);
+            }
+
+            // Hideout Last Stand 1.0.0: feed Korean words into the original Loc.ReadFile pipeline.
+            // The 0.1.x display hooks above remain version-guarded and inactive for 1.0.0.
+            try
+            {
+                hideoutLastStandNativeHarmony = new Harmony("spt.korean.modtranslation.addon.hideout-last-stand-native");
+                var count = HideoutLastStandNativeLocaleHooks.Enable(
+                    hideoutLastStandNativeHarmony, assemblies, addonRoot);
+                Logger.LogInfo("Hideout Last Stand 1.0.0 native locale hooks: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                HideoutLastStandNativeLocaleHooks.Disable();
+                hideoutLastStandNativeHarmony?.UnpatchSelf();
+                Logger.LogWarning("Hideout Last Stand native locale adapter skipped: " + ex.Message);
             }
 
             // R003: Hideout Last Stand mannequin/station/stash/door display-only actions.
@@ -811,13 +980,13 @@ namespace SPT.ModKoreanAddon
                 Logger.LogError("K9 Companion DOG display translation disabled: " + ex.Message);
             }
 
-            // K9 1.3.2 translates through its own Lang.T(string) lookup. This is
+            // K9 1.5.3 translates through its own Lang.T(string) lookup. This is
             // separate from the gated legacy 1.1.0 DOG display patches above.
             try
             {
                 k9LangHarmony = new Harmony("spt.korean.modtranslation.addon.k9-lang-132");
                 var k9LanguageHooks = K9CompanionLangHooks.Enable(k9LangHarmony, assemblies, data);
-                Logger.LogInfo("K9 Companion 1.5.0 language lookup/raid UI hooks: " + k9LanguageHooks +
+                Logger.LogInfo("K9 Companion 1.5.3 language lookup/raid UI hooks: " + k9LanguageHooks +
                     (k9LanguageHooks == 0 ? " (pending assembly/profile/version checks)." : " installed."));
             }
             catch (Exception ex)
@@ -825,7 +994,7 @@ namespace SPT.ModKoreanAddon
                 partial = true;
                 K9CompanionLangHooks.Disable();
                 k9LangHarmony?.UnpatchSelf();
-                Logger.LogWarning("K9 Companion 1.3.2 language lookup unavailable: " + ex.Message);
+                Logger.LogWarning("K9 Companion 1.5.3 language lookup unavailable: " + ex.Message);
             }
 
             try
@@ -869,6 +1038,22 @@ namespace SPT.ModKoreanAddon
                 Logger.LogError("The Quartermaster runtime hooks disabled: " + ex.Message);
             }
 
+            // Black Division: Directorate Marker 0.14.0. The scoped client hooks update
+            // the terminal caption and custom F12 Action buttons without changing input IDs.
+            try
+            {
+                directorateMarkerHarmony = new Harmony("spt.korean.modtranslation.addon.directorate-marker");
+                var count = DirectorateMarkerUiHooks.Enable(directorateMarkerHarmony, assemblies, data);
+                Logger.LogInfo("Directorate Marker display hooks: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                DirectorateMarkerUiHooks.Disable();
+                directorateMarkerHarmony?.UnpatchSelf();
+                Logger.LogWarning("Directorate Marker display translation unavailable: " + ex.Message);
+            }
+
             // BTR/Lightkeeper Skipper 1.1.0: only its Tasks-menu button text and
             // compiled confirmation lambdas; quest progress and UI controls stay original.
             try
@@ -883,6 +1068,54 @@ namespace SPT.ModKoreanAddon
                 BtrLightkeeperSkipperUiHooks.Disable();
                 btrSkipperUiHarmony?.UnpatchSelf();
                 Logger.LogWarning("BTR/Lightkeeper Skipper display translation unavailable: " + ex.Message);
+            }
+
+            // Akula 1.3.1 Services account display: raw English tier name only.
+            // Keep banking state, transaction callbacks and client data untouched.
+            try
+            {
+                akulaServicesTierHarmony = new Harmony("spt.korean.modtranslation.addon.akula-service-tier");
+                var count = AkulaServicesTierHooks.Enable(akulaServicesTierHarmony, assemblies, data);
+                Logger.LogInfo("Akula Services tier display hook: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                AkulaServicesTierHooks.Disable();
+                akulaServicesTierHarmony?.UnpatchSelf();
+                Logger.LogWarning("Akula Services tier translation unavailable: " + ex.Message);
+            }
+
+            // ODT Telemetry 1.0.0: only the final IMGUI banner text is translated.
+            // Diagnostic buffers, host RPC, recorded files and capture timing remain original.
+            try
+            {
+                telemetryHudHarmony = new Harmony("spt.korean.modtranslation.addon.telemetry-hud");
+                var count = TelemetryHudDisplayHooks.Enable(telemetryHudHarmony, assemblies, data);
+                Logger.LogInfo("Telemetry display-only HUD hooks: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                TelemetryHudDisplayHooks.Disable();
+                telemetryHudHarmony?.UnpatchSelf();
+                Logger.LogWarning("Telemetry HUD translation unavailable: " + ex.Message);
+            }
+
+            // That's Lit 1.416.2 Core / optional Fika Sync: display-only IMGUI labels.
+            // The source AI calculations, Fika packets, cached readings and config values are untouched.
+            try
+            {
+                thatsLitUiHarmony = new Harmony("spt.korean.modtranslation.addon.thatslit-ui");
+                var count = ThatsLitUiHooks.Enable(thatsLitUiHarmony, assemblies, data);
+                Logger.LogInfo("That's Lit display-only UI hooks: " + count + " installed (optional).");
+            }
+            catch (Exception ex)
+            {
+                partial = true;
+                ThatsLitUiHooks.Disable();
+                thatsLitUiHarmony?.UnpatchSelf();
+                Logger.LogWarning("That's Lit UI translation unavailable: " + ex.Message);
             }
 
             // Configuration Manager is optional. We do not reference its assembly at compile time;
@@ -924,7 +1157,7 @@ namespace SPT.ModKoreanAddon
             // Korean Patch Fix's custom kr/kr-en mode on its own. Send only the existing
             // CurrentCulture value; failure is isolated and leaves all client UI hooks intact.
             TrySyncServerCulture(lastCulture);
-            Logger.LogInfo("SPT Mod Korean Addon 1.0.7 loaded" + (partial || SPT.EditableTranslations.MinimalLog.HasWarnings ? " (with warnings)." : "."));
+            Logger.LogInfo("SPT Mod Korean Addon 1.0.8 loaded" + (partial || SPT.EditableTranslations.MinimalLog.HasWarnings ? " (with warnings)." : "."));
         }
 
         private void Update()
@@ -942,6 +1175,7 @@ namespace SPT.ModKoreanAddon
             K9CompanionLangHooks.RetryPending();
             K9CompanionLangHooks.RefreshDogGroupLabels();
             WinterOutbreakEffectLabels.RetryPending();
+            BringBackConcussionEffectLabels.RetryPending();
             // PitFireTeam may load after this addon's Start. Retry only while its
             // scoped factory hooks are absent; never patch a global TMP setter.
             if (pitFireTeamFontPending && pitFireTeamFontHarmony != null)
@@ -1051,18 +1285,28 @@ namespace SPT.ModKoreanAddon
             // path above keeps future direct messages in source text until a later sync succeeds.
             TrySyncServerCulture(culture);
 
+            try { NoMagazineCamoUiHooks.RefreshLanguage(); }
+            catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("no-magazine-camo-refresh", () => "No Magazine Camo UI refresh skipped: " + ex.Message); }
             try { ModUiLiteralHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("Plugin:197", () => "Mod UI language refresh skipped: " + ex.Message); }
             try { TutorialBackportUiHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("tutorial-backport-refresh", () => "Tutorial Backport UI refresh skipped: " + ex.Message); }
             try { BtrLightkeeperSkipperUiHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("btr-skipper-refresh", () => "BTR/Lightkeeper Skipper button refresh skipped: " + ex.Message); }
+            try { SmokerEnergyTooltipHooks.RefreshLanguage(); }
+            catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("smoker-106-tooltip-refresh", () => "Smoker tooltip language refresh skipped: " + ex.Message); }
             try { WinterOutbreakEffectLabels.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("winter-effects-refresh", () => "Winter Outbreak effect name refresh skipped: " + ex.Message); }
+            try { BringBackConcussionEffectLabels.RefreshLanguage(); }
+            catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("bbc-effects-refresh", () => "Bring Back Concussion effect tooltip refresh skipped: " + ex.Message); }
             try { HideoutPostersAuxDisplayHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-posters-r005-refresh", () => "Hideout Posters auxiliary language refresh skipped: " + ex.Message); }
+            try { HideoutCraftTabsUiHooks.RefreshLanguage(); }
+            catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-craft-tabs-refresh", () => "Hideout Craft Tabs UI refresh skipped: " + ex.Message); }
             try { HideoutPostersUiHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-posters-r003-refresh", () => "Hideout Posters language refresh skipped: " + ex.Message); }
+            try { Coti370DisplayHooks.RefreshLanguage(); }
+            catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("coti-370-display-refresh", () => "COTI display language refresh skipped: " + ex.Message); }
             try { SmallUiLiteralHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("Plugin:199", () => "Small UI language refresh skipped: " + ex.Message); }
             try { DynamicMapsUiHooks.RefreshLanguage(); }
@@ -1077,6 +1321,8 @@ namespace SPT.ModKoreanAddon
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("kenner-zombies-r001-refresh", () => "SPZombies language refresh skipped: " + ex.Message); }
             try { HideoutExtensionsBuildPanelHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-extensions-panel-refresh", () => "Hideout Extensions panel language refresh skipped: " + ex.Message); }
+            try { HideoutExtensionsFloorPlanHooks.RefreshLanguage(); }
+            catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("he-floorplan-refresh", () => "Hideout Extensions floor-plan refresh skipped: " + ex.Message); }
             try { HideoutExtensionsRangeSignHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-extensions-range-refresh", () => "Hideout Extensions range sign refresh skipped: " + ex.Message); }
             try { HideoutExtensionsInteractionMoverHooks.RefreshLanguage(); }
@@ -1089,6 +1335,8 @@ namespace SPT.ModKoreanAddon
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-last-stand-r004-refresh", () => "Hideout Last Stand defeat refresh skipped: " + ex.Message); }
             try { HideoutLastStandUiHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-last-stand-r002-refresh", () => "Hideout Last Stand UI language refresh skipped: " + ex.Message); }
+            try { HideoutLastStandNativeLocaleHooks.RefreshLanguage(); }
+            catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("hideout-last-stand-native-refresh", () => "Hideout Last Stand native locale refresh skipped: " + ex.Message); }
             try { HawksTheJudgeUiHooks.RefreshLanguage(); }
             catch (Exception ex) { SPT.EditableTranslations.MinimalLog.WarnOnce("judge-r002-refresh", () => "The Judge F9/F12 refresh skipped: " + ex.Message); }
             try { BetterTacticalDevicesHandlingUiHooks.RefreshLanguage(); }
@@ -1126,14 +1374,27 @@ namespace SPT.ModKoreanAddon
 
         private void OnDestroy()
         {
+            TarkovaColaNativeLocaleHooks.Disable();
+            tarkovaColaNativeHarmony?.UnpatchSelf();
             QuartermasterRuntimeHooks.Disable();
             quartermasterHarmony?.UnpatchSelf();
             FiveModsUiHooks.Disable();
             fiveModsHarmony?.UnpatchSelf();
             EightModsUiHooks.Disable();
             eightModsHarmony?.UnpatchSelf();
+            AkulaServicesTierHooks.Disable();
+            akulaServicesTierHarmony?.UnpatchSelf();
+            TelemetryHudDisplayHooks.Disable();
+            telemetryHudHarmony?.UnpatchSelf();
+            ThatsLitUiHooks.Disable();
+            thatsLitUiHarmony?.UnpatchSelf();
+            NoMagazineCamoUiHooks.Disable();
+            noMagazineCamoHarmony?.UnpatchSelf();
             ModUiLiteralHooks.Disable();
             WinterOutbreakEffectLabels.Disable();
+            BringBackConcussionEffectLabels.Disable();
+            SmokerEnergyTooltipHooks.Disable();
+            smokerEnergyTooltipHarmony?.UnpatchSelf();
             HideoutPostersUiHooks.Disable();
             hideoutPostersUiHarmony?.UnpatchSelf();
             HideoutPostersAuxDisplayHooks.Disable();
@@ -1141,14 +1402,20 @@ namespace SPT.ModKoreanAddon
             HideoutPostersRangeDayHooks.Disable();
             hideoutPostersRangeDayHarmony?.UnpatchSelf();
             SmallUiLiteralHooks.Disable();
+            Coti370DisplayHooks.Disable();
+            coti370DisplayHarmony?.UnpatchSelf();
             AutomaticWeaponsmithUiHooks.Disable();
             automaticWeaponsmithHarmony?.UnpatchSelf();
+            HideoutCraftTabsUiHooks.Disable();
+            hideoutCraftTabsHarmony?.UnpatchSelf();
             HawksRonShieldsUiHooks.Disable();
             hawksRonShieldsUiHarmony?.UnpatchSelf();
             ImprovedTabUiHooks.Disable();
             improvedTabUiHarmony?.UnpatchSelf();
             StanceOverhaulWheelHooks.Disable();
             stanceOverhaulWheelHarmony?.UnpatchSelf();
+            TacticalSelectorUiHooks.Disable();
+            tacticalSelectorUiHarmony?.UnpatchSelf();
             BodyCameraMenuHooks.Disable();
             bodyCameraMenuHarmony?.UnpatchSelf();
             BetterTacticalDevicesHandlingUiHooks.Disable();
@@ -1189,10 +1456,16 @@ namespace SPT.ModKoreanAddon
             hideoutExtensionsPanelHarmony?.UnpatchSelf();
             HideoutExtensionsInteractionMoverHooks.Disable();
             hideoutExtensionsExtraHarmony?.UnpatchSelf();
+            HideoutExtensionsFloorPlanHooks.Disable();
+            hideoutExtensionsFloorPlanHarmony?.UnpatchSelf();
             HideoutExtensionsRangeSignHooks.Disable();
             hideoutExtensionsRangeHarmony?.UnpatchSelf();
+            ManimalIcebreakerDirectUiHooks.Disable();
+            icebreakerDirectUiHarmony?.UnpatchSelf();
             HideoutInteriorsUiHooks.Disable();
             hideoutInteriorsHarmony?.UnpatchSelf();
+            HideoutLastStandNativeLocaleHooks.Disable();
+            hideoutLastStandNativeHarmony?.UnpatchSelf();
             HideoutLastStandUiHooks.Disable();
             hideoutLastStandHarmony?.UnpatchSelf();
             HideoutLastStandDefeatHooks.Disable();
@@ -1219,6 +1492,8 @@ namespace SPT.ModKoreanAddon
             BetterBepInExF12Hooks.Disable();
             F12CustomDrawerHooks.Disable();
             ConfigurationManagerHooks.Disable();
+            DirectorateMarkerUiHooks.Disable();
+            directorateMarkerHarmony?.UnpatchSelf();
             harmony?.UnpatchSelf();
             displayHarmony?.UnpatchSelf();
             modUiHarmony?.UnpatchSelf();

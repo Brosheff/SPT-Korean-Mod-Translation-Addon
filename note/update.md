@@ -1,4 +1,4 @@
-# SPT Mod Korean Addon v1.0.7
+# SPT Mod Korean Addon v1.0.8
 
 ### 설치 및 업데이트
 1. 게임과 서버를 종료합니다.
@@ -12,44 +12,46 @@
 https://sp-mod.com/mod/1629/spt-korean-project-locale-patcher
 
 ### 신규 번역 지원
-- **Hj's Improved Tab UI 1.0.0:** F12 고정·탭별 설정과 탭 탐색 창 제목, 자체 UI 한국어 표시 보완
-- **Hideout Extensions 1.3.0:** 확장 방과 K9 견사의 이름·설명, 건설 화면·알림, 문·사격장 상호작용, 시설 이동 안내 및 F12 설정 번역 보강
-- **SOCOM Armory:** 무기·부품·탄창 183종의 이름·약칭·설명, SOCOM 상인 정보와 전용 퀘스트 8종의 한국어 번역 데이터 추가
-- **Extended Mags Unofficial:** 탄창 75종의 이름·약칭·설명 한국어 번역 데이터 추가
-- **StripperClips:** 장전 클립 2종의 이름·약칭·설명과 F12 설정 한국어 번역 추가
-- **WTT-CAG 1.1.0:** 헬멧·방탄복·전술 장구류·헬멧 부착물 등 장비의 이름·약칭·설명, 의류 이름·설명과 Hoser 상인 정보, F12 설정 및 열상 HUD 상태 문구 번역 추가
-
-- **Hawks's M135 Arges 1.0.5:** M135 아르게스 미니건·탄띠의 이름·약칭·설명과 F12 발사속도 설정 한국어 번역 데이터 추가
-- **Mercy 1.0.0:** 명령 메뉴·시나리오 선택과 상태·오버레이·알림 및 F12 설정의 한국어 번역 지원 추가
-- **Hood's Gambler Trader 2.0.1:** 신규 상인 정보와 미스터리 상자 129종의 이름·약칭·설명, 변동 확률 안내의 한국어 번역 지원
-- **PitFireTeam Going Rogue 1.0.1:** Knight 전용 퀘스트 7종의 제목·설명·목표·대사와 전용 아이템의 한국어 번역 데이터 추가
-- **Hoxton the British Gentleman 0.3.1:** 혹스턴 가면·머리·음성·정장·장갑의 이름·설명과 F12 음성 단축키 설정 한국어 번역 데이터 추가
-- **Winter Outbreak 1.0.1:** F12 설정과 겨울 날씨·모닥불·동결 경고 알림, 저체온·동상 등 상태 효과 이름의 한국어 번역 데이터 추가
-- **Shinni's 1.0 QuestsBackport 0.4.2:** 퀘스트 제목·목표·대사 일부와 기존 한국어 목표 문구 보정, 업데이트 안내 메시지 번역 추가
-- **Nicotine 0.1.2:** 흡연·금단 관련 알림과 담배 팩 설명에 추가되는 문구, F12 설정의 한국어 번역 추가
-- **Ready or Not Shields 0.5.0:** 방패·부품 4종의 이름·약칭·설명과 장비 상세창의 방어 속성, 탄창 제거 경고 번역 추가
-- **Scope Handjob 1.0.3:** 조준경·손 자세 관련 F12 설정 16개와 설명·분류의 한국어 번역 추가
-- **BodyCamera 1.0.0:** F8 설정 메뉴의 탭·설정명·도움말·프로필 및 선택 항목 한국어 번역 추가
-- **Better Tactical Devices Handling 1.0.0:** F12 설정과 전술 장비 선택 휠의 기능명·작동 상태, 무기 검사창의 버튼·안내문 번역 추가
-
-- **L115 AWM 1.0.0:** L115 AWM 볼트액션 저격소총과 5발·10발 탄창의 이름·약칭·설명 한국어 번역 데이터 추가
-- **Hawks's The Judge Shotgun 0.1.0:** 더 저지 리볼버·부품 19종의 이름·약칭·설명, F9 자세 조정 창과 F12 설정의 한국어 번역 추가
-- **Lots of Ammo 2.0.0:** 탄약 34종의 설명과 탄약 팩 2종의 이름·설명 번역 추가, MSGA 공유 탄약 16종의 기존 한국어 번역 재사용
-- **WTT Legends 1.0.1:** L115A3·호와 64식 계열 총기·부품 21종의 이름·약칭·설명 한국어 번역 데이터 추가
-- **SOCOM x MSGA GEN-12 Expansion 1.1.1:** GEN-12 계열 총기·부품 28종의 이름·약칭·설명 한국어 번역 데이터 추가
-- **Hideout Posters 0.5.22:** 포스터 이름·설명과 F12 설정, 포스터 수집·배치 화면, Range Day 안내·보상 우편, 3D 카드 및 사격장 TV 문구 번역 추가
-- **Vini's M1873 Trapdoor 1.0.0:** M1873 소총·부품 4종의 이름·약칭·설명 한국어 번역 데이터 추가
-- **Steyr TMP & SPP 1.0.0:** TMP·SPP 총기와 관련 부품 12종의 이름·약칭·설명 한국어 번역 데이터 추가
-- **ManeraIta KSG-12 1.0.0:** KSG-12 산탄총·탄창 캡의 이름·약칭·설명과 CQB·Lucky Shooter 프리셋 이름 번역 추가
-- **ManeraIta DSR-1 1.0.0:** DSR-1 저격소총·노리쇠·탄창·양각대 4종의 이름·약칭·설명 한국어 번역 데이터 추가
-- **Sankese Arms 1.0.0:** 총기·부품·조준경 128종의 이름·약칭·설명, Mauser C96 메카닉 퀘스트 4종 및 Malorian 3516·Stance Weapon Exclude F12 설정 번역 추가
-- **Hawks's .50 Beowulf 0.1.0:** .50 베오울프 소총·전용 부품 6종의 이름·약칭·설명 한국어 번역 데이터 추가
+- **9x39 Pack 1.1.0:** 총기·부품·탄창 20종의 이름·약칭·설명 한국어 번역 추가.
+- **Hawks's ASh-12 HVK · Hawks's Micro Draco · Hawks's SR-3M Metal Gear Solid Δ:** 각 모드의 신규 총기·부품 로케일 번역 추가.
+- **L96 AWP · Sankese M1 Garand:** 저격소총·M1 개런드 및 관련 장비 로케일과 일부 게임 알림 번역 추가.
+- **Black Division: Directorate 0.14.0:** 퀘스트·아이템·업적·지도 및 상호작용 UI, 알림과 F12 설정 번역 지원.
+- **Tushonka: Hideout Last Stand 1.0.2:** 은신처 방어 콘텐츠의 전용 언어팩, 알림·상인/시스템 안내 및 F12 설정 번역 지원.
+- **Akula 1.3.1:** 아이템·퀘스트 로케일, 은행 서비스 UI·메시지·알림 및 F12 설정 한국어 지원.
+- **Scourge 1.0.4:** 퀘스트·아이템·업적 로케일과 AI 설정 F12 번역 추가.
+- **Barrett M98B · Barrett MRAD · MP7 Extended Mag:** 총기·탄창·부품 이름·약칭·설명 및 관련 F12 설정 번역 지원.
+- **Hawks's Colt Canada C7 LSW · Hawks's M7 Prism Offensive:** 총기·부품 로케일과 M7 Collector 완료 안내·우편 및 F12 설정 번역 지원.
+- **Smoker 1.0.6:** 흡연·에너지 관련 아이템 설명과 알림, 툴팁 및 F12 설정 번역 지원.
+- **Camo And Stickers 1.22.0-preview.6:** 위장·스티커 편집 화면, 부착 위치 안내와 F12 설정 번역 지원.
+- **EngineFixes · SPT Telemetry:** F12 설정 및 엔진 경고·텔레메트리 HUD 안내 한국어 지원.
+- **Scope Glassplay · Aero.BinocularADS:** 조준경 광학 효과와 쌍안경 정조준 관련 F12 설정 번역 지원.
+- **That's Lit · That's Lit Sync 1.416.2:** 식생·지형 HUD, 디버그 상태·경고 및 F12 설정 번역 지원.
+- **Tarkova-Cola 4.0.2:** 전용 연구·제조 UI, 아이템·업적·스토리 퀘스트·시스템 메시지와 F12 설정 번역 지원.
+- **Breakout Outlines · Bring Back Concussion:** F12 설정 및 뇌진탕 상태 효과의 이름·설명 한국어 지원.
+- **ORBIT 3.5.0:** F12 설정과 게임 내 디버그·문 포착 상태 안내 번역 지원.
+- **Manimal's Icebreaker Backport 1.2.5:** 아이템·퀘스트·대화 자막, 수리 화면·F9/Fika 표시 및 F12 설정 번역 지원.
+- **Hideout Craft Tabs 0.4.19:** 은신처 제작 탭·검색·필터 UI와 F12 설정 번역 지원.
+- **Legs The Trader 3.0.1:** 상인 소개·퀘스트·아이템 로케일 한국어 지원.
+- **Plates Overhaul 0.1.0:** 방탄판 형상 편집·디버그 관련 F12 설정 한국어 지원.
+- **Trader Modding And Improved Weapon Building 2.2.0:** 무기 제작·상인 작업 안내, 알림과 F12 설정 번역 지원.
+- **PappySmokePole-TacticalSelector 1.2.1:** 전술 장치 선택 메뉴의 조작·상태 안내와 F12 설정 번역 지원.
 
 ### 기존 번역 개선
-- **Russian Special Forces Pack 2.0.2:** AK-15·A-762·ORSIS 12.7 계열 총기·부품 13종의 이름·약칭·설명 번역을 보강하고, 기존 총기·부품 명칭·설명의 표기와 문장을 개선
-- **K9Companion 1.5.0:** 신규 품종·입양 증서와 다견 관리 화면, 성장·견사·레이드 명령·알림의 한국어 번역을 보강하고 F12 설정 번역을 1.5.0에 맞춰 갱신
-- **PitFireTeam 1.1.3:** 분대 관리·동료 영입·치료·장비 편집 및 초대·수리 오류 안내의 한국어 번역을 보강하고, 분대원 UI의 한글 글꼴 처리와 F12 설정 번역을 1.1.3에 맞춰 개선
-- **Tushonka Territories 3.0.0:** 세력 선택 화면의 제목·안내문과 초기 세력 프리셋 4종의 한국어 번역 추가
-- **Stance Overhaul 0.1.1:** 기존 F12 설정을 0.1.1에 맞춰 갱신하고, 자세 선택값과 게임 내 자세 선택 휠의 한국어 표시 추가
-- **93R Migration 1.1.3:** 신규 장착판 2종의 이름·약칭·설명을 추가하고, Auto 9 프리셋 이름의 한국어 번역 보강
-- **ISB Aishi 2.0.7:** 카오스 인서전시 의류·무기 프리셋 번역을 보강하고, 충전 상태·테이프 변경 메뉴와 색상, 재생목록 및 속성 분석 오류 안내의 한국어 표시 추가
+- **K9Companion 1.5.3:** 견종·관리·견사·알림·오류 안내 번역을 보강하고 F12 설정을 최신 모드 구조에 맞춰 갱신.
+- **Hideout Extensions 1.5.0:** 확장 시설의 화면·알림과 F12 설정 번역을 새 버전에 맞춰 보강.
+- **Hideout Interiors 1.2.0**의 은신처 꾸미기 화면에서 크기 조절·시점 선택 버튼과 장식품 이름을 한글화하고, 장식품 한국어 검색과 방어시설 배치 수량 표시를 개선했습니다.
+- **C11 - True North:** 아이템·의상 로케일 불일치와 AMP 편집기 상태 표시 및 F12 분류 번역 보강.
+- **WTT-CAG 1.2.0:** 신규 장비 로케일, 열상 HUD 상태 및 F12 설정 번역을 원본 1.2.0에 맞춰 갱신.
+- **BodyCamera 1.1.0:** F8 자체 메뉴와 F12 설정 번역을 새 버전의 구성과 표시 경로에 맞춰 개선.
+- **Scope Handjob 1.4.4:** 조준경·손 자세 설정 및 게임 내 안내 알림 번역을 갱신.
+- **Lots of Ammo 2.0.1 · WTT Legends 1.1.1:** 변경·추가된 탄약과 총기·부품 이름·설명 번역을 최신 데이터에 맞춰 갱신.
+- **Make Shotguns Great Again! 1.21.0:** 무기·퀘스트 로케일, 설정과 강제 기능 고장 알림의 한국어 번역 보강.
+- **SAIN 4.5.1:** AI 설정·프리셋 편집기·디버그 UI 및 F12 설정 번역 보강.
+- **Accessibility Indicators 2.2.0:** F12 설정 및 게임 버전 불일치 오류 화면의 한국어 표시 보강.
+- **Stance Overhaul 0.2.0:** 자세 선택 휠, 신규 장비 속성 로케일과 F12 설정을 0.2.0에 맞춰 갱신.
+- **Use Items Anywhere 2.1.6 · Raid Review 1.11.0:** 게임 내 슬롯·안내·알림 및 F12 설정 번역을 최신 원본에 맞춰 보강.
+- **Recoil Rework · TraceSix · Fontaine's FOV Fix:** 설정 항목·분류와 설명 변경을 반영하여 F12 번역 보강.
+- **ECOTI - Enhanced Clip-On Thermal Imager 3.7.0:** 전술 광학 장비 관련 표시·조작 안내 및 설정 번역 보강.
+- **No Magazine Camo:** 기존 게임 내 UI 출력의 원문 일치 조건을 보완.
+- **Shinni's 1.0 QuestsBackport 0.4.6:** 퀘스트 텍스트와 관련 로케일 적용 경로를 보강.
+- **Natalya Trader:** 기존 아이템 설명 로케일의 일부 키 연결을 보완.

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.harmonyzt.BringBackConcussion",
+  "mod_name": "Bring Back Concussion",
+  "mod_version": "1.4.0",
+  "channels": {
+    "small_ui": [
+      {
+        "id": "bringbackconcussion.effect.hearing_loss.name",
+        "source": "Hearing loss",
+        "translation": "청력 저하",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bringbackconcussion.effect.hearing_loss.description",
+        "source": "The world sounds very muffled and echo-y. You feel irritated. This may take a bit.",
+        "translation": "주변 소리가 심하게 먹먹하고 울리는 듯 들립니다. 신경이 날카로워지며, 회복에는 시간이 걸릴 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bringbackconcussion.effect.ear_damage.name",
+        "source": "Ear damage",
+        "translation": "청각 손상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bringbackconcussion.effect.ear_damage.description",
+        "source": "Everything sounds unpleasantly noisy. Should've brought headphones..?",
+        "translation": "주변의 모든 소리가 불쾌할 만큼 시끄럽게 들립니다. 헤드셋을 챙겼어야 했을까요?",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bringbackconcussion.effect.panic.name",
+        "source": "Panic",
+        "translation": "공황",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bringbackconcussion.effect.panic.description",
+        "source": "Recent explosion almost killing you left your hands shaking.",
+        "translation": "최근 폭발로 죽을 뻔한 충격 때문에 손이 떨립니다.",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1655 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.runrunromeo.scopeglassplay",
+  "plugin_name": "Scope Glassplay",
+  "mod_version": "1.2.1",
+  "categories": [
+    {
+      "source": "01. General",
+      "translation": "01. 일반"
+    },
+    {
+      "source": "02. Eye Box",
+      "translation": "02. 아이박스"
+    },
+    {
+      "source": "03. Scope: Look",
+      "translation": "03. 조준경: 화면 효과"
+    },
+    {
+      "source": "04. Scope: Real Light",
+      "translation": "04. 조준경: 실제 광원"
+    },
+    {
+      "source": "05. Scope: Light Ghost",
+      "translation": "05. 조준경: 고스트상"
+    },
+    {
+      "source": "06. Scope: Dirt",
+      "translation": "06. 조준경: 렌즈 오염"
+    },
+    {
+      "source": "07. Red Dot: Look",
+      "translation": "07. 레드닷: 화면 효과"
+    },
+    {
+      "source": "08. Red Dot: Real Light",
+      "translation": "08. 레드닷: 실제 광원"
+    },
+    {
+      "source": "09. Red Dot: Light Ghost",
+      "translation": "09. 레드닷: 고스트상"
+    },
+    {
+      "source": "10. Red Dot: Dirt",
+      "translation": "10. 레드닷: 렌즈 오염"
+    },
+    {
+      "source": "11. Scope: Dirt Layer 1",
+      "translation": "11. 조준경: 오염 1층"
+    },
+    {
+      "source": "18. Red Dot: Dirt Layer 1",
+      "translation": "18. 레드닷: 오염 1층"
+    },
+    {
+      "source": "12. Scope: Dirt Layer 2",
+      "translation": "12. 조준경: 오염 2층"
+    },
+    {
+      "source": "19. Red Dot: Dirt Layer 2",
+      "translation": "19. 레드닷: 오염 2층"
+    },
+    {
+      "source": "13. Scope: Dirt Layer 3",
+      "translation": "13. 조준경: 오염 3층"
+    },
+    {
+      "source": "20. Red Dot: Dirt Layer 3",
+      "translation": "20. 레드닷: 오염 3층"
+    },
+    {
+      "source": "14. Scope: Dirt Layer 4",
+      "translation": "14. 조준경: 오염 4층"
+    },
+    {
+      "source": "21. Red Dot: Dirt Layer 4",
+      "translation": "21. 레드닷: 오염 4층"
+    },
+    {
+      "source": "15. Scope: Dirt Layer 5",
+      "translation": "15. 조준경: 오염 5층"
+    },
+    {
+      "source": "22. Red Dot: Dirt Layer 5",
+      "translation": "22. 레드닷: 오염 5층"
+    },
+    {
+      "source": "16. Scope: Dirt Layer 6",
+      "translation": "16. 조준경: 오염 6층"
+    },
+    {
+      "source": "23. Red Dot: Dirt Layer 6",
+      "translation": "23. 레드닷: 오염 6층"
+    },
+    {
+      "source": "17. Scope: Dirt Layer 7",
+      "translation": "17. 조준경: 오염 7층"
+    },
+    {
+      "source": "24. Red Dot: Dirt Layer 7",
+      "translation": "24. 레드닷: 오염 7층"
+    }
+  ],
+  "entries": [
+    {
+      "section": "01. General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Turn all lens effects on or off.",
+      "translation_display_name": "효과 활성화",
+      "translation_description": "조준경 렌즈 효과 전체를 켜거나 끕니다.",
+      "values": []
+    },
+    {
+      "section": "01. General",
+      "key": "Overall Strength",
+      "source_display_name": "Overall Strength",
+      "source_description": "How strong the whole effect is, for scopes and red dots: distortion, colour fringe, smear, shadow darkness, veil, rim arcs, ghosts and dirt visibility. Sizes, lengths and positions stay the same (at 50 % a ghost is as big but half as bright). 100 % = as set in the sections below.",
+      "translation_display_name": "전체 효과 강도",
+      "translation_description": "조준경과 레드닷에 적용되는 전체 효과의 강도를 조절합니다. 가장자리 왜곡, 색수차, 번짐, 그림자 어두움, 베일, 가장자리 광호, 고스트상, 렌즈 오염 표시가 함께 조절됩니다. 크기·길이·위치는 변하지 않습니다(50%일 때 고스트상의 크기는 같고 밝기만 절반이 됩니다). 100%는 아래 각 항목에서 설정한 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "01. General",
+      "key": "Skip Night Vision And Thermal Scopes",
+      "source_display_name": "Skip Night Vision And Thermal Scopes",
+      "source_description": "Leave scopes and sights that show an electronic picture (night vision, thermal) untouched, including a night vision / thermal clip-on used alone. A clip-on in front of another scope follows Skip Night Vision / Thermal Clip-Ons instead.",
+      "translation_display_name": "야간투시·열영상 조준경 제외",
+      "translation_description": "전자 영상을 표시하는 야간투시·열영상 조준경 및 단독 사용하는 야간투시·열영상 전방 부착 장치에는 효과를 적용하지 않습니다. 다른 조준경 앞에 장착한 전방 부착 장치는 「야간투시·열영상 전방 부착 장치 효과 제외」 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "01. General",
+      "key": "Skip Night Vision / Thermal Clip-Ons",
+      "source_display_name": "Skip Night Vision / Thermal Clip-Ons",
+      "source_description": "Only for a night vision / thermal clip-on (e.g. SkeetIR from MakeMagnifierGreatAgain) mounted in front of another scope, while the clip-on is in use. Off: the scope behind keeps its effects. On: no effects then, like a thermal scope.",
+      "translation_display_name": "야간투시·열영상 전방 부착 장치 효과 제외",
+      "translation_description": "다른 조준경 앞에 야간투시·열영상 전방 부착 장치(예: MakeMagnifierGreatAgain의 SkeetIR)를 장착하여 사용하는 경우에만 적용됩니다. 끄면 뒤쪽 조준경의 렌즈 효과가 유지되고, 켜면 열영상 조준경처럼 해당 효과를 적용하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "01. General",
+      "key": "Skip Light Effects With No Light",
+      "source_display_name": "Skip Light Effects With No Light",
+      "source_description": "On (recommended): while the scope or red dot shows no bright light, the light effects (ghosts, rim arcs, veil, lit dirt) are not drawn at all, which saves graphics card time. When a light comes into view they fade in within a moment. Distortion, colour fringe, smear and shadow always draw. Off = always draw the light effects.",
+      "translation_display_name": "광원이 없으면 조명 효과 생략",
+      "translation_description": "켜짐(권장): 조준경이나 레드닷 화면에 밝은 광원이 없을 때 고스트상·가장자리 광호·베일·빛에 드러나는 오염 효과를 그리지 않아 GPU 부하를 줄입니다. 광원이 들어오면 효과가 잠시 후 서서히 나타납니다. 왜곡·색수차·번짐·그림자는 항상 표시됩니다. 꺼짐: 광원 효과를 항상 그립니다.",
+      "values": []
+    },
+    {
+      "section": "01. General",
+      "key": "Far Light Fade Distance (m)",
+      "source_display_name": "Far Light Fade Distance (m)",
+      "source_description": "How far away (metres) a light still gives its full rim arcs, ghosts and lit dirt, on scopes and red dots. Further away they fade out evenly and are gone at twice this distance (12: full up to 12 m, half at 18 m, none from 24 m). The sky (sun, moon) always counts. The light itself is never dimmed.",
+      "translation_display_name": "원거리 광원 효과 감소 시작 거리(m)",
+      "translation_description": "조준경과 레드닷에서 광원이 가장자리 광호·고스트상·빛에 드러나는 오염을 최대 강도로 일으키는 거리(미터)입니다. 이 거리부터 효과가 선형으로 약해져 두 배 거리에서 사라집니다(12m 설정: 12m까지 최대, 18m에서 절반, 24m부터 없음). 태양과 달 등 하늘의 광원은 항상 적용됩니다. 실제 광원 자체의 밝기는 바뀌지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "01. General",
+      "key": "1x Sight Effect In Magnifier Mode",
+      "source_display_name": "1x Sight Effect In Magnifier Mode",
+      "source_description": "On: on a sight with a magnifier mode and a 1x red dot / holo (e.g. EOTech HHS-1), the 1x glass in front keeps its effects while the magnifier mode is on and you are not aiming. Off: no effect on it in that mode. (Red dot / reflex sights.)",
+      "translation_display_name": "확대경 모드에서 1배율 조준기 효과 유지",
+      "translation_description": "켜짐: 확대경 모드와 1배율 레드닷·홀로그램 조준기를 함께 사용하는 조준기(예: EOTech HHS-1)에서 확대경 모드가 켜져 있어도 조준하지 않을 때 전방 1배율 렌즈 효과를 유지합니다. 꺼짐: 해당 상태에서는 렌즈 효과를 적용하지 않습니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "02. Eye Box",
+      "key": "Objective Diameter (mm)",
+      "source_display_name": "Objective Diameter (mm)",
+      "source_description": "Front lens size. With the current zoom it sets the exit pupil: higher zoom = smaller eye box.",
+      "translation_display_name": "대물렌즈 지름(mm)",
+      "translation_description": "대물렌즈(전면 렌즈)의 크기입니다. 현재 배율에 따라 출사동공 크기를 결정하므로 배율이 높을수록 아이박스가 작아집니다.",
+      "values": []
+    },
+    {
+      "section": "02. Eye Box",
+      "key": "Eye Box Scale",
+      "source_display_name": "Eye Box Scale",
+      "source_description": "How forgiving eye position is. Lower = the scope blacks out sooner when your eye is off centre.",
+      "translation_display_name": "아이박스 크기 비율",
+      "translation_description": "눈의 위치가 어긋나도 상을 볼 수 있는 허용 범위입니다. 낮을수록 눈이 중심에서 벗어날 때 조준경 화면이 더 빨리 어두워집니다.",
+      "values": []
+    },
+    {
+      "section": "02. Eye Box",
+      "key": "Ignore Steady Offset",
+      "source_display_name": "Ignore Steady Offset",
+      "source_description": "Slowly cancels a constant eye offset so a steady aim is clear; movement, sway and raising the gun still show the shadow.",
+      "translation_display_name": "일정한 눈 위치 편차 보정",
+      "translation_description": "일정하게 유지되는 눈 위치의 편차를 서서히 보정해 안정된 조준 상태에서는 화면이 선명해지도록 합니다. 이동·흔들림·총을 들어 올리는 동작에서는 여전히 그림자가 나타납니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Edge Distortion",
+      "source_display_name": "Edge Distortion",
+      "source_description": "How much the picture and reticle bend near the edge of the visible circle. It follows your eye, so the reticle (near the centre) hardly bends.",
+      "translation_display_name": "가장자리 왜곡",
+      "translation_description": "보이는 원형 화면 가장자리에서 상과 조준선이 휘어지는 정도입니다. 눈의 위치를 따라가므로 중심 부근의 조준선은 거의 휘어지지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Colour Fringe",
+      "source_display_name": "Colour Fringe",
+      "source_description": "Red/blue colour separation toward the edge.",
+      "translation_display_name": "색수차",
+      "translation_description": "렌즈 가장자리에서 붉은색과 푸른색이 분리되어 보이는 정도입니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Edge Smear",
+      "source_display_name": "Edge Smear",
+      "source_description": "Light streaks/blur toward the edge.",
+      "translation_display_name": "가장자리 번짐",
+      "translation_description": "렌즈 가장자리에서 빛이 늘어지거나 흐려지는 정도입니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Shadow Softness",
+      "source_display_name": "Shadow Softness",
+      "source_description": "Width of the soft edge of the eye-box shadow.",
+      "translation_display_name": "아이박스 그림자 부드러움",
+      "translation_description": "아이박스 그림자 가장자리의 부드러운 전환 폭입니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Shadow Darkness",
+      "source_display_name": "Shadow Darkness",
+      "source_description": "How dark the part outside the eye box gets.",
+      "translation_display_name": "아이박스 그림자 어두움",
+      "translation_description": "아이박스 바깥 영역이 얼마나 어두워지는지 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Edge Distortion Lens Anchor",
+      "source_display_name": "Edge Distortion Lens Anchor",
+      "source_description": "Where Edge Distortion is centred. 0 = on your eye (the reticle, which sits where you look, hardly bends). 1 = on the lens centre, so anything near the lens rim, the reticle too while raising the gun, is pulled in toward the middle.",
+      "translation_display_name": "가장자리 왜곡 중심 위치",
+      "translation_description": "가장자리 왜곡의 기준 중심을 지정합니다. 0 = 눈의 위치를 기준으로 하므로 시선에 놓인 조준선은 거의 휘지 않습니다. 1 = 렌즈 중심을 기준으로 하므로 렌즈 테두리 부근의 물체와 총을 들어 올릴 때의 조준선까지 중심 쪽으로 당겨집니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Light Edge Brightness",
+      "source_display_name": "Light Edge Brightness",
+      "source_description": "How much bright lights and their ghosts keep their brightness near the lens edge, where the eye-box shadow darkens the picture. 1 = full brightness, 0 = darken like the rest.",
+      "translation_display_name": "렌즈 가장자리 광원 밝기",
+      "translation_description": "아이박스 그림자가 화면을 어둡게 만드는 렌즈 가장자리 부근에서 밝은 광원과 고스트상이 밝기를 얼마나 유지할지 결정합니다. 1 = 원래 밝기 유지, 0 = 다른 화면과 함께 어두워집니다.",
+      "values": []
+    },
+    {
+      "section": "03. Scope: Look",
+      "key": "Light Edge Blur",
+      "source_display_name": "Light Edge Blur",
+      "source_description": "How much bright lights and their ghosts blur as they get near the lens edge. 0 = stay sharp.",
+      "translation_display_name": "렌즈 가장자리 광원 흐림",
+      "translation_description": "밝은 광원과 고스트상이 렌즈 가장자리에 접근할수록 얼마나 흐려질지 정합니다. 0 = 선명도 유지.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Veil Strength",
+      "source_display_name": "Veil Strength",
+      "source_description": "Milky haze over the whole glass while a bright light is in the scope, stronger near the light. 0 = off.",
+      "translation_display_name": "빛 번짐 베일 강도",
+      "translation_description": "조준경에 밝은 광원이 들어왔을 때 렌즈 전체에 나타나는 우윳빛 안개의 강도입니다. 광원 주변에서 더 강하게 나타납니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Strength",
+      "source_display_name": "Rim Arc Strength",
+      "source_description": "Thin bright arc on the rim nearest the light. 0 = off.",
+      "translation_display_name": "테두리 광호 강도",
+      "translation_description": "광원과 가장 가까운 렌즈 테두리에 나타나는 가늘고 밝은 호(광호)의 강도입니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Length",
+      "source_display_name": "Rim Arc Length",
+      "source_description": "How far the arc runs around the rim, in degrees. 360 = all the way round.",
+      "translation_display_name": "테두리 광호 길이",
+      "translation_description": "테두리를 따라 이어지는 광호의 길이를 각도로 지정합니다. 360 = 테두리 전체를 한 바퀴 감쌉니다.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Thickness",
+      "source_display_name": "Rim Arc Thickness",
+      "source_description": "How thick the arc is, as a share of the lens radius.",
+      "translation_display_name": "테두리 광호 두께",
+      "translation_description": "광호의 두께를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Small Light Boost",
+      "source_display_name": "Rim Arc Small Light Boost",
+      "source_description": "Lets small bright lights (a flashlight further away) make rim arcs, not only big ones. Also used for the ghost's rim arc. 0 = the arc follows the total light near the rim (a small light barely makes one). Higher = a small light counts more by its brightness than its size, up to a set level; big lights stay the same.",
+      "translation_display_name": "작은 광원 광호 증폭",
+      "translation_description": "멀리 있는 손전등처럼 작지만 밝은 광원도 큰 광원처럼 광호를 만들 수 있도록 합니다. 고스트상의 광호에도 적용됩니다. 0 = 테두리 부근의 전체 광량에 따라 광호가 생기므로 작은 광원은 거의 영향을 주지 않습니다. 값을 높이면 크기보다 밝기를 더 반영하되 일정 수준까지만 증폭합니다. 큰 광원의 효과는 그대로 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Light Distance",
+      "source_display_name": "Rim Arc Light Distance",
+      "source_description": "How close the light must be to the rim before the arc shows, as a share of the lens radius. 1 = anywhere (fades in from the centre), 0.2 = only when the light is near the rim.",
+      "translation_display_name": "테두리 광호 표시 거리",
+      "translation_description": "광호가 나타나려면 광원이 렌즈 테두리에 얼마나 가까워야 하는지 렌즈 반지름의 비율로 정합니다. 1 = 중심을 포함한 모든 위치에서 나타나며 중심에서 서서히 강해집니다. 0.2 = 테두리 가까이에서만 나타납니다.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Stickiness",
+      "source_display_name": "Rim Arc Stickiness",
+      "source_description": "Like water: how close a light must come to the rim (share of the lens radius) before it and the rim arc start reaching for each other and stick together. As bright as the arc. 0 = off.",
+      "translation_display_name": "테두리 광호 밀착 거리",
+      "translation_description": "물방울처럼 광원과 테두리 광호가 서로 뻗어 나가 붙기 시작하는 거리(렌즈 반지름 비율)입니다. 이어지는 부분의 밝기는 광호와 같습니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Stickiness Strength",
+      "source_display_name": "Rim Arc Stickiness Strength",
+      "source_description": "How hard the light and the rim arc pull on each other: higher = fatter bulges that join from further away, with a thicker neck. 0 = they only touch.",
+      "translation_display_name": "테두리 광호 밀착 강도",
+      "translation_description": "광원과 광호가 서로 끌어당기는 강도입니다. 높을수록 더 먼 곳에서 두툼한 돌출부가 연결되고 연결부도 굵어집니다. 0 = 닿기만 합니다.",
+      "values": []
+    },
+    {
+      "section": "04. Scope: Real Light",
+      "key": "Rim Arc Stickiness Blur",
+      "source_display_name": "Rim Arc Stickiness Blur",
+      "source_description": "Softens the edge of the stuck part between the light and the arc. 0 = sharp (still smooth, no saw teeth), 1 = very soft.",
+      "translation_display_name": "테두리 광호 밀착 흐림",
+      "translation_description": "광원과 광호가 맞닿아 연결된 부분의 가장자리를 부드럽게 만듭니다. 0 = 선명함(톱니 없이 매끄럽게 유지), 1 = 매우 부드러움.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Ghost Strength",
+      "source_display_name": "Light Ghost Strength",
+      "source_description": "Ghost 1: brightness of the mirrored ghost a bright light throws on the far side of the lens centre. It moves opposite to the light and bends along the rim. 0 = off.",
+      "translation_display_name": "고스트상 1 강도",
+      "translation_description": "고스트상 1: 밝은 광원이 렌즈 중심 반대쪽에 만드는 거울상 형태의 밝기입니다. 광원의 반대 방향으로 이동하고 테두리를 따라 휘어집니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Ghost Size",
+      "source_display_name": "Light Ghost Size",
+      "source_description": "Ghost 1: how far out the ghost lands. Higher = it reaches the rim (and starts to bend) sooner.",
+      "translation_display_name": "고스트상 1 거리",
+      "translation_description": "고스트상 1이 렌즈 중심에서 얼마나 멀리 생성될지 지정합니다. 높을수록 테두리에 빨리 닿아 휘어지기 시작합니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Ghost Blur",
+      "source_display_name": "Light Ghost Blur",
+      "source_description": "Ghost 1: 0 = sharp, 1 = very blurred.",
+      "translation_display_name": "고스트상 1 흐림",
+      "translation_description": "고스트상 1: 0 = 선명함, 1 = 매우 흐림.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost Rim Arc Strength",
+      "source_display_name": "Ghost Rim Arc Strength",
+      "source_description": "The same thin rim arc as Rim Arc Strength, on the rim next to ghost 1. 0 = off.",
+      "translation_display_name": "고스트상 테두리 광호 강도",
+      "translation_description": "고스트상 1 옆 테두리에 나타나는 가늘고 밝은 광호의 강도입니다. 일반 가장자리 광호와 같은 효과입니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost Rim Arc Length",
+      "source_display_name": "Ghost Rim Arc Length",
+      "source_description": "How far the ghost's arc runs around the rim, in degrees. 360 = all the way round.",
+      "translation_display_name": "고스트상 테두리 광호 길이",
+      "translation_description": "고스트상의 광호가 테두리를 따라 이어지는 길이(도)입니다. 360 = 한 바퀴 전체입니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost Rim Arc Thickness",
+      "source_display_name": "Ghost Rim Arc Thickness",
+      "source_description": "How thick the ghost's arc is, as a share of the lens radius.",
+      "translation_display_name": "고스트상 테두리 광호 두께",
+      "translation_description": "고스트상의 광호 두께를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost Rim Arc Ghost Distance",
+      "source_display_name": "Ghost Rim Arc Ghost Distance",
+      "source_description": "How close ghost 1 must be to the rim before its arc shows, as a share of the lens radius. 1 = anywhere, 0.2 = only near the rim.",
+      "translation_display_name": "고스트상 광호 표시 거리",
+      "translation_description": "고스트상 1이 테두리에 얼마나 가까워야 그 광호가 나타나는지 렌즈 반지름에 대한 비율로 지정합니다. 1 = 모든 위치, 0.2 = 테두리 근처에서만 나타납니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost Rim Arc Stickiness",
+      "source_display_name": "Ghost Rim Arc Stickiness",
+      "source_description": "Same as Rim Arc Stickiness, for ghost 1 and its arc. 0 = off.",
+      "translation_display_name": "고스트상 광호 밀착 거리",
+      "translation_description": "고스트상 1과 그 광호에 적용하는 「광호 밀착 거리」와 같은 설정입니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost Rim Arc Stickiness Strength",
+      "source_display_name": "Ghost Rim Arc Stickiness Strength",
+      "source_description": "Same as Rim Arc Stickiness Strength, for ghost 1 and its arc.",
+      "translation_display_name": "고스트상 광호 밀착 강도",
+      "translation_description": "고스트상 1과 그 광호에 적용하는 「광호 밀착 강도」와 같은 설정입니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost Rim Arc Stickiness Blur",
+      "source_display_name": "Ghost Rim Arc Stickiness Blur",
+      "source_description": "Softens the edge of the stuck part between ghost 1 and its arc. 0 = sharp, 1 = very soft.",
+      "translation_display_name": "고스트상 광호 밀착 흐림",
+      "translation_description": "고스트상 1과 광호가 연결된 부분의 가장자리를 부드럽게 만듭니다. 0 = 선명함, 1 = 매우 부드러움.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Reticle Light In Effects",
+      "source_display_name": "Reticle Light In Effects",
+      "source_description": "How much of the scope reticle's own light (a lit dot, ring or lines) counts as light for dirt, ghosts, veil and rim arcs. 0 = none (no reticle ghosts, the reticle does not light the dirt), 1 = all of it. Black reticles give no light either way.",
+      "translation_display_name": "조준선 자체 발광 반영",
+      "translation_description": "조준경 조준선 자체의 빛(발광 점·고리·선)을 오염·고스트상·베일·광호에 영향을 주는 광원으로 얼마나 취급할지 정합니다. 0 = 반영 안 함(조준선의 고스트상이 생기지 않고 오염도 밝히지 않음), 1 = 전부 반영. 검은색 조준선은 어느 경우에도 광원이 되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Minimum Brightness",
+      "source_display_name": "Light Minimum Brightness",
+      "source_description": "Absolute brightness something must reach to count as a light (ghosts, dirt, veil, rim arcs). Stops the lit reticle and laser from ghosting in dark rooms. Raise if extra reticles show in the dark; lower if real lamps stop making ghosts.",
+      "translation_display_name": "최소 광원 밝기",
+      "translation_description": "고스트상·오염·베일·광호를 만드는 광원으로 인정할 최소 절대 밝기입니다. 어두운 방에서 발광 조준선이나 레이저가 고스트상을 만드는 것을 방지합니다. 어둠 속에서 조준선의 잔상이 추가로 생기면 올리고, 실제 조명이 고스트상을 만들지 못하면 낮추십시오.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Steadying Time",
+      "source_display_name": "Light Steadying Time",
+      "source_description": "How long (seconds) the dirt, ghosts, rim arcs and veil take to follow a light getting brighter or dimmer. Stops them flickering when a small far light flickers (behind the reticle, hand sway). A light coming into view fades its effects in over about this time. 0 = follow every frame.",
+      "translation_display_name": "광원 효과 반응 시간",
+      "translation_description": "오염·고스트상·광호·베일이 광원의 밝기 변화에 따라 반응하는 데 걸리는 시간(초)입니다. 멀리 있는 작은 광원이 조준선이나 손의 흔들림 뒤에서 깜빡여도 효과가 심하게 깜빡이지 않도록 합니다. 시야에 새 광원이 들어오면 이 시간에 걸쳐 효과가 서서히 나타납니다. 0 = 매 프레임 즉시 반응.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Ghost Small Light Boost",
+      "source_display_name": "Light Ghost Small Light Boost",
+      "source_description": "Makes the ghosts of small bright lights (a flashlight further away) brighter so they stand out, not only big lamps' ghosts. All three ghosts. 0 = off. Higher = brighter ghosts for small lights (up to 16 times at 1); big lights' ghosts stay the same. If faint things such as a lit reticle start to ghost, lower this or raise Light Minimum Brightness.",
+      "translation_display_name": "작은 광원 고스트상 증폭",
+      "translation_description": "멀리 있는 손전등처럼 작지만 밝은 광원에서 생기는 고스트상을 더 밝게 만들어 큰 조명 외의 광원도 눈에 띄게 합니다. 고스트상 세 개 모두에 적용됩니다. 0 = 끄기. 값을 높이면 작은 광원의 고스트상이 더 밝아지며 1에서 최대 16배까지 증폭됩니다. 큰 광원의 고스트상은 유지됩니다. 조준선처럼 희미한 물체도 고스트상을 만들기 시작하면 이 값을 낮추거나 「최소 광원 밝기」를 높이십시오.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost 2 Strength",
+      "source_display_name": "Ghost 2 Strength",
+      "source_description": "Ghost 2 (smaller mirrored copy nearer the centre): brightness. 0 = off.",
+      "translation_display_name": "고스트상 2 강도",
+      "translation_description": "고스트상 2(중심에 더 가까운 작은 반전상)의 밝기입니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost 2 Size",
+      "source_display_name": "Ghost 2 Size",
+      "source_description": "Ghost 2: size, and how far from the centre it lands.",
+      "translation_display_name": "고스트상 2 크기·위치",
+      "translation_description": "고스트상 2의 크기와 중심에서 나타나는 거리를 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost 2 Blur",
+      "source_display_name": "Ghost 2 Blur",
+      "source_description": "Ghost 2: 0 = sharp, 1 = very blurred.",
+      "translation_display_name": "고스트상 2 흐림",
+      "translation_description": "고스트상 2: 0 = 선명함, 1 = 매우 흐림.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost 3 Strength",
+      "source_display_name": "Ghost 3 Strength",
+      "source_description": "Ghost 3 (small upright copy on the light's own side): brightness. 0 = off.",
+      "translation_display_name": "고스트상 3 강도",
+      "translation_description": "고스트상 3(광원이 있는 쪽에 나타나는 작은 정방향 상)의 밝기입니다. 0 = 끄기.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost 3 Size",
+      "source_display_name": "Ghost 3 Size",
+      "source_description": "Ghost 3: size, and how far from the centre it lands.",
+      "translation_display_name": "고스트상 3 크기·위치",
+      "translation_description": "고스트상 3의 크기와 중심에서 나타나는 거리를 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghost 3 Blur",
+      "source_display_name": "Ghost 3 Blur",
+      "source_description": "Ghost 3: 0 = sharp, 1 = very blurred.",
+      "translation_display_name": "고스트상 3 흐림",
+      "translation_description": "고스트상 3: 0 = 선명함, 1 = 매우 흐림.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Ghosts Hidden In Shadow",
+      "source_display_name": "Ghosts Hidden In Shadow",
+      "source_description": "How much all ghosts fade where the scope picture is dark (the dark ring when your eye is off centre). 1 = no ghost inside the dark ring, 0 = ghosts keep their brightness there.",
+      "translation_display_name": "어두운 그림자 안의 고스트상 감쇠",
+      "translation_description": "조준경 화면이 어두운 부분(눈이 중심에서 벗어날 때 나타나는 어두운 고리)에서 모든 고스트상이 얼마나 희미해질지 정합니다. 1 = 어두운 고리 안에서 고스트상 완전히 제거, 0 = 밝기 유지.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Ghost Colour Fringe",
+      "source_display_name": "Light Ghost Colour Fringe",
+      "source_description": "Yellow-green outer edge and blue-violet inner edge on the ghost.",
+      "translation_display_name": "고스트상 색수차",
+      "translation_description": "고스트상 외곽에는 황록색, 안쪽 가장자리에는 청보라색 색수차를 추가합니다.",
+      "values": []
+    },
+    {
+      "section": "05. Scope: Light Ghost",
+      "key": "Light Ghost Threshold",
+      "source_display_name": "Light Ghost Threshold",
+      "source_description": "Only things this many times brighter than the scope picture's average make a ghost. Lower = more things ghost.",
+      "translation_display_name": "고스트상 발생 밝기 배율",
+      "translation_description": "조준경 화면 평균 밝기보다 지정한 배수만큼 밝은 대상만 고스트상을 만듭니다. 값을 낮출수록 더 많은 대상에서 고스트상이 생깁니다.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Irregularity",
+      "source_display_name": "Dirt Irregularity",
+      "source_description": "Multiplies the irregularity of every scope dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 불규칙도 일괄 조절",
+      "translation_description": "조준경의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 불규칙도를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Size",
+      "source_display_name": "Dirt Size",
+      "source_description": "Multiplies the size of every scope dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 입자 크기 일괄 조절",
+      "translation_description": "조준경의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 크기를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Blur",
+      "source_display_name": "Dirt Blur",
+      "source_description": "Multiplies the blur of every scope dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 흐림 일괄 조절",
+      "translation_description": "조준경의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 흐림 정도를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Opacity",
+      "source_display_name": "Dirt Opacity",
+      "source_description": "Multiplies the opacity of every scope dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 불투명도 일괄 조절",
+      "translation_description": "조준경의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 불투명도를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Amount",
+      "source_display_name": "Dirt Amount",
+      "source_description": "Multiplies the amount of every scope dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 입자 수 일괄 조절",
+      "translation_description": "조준경의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 오염 입자 수를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Light Reach",
+      "source_display_name": "Dirt Light Reach",
+      "source_description": "How close dirt must be to a light (or to a light's ghost) to show, as a share of the lens radius. Higher = dirt further from the light shows too. All layers.",
+      "translation_display_name": "오염 광원 영향 거리",
+      "translation_description": "광원 또는 광원의 고스트상에서 얼마나 떨어진 오염까지 보이게 할지 렌즈 반지름 비율로 정합니다. 값을 높이면 광원에서 더 멀리 있는 오염도 표시됩니다. 모든 레이어에 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Visibility",
+      "source_display_name": "Dirt Visibility",
+      "source_description": "How strongly dirt shows. The brighter the light, the clearer the dirt. 0 = no dirt. All layers.",
+      "translation_display_name": "오염 표시 강도",
+      "translation_description": "렌즈 오염의 가시 강도입니다. 광원이 밝을수록 오염이 더 선명해집니다. 0 = 오염 표시 없음. 모든 레이어에 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "06. Scope: Dirt",
+      "key": "Dirt Small Light Boost",
+      "source_display_name": "Dirt Small Light Boost",
+      "source_description": "Lets small bright lights (a flashlight further away) light the dirt, not only big ones. 0 = the dirt follows the total light nearby (a small light barely shows any). Higher = a small light lights the dirt more, up to a set level; big lights stay the same.",
+      "translation_display_name": "작은 광원 오염 조명 증폭",
+      "translation_description": "멀리 있는 손전등처럼 작지만 밝은 광원도 큰 조명처럼 오염을 비출 수 있게 합니다. 0 = 주변의 총광량을 따르므로 작은 광원에는 오염이 거의 보이지 않습니다. 값을 높이면 작은 광원의 밝기를 일정 한도까지 더 크게 반영합니다. 큰 광원은 그대로 유지됩니다.",
+      "values": []
+    },
+    {
+      "section": "07. Red Dot: Look",
+      "key": "Edge Distortion",
+      "source_display_name": "Edge Distortion",
+      "source_description": "How much the picture and reticle bend near the edge of the visible circle. It follows your eye, so the reticle (near the centre) hardly bends. (Red dot / reflex sights.)",
+      "translation_display_name": "가장자리 왜곡",
+      "translation_description": "보이는 원형 화면 가장자리에서 상과 조준선이 휘어지는 정도입니다. 눈의 위치를 따라가므로 중심 부근의 조준선은 거의 휘어지지 않습니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "07. Red Dot: Look",
+      "key": "Colour Fringe",
+      "source_display_name": "Colour Fringe",
+      "source_description": "Red/blue colour separation toward the edge. (Red dot / reflex sights.)",
+      "translation_display_name": "색수차",
+      "translation_description": "렌즈 가장자리에서 붉은색과 푸른색이 분리되어 보이는 정도입니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "07. Red Dot: Look",
+      "key": "Edge Smear",
+      "source_display_name": "Edge Smear",
+      "source_description": "Light streaks/blur toward the edge. (Red dot / reflex sights.)",
+      "translation_display_name": "가장자리 번짐",
+      "translation_description": "렌즈 가장자리에서 빛이 늘어지거나 흐려지는 정도입니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "07. Red Dot: Look",
+      "key": "Edge Distortion Lens Anchor",
+      "source_display_name": "Edge Distortion Lens Anchor",
+      "source_description": "Where Edge Distortion is centred. 0 = on your eye (the reticle, which sits where you look, hardly bends). 1 = on the lens centre, so anything near the lens rim, the reticle too while raising the gun, is pulled in toward the middle. (Red dot / reflex sights.)",
+      "translation_display_name": "가장자리 왜곡 중심 위치",
+      "translation_description": "가장자리 왜곡의 기준 중심을 지정합니다. 0 = 눈의 위치를 기준으로 하므로 시선에 놓인 조준선은 거의 휘지 않습니다. 1 = 렌즈 중심을 기준으로 하므로 렌즈 테두리 부근의 물체와 총을 들어 올릴 때의 조준선까지 중심 쪽으로 당겨집니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "07. Red Dot: Look",
+      "key": "Light Edge Brightness",
+      "source_display_name": "Light Edge Brightness",
+      "source_description": "How much bright lights and their ghosts keep their brightness near the lens edge, where the eye-box shadow darkens the picture. 1 = full brightness, 0 = darken like the rest. (Red dot / reflex sights.)",
+      "translation_display_name": "렌즈 가장자리 광원 밝기",
+      "translation_description": "아이박스 그림자가 화면을 어둡게 만드는 렌즈 가장자리 부근에서 밝은 광원과 고스트상이 밝기를 얼마나 유지할지 결정합니다. 1 = 원래 밝기 유지, 0 = 다른 화면과 함께 어두워집니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "07. Red Dot: Look",
+      "key": "Light Edge Blur",
+      "source_display_name": "Light Edge Blur",
+      "source_description": "How much bright lights and their ghosts blur as they get near the lens edge. 0 = stay sharp. (Red dot / reflex sights.)",
+      "translation_display_name": "렌즈 가장자리 광원 흐림",
+      "translation_description": "밝은 광원과 고스트상이 렌즈 가장자리에 접근할수록 얼마나 흐려질지 정합니다. 0 = 선명도 유지. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Veil Strength",
+      "source_display_name": "Veil Strength",
+      "source_description": "Milky haze over the whole glass while a bright light is in the scope, stronger near the light. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "빛 번짐 베일 강도",
+      "translation_description": "조준경에 밝은 광원이 들어왔을 때 렌즈 전체에 나타나는 우윳빛 안개의 강도입니다. 광원 주변에서 더 강하게 나타납니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Strength",
+      "source_display_name": "Rim Arc Strength",
+      "source_description": "Thin bright arc on the rim nearest the light. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "테두리 광호 강도",
+      "translation_description": "광원과 가장 가까운 렌즈 테두리에 나타나는 가늘고 밝은 호(광호)의 강도입니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Length",
+      "source_display_name": "Rim Arc Length",
+      "source_description": "How far the arc runs around the rim, in degrees. 360 = all the way round. (Red dot / reflex sights.)",
+      "translation_display_name": "테두리 광호 길이",
+      "translation_description": "테두리를 따라 이어지는 광호의 길이를 각도로 지정합니다. 360 = 테두리 전체를 한 바퀴 감쌉니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Thickness",
+      "source_display_name": "Rim Arc Thickness",
+      "source_description": "How thick the arc is, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "테두리 광호 두께",
+      "translation_description": "광호의 두께를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Small Light Boost",
+      "source_display_name": "Rim Arc Small Light Boost",
+      "source_description": "Lets small bright lights (a flashlight further away) make rim arcs, not only big ones. Also used for the ghost's rim arc. 0 = the arc follows the total light near the rim (a small light barely makes one). Higher = a small light counts more by its brightness than its size, up to a set level; big lights stay the same. (Red dot / reflex sights.)",
+      "translation_display_name": "작은 광원 광호 증폭",
+      "translation_description": "멀리 있는 손전등처럼 작지만 밝은 광원도 큰 광원처럼 광호를 만들 수 있도록 합니다. 고스트상의 광호에도 적용됩니다. 0 = 테두리 부근의 전체 광량에 따라 광호가 생기므로 작은 광원은 거의 영향을 주지 않습니다. 값을 높이면 크기보다 밝기를 더 반영하되 일정 수준까지만 증폭합니다. 큰 광원의 효과는 그대로 유지됩니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Light Distance",
+      "source_display_name": "Rim Arc Light Distance",
+      "source_description": "How close the light must be to the rim before the arc shows, as a share of the lens radius. 1 = anywhere (fades in from the centre), 0.2 = only when the light is near the rim. (Red dot / reflex sights.)",
+      "translation_display_name": "테두리 광호 표시 거리",
+      "translation_description": "광호가 나타나려면 광원이 렌즈 테두리에 얼마나 가까워야 하는지 렌즈 반지름의 비율로 정합니다. 1 = 중심을 포함한 모든 위치에서 나타나며 중심에서 서서히 강해집니다. 0.2 = 테두리 가까이에서만 나타납니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Stickiness",
+      "source_display_name": "Rim Arc Stickiness",
+      "source_description": "Like water: how close a light must come to the rim (share of the lens radius) before it and the rim arc start reaching for each other and stick together. As bright as the arc. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "테두리 광호 밀착 거리",
+      "translation_description": "물방울처럼 광원과 테두리 광호가 서로 뻗어 나가 붙기 시작하는 거리(렌즈 반지름 비율)입니다. 이어지는 부분의 밝기는 광호와 같습니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Stickiness Strength",
+      "source_display_name": "Rim Arc Stickiness Strength",
+      "source_description": "How hard the light and the rim arc pull on each other: higher = fatter bulges that join from further away, with a thicker neck. 0 = they only touch. (Red dot / reflex sights.)",
+      "translation_display_name": "테두리 광호 밀착 강도",
+      "translation_description": "광원과 광호가 서로 끌어당기는 강도입니다. 높을수록 더 먼 곳에서 두툼한 돌출부가 연결되고 연결부도 굵어집니다. 0 = 닿기만 합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "08. Red Dot: Real Light",
+      "key": "Rim Arc Stickiness Blur",
+      "source_display_name": "Rim Arc Stickiness Blur",
+      "source_description": "Softens the edge of the stuck part between the light and the arc. 0 = sharp (still smooth, no saw teeth), 1 = very soft. (Red dot / reflex sights.)",
+      "translation_display_name": "테두리 광호 밀착 흐림",
+      "translation_description": "광원과 광호가 맞닿아 연결된 부분의 가장자리를 부드럽게 만듭니다. 0 = 선명함(톱니 없이 매끄럽게 유지), 1 = 매우 부드러움. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Ghost Strength",
+      "source_display_name": "Light Ghost Strength",
+      "source_description": "Ghost 1: brightness of the mirrored ghost a bright light throws on the far side of the lens centre. It moves opposite to the light and bends along the rim. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 1 강도",
+      "translation_description": "고스트상 1: 밝은 광원이 렌즈 중심 반대쪽에 만드는 거울상 형태의 밝기입니다. 광원의 반대 방향으로 이동하고 테두리를 따라 휘어집니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Ghost Size",
+      "source_display_name": "Light Ghost Size",
+      "source_description": "Ghost 1: how far out the ghost lands. Higher = it reaches the rim (and starts to bend) sooner. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 1 거리",
+      "translation_description": "고스트상 1이 렌즈 중심에서 얼마나 멀리 생성될지 지정합니다. 높을수록 테두리에 빨리 닿아 휘어지기 시작합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Ghost Blur",
+      "source_display_name": "Light Ghost Blur",
+      "source_description": "Ghost 1: 0 = sharp, 1 = very blurred. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 1 흐림",
+      "translation_description": "고스트상 1: 0 = 선명함, 1 = 매우 흐림. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost Rim Arc Strength",
+      "source_display_name": "Ghost Rim Arc Strength",
+      "source_description": "The same thin rim arc as Rim Arc Strength, on the rim next to ghost 1. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 테두리 광호 강도",
+      "translation_description": "고스트상 1 옆 테두리에 나타나는 가늘고 밝은 광호의 강도입니다. 일반 가장자리 광호와 같은 효과입니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost Rim Arc Length",
+      "source_display_name": "Ghost Rim Arc Length",
+      "source_description": "How far the ghost's arc runs around the rim, in degrees. 360 = all the way round. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 테두리 광호 길이",
+      "translation_description": "고스트상의 광호가 테두리를 따라 이어지는 길이(도)입니다. 360 = 한 바퀴 전체입니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost Rim Arc Thickness",
+      "source_display_name": "Ghost Rim Arc Thickness",
+      "source_description": "How thick the ghost's arc is, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 테두리 광호 두께",
+      "translation_description": "고스트상의 광호 두께를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost Rim Arc Ghost Distance",
+      "source_display_name": "Ghost Rim Arc Ghost Distance",
+      "source_description": "How close ghost 1 must be to the rim before its arc shows, as a share of the lens radius. 1 = anywhere, 0.2 = only near the rim. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 광호 표시 거리",
+      "translation_description": "고스트상 1이 테두리에 얼마나 가까워야 그 광호가 나타나는지 렌즈 반지름에 대한 비율로 지정합니다. 1 = 모든 위치, 0.2 = 테두리 근처에서만 나타납니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost Rim Arc Stickiness",
+      "source_display_name": "Ghost Rim Arc Stickiness",
+      "source_description": "Same as Rim Arc Stickiness, for ghost 1 and its arc. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 광호 밀착 거리",
+      "translation_description": "고스트상 1과 그 광호에 적용하는 「광호 밀착 거리」와 같은 설정입니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost Rim Arc Stickiness Strength",
+      "source_display_name": "Ghost Rim Arc Stickiness Strength",
+      "source_description": "Same as Rim Arc Stickiness Strength, for ghost 1 and its arc. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 광호 밀착 강도",
+      "translation_description": "고스트상 1과 그 광호에 적용하는 「광호 밀착 강도」와 같은 설정입니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost Rim Arc Stickiness Blur",
+      "source_display_name": "Ghost Rim Arc Stickiness Blur",
+      "source_description": "Softens the edge of the stuck part between ghost 1 and its arc. 0 = sharp, 1 = very soft. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 광호 밀착 흐림",
+      "translation_description": "고스트상 1과 광호가 연결된 부분의 가장자리를 부드럽게 만듭니다. 0 = 선명함, 1 = 매우 부드러움. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Minimum Brightness",
+      "source_display_name": "Light Minimum Brightness",
+      "source_description": "Absolute brightness something must reach to count as a light (ghosts, dirt, veil, rim arcs). Stops the lit reticle and laser from ghosting in dark rooms. Raise if extra reticles show in the dark; lower if real lamps stop making ghosts. (Red dot / reflex sights.)",
+      "translation_display_name": "최소 광원 밝기",
+      "translation_description": "고스트상·오염·베일·광호를 만드는 광원으로 인정할 최소 절대 밝기입니다. 어두운 방에서 발광 조준선이나 레이저가 고스트상을 만드는 것을 방지합니다. 어둠 속에서 조준선의 잔상이 추가로 생기면 올리고, 실제 조명이 고스트상을 만들지 못하면 낮추십시오. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Steadying Time",
+      "source_display_name": "Light Steadying Time",
+      "source_description": "How long (seconds) the dirt, ghosts, rim arcs and veil take to follow a light getting brighter or dimmer. Stops them flickering when a small far light flickers (behind the reticle, hand sway). A light coming into view fades its effects in over about this time. 0 = follow every frame. (Red dot / reflex sights.)",
+      "translation_display_name": "광원 효과 반응 시간",
+      "translation_description": "오염·고스트상·광호·베일이 광원의 밝기 변화에 따라 반응하는 데 걸리는 시간(초)입니다. 멀리 있는 작은 광원이 조준선이나 손의 흔들림 뒤에서 깜빡여도 효과가 심하게 깜빡이지 않도록 합니다. 시야에 새 광원이 들어오면 이 시간에 걸쳐 효과가 서서히 나타납니다. 0 = 매 프레임 즉시 반응. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Ghost Small Light Boost",
+      "source_display_name": "Light Ghost Small Light Boost",
+      "source_description": "Makes the ghosts of small bright lights (a flashlight further away) brighter so they stand out, not only big lamps' ghosts. All three ghosts. 0 = off. Higher = brighter ghosts for small lights (up to 16 times at 1); big lights' ghosts stay the same. If faint things such as a lit reticle start to ghost, lower this or raise Light Minimum Brightness. (Red dot / reflex sights.)",
+      "translation_display_name": "작은 광원 고스트상 증폭",
+      "translation_description": "멀리 있는 손전등처럼 작지만 밝은 광원에서 생기는 고스트상을 더 밝게 만들어 큰 조명 외의 광원도 눈에 띄게 합니다. 고스트상 세 개 모두에 적용됩니다. 0 = 끄기. 값을 높이면 작은 광원의 고스트상이 더 밝아지며 1에서 최대 16배까지 증폭됩니다. 큰 광원의 고스트상은 유지됩니다. 조준선처럼 희미한 물체도 고스트상을 만들기 시작하면 이 값을 낮추거나 「최소 광원 밝기」를 높이십시오. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost 2 Strength",
+      "source_display_name": "Ghost 2 Strength",
+      "source_description": "Ghost 2 (smaller mirrored copy nearer the centre): brightness. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 2 강도",
+      "translation_description": "고스트상 2(중심에 더 가까운 작은 반전상)의 밝기입니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost 2 Size",
+      "source_display_name": "Ghost 2 Size",
+      "source_description": "Ghost 2: size, and how far from the centre it lands. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 2 크기·위치",
+      "translation_description": "고스트상 2의 크기와 중심에서 나타나는 거리를 조절합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost 2 Blur",
+      "source_display_name": "Ghost 2 Blur",
+      "source_description": "Ghost 2: 0 = sharp, 1 = very blurred. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 2 흐림",
+      "translation_description": "고스트상 2: 0 = 선명함, 1 = 매우 흐림. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost 3 Strength",
+      "source_display_name": "Ghost 3 Strength",
+      "source_description": "Ghost 3 (small upright copy on the light's own side): brightness. 0 = off. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 3 강도",
+      "translation_description": "고스트상 3(광원이 있는 쪽에 나타나는 작은 정방향 상)의 밝기입니다. 0 = 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost 3 Size",
+      "source_display_name": "Ghost 3 Size",
+      "source_description": "Ghost 3: size, and how far from the centre it lands. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 3 크기·위치",
+      "translation_description": "고스트상 3의 크기와 중심에서 나타나는 거리를 조절합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Ghost 3 Blur",
+      "source_display_name": "Ghost 3 Blur",
+      "source_description": "Ghost 3: 0 = sharp, 1 = very blurred. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 3 흐림",
+      "translation_description": "고스트상 3: 0 = 선명함, 1 = 매우 흐림. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Ghost Colour Fringe",
+      "source_display_name": "Light Ghost Colour Fringe",
+      "source_description": "Yellow-green outer edge and blue-violet inner edge on the ghost. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 색수차",
+      "translation_description": "고스트상 외곽에는 황록색, 안쪽 가장자리에는 청보라색 색수차를 추가합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "09. Red Dot: Light Ghost",
+      "key": "Light Ghost Threshold",
+      "source_display_name": "Light Ghost Threshold",
+      "source_description": "Only things this many times brighter than the scope picture's average make a ghost. Lower = more things ghost. (Red dot / reflex sights.)",
+      "translation_display_name": "고스트상 발생 밝기 배율",
+      "translation_description": "조준경 화면 평균 밝기보다 지정한 배수만큼 밝은 대상만 고스트상을 만듭니다. 값을 낮출수록 더 많은 대상에서 고스트상이 생깁니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Irregularity",
+      "source_display_name": "Dirt Irregularity",
+      "source_description": "Multiplies the irregularity of every red dot dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 불규칙도 일괄 조절",
+      "translation_description": "레드닷·리플렉스 조준기의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 불규칙도를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Size",
+      "source_display_name": "Dirt Size",
+      "source_description": "Multiplies the size of every red dot dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 입자 크기 일괄 조절",
+      "translation_description": "레드닷·리플렉스 조준기의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 크기를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Blur",
+      "source_display_name": "Dirt Blur",
+      "source_description": "Multiplies the blur of every red dot dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 흐림 일괄 조절",
+      "translation_description": "레드닷·리플렉스 조준기의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 흐림 정도를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Opacity",
+      "source_display_name": "Dirt Opacity",
+      "source_description": "Multiplies the opacity of every red dot dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 불투명도 일괄 조절",
+      "translation_description": "레드닷·리플렉스 조준기의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 불투명도를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Amount",
+      "source_display_name": "Dirt Amount",
+      "source_description": "Multiplies the amount of every red dot dirt layer (Dirt Layer 1-7, advanced settings). 100 % = each layer as set.",
+      "translation_display_name": "오염 입자 수 일괄 조절",
+      "translation_description": "레드닷·리플렉스 조준기의 모든 렌즈 오염 레이어(고급 설정의 레이어 1~7)의 오염 입자 수를 함께 조절합니다. 100% = 레이어별 설정값 그대로.",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Light Reach",
+      "source_display_name": "Dirt Light Reach",
+      "source_description": "How close dirt must be to a light (or to a light's ghost) to show, as a share of the lens radius. Higher = dirt further from the light shows too. All layers. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 광원 영향 거리",
+      "translation_description": "광원 또는 광원의 고스트상에서 얼마나 떨어진 오염까지 보이게 할지 렌즈 반지름 비율로 정합니다. 값을 높이면 광원에서 더 멀리 있는 오염도 표시됩니다. 모든 레이어에 적용됩니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Visibility",
+      "source_display_name": "Dirt Visibility",
+      "source_description": "How strongly dirt shows. The brighter the light, the clearer the dirt. 0 = no dirt. All layers. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 표시 강도",
+      "translation_description": "렌즈 오염의 가시 강도입니다. 광원이 밝을수록 오염이 더 선명해집니다. 0 = 오염 표시 없음. 모든 레이어에 적용됩니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "10. Red Dot: Dirt",
+      "key": "Dirt Small Light Boost",
+      "source_display_name": "Dirt Small Light Boost",
+      "source_description": "Lets small bright lights (a flashlight further away) light the dirt, not only big ones. 0 = the dirt follows the total light nearby (a small light barely shows any). Higher = a small light lights the dirt more, up to a set level; big lights stay the same. (Red dot / reflex sights.)",
+      "translation_display_name": "작은 광원 오염 조명 증폭",
+      "translation_description": "멀리 있는 손전등처럼 작지만 밝은 광원도 큰 조명처럼 오염을 비출 수 있게 합니다. 0 = 주변의 총광량을 따르므로 작은 광원에는 오염이 거의 보이지 않습니다. 값을 높이면 작은 광원의 밝기를 일정 한도까지 더 크게 반영합니다. 큰 광원은 그대로 유지됩니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "11. Scope: Dirt Layer 1",
+      "key": "Dirt 1 Irregularity",
+      "source_display_name": "Dirt 1 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched.",
+      "translation_display_name": "오염 1층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양.",
+      "values": []
+    },
+    {
+      "section": "11. Scope: Dirt Layer 1",
+      "key": "Dirt 1 Size",
+      "source_display_name": "Dirt 1 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius.",
+      "translation_display_name": "오염 1층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "11. Scope: Dirt Layer 1",
+      "key": "Dirt 1 Blur",
+      "source_display_name": "Dirt 1 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob.",
+      "translation_display_name": "오염 1층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩.",
+      "values": []
+    },
+    {
+      "section": "11. Scope: Dirt Layer 1",
+      "key": "Dirt 1 Opacity",
+      "source_display_name": "Dirt 1 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off.",
+      "translation_display_name": "오염 1층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기.",
+      "values": []
+    },
+    {
+      "section": "11. Scope: Dirt Layer 1",
+      "key": "Dirt 1 Amount",
+      "source_display_name": "Dirt 1 Amount",
+      "source_description": "How many specks this layer has. 0 = none.",
+      "translation_display_name": "오염 1층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음.",
+      "values": []
+    },
+    {
+      "section": "18. Red Dot: Dirt Layer 1",
+      "key": "Dirt 1 Irregularity",
+      "source_display_name": "Dirt 1 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 1층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "18. Red Dot: Dirt Layer 1",
+      "key": "Dirt 1 Size",
+      "source_display_name": "Dirt 1 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 1층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "18. Red Dot: Dirt Layer 1",
+      "key": "Dirt 1 Blur",
+      "source_display_name": "Dirt 1 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 1층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "18. Red Dot: Dirt Layer 1",
+      "key": "Dirt 1 Opacity",
+      "source_display_name": "Dirt 1 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 1층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "18. Red Dot: Dirt Layer 1",
+      "key": "Dirt 1 Amount",
+      "source_display_name": "Dirt 1 Amount",
+      "source_description": "How many specks this layer has. 0 = none. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 1층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "12. Scope: Dirt Layer 2",
+      "key": "Dirt 2 Irregularity",
+      "source_display_name": "Dirt 2 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched.",
+      "translation_display_name": "오염 2층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양.",
+      "values": []
+    },
+    {
+      "section": "12. Scope: Dirt Layer 2",
+      "key": "Dirt 2 Size",
+      "source_display_name": "Dirt 2 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius.",
+      "translation_display_name": "오염 2층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "12. Scope: Dirt Layer 2",
+      "key": "Dirt 2 Blur",
+      "source_display_name": "Dirt 2 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob.",
+      "translation_display_name": "오염 2층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩.",
+      "values": []
+    },
+    {
+      "section": "12. Scope: Dirt Layer 2",
+      "key": "Dirt 2 Opacity",
+      "source_display_name": "Dirt 2 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off.",
+      "translation_display_name": "오염 2층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기.",
+      "values": []
+    },
+    {
+      "section": "12. Scope: Dirt Layer 2",
+      "key": "Dirt 2 Amount",
+      "source_display_name": "Dirt 2 Amount",
+      "source_description": "How many specks this layer has. 0 = none.",
+      "translation_display_name": "오염 2층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음.",
+      "values": []
+    },
+    {
+      "section": "19. Red Dot: Dirt Layer 2",
+      "key": "Dirt 2 Irregularity",
+      "source_display_name": "Dirt 2 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 2층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "19. Red Dot: Dirt Layer 2",
+      "key": "Dirt 2 Size",
+      "source_display_name": "Dirt 2 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 2층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "19. Red Dot: Dirt Layer 2",
+      "key": "Dirt 2 Blur",
+      "source_display_name": "Dirt 2 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 2층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "19. Red Dot: Dirt Layer 2",
+      "key": "Dirt 2 Opacity",
+      "source_display_name": "Dirt 2 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 2층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "19. Red Dot: Dirt Layer 2",
+      "key": "Dirt 2 Amount",
+      "source_display_name": "Dirt 2 Amount",
+      "source_description": "How many specks this layer has. 0 = none. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 2층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "13. Scope: Dirt Layer 3",
+      "key": "Dirt 3 Irregularity",
+      "source_display_name": "Dirt 3 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched.",
+      "translation_display_name": "오염 3층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양.",
+      "values": []
+    },
+    {
+      "section": "13. Scope: Dirt Layer 3",
+      "key": "Dirt 3 Size",
+      "source_display_name": "Dirt 3 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius.",
+      "translation_display_name": "오염 3층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "13. Scope: Dirt Layer 3",
+      "key": "Dirt 3 Blur",
+      "source_display_name": "Dirt 3 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob.",
+      "translation_display_name": "오염 3층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩.",
+      "values": []
+    },
+    {
+      "section": "13. Scope: Dirt Layer 3",
+      "key": "Dirt 3 Opacity",
+      "source_display_name": "Dirt 3 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off.",
+      "translation_display_name": "오염 3층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기.",
+      "values": []
+    },
+    {
+      "section": "13. Scope: Dirt Layer 3",
+      "key": "Dirt 3 Amount",
+      "source_display_name": "Dirt 3 Amount",
+      "source_description": "How many specks this layer has. 0 = none.",
+      "translation_display_name": "오염 3층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음.",
+      "values": []
+    },
+    {
+      "section": "20. Red Dot: Dirt Layer 3",
+      "key": "Dirt 3 Irregularity",
+      "source_display_name": "Dirt 3 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 3층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "20. Red Dot: Dirt Layer 3",
+      "key": "Dirt 3 Size",
+      "source_display_name": "Dirt 3 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 3층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "20. Red Dot: Dirt Layer 3",
+      "key": "Dirt 3 Blur",
+      "source_display_name": "Dirt 3 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 3층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "20. Red Dot: Dirt Layer 3",
+      "key": "Dirt 3 Opacity",
+      "source_display_name": "Dirt 3 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 3층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "20. Red Dot: Dirt Layer 3",
+      "key": "Dirt 3 Amount",
+      "source_display_name": "Dirt 3 Amount",
+      "source_description": "How many specks this layer has. 0 = none. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 3층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "14. Scope: Dirt Layer 4",
+      "key": "Dirt 4 Irregularity",
+      "source_display_name": "Dirt 4 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched.",
+      "translation_display_name": "오염 4층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양.",
+      "values": []
+    },
+    {
+      "section": "14. Scope: Dirt Layer 4",
+      "key": "Dirt 4 Size",
+      "source_display_name": "Dirt 4 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius.",
+      "translation_display_name": "오염 4층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "14. Scope: Dirt Layer 4",
+      "key": "Dirt 4 Blur",
+      "source_display_name": "Dirt 4 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob.",
+      "translation_display_name": "오염 4층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩.",
+      "values": []
+    },
+    {
+      "section": "14. Scope: Dirt Layer 4",
+      "key": "Dirt 4 Opacity",
+      "source_display_name": "Dirt 4 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off.",
+      "translation_display_name": "오염 4층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기.",
+      "values": []
+    },
+    {
+      "section": "14. Scope: Dirt Layer 4",
+      "key": "Dirt 4 Amount",
+      "source_display_name": "Dirt 4 Amount",
+      "source_description": "How many specks this layer has. 0 = none.",
+      "translation_display_name": "오염 4층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음.",
+      "values": []
+    },
+    {
+      "section": "21. Red Dot: Dirt Layer 4",
+      "key": "Dirt 4 Irregularity",
+      "source_display_name": "Dirt 4 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 4층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "21. Red Dot: Dirt Layer 4",
+      "key": "Dirt 4 Size",
+      "source_display_name": "Dirt 4 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 4층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "21. Red Dot: Dirt Layer 4",
+      "key": "Dirt 4 Blur",
+      "source_display_name": "Dirt 4 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 4층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "21. Red Dot: Dirt Layer 4",
+      "key": "Dirt 4 Opacity",
+      "source_display_name": "Dirt 4 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 4층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "21. Red Dot: Dirt Layer 4",
+      "key": "Dirt 4 Amount",
+      "source_display_name": "Dirt 4 Amount",
+      "source_description": "How many specks this layer has. 0 = none. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 4층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "15. Scope: Dirt Layer 5",
+      "key": "Dirt 5 Irregularity",
+      "source_display_name": "Dirt 5 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched.",
+      "translation_display_name": "오염 5층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양.",
+      "values": []
+    },
+    {
+      "section": "15. Scope: Dirt Layer 5",
+      "key": "Dirt 5 Size",
+      "source_display_name": "Dirt 5 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius.",
+      "translation_display_name": "오염 5층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "15. Scope: Dirt Layer 5",
+      "key": "Dirt 5 Blur",
+      "source_display_name": "Dirt 5 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob.",
+      "translation_display_name": "오염 5층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩.",
+      "values": []
+    },
+    {
+      "section": "15. Scope: Dirt Layer 5",
+      "key": "Dirt 5 Opacity",
+      "source_display_name": "Dirt 5 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off.",
+      "translation_display_name": "오염 5층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기.",
+      "values": []
+    },
+    {
+      "section": "15. Scope: Dirt Layer 5",
+      "key": "Dirt 5 Amount",
+      "source_display_name": "Dirt 5 Amount",
+      "source_description": "How many specks this layer has. 0 = none.",
+      "translation_display_name": "오염 5층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음.",
+      "values": []
+    },
+    {
+      "section": "22. Red Dot: Dirt Layer 5",
+      "key": "Dirt 5 Irregularity",
+      "source_display_name": "Dirt 5 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 5층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "22. Red Dot: Dirt Layer 5",
+      "key": "Dirt 5 Size",
+      "source_display_name": "Dirt 5 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 5층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "22. Red Dot: Dirt Layer 5",
+      "key": "Dirt 5 Blur",
+      "source_display_name": "Dirt 5 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 5층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "22. Red Dot: Dirt Layer 5",
+      "key": "Dirt 5 Opacity",
+      "source_display_name": "Dirt 5 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 5층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "22. Red Dot: Dirt Layer 5",
+      "key": "Dirt 5 Amount",
+      "source_display_name": "Dirt 5 Amount",
+      "source_description": "How many specks this layer has. 0 = none. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 5층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "16. Scope: Dirt Layer 6",
+      "key": "Dirt 6 Irregularity",
+      "source_display_name": "Dirt 6 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched.",
+      "translation_display_name": "오염 6층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양.",
+      "values": []
+    },
+    {
+      "section": "16. Scope: Dirt Layer 6",
+      "key": "Dirt 6 Size",
+      "source_display_name": "Dirt 6 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius.",
+      "translation_display_name": "오염 6층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "16. Scope: Dirt Layer 6",
+      "key": "Dirt 6 Blur",
+      "source_display_name": "Dirt 6 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob.",
+      "translation_display_name": "오염 6층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩.",
+      "values": []
+    },
+    {
+      "section": "16. Scope: Dirt Layer 6",
+      "key": "Dirt 6 Opacity",
+      "source_display_name": "Dirt 6 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off.",
+      "translation_display_name": "오염 6층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기.",
+      "values": []
+    },
+    {
+      "section": "16. Scope: Dirt Layer 6",
+      "key": "Dirt 6 Amount",
+      "source_display_name": "Dirt 6 Amount",
+      "source_description": "How many specks this layer has. 0 = none.",
+      "translation_display_name": "오염 6층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음.",
+      "values": []
+    },
+    {
+      "section": "23. Red Dot: Dirt Layer 6",
+      "key": "Dirt 6 Irregularity",
+      "source_display_name": "Dirt 6 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 6층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "23. Red Dot: Dirt Layer 6",
+      "key": "Dirt 6 Size",
+      "source_display_name": "Dirt 6 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 6층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "23. Red Dot: Dirt Layer 6",
+      "key": "Dirt 6 Blur",
+      "source_display_name": "Dirt 6 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 6층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "23. Red Dot: Dirt Layer 6",
+      "key": "Dirt 6 Opacity",
+      "source_display_name": "Dirt 6 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 6층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "23. Red Dot: Dirt Layer 6",
+      "key": "Dirt 6 Amount",
+      "source_display_name": "Dirt 6 Amount",
+      "source_description": "How many specks this layer has. 0 = none. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 6층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "17. Scope: Dirt Layer 7",
+      "key": "Dirt 7 Irregularity",
+      "source_display_name": "Dirt 7 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched.",
+      "translation_display_name": "오염 7층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양.",
+      "values": []
+    },
+    {
+      "section": "17. Scope: Dirt Layer 7",
+      "key": "Dirt 7 Size",
+      "source_display_name": "Dirt 7 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius.",
+      "translation_display_name": "오염 7층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "17. Scope: Dirt Layer 7",
+      "key": "Dirt 7 Blur",
+      "source_display_name": "Dirt 7 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob.",
+      "translation_display_name": "오염 7층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩.",
+      "values": []
+    },
+    {
+      "section": "17. Scope: Dirt Layer 7",
+      "key": "Dirt 7 Opacity",
+      "source_display_name": "Dirt 7 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off.",
+      "translation_display_name": "오염 7층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기.",
+      "values": []
+    },
+    {
+      "section": "17. Scope: Dirt Layer 7",
+      "key": "Dirt 7 Amount",
+      "source_display_name": "Dirt 7 Amount",
+      "source_description": "How many specks this layer has. 0 = none.",
+      "translation_display_name": "오염 7층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음.",
+      "values": []
+    },
+    {
+      "section": "24. Red Dot: Dirt Layer 7",
+      "key": "Dirt 7 Irregularity",
+      "source_display_name": "Dirt 7 Irregularity",
+      "source_description": "Shape of this layer's specks. 0 = round, 1 = very uneven and stretched. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 7층 모양 불규칙도",
+      "translation_description": "이 레이어의 오염 입자 모양을 조절합니다. 0 = 원형, 1 = 매우 불규칙하고 길게 늘어난 모양. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "24. Red Dot: Dirt Layer 7",
+      "key": "Dirt 7 Size",
+      "source_display_name": "Dirt 7 Size",
+      "source_description": "Size of this layer's specks, as a share of the lens radius. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 7층 입자 크기",
+      "translation_description": "이 레이어의 오염 입자 크기를 렌즈 반지름에 대한 비율로 지정합니다. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "24. Red Dot: Dirt Layer 7",
+      "key": "Dirt 7 Blur",
+      "source_display_name": "Dirt 7 Blur",
+      "source_description": "0 = sharp edge, 1 = soft out-of-focus blob. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 7층 흐림",
+      "translation_description": "0 = 가장자리가 선명함, 1 = 초점이 맞지 않아 부드럽게 번진 얼룩. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "24. Red Dot: Dirt Layer 7",
+      "key": "Dirt 7 Opacity",
+      "source_display_name": "Dirt 7 Opacity",
+      "source_description": "How solid this layer's specks are. 0 = layer off. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 7층 불투명도",
+      "translation_description": "이 레이어의 오염 입자가 얼마나 불투명하게 보일지 정합니다. 0 = 해당 레이어 끄기. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    },
+    {
+      "section": "24. Red Dot: Dirt Layer 7",
+      "key": "Dirt 7 Amount",
+      "source_display_name": "Dirt 7 Amount",
+      "source_description": "How many specks this layer has. 0 = none. (Red dot / reflex sights.)",
+      "translation_display_name": "오염 7층 입자 수",
+      "translation_description": "이 레이어에 나타나는 오염 입자 수를 정합니다. 0 = 없음. (레드닷·리플렉스 조준기에 적용됩니다.)",
+      "values": []
+    }
+  ]
+}

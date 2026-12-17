@@ -3,14 +3,15 @@
   "target_spt": "4.1.6",
   "mod_id": "RaidReview",
   "mod_name": "Raid Review",
-  "mod_version": "1.7.0",
+  "mod_version": "1.11.0",
   "channels": {
     "notifications": [
       {
         "id": "recording_completed",
         "source": "Raid Review Recording Completed",
         "translation": "레이드 리뷰 기록 완료",
-        "match_mode": "exact"
+        "match_mode": "exact",
+        "note": "1.7.0 이전 기록의 원문. 전달된 1.11.0 코드에서는 출력 경로가 확인되지 않아 지원 항목으로 계산하지 않음."
       },
       {
         "id": "recording_started",
@@ -28,7 +29,44 @@
         "id": "server_connect_failed",
         "source": "Raid Review - Unable to Connect To Server",
         "translation": "레이드 리뷰 - 서버에 연결할 수 없습니다.",
+        "match_mode": "exact",
+        "note": "1.7.0 이전 기록의 원문. 전달된 1.11.0 코드에서는 출력 경로가 확인되지 않아 지원 항목으로 계산하지 않음."
+      },
+      {
+        "id": "recording_queued_for_saving",
+        "source": "Raid Review recording queued for saving",
+        "translation": "레이드 리뷰 기록을 저장 대기열에 추가했습니다.",
         "match_mode": "exact"
+      },
+      {
+        "id": "websocket_closed",
+        "source": "WebSocket closed; this raid recording is incomplete",
+        "translation": "WebSocket 연결이 종료되어 이번 레이드 기록이 불완전합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "sender_queue_full",
+        "source": "sender queue is full; this raid recording is incomplete",
+        "translation": "전송 대기열이 가득 차 이번 레이드 기록이 불완전합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "websocket_error",
+        "source": "WebSocket error: {reason}; this raid recording is incomplete",
+        "translation": "WebSocket 오류: {reason}. 이번 레이드 기록이 불완전합니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "sender_failed",
+        "source": "sender failed: {reason}; this raid recording is incomplete",
+        "translation": "전송 실패: {reason}. 이번 레이드 기록이 불완전합니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "incomplete_recording_suffix",
+        "source": "; this raid recording is incomplete",
+        "translation": "; 이번 레이드 기록이 불완전합니다.",
+        "match_mode": "segment"
       }
     ],
     "error_screens": [
@@ -36,13 +74,15 @@
         "id": "server_error_title",
         "source": "Raid Review - Server Connection Error",
         "translation": "레이드 리뷰 - 서버 연결 오류",
-        "match_mode": "exact"
+        "match_mode": "exact",
+        "note": "기존 기록 보존: 전달된 1.11.0 소스에서 같은 오류 화면 호출이 확인되지 않음. 현행 적용 미검증."
       },
       {
         "id": "server_error_body",
         "source": "Raid Review was unable to connect to the Websocket server, please check 'Server IP' in the F12 menu and restart game.",
         "translation": "레이드 리뷰가 WebSocket 서버에 연결하지 못했습니다. F12 메뉴의 'Server IP' 설정을 확인한 뒤 게임을 다시 시작하세요.",
-        "match_mode": "exact"
+        "match_mode": "exact",
+        "note": "기존 기록 보존: 전달된 1.11.0 소스에서 같은 오류 화면 호출이 확인되지 않음. 현행 적용 미검증."
       }
     ],
     "locale_additions": [

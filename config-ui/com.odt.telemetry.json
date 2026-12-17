@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.odt.telemetry",
+  "plugin_name": "SPT Telemetry",
+  "mod_version": "1.0.0",
+  "categories": [
+    {
+      "source": "Control Plane",
+      "translation": "제어 기능"
+    },
+    {
+      "source": "Flight Recorder",
+      "translation": "프레임 기록"
+    },
+    {
+      "source": "Hotkeys",
+      "translation": "단축키"
+    },
+    {
+      "source": "Watchdogs",
+      "translation": "상태 감시"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Control Plane",
+      "key": "Enable HTTP Control Plane",
+      "source_display_name": "Enable HTTP Control Plane",
+      "source_description": "Off by default so end users run with zero open local ports. Enable to start the loopback-only (127.0.0.1) HTTP server for live status, diagnostic snapshots, captures, and ETW JIT symbolization, and to enable the Shift+F10 host deep-capture hotkey. Toggleable live in F12.",
+      "translation_display_name": "HTTP 제어 서버 활성화",
+      "translation_description": "기본적으로 로컬 포트를 열지 않도록 꺼져 있습니다. 켜면 127.0.0.1에서만 접속 가능한 HTTP 서버를 열어 상태 확인, 진단 스냅샷, 캡처, ETW JIT 심볼 처리를 지원하고 Shift+F10 호스트 심층 캡처 단축키를 활성화합니다. F12에서 게임 중 변경할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Control Plane",
+      "key": "Enable Remote Control",
+      "source_display_name": "Enable Remote Control",
+      "source_description": "Off by default for safe end-user play. Enable to allow remote-control actions (/action/*: teleport, bots, weather, raid/menu control, config/member edits), A/B benchmarks (/bench/run and Ctrl+F10), surgical Harmony probes (/probe/run), and live Mono allocation profiling (/alloc/run). Toggleable live in F12.",
+      "translation_display_name": "원격 제어 활성화",
+      "translation_description": "안전한 일반 플레이를 위해 기본적으로 꺼져 있습니다. 켜면 /action/*의 순간이동·봇·날씨·레이드·메뉴·설정/멤버 변경, /bench/run A/B 벤치마크, /probe/run Harmony 조사, /alloc/run Mono 메모리 할당 프로파일링을 허용합니다. F12에서 게임 중 변경할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Control Plane",
+      "key": "Listen Port",
+      "source_display_name": "Listen Port",
+      "source_description": "Loopback HTTP port on 127.0.0.1 used when 'Enable HTTP Control Plane' is enabled.",
+      "translation_display_name": "수신 포트",
+      "translation_description": "HTTP 제어 서버를 활성화했을 때 127.0.0.1에서 사용하는 루프백 HTTP 포트입니다.",
+      "values": []
+    },
+    {
+      "section": "Control Plane",
+      "key": "Host Watch Port",
+      "source_display_name": "Host Watch Port",
+      "source_description": "Loopback port where the host `telem watch` daemon listens for in-game deep-capture triggers.",
+      "translation_display_name": "호스트 감시 포트",
+      "translation_description": "게임 내 심층 캡처 요청을 수신하는 호스트 측 `telem watch` 데몬의 루프백 포트입니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Enable Flight Recorder",
+      "source_display_name": "Enable Flight Recorder",
+      "source_description": "Keep zero-alloc per-frame telemetry ring buffer active for instant-replay dumps.",
+      "translation_display_name": "프레임 기록 활성화",
+      "translation_description": "즉시 재생용 덤프를 만들 수 있도록 프레임별 추가 할당이 없는 텔레메트리 순환 버퍼를 유지합니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Ring Capacity Frames",
+      "source_display_name": "Ring Capacity Frames",
+      "source_description": "Preallocated frame ring capacity (36000 frames ~ 5 min at 120 FPS, ~6.5 MB).",
+      "translation_display_name": "프레임 순환 버퍼 용량",
+      "translation_description": "미리 할당할 프레임 기록 버퍼 크기입니다. 36,000프레임은 120FPS 기준 약 5분이며 메모리 약 6.5MB를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Replay Flush Seconds",
+      "source_display_name": "Replay Flush Seconds",
+      "source_description": "Seconds of trailing ring history saved when pressing the Flush Replay hotkey.",
+      "translation_display_name": "즉시 재생 저장 구간(초)",
+      "translation_description": "즉시 재생 저장 단축키를 누르면 현재 시점에서 몇 초 전까지의 프레임 기록을 저장할지 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Include Full Diagnostics In Replay",
+      "source_display_name": "Include Full Diagnostics In Replay",
+      "source_description": "When flushing instant replay (F10 or /capture/flush), also save live status, system info, and domain snapshots (errors, bots, mods, changed configs, Harmony collisions, mipstreaming, shadows, scene, UI, leaks, player state).",
+      "translation_display_name": "즉시 재생에 전체 진단 포함",
+      "translation_description": "즉시 재생(F10 또는 /capture/flush)을 저장할 때 현재 상태, 시스템 정보, 오류·봇·모드·변경된 설정·Harmony 충돌·MipStreaming·그림자·장면·UI·메모리 누수·플레이어 상태의 진단 스냅샷도 저장합니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Include Debug Logs In Replay",
+      "source_display_name": "Include Debug Logs In Replay",
+      "source_description": "When flushing instant replay (F10 or /capture/flush), also copy Unity Player.log, BepInEx LogOutput.log, and EFT's latest Logs/log_*/*.log files (capped safely per file) into logs/ on a background thread.",
+      "translation_display_name": "즉시 재생에 디버그 로그 포함",
+      "translation_description": "즉시 재생을 저장할 때 Unity Player.log, BepInEx LogOutput.log, EFT의 최신 Logs/log_*/*.log 파일도 백그라운드에서 복사합니다. 파일마다 안전한 크기 제한이 적용되며 저장 대상은 logs/입니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Archive Replay As Zip",
+      "source_display_name": "Archive Replay As Zip",
+      "source_description": "When flushing instant replay (F10 or /capture/flush), also compress the capture folder into a single shareable <capture_id>.zip archive in captures/ on a background thread.",
+      "translation_display_name": "즉시 재생 ZIP으로 압축",
+      "translation_description": "즉시 재생(F10 또는 /capture/flush)을 저장할 때 백그라운드에서 캡처 폴더를 captures/의 공유 가능한 <capture_id>.zip으로 압축합니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Scrub Personal Paths And Profile IDs",
+      "source_display_name": "Scrub Personal Paths And Profile IDs",
+      "source_description": "When archiving an F10 replay into a shareable .zip, redact Windows usernames, install root paths, profile IDs/names, session tokens, sensitive config values, and non-loopback server URLs/IPs.",
+      "translation_display_name": "개인 경로·프로필 ID 비식별화",
+      "translation_description": "F10 기록을 공유용 ZIP으로 묶을 때 Windows 사용자 이름, 설치 경로, 프로필 ID·이름, 세션 토큰, 민감한 설정값, 루프백이 아닌 서버 주소와 IP를 가립니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Auto Hitch Dump Threshold Ms",
+      "source_display_name": "Auto Hitch Dump Threshold Ms",
+      "source_description": "If > 0, logs a hitch event into events.jsonl and ETW whenever a single frame exceeds this ms (does not create a separate capture folder; 0 = off).",
+      "translation_display_name": "자동 프레임 끊김 기록 임계값(ms)",
+      "translation_description": "0보다 크면 개별 프레임이 설정 시간을 초과할 때 events.jsonl 및 ETW에 끊김 이벤트를 남깁니다. 별도 캡처 폴더는 생성하지 않습니다. 0이면 꺼집니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Always Time PlayerLoop Stages",
+      "source_display_name": "Always Time PlayerLoop Stages",
+      "source_description": "Keep lightweight Unity PlayerLoop stage markers (Early/Fixed/Update/PreLate/PostLate + FinishFrameRendering present wait) active continuously so F10 replays always isolate CPU simulation vs RenderThread/GPU present waits.",
+      "translation_display_name": "PlayerLoop 단계별 시간 상시 측정",
+      "translation_description": "Unity PlayerLoop의 Early·Fixed·Update·PreLate·PostLate 및 FinishFrameRendering 표시 대기 구간을 가볍게 기록합니다. F10 즉시 재생에서 CPU 시뮬레이션과 렌더 스레드/GPU 표시 대기를 구분하는 데 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "Flight Recorder",
+      "key": "Show HUD Status Banner",
+      "source_display_name": "Show HUD Status Banner",
+      "source_description": "Show a compact top-left status banner while capturing, benchmarking, or probing.",
+      "translation_display_name": "HUD 상태 배너 표시",
+      "translation_description": "캡처·벤치마크·프로브 실행 중 화면 왼쪽 위에 간결한 진행 상태 배너를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "Hotkeys",
+      "key": "Flush Instant Replay",
+      "source_display_name": "Flush Instant Replay",
+      "source_description": "Flush trailing ring buffer, live diagnostic snapshots, and debug logs to the captures folder.",
+      "translation_display_name": "즉시 재생 저장",
+      "translation_description": "순환 버퍼의 최근 프레임 기록, 실시간 진단 스냅샷, 디버그 로그를 captures 폴더에 저장합니다.",
+      "values": []
+    },
+    {
+      "section": "Hotkeys",
+      "key": "Trigger Host Deep Capture",
+      "source_display_name": "Trigger Host Deep Capture",
+      "source_description": "Signal the host `telem watch` daemon to start a coordinated WPR + PresentMon + JIT capture without Alt-Tab. Only active when 'Enable HTTP Control Plane' is enabled.",
+      "translation_display_name": "호스트 심층 캡처 실행",
+      "translation_description": "Alt+Tab 없이 호스트의 `telem watch` 데몬에 신호를 보내 WPR·PresentMon·JIT 수집을 함께 시작합니다. HTTP 제어 서버를 켠 경우에만 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "Hotkeys",
+      "key": "Run Preset A/B Benchmark",
+      "source_display_name": "Run Preset A/B Benchmark",
+      "source_description": "Run the configured JSON bracketed interleaved A/B preset from presets/. Only active when 'Enable Remote Control' is enabled.",
+      "translation_display_name": "사전 설정 A/B 벤치마크 실행",
+      "translation_description": "presets/ 폴더의 JSON 사전 설정을 사용해 교차 A/B 벤치마크를 실행합니다. 원격 제어를 활성화한 경우에만 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "Hotkeys",
+      "key": "Default Benchmark Preset",
+      "source_display_name": "Default Benchmark Preset",
+      "source_description": "JSON preset filename under plugins/ODT-Telemetry/presets/ triggered by the benchmark hotkey.",
+      "translation_display_name": "기본 벤치마크 사전 설정",
+      "translation_description": "벤치마크 단축키를 누를 때 실행할 plugins/ODT-Telemetry/presets/ 아래의 JSON 사전 설정 파일명입니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Enable Passive Watchdogs",
+      "source_display_name": "Enable Passive Watchdogs",
+      "source_description": "Track exceptions, GCMode flips, and PlayerLoop replacements with attributed stack traces.",
+      "translation_display_name": "수동 감시 기능 활성화",
+      "translation_description": "예외, GCMode 변경, PlayerLoop 교체를 발생 위치의 스택 추적과 함께 감시합니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Enable Post-Raid Static Leak Scan",
+      "source_display_name": "Enable Post-Raid Static Leak Scan",
+      "source_description": "Off by default so ODT-Telemetry can stay installed 24/7 with zero post-raid stutter. Enable to automatically scan all loaded BepInEx plugins after raid end + GC for retained raid objects (Player, BotOwner, Airdrops), or trigger on demand via /snapshot/leaks?now=true.",
+      "translation_display_name": "레이드 종료 후 정적 누수 검사 활성화",
+      "translation_description": "일반 플레이에 끊김이 생기지 않도록 기본적으로 꺼져 있습니다. 켜면 레이드 종료 및 GC 후 로드된 BepInEx 플러그인에서 유지 중인 레이드 객체(Player, BotOwner, Airdrops)를 검사합니다. /snapshot/leaks?now=true로 수동 실행할 수도 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Enable Freeze And Hitch Watchdog",
+      "source_display_name": "Enable Freeze And Hitch Watchdog",
+      "source_description": "Run the low-overhead native watchdog thread (OdtHangWatch.dll) to capture MainThread stacks on hitches, multi-thread stack histograms on freezes, and sustained low-FPS bursts in memory (included in F10 replays). Toggleable live in F12.",
+      "translation_display_name": "멈춤·프레임 끊김 감시 활성화",
+      "translation_description": "저부하 네이티브 감시 스레드(OdtHangWatch.dll)로 프레임 멈칫 시 MainThread 스택, 프리징 시 여러 스레드 스택 분포, 지속적인 저FPS 구간을 메모리에 수집합니다. F10 즉시 재생에 포함되며 F12에서 실시간 전환할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Auto Save Freeze Dumps To Disk",
+      "source_display_name": "Auto Save Freeze Dumps To Disk",
+      "source_description": "Off by default so routine SPT loading/GC stalls stay in memory (included in F10 replays) without flooding captures/ with *_hang folders or HUD popups. Enable to automatically write standalone captures/<ts>_hang folders, raw unrecovered crash dumps, and HUD freeze toasts.",
+      "translation_display_name": "프리징 덤프 디스크 자동 저장",
+      "translation_description": "일반적인 로딩·GC 지연이 캡처 폴더를 채우지 않도록 기본적으로 꺼져 있습니다. 켜면 captures/<ts>_hang 폴더와 복구되지 않은 중단의 원시 덤프를 기록하고 HUD 프리징 알림을 띄웁니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Hitch Sample Threshold Ms",
+      "source_display_name": "Hitch Sample Threshold Ms",
+      "source_description": "Main-thread stall duration in ms that triggers a single lightweight stack sample in memory (0 = disable light hitch sampling, keep freeze/low-FPS capture only).",
+      "translation_display_name": "프레임 끊김 샘플 임계값(ms)",
+      "translation_description": "메인 스레드가 지정 시간(ms) 이상 정체되면 메모리에 가벼운 스택 샘플 하나를 수집합니다. 0이면 짧은 끊김 샘플링만 끄고 프리징·저FPS 캡처는 유지합니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Freeze Capture Threshold Ms",
+      "source_display_name": "Freeze Capture Threshold Ms",
+      "source_description": "Main-thread freeze duration in ms that triggers 50 ms multi-thread stack polling in memory (also writes captures/<ts>_hang/hang.json and shows a HUD toast when 'Auto Save Freeze Dumps To Disk' is enabled; 0 = off).",
+      "translation_display_name": "프리징 캡처 임계값(ms)",
+      "translation_description": "메인 스레드가 지정 시간(ms) 이상 멈추면 50ms 간격으로 여러 스레드의 스택을 수집합니다. 디스크 자동 저장을 켠 경우 captures/<ts>_hang/hang.json 기록과 HUD 알림도 수행합니다. 0이면 꺼집니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Unrecovered Freeze Raw Dump Sec",
+      "source_display_name": "Unrecovered Freeze Raw Dump Sec",
+      "source_description": "When 'Auto Save Freeze Dumps To Disk' is enabled and the main thread stays completely frozen for this many seconds without recovering, write a raw native stack dump directly to captures/ so force-closing the game does not lose the stacks (0 = off).",
+      "translation_display_name": "미복구 프리징 원시 덤프 시간(초)",
+      "translation_description": "디스크 자동 저장이 켜져 있고 메인 스레드가 설정한 초 동안 회복되지 않으면 강제 종료 전에 스택을 남길 수 있도록 captures/에 네이티브 원시 덤프를 직접 기록합니다. 0이면 꺼집니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Enable Sustained Low-FPS Stack Burst",
+      "source_display_name": "Enable Sustained Low-FPS Stack Burst",
+      "source_description": "When frame times stay above 'Low-FPS Burst Frame Threshold Ms' continuously for 'Low-FPS Burst Sustain Duration Ms' (while the game window is focused), capture a rate-limited multi-thread stack burst across Main, RenderThread, and Job.Workers in memory for per-mod CPU attribution in F10 replays.",
+      "translation_display_name": "지속적인 저FPS 스택 집중 수집 활성화",
+      "translation_description": "게임 창에 포커스가 있을 때 프레임 시간이 지정 임계값을 설정 기간만큼 계속 넘으면 Main·RenderThread·Job.Workers 스레드의 스택을 제한된 빈도로 집중 수집합니다. F10 재생에서 모드별 CPU 부하 원인을 분석하는 데 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Low-FPS Burst Frame Threshold Ms",
+      "source_display_name": "Low-FPS Burst Frame Threshold Ms",
+      "source_description": "Sustained per-frame duration in ms (50 ms = 20 FPS) that arms the sustained low-FPS multi-thread stack burst sampler.",
+      "translation_display_name": "저FPS 집중 수집 프레임 임계값(ms)",
+      "translation_description": "지속적인 저FPS 스택 수집을 준비하는 프레임 시간 임계값입니다. 50ms는 약 20FPS에 해당합니다.",
+      "values": []
+    },
+    {
+      "section": "Watchdogs",
+      "key": "Low-FPS Burst Sustain Duration Ms",
+      "source_display_name": "Low-FPS Burst Sustain Duration Ms",
+      "source_description": "How long frame times must stay above the low-FPS threshold (in ms) before firing a rate-limited stack burst (30 s cooldown).",
+      "translation_display_name": "저FPS 집중 수집 지속 시간(ms)",
+      "translation_description": "프레임 시간이 저FPS 임계값을 연속으로 넘겨야 하는 최소 시간입니다. 조건 충족 시 스택을 수집하며 재실행 대기시간은 30초입니다.",
+      "values": []
+    }
+  ]
+}

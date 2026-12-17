@@ -12,14 +12,14 @@ using TMPro;
 
 namespace SPT.ModKoreanAddon
 {
-    // K9 Companion 1.5.0: translate only the result of its OWN language lookup.
+    // K9 Companion 1.5.3: translate only the result of its OWN language lookup.
     // The source mod owns the UI, formatting, cached screen state and player choices.
     // Never edit the mod's lang folder, override ConfigEntry values, or re-enable 1.1.0 IL patches.
     internal static class K9CompanionLangHooks
     {
         private const string AssemblyName = "K9Companion";
         private const string ProfileId = "jrs.k9companion";
-        private const string ExpectedVersion = "1.5.0";
+        private const string ExpectedVersion = "1.5.3";
         private const string PackRulePrefix = "k9-150-r002-";
         private const string Raid150RulePrefix = "k9-150-r003-";
         private const string PackTermPrefix = "k9-150-r002-term-";
@@ -92,7 +92,7 @@ namespace SPT.ModKoreanAddon
         // These are the command captions in K9Companion.DogMenu.Labels, not game-wide gestures.
         // These 1.3.2 templates accept arbitrarily long values (e.g.
         // "Take {0}" consumes "Take Rex's gear"); they can mis-translate new
-        // 1.5.0 composed messages before the precise R003 rules can match.
+        // 1.5.3 composed messages before the precise R003 rules can match.
         // Keep their JSON history, but do not install these unsafe broad rules.
         private static readonly HashSet<string> ObsoleteBroadRaidTemplateIds = new HashSet<string>(StringComparer.Ordinal)
         {
@@ -139,7 +139,7 @@ namespace SPT.ModKoreanAddon
             if (owner == null || data == null) return 0;
             var doc = data.Documents.SingleOrDefault(d => d.mod_id == ProfileId);
             if (doc == null || !doc.channels.TryGetValue("small_ui", out var rows)) return 0;
-            // Isolate 1.5.0 from unchecked 1.1.0 regex/segment translations.
+            // Isolate supported 1.5.3 from unchecked 1.1.0 regex/segment translations.
             // Reuse original exact entries, source-audited kennel composites, and
             // new 1.3.2 rules. Only the K9-owned Lang.T result is transformed.
             var selected = rows.Where(r => r.enabled && !string.IsNullOrEmpty(r.translation) &&
@@ -237,7 +237,7 @@ namespace SPT.ModKoreanAddon
                 entry == null || !entry.IsStatic ||
                 !typeof(ConfigEntry<string>).IsAssignableFrom(entry.FieldType))
             {
-                Warn("signature", new MissingMethodException("K9 Companion 1.5.0 Lang.T/Plugin.Language signature changed"));
+                Warn("signature", new MissingMethodException("K9 Companion 1.5.3 Lang.T/Plugin.Language signature changed"));
                 return 0;
             }
             lock (Gate)
@@ -252,7 +252,7 @@ namespace SPT.ModKoreanAddon
                     dogShownTabField = assembly.GetType("K9Companion.DogTab", false)?.GetField("shownTab", StaticFlags);
                     nativeLangMethod = method;
                     int packRowHooks = TryPatchPackRow(assembly);
-                    // R003: original K9 1.5.0 source-audited raid UI only. Each
+                    // R003: original K9 1.5.3 source-audited raid UI only. Each
                     // optional hook checks its own method signature and fails closed.
                     int directUiHooks = TryPatchApproachLine(assembly);
                     int raidHooks = TryPatchDogMenu(assembly)
@@ -261,6 +261,8 @@ namespace SPT.ModKoreanAddon
                         + TryPatchDogCam(assembly)
                         + TryPatchDogInteraction(assembly)
                         + TryPatchKennelTooltip(assembly)
+                        + TryPatchKennelPlacementReason(assembly)
+                        + TryPatchKennelMovableName(assembly)
                         + TryPatchInteriorsArea(assembly);
                     return 1 + packRowHooks + directUiHooks + raidHooks;
                 }
@@ -268,7 +270,7 @@ namespace SPT.ModKoreanAddon
             }
         }
 
-        // K9 1.5.0 DogScreen.RefreshBehaviour rewrites approachLine on every
+        // K9 1.5.3 DogScreen.RefreshBehaviour rewrites approachLine on every
         // Refresh() tick without Lang.T. Translate only this K9-owned, final TMP
         // label after the original has updated the behaviour buttons and state.
         // Do not patch DogScreen.Text or the original setting/click callbacks.
@@ -306,7 +308,7 @@ namespace SPT.ModKoreanAddon
             catch (Exception ex) { Warn("approach-refresh", ex); }
         }
 
-        // The only three approach descriptions assigned by the 1.5.0 source.
+        // The only three approach descriptions assigned by the 1.5.3 source.
         // The auto range is a displayed rounded number, never a config value to edit.
         private static bool IsK9ApproachDescription(string english)
         {
@@ -406,7 +408,7 @@ namespace SPT.ModKoreanAddon
                         english.Substring(prefix.Length);
             }
             // The native interaction action is called "Open " + JacketWord(item).
-            // Only these three jacket terms occur in the source 1.5.0 comment.
+            // Only these three jacket terms occur in the source 1.5.3 comment.
             foreach (var term in new[] { "chest rig", "pocket vest", "camera vest" })
                 if (english == "Open " + term)
                     return (term == "chest rig" ? "가슴 장비" :
@@ -445,6 +447,76 @@ namespace SPT.ModKoreanAddon
             if (!UseKoreanDisplay() || string.IsNullOrEmpty(__1)) return;
             try { __1 = clientText.Translate(__1, LocaleMode.CurrentCulture()); }
             catch (Exception ex) { Warn("kennel-tooltip-label", ex); }
+        }
+
+        // Hideout Extensions invokes MovableThing.Check directly, bypassing
+        // K9's Lang.T and HideoutExtensionsLink.Refuse. Translate only the
+        // string returned by the K9-owned placement validator; do not change
+        // the placement position, validity decision, or callback parameters.
+        private static int TryPatchKennelPlacementReason(Assembly assembly)
+        {
+            try
+            {
+                var type = assembly.GetType("K9Companion.Companion", false);
+                var method = type?.GetMethod("KennelCheck",
+                    BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic,
+                    null, new[] { typeof(Vector3), typeof(Quaternion) }, null);
+                if (method == null || method.ReturnType != typeof(string)) return 0;
+                harmony.Patch(method, postfix: new HarmonyMethod(
+                    typeof(K9CompanionLangHooks), nameof(AfterKennelPlacementReason)));
+                return 1;
+            }
+            catch (Exception ex) { Warn("kennel-placement-reason", ex); return 0; }
+        }
+
+        private static void AfterKennelPlacementReason(ref string __result)
+        {
+            if (!UseKoreanDisplay() || clientText == null || string.IsNullOrEmpty(__result)) return;
+            try { __result = clientText.Translate(__result, LocaleMode.CurrentCulture()); }
+            catch (Exception ex) { Warn("kennel-placement-label", ex); }
+        }
+
+        // The display Name on K9's Hideout Extensions MovableThing is assigned
+        // from the single literal in HideoutExtensionsLink.Offer. Unlike its
+        // Root/Icon/Check/Placed fields, this string is not an identifier.
+        // Inject a translation call only at that K9-owned literal, leaving the
+        // external Hideout Extensions API and other mods' movable items alone.
+        private static int TryPatchKennelMovableName(Assembly assembly)
+        {
+            try
+            {
+                var type = assembly.GetType("K9Companion.HideoutExtensionsLink", false);
+                var method = type?.GetMethod("Offer", StaticFlags);
+                var parameters = method?.GetParameters();
+                if (method == null || method.ReturnType != typeof(void) ||
+                    parameters == null || parameters.Length != 3 ||
+                    parameters[0].ParameterType != typeof(GameObject) ||
+                    parameters[1].ParameterType != typeof(Transform) ||
+                    parameters[2].ParameterType.FullName != "K9Companion.Companion") return 0;
+                harmony.Patch(method, transpiler: new HarmonyMethod(
+                    typeof(K9CompanionLangHooks), nameof(TranslateKennelOfferName)));
+                return 1;
+            }
+            catch (Exception ex) { Warn("kennel-placement-name", ex); return 0; }
+        }
+
+        private static IEnumerable<CodeInstruction> TranslateKennelOfferName(IEnumerable<CodeInstruction> source)
+        {
+            foreach (var instruction in source)
+            {
+                yield return instruction;
+                if (instruction.opcode == OpCodes.Ldstr &&
+                    string.Equals(instruction.operand as string, "K9 Kennel", StringComparison.Ordinal))
+                    yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(
+                        typeof(K9CompanionLangHooks), nameof(KennelOfferDisplayName)));
+            }
+        }
+
+        private static string KennelOfferDisplayName(string english)
+        {
+            if (!UseKoreanDisplay() || clientText == null) return english;
+            try { return clientText.Translate(english, LocaleMode.CurrentCulture()); }
+            catch (Exception ex) { Warn("kennel-offer-label", ex); return english; }
         }
 
         // InteriorsLink.Add(key,displayName,root): key remains unchanged and
@@ -807,7 +879,7 @@ namespace SPT.ModKoreanAddon
                         ? packTerms.Translate(packRowFallbackBreed.ToUpperInvariant(), culture) : __0;
                     return;
                 }
-                // K9 1.5.0 DogScreen.Refresh and RefreshKennel compose an
+                // K9 1.5.3 DogScreen.Refresh and RefreshKennel compose an
                 // already complete TMP line before calling Lang.T. The generic
                 // template rules translate only the outer sentence, leaving the
                 // state/lock reason English. Translate only these two audited
@@ -843,7 +915,7 @@ namespace SPT.ModKoreanAddon
                     break;
                 }
                 // DOGS rows and adoption cards are composed after the native lookup.
-                // Interpret only the exact, source-audited 1.5.0 shapes, never the
+                // Interpret only the exact, source-audited 1.5.3 shapes, never the
                 // dog's stored name, breed ID, coat ID, UI object or callback.
                 if (TryTranslatePackDisplay(__0, culture, out var packDisplay))
                     translated = packDisplay;
@@ -924,7 +996,7 @@ namespace SPT.ModKoreanAddon
             return open + clientText.Translate(inner, culture) + end;
         }
 
-        // K9 1.5.0 DOGS panel: labels assembled in DogScreen.Pack.cs bypass
+        // K9 1.5.3 DOGS panel: labels assembled in DogScreen.Pack.cs bypass
         // native Lang's standalone English dictionary. All branches are scoped
         // to K9.Lang.T and a source-specific, unambiguous display shape.
         private static bool TryTranslatePackDisplay(string english, string culture, out string translated)
@@ -948,7 +1020,7 @@ namespace SPT.ModKoreanAddon
                 }
             }
 
-            // 1.5.0 adoption-card label: never modify the source breed, coat IDs,
+            // 1.5.3 adoption-card label: never modify the source breed, coat IDs,
             // inventory card, or the button's original action.
             const string adoptHead = "ADOPT ", adoptMid = "  <size=75%>", adoptTail = "</size>";
             int adoptAt = english.IndexOf(adoptMid, StringComparison.Ordinal);
@@ -1018,8 +1090,8 @@ namespace SPT.ModKoreanAddon
 
         private static void Warn(string key, Exception ex)
         {
-            SPT.EditableTranslations.MinimalLog.WarnOnce("K9Lang150:" + key,
-                () => "K9 Companion 1.5.0 language translation skipped: " + ex.Message);
+            SPT.EditableTranslations.MinimalLog.WarnOnce("K9Lang153:" + key,
+                () => "K9 Companion 1.5.3 language translation skipped: " + ex.Message);
         }
     }
 }

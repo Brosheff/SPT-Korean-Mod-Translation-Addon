@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.matsix.tracesix",
   "plugin_name": "TraceSix",
-  "mod_version": "1.0.0",
+  "mod_version": "1.1.0",
   "categories": [
     {
       "source": "1. General",
@@ -52,6 +52,15 @@
       "source_description": "How bright the bounced light is. 1 = exactly what the game's own sun and sky give, which leaves shade and window-lit rooms darker than an eye would see them. Higher = rooms read more as they would to someone standing in them.",
       "translation_display_name": "간접 조명 강도",
       "translation_description": "반사된 빛의 밝기입니다. 1은 게임의 태양·하늘빛을 그대로 반영해 그늘과 창가 방이 실제 눈보다 어둡게 느껴질 수 있습니다. 높이면 실내가 더 자연스러운 밝기로 보입니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Sky Light From CloudSix",
+      "source_display_name": "Sky Light From CloudSix",
+      "source_description": "With CloudSix: the light from the sky comes from CloudSix's sky as you see it - its clouds, dusk and night - instead of the game's own ambient, which stays bright until the sun is well down and knows nothing of the clouds - at the brightness the sky is shown at. Needs CloudSix's SkyDome mode, custom sky and Publish Sky For Reflections; without them, or with this off, the game's ambient is used (its fake sun bounce taken out either way).",
+      "translation_display_name": "CloudSix 하늘빛 사용",
+      "translation_description": "CloudSix와 함께 사용할 때, 게임 기본 주변광 대신 CloudSix 화면의 구름·해질녘·야간 하늘빛을 표시 밝기에 맞춰 사용합니다. 게임 기본 주변광은 해가 충분히 지기 전까지 밝게 유지되며 구름을 반영하지 않습니다. CloudSix에서 SkyDome 모드, 커스텀 하늘, Publish Sky For Reflections 설정이 필요합니다. 이러한 조건을 충족하지 못하거나 이 옵션을 끄면 게임 기본 주변광을 사용합니다. 이와 관계없이 게임의 가짜 태양 반사광은 제거됩니다.",
       "values": []
     },
     {
@@ -857,9 +866,9 @@
       "section": "5. Debug",
       "key": "Debug Log",
       "source_display_name": "Debug Log",
-      "source_description": "Log every voxel volume rebuild (meshes, frames, time), now and then what the light volumes hold, and every 300 frames the ray tracing's GPU time and video memory.",
+      "source_description": "Log each raid's set-up in detail (what was found, built and attached, the sky and cloud-shadow sources, a start-up report with the longest frames), every voxel volume rebuild (meshes, frames, time), now and then what the light volumes hold, and every 300 frames the ray tracing's GPU time and video memory.",
       "translation_display_name": "디버그 로그",
-      "translation_description": "복셀 공간 재구성의 메시 수·프레임·시간, 조명 셀 상태 및 300프레임마다 광선 추적 GPU 시간·VRAM 사용량을 기록합니다.",
+      "translation_description": "레이드 준비 과정에서 발견·생성·연결된 객체, 하늘과 구름 그림자 공급원, 처리 시간이 가장 길었던 프레임을 포함한 시작 보고서를 상세히 기록합니다. 복셀 조명 공간을 재구성할 때마다 메시·프레임·소요 시간을 기록하고, 조명 공간의 상태를 간헐적으로 기록합니다. 또한 300프레임마다 광선 추적에 사용된 GPU 시간과 비디오 메모리 사용량을 기록합니다.",
       "values": []
     }
   ]

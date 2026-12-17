@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "bastudio.thatslit",
+  "plugin_name": "That's Lit",
+  "mod_version": "1.416.2",
+  "categories": [
+    {
+      "source": "0. Readme",
+      "translation": "읽어보기"
+    },
+    {
+      "source": "1. Main",
+      "translation": "기본 설정"
+    },
+    {
+      "source": "2. Darkness / Brightness",
+      "translation": "어둠 / 밝기"
+    },
+    {
+      "source": "3. Encountering Patch",
+      "translation": "조우 반응 보정"
+    },
+    {
+      "source": "4. Grasses & Foliage",
+      "translation": "풀과 수풀"
+    },
+    {
+      "source": "5. Tweaks",
+      "translation": "세부 조정"
+    },
+    {
+      "source": "6. Info",
+      "translation": "HUD 정보"
+    },
+    {
+      "source": "7. Performance",
+      "translation": "성능"
+    },
+    {
+      "source": "8. Debug",
+      "translation": "디버그"
+    },
+    {
+      "source": "9. Balance",
+      "translation": "밸런스"
+    }
+  ],
+  "entries": [
+    {
+      "section": "0. Readme",
+      "key": "Performance (Readme)",
+      "source_display_name": "Performance (Readme)",
+      "source_description": "The mod takes away at least several fps. Actual overhead varies from machine to machine, some lose 5, some lose 20. You can try giving up the brightness module if the performance is not acceptable.",
+      "translation_display_name": "성능 안내 (읽어보기)",
+      "translation_description": "이 모드는 적어도 몇 FPS의 성능을 사용합니다. 시스템에 따라 프레임이 5 정도 감소할 수도 있고 20 정도 감소할 수도 있습니다. 성능 저하가 심하면 밝기 모듈을 비활성화해 보십시오.",
+      "values": []
+    },
+    {
+      "section": "0. Readme",
+      "key": "Balance (Readme)",
+      "source_display_name": "Balance (Readme)",
+      "source_description": "The mod aims to make AIs reasonable without making it easy, but it requires some proper setup. Besides, SAIN or other mods can change bots, and everyone has different configurations, so you may have different experience than mine with default That's Lit configs. Check \"Recommended Mods\" on the mod page for more info.",
+      "translation_display_name": "밸런스 안내 (읽어보기)",
+      "translation_description": "AI를 지나치게 쉽게 만들지 않으면서 합리적으로 반응하게 하는 것이 목표이지만, 적절한 설정이 필요합니다. SAIN이나 다른 모드가 봇을 변경할 수 있고 플레이어마다 설정이 다르므로 기본 설정에서도 제작자와 다른 경험을 할 수 있습니다. 자세한 내용은 모드 페이지의 \"Recommended Mods\"를 확인하십시오.",
+      "values": []
+    },
+    {
+      "section": "0. Readme",
+      "key": "Mechanics (Readme)",
+      "source_display_name": "Mechanics (Readme)",
+      "source_description": "The mod tries to make everything as intuitive as possible so you can enjoy human-like AIs by just applying common sense. However, EFT's AIs are never designed to be human-like, the mod basically \"imagines up\" some new systems out of data here and there in the game, so there are things that can't be done or can't be very accurate. It's best to read the mod description page if you want to make the most out of That's Lit.",
+      "translation_display_name": "작동 원리 (읽어보기)",
+      "translation_description": "상식적으로 행동해도 사람처럼 반응하는 AI를 경험할 수 있도록 설계했습니다. 그러나 EFT의 AI는 사람처럼 행동하도록 만들어지지 않았으므로 게임의 여러 데이터를 활용해 새로운 동작을 흉내 내는 방식입니다. 구현이 어렵거나 정확도가 떨어지는 부분도 있습니다. 모드를 최대한 활용하려면 모드 설명 페이지를 읽어 보십시오.",
+      "values": []
+    },
+    {
+      "section": "1. Main",
+      "key": "Enable",
+      "source_display_name": "Enable",
+      "source_description": "Enable the mod. Some features can't be re-enabled in raids.",
+      "translation_display_name": "모드 활성화",
+      "translation_description": "모드를 활성화합니다. 레이드 도중에는 일부 기능을 다시 활성화하지 못할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Enable",
+      "source_display_name": "Enable",
+      "source_description": "Enable the module. With this turned off, AIs are not affected by your brightness.",
+      "translation_display_name": "밝기 모듈 활성화",
+      "translation_description": "밝기 모듈을 활성화합니다. 끄면 플레이어의 밝기가 AI의 반응에 영향을 주지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Throttle Camera",
+      "source_display_name": "Throttle Camera",
+      "source_description": "Cache the 6-angle brightness readings and dynamically rate-limit the brightness camera (bright daylight, active darkness, and stationary idle) to reduce main-thread CPU culling cost without losing stealth accuracy.",
+      "translation_display_name": "카메라 갱신 빈도 제한",
+      "translation_description": "여섯 방향의 밝기 측정값을 캐시하고 상황(밝은 낮, 어두운 환경, 정지 상태)에 맞춰 밝기 카메라 갱신 빈도를 제한합니다. 은폐 정확도를 유지하면서 메인 스레드의 컬링 CPU 부하를 줄입니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Camera Max Rate (Hz)",
+      "source_display_name": "Camera Max Rate (Hz)",
+      "source_description": "Maximum brightness camera render rate (Hz) when Throttle Camera is enabled (0 = uncapped in darkness). Default 18 Hz completes 3 full 6-angle sweeps per second while moving or reacting to light/pose changes.",
+      "translation_display_name": "카메라 최대 갱신율(Hz)",
+      "translation_description": "갱신 빈도 제한을 사용할 때 밝기 카메라의 최대 렌더링 빈도(Hz)입니다. 어두운 환경에서 0이면 제한하지 않습니다. 기본값 18Hz는 이동하거나 조명·자세가 변할 때 초당 여섯 방향 전체를 세 차례 측정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Camera Idle Rate (Hz)",
+      "source_display_name": "Camera Idle Rate (Hz)",
+      "source_description": "Brightness camera render rate (Hz) when Throttle Camera is enabled and the player is stationary with stable pose and lights. Default 6 Hz completes 1 full 6-angle sweep per second.",
+      "translation_display_name": "대기 중 카메라 갱신율(Hz)",
+      "translation_description": "정지 중이고 자세와 조명이 안정적일 때 밝기 카메라의 렌더링 빈도(Hz)입니다. 기본값 6Hz는 초당 여섯 방향 전체를 한 차례 측정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Darkness Impact Offset",
+      "source_display_name": "Darkness Impact Offset",
+      "source_description": "Scale how much slower AI notices players due to darkness. If That's Lit changes bot reaction from 1s to 3s, setting to 100% will make it 5s (double from 50%). Be careful when increasing this as it can easily break combat balance.",
+      "translation_display_name": "어둠 효과 보정",
+      "translation_description": "어둠 때문에 AI의 플레이어 인지가 얼마나 느려지는지 조절합니다. That's Lit이 반응 시간을 1초에서 3초로 늘린 상황에서 100%로 설정하면 5초가 됩니다(50%일 때 효과의 두 배). 높이면 전투 밸런스가 크게 달라질 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Brightness Impact Offset",
+      "source_display_name": "Brightness Impact Offset",
+      "source_description": "Scale how much faster AI notices players due to brightness. If That's Lit changes bot reaction from 3s to 2s, setting to 100% will make it 1s (double from 50%; will not go below 50% of original). Be careful when increasing this as it can easily break combat balance.",
+      "translation_display_name": "밝기 효과 보정",
+      "translation_description": "밝기 때문에 AI의 플레이어 인지가 얼마나 빨라지는지 조절합니다. That's Lit이 반응 시간을 3초에서 2초로 줄인 상황에서 100%로 설정하면 1초가 됩니다(50%일 때 효과의 두 배). 원래 반응 시간의 50% 미만으로는 줄어들지 않습니다. 높이면 전투 밸런스가 크게 달라질 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Extra Vision Distance Scale",
+      "source_display_name": "Extra Vision Distance Scale",
+      "source_description": "Scale how much further AI notices players under some circumstances. This is designed to compensate low night vision distance from SAIN; you may want to set this to 0 if you don't run SAIN.",
+      "translation_display_name": "추가 시야 거리 배율",
+      "translation_description": "일부 상황에서 AI의 플레이어 탐지 거리가 얼마나 늘어나는지 조절합니다. SAIN의 낮은 야간 시야 거리를 보완하기 위한 기능이므로 SAIN을 사용하지 않는다면 0으로 설정할 수도 있습니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Factory (Night)",
+      "source_display_name": "Factory (Night)",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "팩토리(야간)",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Lighthouse",
+      "source_display_name": "Lighthouse",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "등대",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Shoreline",
+      "source_display_name": "Shoreline",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "해안선",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Reserve",
+      "source_display_name": "Reserve",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "리저브",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Woods",
+      "source_display_name": "Woods",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "삼림",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Interchange",
+      "source_display_name": "Interchange",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "인터체인지",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Customs",
+      "source_display_name": "Customs",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "세관",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Streets",
+      "source_display_name": "Streets",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "타르코프 시내",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Ground Zero",
+      "source_display_name": "Ground Zero",
+      "source_description": "Enable darkness/brightness on the map. This config is used on raid start.",
+      "translation_display_name": "그라운드 제로",
+      "translation_description": "이 지도에서 명암 효과를 활성화합니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "2. Darkness / Brightness",
+      "key": "Observe Volumetric Lights",
+      "source_display_name": "Observe Volumetric Lights",
+      "source_description": "Let Brightness Module react to volumetric lights. Disable this if it causes issues. Takes effect on the next raid.",
+      "translation_display_name": "체적광 감지",
+      "translation_description": "체적광에 밝기 모듈이 반응하도록 합니다. 문제가 생기면 비활성화하십시오. 다음 레이드부터 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "3. Encountering Patch",
+      "key": "Enable",
+      "source_display_name": "Enable",
+      "source_description": "Enable the module. Encountering Patch nerfs bot reaction at the moment they see a player, especially when they are sprinting.",
+      "translation_display_name": "조우 반응 보정 활성화",
+      "translation_description": "AI가 플레이어를 처음 발견하는 순간의 반응 속도, 특히 달리는 중의 반응을 늦추는 조우 보정 모듈을 활성화합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Grasses & Foliage",
+      "key": "Enable Grasses",
+      "source_display_name": "Enable Grasses",
+      "source_description": "Enable the module. Allows grasses to block bot vision.",
+      "translation_display_name": "풀 감지 활성화",
+      "translation_description": "풀이 봇의 시야를 가리도록 하는 모듈을 활성화합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Grasses & Foliage",
+      "key": "Enable Foliage",
+      "source_display_name": "Enable Foliage",
+      "source_description": "Enable the module. Allows foliage to distract distant bots.",
+      "translation_display_name": "수풀 감지 활성화",
+      "translation_description": "수풀이 먼 거리의 봇의 주의를 분산하도록 하는 모듈을 활성화합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Grasses & Foliage",
+      "key": "Enable Bush Ratting",
+      "source_display_name": "Enable Bush Ratting",
+      "source_description": "Enable close-range bush concealment. Allows hiding inside dense foliage to let nearby bots overlook you depending on pose and foliage type.",
+      "translation_display_name": "수풀 은폐 활성화",
+      "translation_description": "가까운 거리에서 수풀로 몸을 숨기는 기능을 활성화합니다. 자세와 식생 종류에 따라 빽빽한 수풀에 숨으면 가까운 봇이 플레이어를 놓칠 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "4. Grasses & Foliage",
+      "key": "Foliage Impact Scale",
+      "source_display_name": "Foliage Impact Scale",
+      "source_description": "Scale the strength of extra chance to be overlooked by faraway bots from sneaking around foliage.",
+      "translation_display_name": "수풀 은폐 효과 배율",
+      "translation_description": "수풀 주변에서 은밀히 이동할 때 원거리 봇이 플레이어를 놓칠 추가 확률의 효과를 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Grasses & Foliage",
+      "key": "Foliage Spatial Grid",
+      "source_display_name": "Foliage Spatial Grid",
+      "source_description": "Pre-index static map foliage colliders into an in-memory 2D spatial broadphase on first foliage query to skip Physics.OverlapSphereNonAlloc when no static foliage is nearby (runs exact PhysX on contact). Disable if a mod dynamically spawns or moves foliage colliders mid-raid.",
+      "translation_display_name": "수풀 공간 격자",
+      "translation_description": "첫 식생 조회에서 맵의 고정 수풀 충돌체를 메모리의 2차원 공간 격자로 미리 색인합니다. 주변에 고정 수풀이 없으면 Physics.OverlapSphereNonAlloc 호출을 건너뛰고 실제 접촉 시에는 PhysX 검사 결과를 그대로 사용합니다. 레이드 도중 수풀 충돌체를 동적으로 생성하거나 움직이는 모드와 함께 사용할 경우 비활성화하십시오.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Movement Impact",
+      "source_display_name": "Movement Impact",
+      "source_description": "Should sprinting bots spot players slower & should moving (esp. sprinting) players get spotted slightly faster. This option is provided because SAIN includes a similar (player-side only) feature.",
+      "translation_display_name": "이동에 따른 탐지 보정",
+      "translation_description": "질주하는 봇의 플레이어 발견을 늦추고 움직이는 플레이어, 특히 질주하는 플레이어의 피탐지를 조금 빠르게 합니다. SAIN에도 플레이어 쪽에 한정된 비슷한 기능이 있어 선택적으로 제공합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Bot Simulated Free Look",
+      "source_display_name": "Bot Simulated Free Look",
+      "source_description": "Should bots randomly focus on certain angles in front, just like a human player scanning around. Makes bot vision reaction slower or faster depending on how close you are relative to their focus direction.",
+      "translation_display_name": "봇의 모의 자유 시선",
+      "translation_description": "사람이 주변을 살피듯 봇이 정면의 특정 각도에 무작위로 시선을 집중하도록 합니다. 플레이어가 봇의 시선 방향에서 얼마나 벗어났는지에 따라 탐지 반응이 빨라지거나 느려집니다.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Body Parts Recognition",
+      "source_display_name": "Body Parts Recognition",
+      "source_description": "Should bots fail to recognize the player when the player exposes fewer body parts. The fewer parts seen, the greater the chance bots fail to react.",
+      "translation_display_name": "노출 부위 인식",
+      "translation_description": "플레이어의 노출된 신체 부위가 적으면 봇이 플레이어를 알아보지 못할 수 있도록 합니다. 보이는 부위가 적을수록 반응하지 않을 가능성이 높아집니다.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Nearest Bot Steering",
+      "source_display_name": "Nearest Bot Steering",
+      "source_description": "Should the nearest bot be steered to look sideways or toward the player when very close. Makes bots less vulnerable around corners or while moving straight forward.",
+      "translation_display_name": "근접 봇 시선 보정",
+      "translation_description": "아주 가까운 봇의 시선을 옆이나 플레이어 쪽으로 돌리도록 합니다. 모퉁이나 직선 이동 중에 봇이 취약해지는 상황을 줄입니다.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Extra Flashlight Reaction",
+      "source_display_name": "Extra Flashlight Reaction",
+      "source_description": "Should bots react faster when they can see the player's light shining directly at them, or randomly react faster when seeing it shine elsewhere.",
+      "translation_display_name": "손전등 추가 반응",
+      "translation_description": "봇이 플레이어의 손전등 빛을 정면으로 보면 더 빠르게 반응하도록 하며, 다른 곳을 비추는 빛을 발견했을 때도 일정 확률로 반응을 빠르게 합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Final Impact Scale (Slower)",
+      "source_display_name": "Final Impact Scale (Slower)",
+      "source_description": "Scale how much slower bots react because of the mod. 0% = use the original value. *Carefully* adjust this to balance your game to your liking.",
+      "translation_display_name": "최종 반응 지연 배율",
+      "translation_description": "모드로 인한 봇의 반응 지연 정도를 조절합니다. 0%는 원래 값을 사용합니다. 원하는 전투 밸런스에 맞춰 신중히 조정하십시오.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Final Impact Scale (Faster)",
+      "source_display_name": "Final Impact Scale (Faster)",
+      "source_description": "Scale how much faster bots react because of the mod. 0% = use the original value. *Carefully* adjust this to balance your game to your liking.",
+      "translation_display_name": "최종 반응 가속 배율",
+      "translation_description": "모드로 인한 봇의 반응 가속 정도를 조절합니다. 0%는 원래 값을 사용합니다. 원하는 전투 밸런스에 맞춰 신중히 조정하십시오.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Final Offset",
+      "source_display_name": "Final Offset",
+      "source_description": "(Not recommended because it's easy to mess up the balance; try Final Impact Scale first.) Modify the final 'time to be seen' seconds. Positive means AIs react slower and vice versa. Applied after Final Impact Scale.",
+      "translation_display_name": "최종 반응 시간 보정",
+      "translation_description": "밸런스를 쉽게 망칠 수 있으므로 권장하지 않습니다. 먼저 최종 반응 배율을 조절해 보십시오. AI가 플레이어를 발견하기까지 걸리는 최종 시간(초)에 값을 더합니다. 양수는 AI의 반응을 늦추고 음수는 빠르게 합니다. 최종 반응 배율 이후에 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "5. Tweaks",
+      "key": "Alternative Reaction Fluctuation",
+      "source_display_name": "Alternative Reaction Fluctuation",
+      "source_description": "If Brightness module is disabled, introduce a slight fluctuation to bot reaction time, so rarely you may get lucky or unlucky.",
+      "translation_display_name": "대체 반응 시간 변동",
+      "translation_description": "밝기 모듈이 꺼졌을 때 봇의 반응 시간에 작은 변동을 추가합니다. 드물게 플레이어에게 유리하거나 불리한 상황이 생길 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "Lighting Info",
+      "source_display_name": "Lighting Info",
+      "source_description": "Display lighting meter.",
+      "translation_display_name": "밝기 정보",
+      "translation_description": "화면에 밝기 계기판을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "Weather Info",
+      "source_display_name": "Weather Info",
+      "source_description": "Clear/Cloudy indicator.",
+      "translation_display_name": "날씨 정보",
+      "translation_description": "맑음/흐림 상태 표시를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "Equipment Info",
+      "source_display_name": "Equipment Info",
+      "source_description": "Enabled lights/lasers indicator.",
+      "translation_display_name": "장비 정보",
+      "translation_description": "현재 켜진 조명과 레이저 표시를 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "Foliage Info",
+      "source_display_name": "Foliage Info",
+      "source_description": "A rough rating of surrounding foliage.",
+      "translation_display_name": "수풀 정보",
+      "translation_description": "주변 수풀의 밀도를 대략적으로 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "Terrain Info",
+      "source_display_name": "Terrain Info",
+      "source_description": "A hint about surrounding grasses. Only grasses in the direction of the bot doing a vision check are applied along with other dynamic factors, so this only gives a rough idea of how dense the surrounding grasses are.",
+      "translation_display_name": "지형 정보",
+      "translation_description": "주변 풀의 밀도에 대한 참고 지표를 표시합니다. 실제 탐지에는 시야를 검사하는 봇의 방향에 놓인 풀과 기타 동적 요소만 반영되므로 이 수치는 주변 풀의 밀도를 대략적으로 보여 줍니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "Hide Map Tip",
+      "source_display_name": "Hide Map Tip",
+      "source_description": "Hide the reminder about disabled Brightness module.",
+      "translation_display_name": "지도 안내 숨기기",
+      "translation_description": "밝기 모듈이 꺼졌다는 지도 관련 안내를 숨깁니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "InfoOffset",
+      "source_display_name": "InfoOffset",
+      "source_description": "Vertical offset from the top.",
+      "translation_display_name": "정보 표시 위치",
+      "translation_description": "화면 상단에서 정보 표시를 아래로 이동할 정도를 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Info",
+      "key": "Info Font Size Override",
+      "source_display_name": "Info Font Size Override",
+      "source_description": "Override HUD info font size (0 = automatic).",
+      "translation_display_name": "정보 글꼴 크기 재지정",
+      "translation_description": "HUD 정보의 글꼴 크기를 직접 설정합니다(0은 자동).",
+      "values": []
+    },
+    {
+      "section": "7. Performance",
+      "key": "Resolution Level",
+      "source_display_name": "Resolution Level",
+      "source_description": "Resolution of the observed image by the observer camera; higher level means somewhat higher accuracy at additional CPU cost. Level 1 -> 32x32, Level 2 -> 64x64... This config is used on raid start.",
+      "translation_display_name": "해상도 단계",
+      "translation_description": "밝기 관측 카메라의 이미지 해상도입니다. 값이 높을수록 정확도가 조금 높아지는 대신 CPU 부하가 늘어납니다. 1단계는 32×32, 2단계는 64×64입니다. 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "7. Performance",
+      "key": "Foliage Samples",
+      "source_display_name": "Foliage Samples",
+      "source_description": "How many foliage objects to check between you and bots; increasing this allows nearby foliage to affect multiple bots from different directions. Slight CPU impact. This config is used on raid start.",
+      "translation_display_name": "수풀 샘플 수",
+      "translation_description": "플레이어와 봇 사이에서 검사할 수풀 개수를 지정합니다. 늘리면 주변 수풀이 여러 방향의 봇에게 영향을 줄 수 있습니다. CPU 부하가 조금 증가하며 레이드 시작 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "8. Debug",
+      "key": "Debug Info (Expensive)",
+      "source_display_name": "Debug Info (Expensive)",
+      "source_description": "Display detailed diagnostic overlays on the HUD.",
+      "translation_display_name": "디버그 정보(고부하)",
+      "translation_description": "화면에 상세 진단 정보를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Debug",
+      "key": "Debug Texture",
+      "source_display_name": "Debug Texture",
+      "source_description": "Display the raw brightness observer camera texture on the HUD.",
+      "translation_display_name": "디버그 텍스처",
+      "translation_description": "밝기 관측 카메라의 원본 이미지를 HUD에 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Debug",
+      "key": "Hideout",
+      "source_display_name": "Hideout",
+      "source_description": "Enable darkness/brightness in the Hideout. This config is used on load.",
+      "translation_display_name": "은신처",
+      "translation_description": "은신처에 명암 효과를 적용합니다. 로딩 시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "8. Debug",
+      "key": "Benchmark",
+      "source_display_name": "Benchmark",
+      "source_description": "Display per-module frame time benchmarks. Requires Debug Info (Expensive) to be enabled.",
+      "translation_display_name": "벤치마크",
+      "translation_description": "모듈별 프레임 처리 시간 벤치마크를 표시합니다. 디버그 정보(고부하)를 활성화해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Debug",
+      "key": "Debug Terrain",
+      "source_display_name": "Debug Terrain",
+      "source_description": "Log detailed terrain grass sampling diagnostics.",
+      "translation_display_name": "지형 디버그",
+      "translation_description": "지형의 풀 샘플링에 관한 상세 진단 정보를 로그에 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Debug",
+      "key": "Debug Compat",
+      "source_display_name": "Debug Compat",
+      "source_description": "Log loaded *.thatslitcompat.json files and parsed templates/entries.",
+      "translation_display_name": "호환성 디버그",
+      "translation_description": "불러온 *.thatslitcompat.json 파일과 해석한 템플릿·항목을 로그에 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Debug",
+      "key": "Debug Proxy",
+      "source_display_name": "Debug Proxy",
+      "source_description": "Log Fika/sync proxy player lighting updates.",
+      "translation_display_name": "프록시 디버그",
+      "translation_description": "Fika/Sync 프록시 플레이어의 밝기 정보 갱신 과정을 로그에 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Balance",
+      "key": "Include Bosses",
+      "source_display_name": "Include Bosses",
+      "source_description": "Should all features from this mod work for bosses. Makes bosses EASY.",
+      "translation_display_name": "보스에게 적용",
+      "translation_description": "이 모드의 모든 기능을 보스에게도 적용합니다. 보스가 훨씬 쉬워집니다.",
+      "values": []
+    },
+    {
+      "section": "9. Balance",
+      "key": "PMC Only Mode",
+      "source_display_name": "PMC Only Mode",
+      "source_description": "If enabled, the mod only affects PMCs.",
+      "translation_display_name": "PMC만 적용",
+      "translation_description": "모드의 효과를 PMC에게만 적용합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Balance",
+      "key": "Equipment Check",
+      "source_display_name": "Equipment Check",
+      "source_description": "Whether the mod checks your equipment. Disabling this stops lights/lasers detection and makes stealth EASY.",
+      "translation_display_name": "장비 감지",
+      "translation_description": "모드가 플레이어의 장비를 확인할지 결정합니다. 끄면 조명·레이저 탐지가 중지되어 은폐가 훨씬 쉬워집니다.",
+      "values": []
+    },
+    {
+      "section": "9. Balance",
+      "key": "Force Blind Fire Scatter",
+      "source_display_name": "Force Blind Fire Scatter",
+      "source_description": "Force a random scatter on bot blind firing, scaled by distance.",
+      "translation_display_name": "블라인드 사격 탄착 분산",
+      "translation_description": "봇이 블라인드 사격을 할 때 거리에 비례한 무작위 탄착 분산을 강제로 적용합니다.",
+      "values": []
+    }
+  ]
+}

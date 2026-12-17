@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "aero.binocularads",
   "plugin_name": "Aero.BinocularADS",
-  "mod_version": "0.1.0",
+  "mod_version": "0.2.0",
   "_note": "SPT 4.1.6 Configuration Manager display-only Korean translation. No saved keys or enum values are changed. Hidden Contract/Schema Version is intentionally excluded.",
   "categories": [
     {
@@ -71,6 +71,15 @@
           "translation": "왼쪽"
         }
       ]
+    },
+    {
+      "section": "Binocular Offset",
+      "key": "Switch Eye On Left Shoulder",
+      "source_display_name": "Switch Eye On Left Shoulder",
+      "source_description": "While the weapon is on your left shoulder, aim with the other eye, so the ghost gun image moves to the opposite side. Switching shoulders while aiming fades the second image out, changes eye and fades it back in (Fade Time each way).",
+      "translation_display_name": "왼쪽 어깨 견착 시 주조준안 전환",
+      "translation_description": "무기를 왼쪽 어깨에 견착하면 반대쪽 눈으로 조준하도록 주조준안을 전환하며, 총기 잔상은 반대편으로 이동합니다. 조준 중 견착 방향을 바꾸면 보조 총기 영상이 서서히 사라진 후 주조준안이 전환되고, 영상이 다시 나타납니다. 사라짐과 나타남에는 각각 효과 전환 시간 설정이 적용됩니다.",
+      "values": []
     },
     {
       "section": "Binocular Offset",

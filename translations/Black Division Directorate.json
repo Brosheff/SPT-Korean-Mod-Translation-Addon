@@ -1,0 +1,1032 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.dark.bd.directorate",
+  "mod_name": "Black Division: Directorate",
+  "mod_version": "0.14.0",
+  "channels": {
+    "locale": [
+      {
+        "key": "674b10c0a1b2c3d4e5f60710 name",
+        "source": "Prologue: Unsolicited Contact",
+        "translation": "프롤로그: 예기치 않은 접촉",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60710 description",
+        "source": "Black Division... There's not much in these documents besides redacted names and classified correspondence. Among them are credentials for what appears to be a private communication channel.\n\nPerhaps someone is listening. Might be worth establishing contact.",
+        "translation": "블랙 디비전... 이 문서에는 가려진 이름과 기밀 서신 외에는 별다른 내용이 없습니다. 그중에는 개인 통신 채널로 보이는 곳의 접속 인증 정보도 있습니다.\n\n어쩌면 누군가 듣고 있을지도 모릅니다. 연락을 시도해 볼 만하겠습니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60710 startedMessageText",
+        "source": "Interesting.\n\nThis channel was decommissioned some time ago. As far as I'm concerned, everyone with knowledge of its existence is either accounted for or dead.\n\nAnd yet, here you are.\n\nI don't know who you are, how you obtained these credentials, or what you intend to accomplish by contacting us. I would suggest you refrain from discussing any of that over this channel.\n\nPrepare a written statement. Your identity, affiliations, current circumstances, and your reasons for contacting us.\n\nReturn to the office you likely acquired this channel's information from, and leave your statement underneath the sofa. Make sure it remains undisturbed.\n\nIf it makes sense for us, we will get in contact with you.",
+        "translation": "흥미롭군요.\n\n이 채널은 오래전에 폐쇄됐습니다. 제가 아는 한, 이 채널의 존재를 알던 사람들은 모두 행방이 확인됐거나 죽었습니다.\n\n그런데 당신이 나타났군요.\n\n당신이 누구인지, 이 인증 정보를 어떻게 손에 넣었는지, 우리에게 연락해서 무엇을 이루려는지 알 수 없습니다. 이 채널에서는 그런 이야기를 하지 않는 편이 좋겠습니다.\n\n서면 진술서를 준비하십시오. 신원과 소속, 현재 처한 상황, 그리고 우리에게 연락한 이유를 적으십시오.\n\n이 채널의 정보를 얻었을 법한 사무실로 돌아가 진술서를 소파 밑에 두십시오. 누군가 건드리지 않도록 하시고요.\n\n우리에게도 접촉할 이유가 있다고 판단되면 다시 연락하겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60710 successMessageText",
+        "source": "Your statement was where it was supposed to be. Good.\n\nI'm Janus, a high ranking operative of the Black Division.\n\nI may be in contact again soon.",
+        "translation": "진술서가 약속한 자리에 있더군요. 좋습니다.\n\n저는 블랙 디비전의 고위 요원, 야누스입니다.\n\n조만간 다시 연락드릴지도 모르겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60752",
+        "source": "Construct the Intelligence Center level 1",
+        "translation": "정보 센터 1레벨 건설하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60753",
+        "source": "Craft the Statement of Intent",
+        "translation": "의향 진술서 제작하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60754",
+        "source": "Stash the Statement of Intent under the sofa in The Laboratory's Manager's Office",
+        "translation": "연구소 관리자 사무실의 소파 밑에 의향 진술서 숨기기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60712 name",
+        "source": "Prologue: Secure Line",
+        "translation": "프롤로그: 보안 통신선",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60712 description",
+        "source": "Janus is contacting you on that discovered frequency. You should probably listen to what he has to say.",
+        "translation": "야누스가 앞서 발견한 주파수로 연락하고 있습니다. 무슨 말을 하는지 들어보는 것이 좋겠습니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60712 startedMessageText",
+        "source": "Hello again.\n\nOur continued use of this frequency is not without risk. It was decommissioned for a reason, and I intend to keep it that way.\n\nI've arranged for a communications device to be left at the same office you left your statement. It operates on an encrypted frequency reserved for our correspondence.\n\nRetrieve it and return to wherever you are hiding. We will continue our conversation from there.",
+        "translation": "다시 연락드리는군요.\n\n이 주파수를 계속 사용하면 위험이 따릅니다. 폐쇄된 데는 이유가 있고, 저는 그 상태를 유지할 생각입니다.\n\n당신이 진술서를 남긴 사무실에 통신 장치를 두도록 했습니다. 우리 사이의 연락에만 쓰는 암호화 주파수로 작동하는 장치입니다.\n\n장치를 회수해 숨어 지내는 곳으로 돌아가십시오. 거기서 대화를 이어가겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60712 successMessageText",
+        "source": "Hello again. I am receiving you clearly. Good.\n\nFrom this point forward, all correspondence between us will take place through this device. Keep it in your possession and refrain from attempting to modify its configuration.\n\nNow that we have established a proper line of communication, perhaps we can discuss your circumstances in greater detail.",
+        "translation": "다시 연락드리는군요. 수신 상태가 선명합니다. 좋습니다.\n\n이제부터 우리 사이의 모든 연락은 이 장치를 통해 이루어집니다. 항상 소지하고, 설정을 임의로 변경하려 하지 마십시오.\n\n제대로 된 통신선이 확보됐으니, 이제 당신의 사정을 좀 더 자세히 이야기해 볼 수 있겠군요."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60762",
+        "source": "Locate the Black Division Radio Device on The Laboratory's Manager's Office",
+        "translation": "연구소 관리자 사무실에서 블랙 디비전 무전 장치 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60763",
+        "source": "Survive and extract from The Laboratory",
+        "translation": "연구소에서 살아남아 탈출하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60714 name",
+        "source": "Act I: Missing Inventory",
+        "translation": "1막: 누락된 재고",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60714 description",
+        "source": "Hello again. There is a matter I'd like you to look into.\n\nThe military administrative office at the Reserve base should still contain records of equipment received and distributed prior to the evacuation. I'm particularly interested in an inventory ledger that was kept there.\n\nThe records currently available to me are incomplete, and I'd like to establish whether certain discrepancies are merely administrative in nature.\n\nLocate the ledger and return it to our usual point of correspondence. Leave it underneath the sofa, as you did with your statement.",
+        "translation": "다시 연락드리는군요. 조사해 주셨으면 하는 일이 있습니다.\n\n리저브 기지의 군 행정 사무실에는 철수 이전에 들어오고 나간 장비의 기록이 아직 남아 있을 겁니다. 특히 그곳에 보관하던 재고 장부에 관심이 있습니다.\n\n제가 확보한 기록은 불완전합니다. 몇몇 기록상의 차이가 단순한 행정상 오류인지 확인하고 싶습니다.\n\n장부를 찾아 평소 연락 장소로 가져오십시오. 진술서를 남겼던 것처럼 소파 밑에 두면 됩니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60714 startedMessageText",
+        "source": "Hello again. There is a matter I'd like you to look into.\n\nThe military administrative office at the Reserve base should still contain records of equipment received and distributed prior to the evacuation. I'm particularly interested in an inventory ledger that was kept there.\n\nThe records currently available to me are incomplete, and I'd like to establish whether certain discrepancies are merely administrative in nature.\n\nLocate the ledger and return it to our usual point of correspondence. Leave it underneath the sofa, as you did with your statement.",
+        "translation": "다시 연락드리는군요. 조사해 주셨으면 하는 일이 있습니다.\n\n리저브 기지의 군 행정 사무실에는 철수 이전에 들어오고 나간 장비의 기록이 아직 남아 있을 겁니다. 특히 그곳에 보관하던 재고 장부에 관심이 있습니다.\n\n제가 확보한 기록은 불완전합니다. 몇몇 기록상의 차이가 단순한 행정상 오류인지 확인하고 싶습니다.\n\n장부를 찾아 평소 연락 장소로 가져오십시오. 진술서를 남겼던 것처럼 소파 밑에 두면 됩니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60714 successMessageText",
+        "source": "I've received the ledger.\n\nI appreciate your assistance. You'll find that I make a point of compensating those who make themselves useful to me.\n\nI'll be in contact soon.",
+        "translation": "장부를 받았습니다.\n\n도와주셔서 감사합니다. 제게 도움이 되는 사람에게는 반드시 합당한 보상을 한다는 걸 알게 되실 겁니다.\n\n곧 다시 연락드리겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60772",
+        "source": "Retrieve the inventory ledger from the military administrative office on Reserve",
+        "translation": "리저브 군 행정 사무실에서 재고 장부 회수하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60773",
+        "source": "Place the inventory ledger under the sofa in The Laboratory's Manager's Office",
+        "translation": "연구소 관리자 사무실의 소파 밑에 재고 장부 두기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60716 name",
+        "source": "Act I: Accounting for Losses",
+        "translation": "1막: 손실 내역 확인",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60716 description",
+        "source": "Hello again. I have another assignment for you. Nothing particularly complicated.\n\nThere are several supply caches scattered throughout the region whose current condition is unknown to me. I'd like you to visit these locations and establish whether their contents remain intact.\n\nThere is no need to retrieve anything. A visual inspection will suffice.\n\nI've provided you with the locations in question. Let me know what you find.",
+        "translation": "다시 연락드리는군요. 맡길 일이 하나 더 있습니다. 그리 복잡한 일은 아닙니다.\n\n이 지역 곳곳에 보급품 은닉처가 있는데, 현재 상태를 알 수 없습니다. 해당 장소를 찾아가 내용물이 그대로 남아 있는지 확인해 주십시오.\n\n물건을 가져올 필요는 없습니다. 눈으로 확인하는 것만으로 충분합니다.\n\n해당 위치를 전달해 두었습니다. 확인한 내용을 알려주십시오.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60716 startedMessageText",
+        "source": "Hello again. I have another assignment for you. Nothing particularly complicated.\n\nThere are several supply caches scattered throughout the region whose current condition is unknown to me. I'd like you to visit these locations and establish whether their contents remain intact.\n\nThere is no need to retrieve anything. A visual inspection will suffice.\n\nLet me know what you find.",
+        "translation": "다시 연락드리는군요. 맡길 일이 하나 더 있습니다. 그리 복잡한 일은 아닙니다.\n\n이 지역 곳곳에 보급품 은닉처가 있는데, 현재 상태를 알 수 없습니다. 해당 장소를 찾아가 내용물이 그대로 남아 있는지 확인해 주십시오.\n\n물건을 가져올 필요는 없습니다. 눈으로 확인하는 것만으로 충분합니다.\n\n확인한 내용을 알려주십시오."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60716 successMessageText",
+        "source": "Interesting. Not entirely what I had anticipated, but useful nonetheless.\n\nThat will suffice for now. I've arranged your compensation.\n\nI may have something else for you shortly.",
+        "translation": "흥미롭군요. 예상과는 조금 다르지만, 그래도 유용한 정보입니다.\n\n지금은 그 정도면 충분합니다. 보상도 준비해 두었습니다.\n\n조만간 다른 일을 부탁드릴지도 모르겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60782",
+        "source": "Inspect the supply cache at the USEC camp on Woods",
+        "translation": "삼림의 USEC 캠프에 있는 보급품 은닉처 조사하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60785",
+        "source": "Inspect the supply cache inside ZB-014 on Woods",
+        "translation": "삼림의 ZB-014 내부에 있는 보급품 은닉처 조사하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60788",
+        "source": "Inspect the supply cache at the Military Checkpoint on Customs",
+        "translation": "세관 군 검문소에 있는 보급품 은닉처 조사하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6078b",
+        "source": "Inspect the supply cache inside Warehouse 4 on Customs",
+        "translation": "세관 4번 창고 내부에 있는 보급품 은닉처 조사하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6078e",
+        "source": "Inspect the supply cache at the Weather Station on Shoreline",
+        "translation": "해안선 기상 관측소에 있는 보급품 은닉처 조사하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60791",
+        "source": "Inspect the supply cache at the Crane Harbor on Shoreline",
+        "translation": "해안선 크레인 항구에 있는 보급품 은닉처 조사하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60722 name",
+        "source": "Act I: Professional Courtesy",
+        "translation": "1막: 업무상 호의",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60722 description",
+        "source": "Hello again.\n\nYour efforts have not gone unnoticed, and I've made arrangements to compensate you accordingly.\n\nI haven't forgotten your statement, either. Your desire to leave Tarkov, to sever ties with whatever brought you here, regardless of what it takes. There is something admirable about that degree of determination.\n\nI may have an idea of how to assist you in that regard, although there is little I can do for you at present.\n\nIn the meantime, I've had some equipment set aside for you. You'll find it in the parking garage under the ULTRA shopping mall, in the trunk of a black Frodo hatchback, plate H756CK 78. I imagine it will prove useful in keeping you alive a while longer.\n\nHelp yourself to its contents.",
+        "translation": "다시 연락드리는군요.\n\n그동안의 수고를 잊지 않았습니다. 그에 걸맞은 보상도 준비해 두었습니다.\n\n당신이 작성한 진술서 역시 잊지 않았습니다. 무슨 수를 써서라도 타르코프를 떠나고, 이곳으로 오게 만든 모든 인연을 끊으려 한다는 그 결심 말입니다. 그 정도의 의지에는 감탄할 만한 구석이 있습니다.\n\n그 일을 도울 방법이 떠오르긴 했지만, 지금 당장은 해드릴 수 있는 게 거의 없습니다.\n\n우선 당신을 위해 장비를 조금 따로 마련해 두었습니다. 울트라 쇼핑몰 지하 주차장에 있는 검은색 프로도 해치백, 번호판 H756CK 78 차량의 트렁크에 있습니다. 적어도 한동안은 살아남는 데 도움이 될 겁니다.\n\n내용물은 가져가셔도 좋습니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60722 startedMessageText",
+        "source": "Hello again.\n\nYour efforts have not gone unnoticed, and I've made arrangements to compensate you accordingly.\n\nI haven't forgotten your statement, either. Your desire to leave Tarkov, to sever ties with whatever brought you here, regardless of what it takes. There is something admirable about that degree of determination.\n\nI may have an idea of how to assist you in that regard, although there is little I can do for you at present.\n\nIn the meantime, I've had some equipment set aside for you. You'll find it in the parking garage under the ULTRA shopping mall, in the trunk of a black Frodo hatchback, plate H756CK 78. I imagine it will prove useful in keeping you alive a while longer.\n\nHelp yourself to its contents.",
+        "translation": "다시 연락드리는군요.\n\n그동안의 수고를 잊지 않았습니다. 그에 걸맞은 보상도 준비해 두었습니다.\n\n당신이 작성한 진술서 역시 잊지 않았습니다. 무슨 수를 써서라도 타르코프를 떠나고, 이곳으로 오게 만든 모든 인연을 끊으려 한다는 그 결심 말입니다. 그 정도의 의지에는 감탄할 만한 구석이 있습니다.\n\n그 일을 도울 방법이 떠오르긴 했지만, 지금 당장은 해드릴 수 있는 게 거의 없습니다.\n\n우선 당신을 위해 장비를 조금 따로 마련해 두었습니다. 울트라 쇼핑몰 지하 주차장에 있는 검은색 프로도 해치백, 번호판 H756CK 78 차량의 트렁크에 있습니다. 적어도 한동안은 살아남는 데 도움이 될 겁니다.\n\n내용물은 가져가셔도 좋습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60722 successMessageText",
+        "source": "I trust you'll put the equipment to good use.\n\nThere is no shortage of work to be done here, and I'd prefer to have someone capable of seeing it through.\n\nTake care of yourself. We'll speak again soon.",
+        "translation": "장비를 잘 활용하시길 바랍니다.\n\n이곳에는 아직 해야 할 일이 많습니다. 그 일을 끝까지 해낼 수 있는 사람이 곁에 있으면 좋겠군요.\n\n몸조심하십시오. 곧 다시 이야기하죠."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607a2",
+        "source": "Locate the black Frodo hatchback, plate H756CK 78, in the Underground Parking Garage on Interchange",
+        "translation": "인터체인지 지하 주차장에서 번호판 H756CK 78인 검은색 프로도 해치백 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607a5",
+        "source": "Retrieve the equipment from the trunk",
+        "translation": "트렁크에서 장비 회수하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607a6",
+        "source": "Survive and extract from the location",
+        "translation": "해당 지역에서 살아남아 탈출하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60724 name",
+        "source": "Act I: Loose Ends",
+        "translation": "1막: 미결 사항",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60724 description",
+        "source": "Hello again.\n\nI have something of particular interest I'd like you to look into.\n\nThere is an apartment in the city that belonged to a former TerraGroup employee. Among his possessions should be a documents case. I have reason to believe it contains something of considerable importance.\n\nConcordia Apartment 64. The case should be in his private office.\n\nI would advise you to come prepared. There is a possibility you may encounter resistance.\n\nOnce you find the case, contact me before proceeding any further.\n\nI'd appreciate your prompt attention to this matter, as time is of the essence.",
+        "translation": "다시 연락드리는군요.\n\n특별히 관심을 두고 있는 일을 조사해 주셨으면 합니다.\n\n시내에 테라그룹 전 직원이 살던 아파트가 있습니다. 그의 소지품 중에 서류 가방이 있을 텐데, 그 안에 상당히 중요한 물건이 들어 있다고 믿을 만한 이유가 있습니다.\n\n콩코르디아 아파트 64호입니다. 가방은 개인 사무실에 있을 겁니다.\n\n저항에 부딪힐 가능성이 있으니 충분히 준비하고 가시길 권합니다.\n\n가방을 찾으면 다른 행동을 취하기 전에 먼저 제게 연락하십시오.\n\n시간이 촉박합니다. 이 일은 되도록 빨리 처리해 주시면 좋겠습니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60724 startedMessageText",
+        "source": "Hello again.\n\nI have something of particular interest I'd like you to look into.\n\nThere is an apartment in the city that belonged to a former TerraGroup employee. Among his possessions should be a documents case. I have reason to believe it contains something of considerable importance.\n\nConcordia Apartment 64. The case should be in his private office.\n\nI would advise you to come prepared. There is a possibility you may encounter resistance.\n\nOnce you find the case, contact me before proceeding any further.\n\nI'd appreciate your prompt attention to this matter, as time is of the essence.",
+        "translation": "다시 연락드리는군요.\n\n특별히 관심을 두고 있는 일을 조사해 주셨으면 합니다.\n\n시내에 테라그룹 전 직원이 살던 아파트가 있습니다. 그의 소지품 중에 서류 가방이 있을 텐데, 그 안에 상당히 중요한 물건이 들어 있다고 믿을 만한 이유가 있습니다.\n\n콩코르디아 아파트 64호입니다. 가방은 개인 사무실에 있을 겁니다.\n\n저항에 부딪힐 가능성이 있으니 충분히 준비하고 가시길 권합니다.\n\n가방을 찾으면 다른 행동을 취하기 전에 먼저 제게 연락하십시오.\n\n시간이 촉박합니다. 이 일은 되도록 빨리 처리해 주시면 좋겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60724 successMessageText",
+        "source": "Someone's been there already?\n\nThat's unfortunate.\n\nRead me the shipment reference on that receipt again, would you?\n\n...\n\nInteresting. Very interesting.\n\nI'll need some time to look into this. In the meantime, I believe we ought to reconsider our current arrangements. Our usual point of exchange is becoming somewhat impractical.\n\nI'll be in touch.",
+        "translation": "누군가 먼저 다녀갔다고요?\n\n유감이군요.\n\n그 영수증에 적힌 선적 참조 번호를 다시 읽어주시겠습니까?\n\n...\n\n흥미롭군요. 정말 흥미롭습니다.\n\n조사할 시간이 좀 필요하겠습니다. 그동안 물품을 주고받는 방식도 재고해야겠군요. 기존의 교환 장소는 점점 이용하기 불편해지고 있습니다.\n\n다시 연락드리겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607b2",
+        "source": "Locate Concordia Apartment 64 on Streets of Tarkov",
+        "translation": "타르코프 시내의 콩코르디아 아파트 64호 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607b5",
+        "source": "Search Concordia Apartment 64 for the document case",
+        "translation": "콩코르디아 아파트 64호에서 서류 가방 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607b8",
+        "source": "Retrieve the discarded shipping receipt",
+        "translation": "버려진 선적 영수증 회수하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607ba",
+        "source": "Survive and extract from Streets of Tarkov",
+        "translation": "타르코프 시내에서 살아남아 탈출하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60726 name",
+        "source": "Act I: Information Asymmetry",
+        "translation": "1막: 정보 비대칭",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60726 description",
+        "source": "Hello again.\n\nI've had some time to look into the information you provided. The shipment reference appears in several records available to me, although the details are somewhat inconsistent.\n\nAccording to one of those records, the consignment was transferred through a distribution facility at Interchange. Curiously, there is no corresponding record of its receipt.\n\nI'd like you to look into this. There should be documentation pertaining to the transfer somewhere on the premises.\n\nOn another matter, I've made some changes to our logistical arrangements. I imagine you'll appreciate not having to venture underground every time I require something from you.\n\nI've provided you with the location of our new point of exchange. Leave whatever you find there.\n\nWe'll speak once I've had an opportunity to examine it.",
+        "translation": "다시 연락드리는군요.\n\n당신이 알려준 정보를 조사할 시간이 있었습니다. 선적 참조 번호가 제가 열람할 수 있는 기록 여러 곳에서 발견됐지만, 세부 내용이 서로 일치하지 않습니다.\n\n그중 한 기록에 따르면 화물은 인터체인지의 물류 시설을 거쳐 이송됐습니다. 이상하게도 정작 화물을 인수했다는 기록은 없습니다.\n\n이 점을 조사해 주십시오. 시설 어딘가에 이송 관련 문서가 남아 있을 겁니다.\n\n다른 이야기도 하나 있군요. 물자 전달 방식에 몇 가지 변화를 주었습니다. 제가 뭔가를 요구할 때마다 지하로 내려갈 필요가 없어졌으니, 당신도 반길 거라 생각합니다.\n\n새 교환 장소의 위치를 전달해 두었습니다. 찾은 물건은 그곳에 두십시오.\n\n제가 확인할 시간을 가진 뒤 다시 이야기하겠습니다.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60726 startedMessageText",
+        "source": "Hello again.\n\nI've had some time to look into the information you provided. The shipment reference appears in several records available to me, although the details are somewhat inconsistent.\n\nAccording to one of those records, the consignment was transferred through a distribution facility at Interchange. Curiously, there is no corresponding record of its receipt.\n\nI'd like you to look into this. There should be documentation pertaining to the transfer somewhere on the premises.\n\nOn another matter, I've made some changes to our logistical arrangements. I imagine you'll appreciate not having to venture underground every time I require something from you.\n\nI've provided you with the location of our new point of exchange. Leave whatever you find there.\n\nWe'll speak once I've had an opportunity to examine it.",
+        "translation": "다시 연락드리는군요.\n\n당신이 알려준 정보를 조사할 시간이 있었습니다. 선적 참조 번호가 제가 열람할 수 있는 기록 여러 곳에서 발견됐지만, 세부 내용이 서로 일치하지 않습니다.\n\n그중 한 기록에 따르면 화물은 인터체인지의 물류 시설을 거쳐 이송됐습니다. 이상하게도 정작 화물을 인수했다는 기록은 없습니다.\n\n이 점을 조사해 주십시오. 시설 어딘가에 이송 관련 문서가 남아 있을 겁니다.\n\n다른 이야기도 하나 있군요. 물자 전달 방식에 몇 가지 변화를 주었습니다. 제가 뭔가를 요구할 때마다 지하로 내려갈 필요가 없어졌으니, 당신도 반길 거라 생각합니다.\n\n새 교환 장소의 위치를 전달해 두었습니다. 찾은 물건은 그곳에 두십시오.\n\n제가 확인할 시간을 가진 뒤 다시 이야기하겠습니다."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60726 successMessageText",
+        "source": "I've had a look at the documents you recovered.\n\nIt would appear that some of the equipment we were looking into previously was part of this consignment.\n\nWhat concerns me is that none of this was reflected in the information provided to me.\n\nAn administrative oversight is one thing. This is something else entirely.\n\nI'll need to speak with a few people.\n\nThank you for your assistance. Remain available.",
+        "translation": "당신이 가져온 문서를 살펴봤습니다.\n\n이전에 조사하던 장비 일부가 이 화물에 포함돼 있었던 모양입니다.\n\n문제는 제가 전달받은 정보에는 이 사실이 전혀 반영돼 있지 않았다는 점입니다.\n\n단순한 행정상 누락과는 차원이 다른 문제입니다.\n\n몇 사람과 이야기를 나눠봐야겠습니다.\n\n도와주셔서 감사합니다. 언제든 연락할 수 있도록 대기해 주십시오."
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607c2",
+        "source": "Locate the office near IOWAH and IDEA on Interchange",
+        "translation": "인터체인지의 IOWAH와 IDEA 인근 사무실 찾기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607c5",
+        "source": "Retrieve the shipment transfer records",
+        "translation": "화물 이송 기록 회수하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607c6",
+        "source": "Survive and extract from Interchange with the records",
+        "translation": "화물 이송 기록을 가지고 인터체인지에서 살아남아 탈출하기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607ca",
+        "source": "Hand over the Logistics Transfer Order to Janus",
+        "translation": "야누스에게 물류 이송 명령서 건네주기",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60728 name",
+        "source": "Act I: Radio Silence",
+        "translation": "1막: 무선 침묵",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60728 description",
+        "source": "Hello again.\n\nFollowing your previous assignment, I made several inquiries regarding the consignment you helped me identify.\n\nOne of my associates, 'Nemesis', was in a position to provide some clarification. We exchanged a few words on the matter, but I've been unable to establish contact since.\n\n'Nemesis' has always been rather particular about maintaining correspondence. This silence is somewhat uncharacteristic.\n\nI've provided you with the last known location. I'd like you to establish whether anything of note has occurred there.\n\nShould you come across any correspondence or records of recent activity, bring them to my attention.\n\nExercise discretion, and caution.",
+        "translation": "다시 연락드리는군요.\n\n지난번 의뢰 이후, 당신이 확인해 준 화물에 관해 여러 경로로 알아봤습니다.\n\n제 동료 중 한 명인 '네메시스'가 이 일에 관해 몇 가지 사실을 설명해 줄 수 있는 위치에 있었습니다. 관련해서 잠시 이야기를 나눴지만, 그 뒤로는 연락이 닿지 않고 있습니다.\n\n'네메시스'는 평소 연락을 유지하는 일에 유난히 철저했습니다. 이렇게 소식이 끊기는 건 평소답지 않군요.\n\n마지막으로 소재가 확인된 장소를 알려드렸습니다. 그곳에 특이한 일이 있었는지 확인해 주셨으면 합니다.\n\n최근 활동을 보여 주는 서신이나 기록을 발견하면 제게 알려주십시오.\n\n신중하게 행동하시고, 경계도 늦추지 마십시오.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60728 startedMessageText",
+        "source": "Hello again.\n\nFollowing your previous assignment, I made several inquiries regarding the consignment you helped me identify.\n\nOne of my associates, 'Nemesis', was in a position to provide some clarification. We exchanged a few words on the matter, but I've been unable to establish contact since.\n\n'Nemesis' has always been rather particular about maintaining correspondence. This silence is somewhat uncharacteristic.\n\nI've provided you with the last known location. I'd like you to establish whether anything of note has occurred there.\n\nShould you come across any correspondence or records of recent activity, bring them to my attention.\n\nExercise discretion, and caution.",
+        "translation": "다시 연락드리는군요.\n\n지난번 의뢰 이후, 당신이 확인해 준 화물에 관해 여러 경로로 알아봤습니다.\n\n제 동료 중 한 명인 '네메시스'가 이 일에 관해 몇 가지 사실을 설명해 줄 수 있는 위치에 있었습니다. 관련해서 잠시 이야기를 나눴지만, 그 뒤로는 연락이 닿지 않고 있습니다.\n\n'네메시스'는 평소 연락을 유지하는 일에 유난히 철저했습니다. 이렇게 소식이 끊기는 건 평소답지 않군요.\n\n마지막으로 소재가 확인된 장소를 알려드렸습니다. 그곳에 특이한 일이 있었는지 확인해 주셨으면 합니다.\n\n최근 활동을 보여 주는 서신이나 기록을 발견하면 제게 알려주십시오.\n\n신중하게 행동하시고, 경계도 늦추지 마십시오.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60728 successMessageText",
+        "source": "'Nemesis' was nowhere to be found? Odd.\n\nAnyway, I've examined the contents of the device you found.\n\nThere are certain instructions here that I was never made aware of. Instructions pertaining to matters that should have fallen within my responsibilities.\n\nCurious.\n\nI would have expected someone to inform me.\n\nIn any case, I appreciate your discretion. I would prefer that the details of this assignment remain between us.\n\nI'll be in contact.",
+        "translation": "그곳에서 '네메시스'를 찾지 못했다고요? 이상하군요.\n\n어쨌든, 당신이 찾아낸 장치의 내용을 살펴봤습니다.\n\n여기에는 제가 전혀 전달받지 못한 지시들이 있습니다. 원래 제 책임 아래 있어야 할 사안에 관한 지시들입니다.\n\n흥미롭군요.\n\n누군가는 제게 알려줬어야 했을 텐데요.\n\n아무튼, 조심스럽게 처리해 주셔서 감사합니다. 이번 의뢰의 자세한 내용은 우리 둘만 알고 있었으면 합니다.\n\n다시 연락드리겠습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072a name",
+        "source": "Act I: Second Opinion",
+        "translation": "1막: 또 다른 의견",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072a description",
+        "source": "I've received some clarification regarding the consignment we've been looking into.\n\nAccording to the information provided to me, its contents were transferred to the Laboratory and subsequently destroyed following a containment incident.\n\nApparently, there is nothing left to investigate.\n\nI find that somewhat difficult to accept.\n\nI'd like you to return to the Laboratory and examine the areas I've indicated. Establish whether the account I've been given corresponds with what you find.\n\nThere is no need to retrieve anything. Your observations will suffice.\n\nAs far as my associates are concerned, this matter has been resolved. I'd prefer to keep it that way for the time being.",
+        "translation": "우리가 조사하던 화물에 관해 몇 가지 설명을 전달받았습니다.\n\n제가 받은 정보에 따르면, 화물의 내용물은 연구소로 이송되었으며 이후 격리 사고가 발생해 파괴되었다고 합니다.\n\n이제 조사할 만한 것은 아무것도 남지 않았다는 이야기죠.\n\n저로서는 선뜻 받아들이기 어렵군요.\n\n연구소로 돌아가 제가 표시해 둔 구역들을 조사해 주십시오. 그곳에서 확인한 사실이 제가 전달받은 설명과 일치하는지 알아봐 주셨으면 합니다.\n\n무언가를 가져올 필요는 없습니다. 직접 관찰한 내용이면 충분합니다.\n\n제 동료들 사이에서는 이미 종결된 사안입니다. 당분간은 계속 그렇게 알려져 있었으면 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072a startedMessageText",
+        "source": "I've received some clarification regarding the consignment we've been looking into.\n\nAccording to the information provided to me, its contents were transferred to the Laboratory and subsequently destroyed following a containment incident.\n\nApparently, there is nothing left to investigate.\n\nI find that somewhat difficult to accept.\n\nI'd like you to return to the Laboratory and examine the areas I've indicated. Establish whether the account I've been given corresponds with what you find.\n\nThere is no need to retrieve anything. Your observations will suffice.\n\nAs far as my associates are concerned, this matter has been resolved. I'd prefer to keep it that way for the time being.",
+        "translation": "우리가 조사하던 화물에 관해 몇 가지 설명을 전달받았습니다.\n\n제가 받은 정보에 따르면, 화물의 내용물은 연구소로 이송되었으며 이후 격리 사고가 발생해 파괴되었다고 합니다.\n\n이제 조사할 만한 것은 아무것도 남지 않았다는 이야기죠.\n\n저로서는 선뜻 받아들이기 어렵군요.\n\n연구소로 돌아가 제가 표시해 둔 구역들을 조사해 주십시오. 그곳에서 확인한 사실이 제가 전달받은 설명과 일치하는지 알아봐 주셨으면 합니다.\n\n무언가를 가져올 필요는 없습니다. 직접 관찰한 내용이면 충분합니다.\n\n제 동료들 사이에서는 이미 종결된 사안입니다. 당분간은 계속 그렇게 알려져 있었으면 합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072a successMessageText",
+        "source": "So there was an incident, but nothing to suggest the equipment was destroyed.\n\nInteresting.\n\nIt would seem someone has gone to considerable lengths to provide me with an explanation rather than an answer.\n\nThere was a time when I wouldn't have considered it necessary to verify information received through my own channels.\n\nI suppose I ought to reconsider that.\n\nThank you. I'll be in contact.",
+        "translation": "사고는 있었지만, 장비가 파괴되었다는 증거는 없었다는 거군요.\n\n흥미롭습니다.\n\n누군가 제게 답을 주기보다는 그럴듯한 설명을 꾸며 내는 데 상당한 공을 들인 모양이군요.\n\n예전 같았으면 제 연락망을 통해 전달된 정보를 굳이 검증할 필요가 있다고 생각하지 않았을 겁니다.\n\n이제는 그 생각을 다시 해봐야겠군요.\n\n감사합니다. 다시 연락드리겠습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072c name",
+        "source": "Act I: A Personal Matter",
+        "translation": "1막: 개인적인 문제",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072c description",
+        "source": "There is something I'd like you to look into, although it bears little relevance to our previous assignments.\n\nYou may recall 'Nemesis'.\n\nThere have been rumors of an organization operating within the region that I know remarkably little about. I suspect 'Nemesis' may have been aware of its existence, although any connection to their disappearance is purely speculative.\n\nAccording to one of my contacts, a man known as 'Mechanic' may be able to shed some light on the matter. I understand you've had dealings with him before.\n\nSee what you can find out.\n\nI'd prefer you kept my involvement in this matter to yourself.",
+        "translation": "한 가지 알아봐 주셨으면 하는 일이 있습니다. 지금까지 맡겼던 의뢰와는 별로 관계가 없는 일이지만요.\n\n'네메시스'를 기억하실 겁니다.\n\n이 지역에서 활동하는 어떤 조직에 관한 소문이 돌고 있습니다. 저도 놀랄 만큼 아는 것이 거의 없는 조직입니다. '네메시스'가 그 존재를 알고 있었을지도 모르지만, 실종과 관련이 있다는 건 어디까지나 추측입니다.\n\n연락책 한 명의 말로는 '메카닉'이라는 사람이 이 일에 관해 단서를 줄 수 있을지도 모른다고 합니다. 당신도 전에 그와 거래한 적이 있는 것으로 압니다.\n\n무엇이든 알아낼 수 있는지 확인해 주십시오.\n\n다만 이 일에 제가 관여했다는 사실은 밝히지 않았으면 합니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072c startedMessageText",
+        "source": "There is something I'd like you to look into, although it bears little relevance to our previous assignments.\n\nYou may recall 'Nemesis'.\n\nThere have been rumors of an organization operating within the region that I know remarkably little about. I suspect 'Nemesis' may have been aware of its existence, although any connection to their disappearance is purely speculative.\n\nAccording to one of my contacts, a man known as 'Mechanic' may be able to shed some light on the matter. I understand you've had dealings with him before.\n\nSee what you can find out.\n\nI'd prefer you kept my involvement in this matter to yourself.",
+        "translation": "한 가지 알아봐 주셨으면 하는 일이 있습니다. 지금까지 맡겼던 의뢰와는 별로 관계가 없는 일이지만요.\n\n'네메시스'를 기억하실 겁니다.\n\n이 지역에서 활동하는 어떤 조직에 관한 소문이 돌고 있습니다. 저도 놀랄 만큼 아는 것이 거의 없는 조직입니다. '네메시스'가 그 존재를 알고 있었을지도 모르지만, 실종과 관련이 있다는 건 어디까지나 추측입니다.\n\n연락책 한 명의 말로는 '메카닉'이라는 사람이 이 일에 관해 단서를 줄 수 있을지도 모른다고 합니다. 당신도 전에 그와 거래한 적이 있는 것으로 압니다.\n\n무엇이든 알아낼 수 있는지 확인해 주십시오.\n\n다만 이 일에 제가 관여했다는 사실은 밝히지 않았으면 합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072c successMessageText",
+        "source": "You have his word?\n\nI suppose that will have to suffice.\n\nI had hoped for something that might allow me to reestablish contact, but knowing 'Nemesis' is alive is enough for now.\n\nThank you. I appreciate you taking the time to look into this.\n\nI'll remember it.",
+        "translation": "그 사람이 확언했다고요?\n\n그 정도면 받아들여야겠군요.\n\n다시 연락할 방법이라도 알아낼 수 있기를 바랐지만, 지금으로서는 '네메시스'가 살아 있다는 사실만으로 충분합니다.\n\n감사합니다. 이 일을 알아보는 데 시간을 내주셔서 고맙습니다.\n\n잊지 않겠습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60730 name",
+        "source": "Act I: A Way Out",
+        "translation": "1막: 탈출구",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60730 description",
+        "source": "I've been giving some thought to your circumstances.\n\nI mentioned some time ago that I might be able to assist you in leaving the region. I haven't forgotten that.\n\nThere are indications that maritime activity along the coastline has not ceased entirely. Unfortunately, the information available to me is somewhat dated.\n\nI'd like you to head to Shoreline and examine the coastal infrastructure. The pier, the island just off the coast, and the area surrounding the railway bridge are of particular interest to me.\n\nTake note of the condition of the facilities and any indications of recent activity.\n\nI cannot promise you anything at present, but it is a possibility worth exploring.",
+        "translation": "당신이 처한 상황에 대해 생각해 봤습니다.\n\n전에 이 지역을 떠나는 데 도움을 드릴 수 있을지도 모른다고 말씀드렸지요. 그 약속을 잊지 않았습니다.\n\n해안 일대의 해상 활동이 완전히 중단되지는 않았다는 정황이 있습니다. 다만 제가 가진 정보는 다소 오래됐습니다.\n\n쇼어라인으로 가서 해안 시설을 살펴봐 주십시오. 부두, 해안 바로 앞의 섬, 철도 교량 주변 지역에 특히 관심이 있습니다.\n\n시설의 상태와 최근 활동의 흔적이 있는지 확인해 주십시오.\n\n지금 당장 무엇을 약속드릴 수는 없지만, 알아볼 가치는 있는 가능성입니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60730 startedMessageText",
+        "source": "I've been giving some thought to your circumstances.\n\nI mentioned some time ago that I might be able to assist you in leaving the region. I haven't forgotten that.\n\nThere are indications that maritime activity along the coastline has not ceased entirely. Unfortunately, the information available to me is somewhat dated.\n\nI'd like you to head to Shoreline and examine the coastal infrastructure. The pier, the island just off the coast, and the area surrounding the railway bridge are of particular interest to me.\n\nTake note of the condition of the facilities and any indications of recent activity.\n\nI cannot promise you anything at present, but it is a possibility worth exploring.",
+        "translation": "당신이 처한 상황에 대해 생각해 봤습니다.\n\n전에 이 지역을 떠나는 데 도움을 드릴 수 있을지도 모른다고 말씀드렸지요. 그 약속을 잊지 않았습니다.\n\n해안 일대의 해상 활동이 완전히 중단되지는 않았다는 정황이 있습니다. 다만 제가 가진 정보는 다소 오래됐습니다.\n\n쇼어라인으로 가서 해안 시설을 살펴봐 주십시오. 부두, 해안 바로 앞의 섬, 철도 교량 주변 지역에 특히 관심이 있습니다.\n\n시설의 상태와 최근 활동의 흔적이 있는지 확인해 주십시오.\n\n지금 당장 무엇을 약속드릴 수는 없지만, 알아볼 가치는 있는 가능성입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60730 successMessageText",
+        "source": "That's encouraging.\n\nIt would appear that maritime activity along the coast hasn't ceased entirely.\n\nThere are, of course, considerably more complicated matters to contend with than the availability of transport. Nevertheless, this gives me something to work with.\n\nI'll make some further inquiries.\n\nIn the meantime, there is something else I'd like to discuss with you. Something of a more personal nature.",
+        "translation": "고무적인 소식이군요.\n\n해안의 해상 활동이 완전히 중단된 것은 아닌 모양입니다.\n\n물론 이송 수단을 구하는 것보다 훨씬 복잡한 문제들이 남아 있습니다. 그래도 이제 알아볼 만한 실마리는 생겼습니다.\n\n더 자세히 알아보겠습니다.\n\n그동안 당신과 다른 이야기를 하나 나누고 싶군요. 조금 더 개인적인 문제입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60738 name",
+        "source": "Act I: Beyond Obligation",
+        "translation": "1막: 의무를 넘어",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60738 description",
+        "source": "I believe we've established a reasonably productive arrangement over the course of our correspondence.\n\nThere is, however, something I would like to ask of you that falls somewhat outside its terms.\n\nThe matters we've been investigating have raised certain questions to which I have been unable to obtain satisfactory answers. I believe there is an opportunity to resolve some of them.\n\nThere is a terminal at one of our operational positions containing records that may be of considerable interest to me. To the best of my knowledge, its contents remain untouched.\n\nUnfortunately, pursuing this through my own channels is no longer a viable option.\n\nWhat I'm asking of you is not sanctioned by my organization. There are individuals who would take considerable issue with my involvement, let alone yours.\n\nYou are under no obligation to assist me, and I won't hold our previous arrangement over your head.\n\nBut I would appreciate it if you did.",
+        "translation": "그동안 주고받은 연락을 돌이켜 보면, 우리는 꽤 생산적인 협력 관계를 맺어 온 것 같습니다.\n\n하지만 이번에 부탁드릴 일은 그동안 합의한 범위를 조금 벗어납니다.\n\n우리가 조사해 온 일들에는 아직 만족스러운 답을 얻지 못한 의문이 몇 가지 남아 있습니다. 그중 일부를 풀 기회가 생겼다고 생각합니다.\n\n우리 작전 거점 중 한 곳의 단말기에 제게 상당히 중요한 기록이 남아 있습니다. 제가 아는 한, 그 안의 자료는 아직 아무도 건드리지 않았습니다.\n\n유감스럽게도 이제는 제 내부 연락망을 통해 이 일을 추진할 수 없습니다.\n\n이번 부탁은 제 조직의 승인을 받은 일이 아닙니다. 제가 관여했다는 사실만으로도 크게 문제 삼을 사람들이 있습니다. 당신의 개입은 말할 것도 없겠지요.\n\n도와주실 의무는 전혀 없습니다. 지금까지의 협력 관계를 내세워 압박할 생각도 없습니다.\n\n그래도 도와주신다면 감사하겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60738 startedMessageText",
+        "source": "I believe we've established a reasonably productive arrangement over the course of our correspondence.\n\nThere is, however, something I would like to ask of you that falls somewhat outside its terms.\n\nThe matters we've been investigating have raised certain questions to which I have been unable to obtain satisfactory answers. I believe there is an opportunity to resolve some of them.\n\nThere is a terminal at one of our operational positions containing records that may be of considerable interest to me. To the best of my knowledge, its contents remain untouched.\n\nUnfortunately, pursuing this through my own channels is no longer a viable option.\n\nWhat I'm asking of you is not sanctioned by my organization. There are individuals who would take considerable issue with my involvement, let alone yours.\n\nYou are under no obligation to assist me, and I won't hold our previous arrangement over your head.\n\nBut I would appreciate it if you did.",
+        "translation": "그동안 주고받은 연락을 돌이켜 보면, 우리는 꽤 생산적인 협력 관계를 맺어 온 것 같습니다.\n\n하지만 이번에 부탁드릴 일은 그동안 합의한 범위를 조금 벗어납니다.\n\n우리가 조사해 온 일들에는 아직 만족스러운 답을 얻지 못한 의문이 몇 가지 남아 있습니다. 그중 일부를 풀 기회가 생겼다고 생각합니다.\n\n우리 작전 거점 중 한 곳의 단말기에 제게 상당히 중요한 기록이 남아 있습니다. 제가 아는 한, 그 안의 자료는 아직 아무도 건드리지 않았습니다.\n\n유감스럽게도 이제는 제 내부 연락망을 통해 이 일을 추진할 수 없습니다.\n\n이번 부탁은 제 조직의 승인을 받은 일이 아닙니다. 제가 관여했다는 사실만으로도 크게 문제 삼을 사람들이 있습니다. 당신의 개입은 말할 것도 없겠지요.\n\n도와주실 의무는 전혀 없습니다. 지금까지의 협력 관계를 내세워 압박할 생각도 없습니다.\n\n그래도 도와주신다면 감사하겠습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60738 successMessageText",
+        "source": "I've received the records.\n\nI had considered the possibility that you might walk away from this. I wouldn't have blamed you.\n\nNevertheless, here we are.\n\nYou've given me considerably more reason to trust you than I had initially anticipated.\n\nI think it's time I afforded you the same courtesy.\n\nThere are things about my organization, and about my presence here, that I believe you ought to know.",
+        "translation": "기록을 받았습니다.\n\n당신이 이 일에서 손을 뗄 가능성도 생각했습니다. 그랬다 해도 탓하지 않았을 겁니다.\n\n하지만 이렇게 결과를 받아 보게 됐군요.\n\n당신은 제가 처음 예상했던 것보다 훨씬 더 신뢰할 만한 사람이라는 걸 보여 줬습니다.\n\n이제는 저도 같은 신뢰를 보여 드릴 때가 된 것 같습니다.\n\n제 조직에 관해서, 그리고 제가 이곳에 있는 이유에 관해서 당신도 알아야 할 사실들이 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6073a name",
+        "source": "A Question of Trust",
+        "translation": "신뢰의 문제",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6073a description",
+        "source": "You've been keeping yourself busy lately.\n\nWord has reached me that you've been doing some work for someone calling himself 'Janus'. An interesting individual, from what little I've managed to establish.\n\nTell me, how much do you actually know about the people he represents?\n\nYou know what TerraGroup has done here. I wonder if you've given much thought to the people who have been helping them along the way.\n\nPerhaps your new associate is as genuine as he appears to be. Perhaps he isn't. I suspect you don't know enough to make that distinction just yet.\n\nWhatever it is you're looking into on his behalf, I'd be interested in having a look myself.\n\nBefore you place that much trust in someone, wouldn't you rather know exactly who you're dealing with?\n\nThink about it.",
+        "translation": "요즘 꽤 바쁘게 돌아다니는 모양이군.\n\n'야누스'라고 자칭하는 사람을 위해 일을 좀 해주고 있다는 소문이 들려왔어. 내가 알아낸 바로는 꽤 흥미로운 인물이더군.\n\n그자가 대표한다는 사람들에 대해 네가 실제로 아는 게 얼마나 되지?\n\n테라그룹이 여기서 무슨 짓을 했는지는 알고 있겠지. 그동안 그들을 도와 온 사람들에 대해서는 얼마나 생각해 봤나?\n\n새로 만난 협력자가 겉보기만큼 진실한 사람일 수도 있지. 아닐 수도 있고. 넌 아직 그 차이를 판단할 만큼 충분히 알지 못하는 것 같군.\n\n네가 그자를 대신해 무엇을 조사하고 있든, 나도 직접 한번 들여다보고 싶어.\n\n누군가를 그렇게 믿기 전에, 대체 누구를 상대하고 있는지부터 확실히 알아두는 편이 낫지 않겠어?\n\n잘 생각해 봐.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6073a startedMessageText",
+        "source": "You've been keeping yourself busy lately.\n\nWord has reached me that you've been doing some work for someone calling himself 'Janus'. An interesting individual, from what little I've managed to establish.\n\nTell me, how much do you actually know about the people he represents?\n\nYou know what TerraGroup has done here. I wonder if you've given much thought to the people who have been helping them along the way.\n\nPerhaps your new associate is as genuine as he appears to be. Perhaps he isn't. I suspect you don't know enough to make that distinction just yet.\n\nWhatever it is you're looking into on his behalf, I'd be interested in having a look myself.\n\nBefore you place that much trust in someone, wouldn't you rather know exactly who you're dealing with?\n\nThink about it.",
+        "translation": "요즘 꽤 바쁘게 돌아다니는 모양이군.\n\n'야누스'라고 자칭하는 사람을 위해 일을 좀 해주고 있다는 소문이 들려왔어. 내가 알아낸 바로는 꽤 흥미로운 인물이더군.\n\n그자가 대표한다는 사람들에 대해 네가 실제로 아는 게 얼마나 되지?\n\n테라그룹이 여기서 무슨 짓을 했는지는 알고 있겠지. 그동안 그들을 도와 온 사람들에 대해서는 얼마나 생각해 봤나?\n\n새로 만난 협력자가 겉보기만큼 진실한 사람일 수도 있지. 아닐 수도 있고. 넌 아직 그 차이를 판단할 만큼 충분히 알지 못하는 것 같군.\n\n네가 그자를 대신해 무엇을 조사하고 있든, 나도 직접 한번 들여다보고 싶어.\n\n누군가를 그렇게 믿기 전에, 대체 누구를 상대하고 있는지부터 확실히 알아두는 편이 낫지 않겠어?\n\n잘 생각해 봐.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6073a successMessageText",
+        "source": "Good. I'll need some time to go through this.\n\nYou've made an interesting decision. I hope you understand that I'm not asking you to sever ties with your associate. Quite the contrary.\n\nThere may be considerable value in maintaining that relationship.\n\nAs for what happened to the information you were supposed to retrieve, I imagine you'll come up with a reasonable explanation.\n\nWe'll speak again once I have something worth discussing.\n\nKeep this between us.",
+        "translation": "좋아. 이걸 살펴보려면 시간이 좀 필요하겠군.\n\n흥미로운 결정을 내렸어. 내가 네게 그 협력자와 관계를 끊으라고 요구하는 건 아니라는 점을 알아뒀으면 해. 오히려 그 반대지.\n\n그 관계를 계속 유지하는 데는 상당한 가치가 있을 수도 있으니까.\n\n네가 회수하기로 했던 정보가 어디로 갔느냐는 문제는, 적당히 납득할 만한 설명을 생각해 내겠지.\n\n논의할 만한 사실을 알아내면 다시 이야기하자고.\n\n이 일은 우리끼리만 알고 있어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072e name",
+        "source": "A Small Favor",
+        "translation": "작은 부탁",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072e description",
+        "source": "'Nemesis'? That's an interesting name to bring up.\n\nWhat business do you have with them, I wonder?\n\nActually, never mind. Probably better that I don't know.\n\nI can ask around, but these things take time. In the meantime, I'm running short on some maintenance supplies for the workshop.\n\nI've put together a list of what I need. I'll see what I can find out while you're at it.",
+        "translation": "‘네메시스’라고? 흥미로운 이름을 꺼내는군.\n\n그쪽과는 무슨 관계지?\n\n아니, 됐어. 모르는 편이 나을 것 같군.\n\n주변에 알아볼 수는 있지만, 이런 일은 시간이 좀 걸려. 마침 작업장에서 쓸 정비 용품도 거의 떨어져 가고 있어.\n\n필요한 물건을 목록으로 정리해 뒀어. 네가 그걸 구하는 동안 나도 알아보지.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072e startedMessageText",
+        "source": "'Nemesis'? That's an interesting name to bring up.\n\nWhat business do you have with them, I wonder?\n\nActually, never mind. Probably better that I don't know.\n\nI can ask around, but these things take time. In the meantime, I'm running short on some maintenance supplies for the workshop.\n\nI've put together a list of what I need. I'll see what I can find out while you're at it.",
+        "translation": "‘네메시스’라고? 흥미로운 이름을 꺼내는군.\n\n그쪽과는 무슨 관계지?\n\n아니, 됐어. 모르는 편이 나을 것 같군.\n\n주변에 알아볼 수는 있지만, 이런 일은 시간이 좀 걸려. 마침 작업장에서 쓸 정비 용품도 거의 떨어져 가고 있어.\n\n필요한 물건을 목록으로 정리해 뒀어. 네가 그걸 구하는 동안 나도 알아보지.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6072e successMessageText",
+        "source": "That should keep me going for a while. Thanks.\n\nAs for your inquiry, 'Nemesis' is alive and well. You have my word on that.\n\nI'm afraid that's all I can tell you at present.\n\nA word of advice, though. Be careful whose affairs you involve yourself in. People like 'Nemesis' have considerable means at their disposal.\n\nWhatever led you to ask about them, I hope you know what you're getting yourself into.",
+        "translation": "이 정도면 한동안은 버틸 수 있겠군. 고마워.\n\n네가 물어본 '네메시스'는 살아 있고, 별일 없이 지내고 있어. 내가 보증하지.\n\n유감이지만 지금은 그 이상 말해 줄 수 없어.\n\n대신 충고 하나 하지. 누구 일에 끼어드는지 조심해. '네메시스' 같은 사람들은 동원할 수 있는 수단이 상당하거든.\n\n어쩌다 그들에 대해 묻게 됐는지는 몰라도, 네가 어떤 일에 발을 들이는지 제대로 알고 있길 바라.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607d2",
+        "source": "Locate the grand chalet on Lighthouse where the missing operative was last seen",
+        "translation": "실종된 요원이 마지막으로 목격된 등대의 대형 샬레 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607d5",
+        "source": "Inspect the communications equipment",
+        "translation": "통신 장비 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607d8",
+        "source": "Retrieve the operative's data storage device",
+        "translation": "실종된 요원의 데이터 저장 장치 회수하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607d9",
+        "source": "Survive and extract from Lighthouse with the device",
+        "translation": "장치를 소지하고 등대에서 살아남아 탈출하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607dd",
+        "source": "Hand over the device to Janus",
+        "translation": "야누스에게 장치 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607f2",
+        "source": "Investigate the area affected by the containment incident in The Laboratory",
+        "translation": "연구소에서 격리 사고가 발생한 구역 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607f5",
+        "source": "Inspect the area where the consignment was reportedly stored",
+        "translation": "화물이 보관되었다고 알려진 장소 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607f8",
+        "source": "Investigate the reported destruction site",
+        "translation": "화물이 파괴되었다고 알려진 장소 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f607fb",
+        "source": "Survive and extract from The Laboratory",
+        "translation": "연구소에서 살아남아 탈출하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60902",
+        "source": "Talk to Mechanic about 'Nemesis'",
+        "translation": "'네메시스'에 관해 메카닉과 대화하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60942",
+        "source": "Inspect the boat terminal at the Pier on Shoreline",
+        "translation": "쇼어라인 부두의 선박 터미널 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60945",
+        "source": "Inspect the maritime storage facilities at the Pier on Shoreline",
+        "translation": "쇼어라인 부두의 해상 물자 보관 시설 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60948",
+        "source": "Investigate signs of recent maritime activity on Scav Island",
+        "translation": "스캐브 섬에서 최근 해상 활동의 흔적 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6094b",
+        "source": "Inspect the coastal area near the Railway Bridge on Shoreline",
+        "translation": "쇼어라인 철도 교량 인근 해안 지역 조사하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60952",
+        "source": "Locate the designated Black Division operational position on Ground Zero",
+        "translation": "그라운드 제로에서 지정된 블랙 디비전 작전 거점 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60955",
+        "source": "Transfer the restricted intelligence from the terminal onto the data storage device",
+        "translation": "단말기에 저장된 제한 열람 정보를 데이터 저장 장치로 전송하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60956",
+        "source": "Hand over the restricted intelligence to Janus",
+        "translation": "야누스에게 제한 열람 정보 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60959",
+        "source": "Obtain the restricted intelligence requested by 'Janus'",
+        "translation": "'야누스'가 요청한 제한 열람 정보 입수하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6095a",
+        "source": "Hand over the restricted intelligence to Fence",
+        "translation": "펜스에게 제한 열람 정보 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60912",
+        "source": "Hand over 3 Weapon parts",
+        "translation": "무기 부품 3개 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60913",
+        "source": "Hand over a screwdriver",
+        "translation": "드라이버 1개 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60914",
+        "source": "Hand over 2 Metal spare parts",
+        "translation": "금속 예비 부품 2개 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60915",
+        "source": "Hand over 2 cans of WD-40 (400ml)",
+        "translation": "WD-40(400ml) 2캔 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60916",
+        "source": "Hand over a FireKlean gun lube",
+        "translation": "FireKlean 총기 윤활유 1개 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60701 Name",
+        "source": "Black Division Communications Dossier",
+        "translation": "블랙 디비전 통신 자료철",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60701 ShortName",
+        "source": "Black Division Communications Dossier",
+        "translation": "통신 자료철",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60701 Description",
+        "source": "A partially redacted internal communications file. The channel it describes was decommissioned. It names an unidentified special activities organization and nothing else.",
+        "translation": "일부 내용이 검열된 내부 통신 자료입니다. 문서에 기록된 통신 채널은 이미 폐쇄되었습니다. 정체불명의 특수활동 조직을 언급할 뿐, 다른 정보는 없습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60702 Name",
+        "source": "Statement of Intent",
+        "translation": "의향 진술서",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60702 ShortName",
+        "source": "Statement of Intent",
+        "translation": "진술서",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60702 Description",
+        "source": "A written account of who you are, who you work with, and why you opened a dead channel. You want a way out of Tarkov.",
+        "translation": "자신의 신원과 소속, 폐쇄된 통신 채널로 연락한 이유를 적은 진술서입니다. 당신은 타르코프에서 벗어날 방법을 찾고 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60703 Name",
+        "source": "Modified COFDM Radio Communicator",
+        "translation": "개조된 COFDM 무선 통신기",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60703 ShortName",
+        "source": "Modified COFDM Radio Communicator",
+        "translation": "COFDM 통신기",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60703 Description",
+        "source": "A military transmitter retuned to a closed frequency. It does not say who listens on the other end.",
+        "translation": "폐쇄된 주파수에 맞게 다시 조정한 군용 송신기입니다. 통신 상대편에서 누가 듣고 있는지는 알 수 없습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60704 Name",
+        "source": "Munitions Inventory Ledger",
+        "translation": "군수품 재고 장부",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60704 ShortName",
+        "source": "Munitions Inventory Ledger",
+        "translation": "재고 장부",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60704 Description",
+        "source": "A ledger of munitions received and issued before the evacuation.",
+        "translation": "철수 이전에 반입되고 지급된 군수품의 내역을 기록한 장부입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60705 Name",
+        "source": "Item case",
+        "translation": "아이템 상자",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60705 ShortName",
+        "source": "Item case",
+        "translation": "아이템 상자",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60705 Description",
+        "source": "A storage case for various items.",
+        "translation": "다양한 아이템을 보관할 수 있는 상자입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60706 Name",
+        "source": "Note with Shipping Information",
+        "translation": "운송 정보가 적힌 쪽지",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60706 ShortName",
+        "source": "Note with Shipping Information",
+        "translation": "운송 정보 쪽지",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60706 Description",
+        "source": "A handwritten note about a shipment of research material that passed through Interchange. A reference is written on it.",
+        "translation": "인터체인지를 거쳐 운송된 연구 자료에 관해 손으로 작성한 쪽지입니다. 쪽지에는 참고 번호가 적혀 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60707 Name",
+        "source": "Logistics Transfer Order",
+        "translation": "물류 이송 명령서",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60707 ShortName",
+        "source": "Logistics Transfer Order",
+        "translation": "이송 명령서",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60707 Description",
+        "source": "A transfer order for consignment EXP-01. The form is headed Project VESPER. Almost every line under that is blacked out.\n\nConsignee: [REDACTED]\nCargo: [REDACTED]\nAuthorization: [REDACTED]\nDisposition: [REDACTED]\n\nWhat remains is a dispatch through a distribution facility at Interchange, and an empty line where a receipt should have been signed.",
+        "translation": "화물 번호 EXP-01에 대한 이송 명령서입니다. 서식 상단에는 프로젝트 VESPER라고 적혀 있으며, 그 아래의 거의 모든 내용이 검게 가려져 있습니다.\n\n수하인: [검열됨]\n화물: [검열됨]\n승인: [검열됨]\n처리 내역: [검열됨]\n\n남아 있는 기록에는 인터체인지의 물류 시설을 거쳐 발송되었다는 사실과, 수령 확인 서명을 받아야 할 칸이 비어 있다는 사실뿐입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60708 Name",
+        "source": "Information Flash Drive",
+        "translation": "정보 플래시 드라이브",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60708 ShortName",
+        "source": "Information Flash Drive",
+        "translation": "정보 드라이브",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60708 Description",
+        "source": "A secure flash drive. TerraGroup is stamped into the casing, and a second mark has been cut in beside it: Black Division. The volume is encrypted. There is nothing on it you can read.",
+        "translation": "보안 기능을 갖춘 플래시 드라이브입니다. 외장에는 테라그룹의 각인이 있고, 그 옆에는 블랙 디비전이라는 표식이 추가로 새겨져 있습니다. 저장된 데이터는 암호화되어 있어 내용을 읽을 수 없습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60709 Name",
+        "source": "Data Storage Device",
+        "translation": "데이터 저장 장치",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60709 ShortName",
+        "source": "Data Storage Device",
+        "translation": "저장 장치",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60709 Description",
+        "source": "A data storage device with nothing written to it. Janus provided it for a terminal he can no longer reach through his own channels.",
+        "translation": "아직 아무 데이터도 기록되지 않은 저장 장치입니다. 야누스가 자신의 연락망으로는 더 이상 접근할 수 없는 단말기에 사용하도록 건넸습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6070a Name",
+        "source": "Data Storage Device with Restricted Intelligence",
+        "translation": "제한 열람 정보가 담긴 데이터 저장 장치",
+        "match_mode": "exact",
+        "display_type": "item_name"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6070a ShortName",
+        "source": "Data Storage Device with Restricted Intelligence",
+        "translation": "정보 저장 장치",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f6070a Description",
+        "source": "The storage device Janus provided, written from a Black Division terminal. The records on it are the ones he asked for.",
+        "translation": "야누스가 제공한 저장 장치에 블랙 디비전 단말기의 데이터가 기록되어 있습니다. 야누스가 요청했던 자료가 담겨 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60742 name",
+        "source": "Confidant",
+        "translation": "신뢰받는 사람",
+        "match_mode": "exact",
+        "display_type": "achievement_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60742 description",
+        "source": "The records from the terminal were returned to Janus. Was it the right choice?",
+        "translation": "단말기에서 확보한 기록을 야누스에게 돌려주었습니다. 과연 올바른 선택이었을까요?",
+        "match_mode": "exact",
+        "display_type": "achievement_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60742 successMessage",
+        "source": "He had considered the possibility that you would walk away. You did not. Trusting in him could prove fruitful, or fatal. Only time will tell.",
+        "translation": "그는 당신이 이 일에서 손을 뗄 가능성도 생각했습니다. 하지만 당신은 그러지 않았습니다. 그를 믿은 것이 도움이 될지, 목숨을 잃는 결과로 이어질지는 시간이 지나야 알 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60744 name",
+        "source": "Estrangement",
+        "translation": "관계의 균열",
+        "match_mode": "exact",
+        "display_type": "achievement_title"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60744 description",
+        "source": "The records Janus asked for were given to Fence. Was it the right choice?",
+        "translation": "야누스가 요청한 기록을 펜스에게 넘겼습니다. 과연 올바른 선택이었을까요?",
+        "match_mode": "exact",
+        "display_type": "achievement_description"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60744 successMessage",
+        "source": "Janus was told the terminal had already been scrubbed. Will he believe you?",
+        "translation": "야누스에게는 단말기의 자료가 이미 모두 삭제되어 있었다고 전했습니다. 그가 당신의 말을 믿을까요?",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "laboratory Name",
+        "source": "The Laboratory",
+        "translation": "연구소",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "interchange Name",
+        "source": "Interchange",
+        "translation": "인터체인지",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "tarkovstreets Name",
+        "source": "Streets of Tarkov",
+        "translation": "타르코프 시내",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "lighthouse Name",
+        "source": "Lighthouse",
+        "translation": "등대",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "shoreline Name",
+        "source": "Shoreline",
+        "translation": "해안선",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "rezervbase Name",
+        "source": "Reserve",
+        "translation": "리저브",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "sandbox_high Name",
+        "source": "Ground Zero",
+        "translation": "그라운드 제로",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60718 Nickname",
+        "source": "Janus",
+        "translation": "야누스",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60718 FullName",
+        "source": "Janus",
+        "translation": "야누스",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60718 FirstName",
+        "source": "Janus",
+        "translation": "야누스",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "674b10c0a1b2c3d4e5f60718 Description",
+        "source": "An unknown fellow. He does not sell, buy, repair, or insure. What is he good for anyway?",
+        "translation": "정체불명의 인물입니다. 물건을 팔거나 사지도 않고, 수리나 보험도 제공하지 않습니다. 대체 무슨 쓸모가 있을까요?",
+        "match_mode": "exact",
+        "display_type": "default"
+      }
+    ],
+    "npc_messages": [
+      {
+        "id": "directorate.r004.janus.drive-replacement",
+        "source": "The storage device I provided is no longer in your possession.\n\nI'm sending a replacement. I would prefer this one reached the terminal.",
+        "translation": "제가 건넨 데이터 저장 장치가 더는 당신 수중에 없군요.\n\n대체품을 보내겠습니다. 이번에는 무사히 단말기까지 가져가 주셨으면 합니다.",
+        "match_mode": "exact",
+        "trader_id": "674b10c0a1b2c3d4e5f60718"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "directorate.r004.transfer.moving",
+        "source": "You cannot do this while moving.",
+        "translation": "이동 중에는 이 작업을 할 수 없습니다.",
+        "match_mode": "exact"
+      }
+    ],
+    "small_ui": [
+      {
+        "id": "directorate.r004.transfer.label",
+        "source": "Transfer data",
+        "translation": "자료 전송",
+        "match_mode": "exact"
+      },
+      {
+        "id": "directorate.r004.marker.new",
+        "source": "New at crosshair",
+        "translation": "조준점에 새 상자 생성",
+        "match_mode": "exact"
+      },
+      {
+        "id": "directorate.r004.marker.delete",
+        "source": "Delete selected",
+        "translation": "선택한 상자 삭제",
+        "match_mode": "exact"
+      },
+      {
+        "id": "directorate.r004.marker.export",
+        "source": "Export",
+        "translation": "내보내기",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

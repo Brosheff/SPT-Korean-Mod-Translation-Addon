@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.dark.bd.directorate",
+  "plugin_name": "Directorate Marker",
+  "mod_version": "0.14.0",
+  "categories": [
+    {
+      "source": "Box",
+      "translation": "상자"
+    },
+    {
+      "source": "Actions",
+      "translation": "동작"
+    },
+    {
+      "source": "Transform",
+      "translation": "위치·회전·크기"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Box",
+      "key": "Id",
+      "source_display_name": "Id",
+      "source_description": "Name written into the export.",
+      "translation_display_name": "상자 ID",
+      "translation_description": "내보낼 데이터에 기록되는 상자의 이름입니다.",
+      "values": []
+    },
+    {
+      "section": "Box",
+      "key": "Kind",
+      "source_display_name": "Kind",
+      "source_description": "placeitem and visit are quest zones. loot is a loose-item point.",
+      "translation_display_name": "상자 종류",
+      "translation_description": "상자 종류를 지정합니다. placeitem·visit는 퀘스트 구역이며, loot는 바닥에 놓인 아이템 위치입니다.",
+      "values": [
+        {
+          "source": "placeitem",
+          "translation": "아이템 배치"
+        },
+        {
+          "source": "visit",
+          "translation": "방문 구역"
+        },
+        {
+          "source": "botzonekill",
+          "translation": "구역 내 봇 처치"
+        },
+        {
+          "source": "flarezone",
+          "translation": "신호탄 구역"
+        },
+        {
+          "source": "loot",
+          "translation": "전리품 위치"
+        }
+      ]
+    },
+    {
+      "section": "Box",
+      "key": "Location",
+      "source_display_name": "Location",
+      "source_description": "Raid map id written into the export. Sandbox and Sandbox_high are Ground Zero. Sandbox_high is the one above level 20.",
+      "translation_display_name": "지도",
+      "translation_description": "내보낼 데이터에 기록되는 레이드 지도 ID입니다. Sandbox와 Sandbox_high는 그라운드 제로이며, Sandbox_high는 20레벨 초과 구역입니다.",
+      "values": [
+        {
+          "source": "laboratory",
+          "translation": "연구소"
+        },
+        {
+          "source": "bigmap",
+          "translation": "세관"
+        },
+        {
+          "source": "factory4_day",
+          "translation": "공장 (주간)"
+        },
+        {
+          "source": "factory4_night",
+          "translation": "공장 (야간)"
+        },
+        {
+          "source": "Interchange",
+          "translation": "인터체인지"
+        },
+        {
+          "source": "Labyrinth",
+          "translation": "미궁"
+        },
+        {
+          "source": "Lighthouse",
+          "translation": "등대"
+        },
+        {
+          "source": "Private Area",
+          "translation": "사유 구역"
+        },
+        {
+          "source": "RezervBase",
+          "translation": "리저브"
+        },
+        {
+          "source": "Sandbox",
+          "translation": "그라운드 제로 (일반)"
+        },
+        {
+          "source": "Sandbox_high",
+          "translation": "그라운드 제로 (20레벨 초과)"
+        },
+        {
+          "source": "Shoreline",
+          "translation": "해안선"
+        },
+        {
+          "source": "Suburbs",
+          "translation": "교외"
+        },
+        {
+          "source": "TarkovStreets",
+          "translation": "타르코프 시가지"
+        },
+        {
+          "source": "Terminal",
+          "translation": "터미널"
+        },
+        {
+          "source": "Town",
+          "translation": "마을"
+        },
+        {
+          "source": "Woods",
+          "translation": "숲"
+        }
+      ]
+    },
+    {
+      "section": "Box",
+      "key": "Selected",
+      "source_display_name": "Selected",
+      "source_description": "Which box the numbers below edit. First box is 0.",
+      "translation_display_name": "선택한 상자",
+      "translation_description": "아래 좌표와 크기 설정으로 편집할 상자를 선택합니다. 첫 번째 상자는 0번입니다.",
+      "values": []
+    },
+    {
+      "section": "Actions",
+      "key": "Place",
+      "source_display_name": "Place",
+      "source_description": "Create a box on the surface you are looking at. Works while F12 is closed.",
+      "translation_display_name": "상자 배치",
+      "translation_description": "바라보는 표면에 상자를 생성합니다. F12 창을 닫은 상태에서도 사용할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Position X",
+      "source_display_name": "Position X",
+      "source_description": "Meters.",
+      "translation_display_name": "위치 X",
+      "translation_description": "미터 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Position Y",
+      "source_display_name": "Position Y",
+      "source_description": "Meters.",
+      "translation_display_name": "위치 Y",
+      "translation_description": "미터 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Position Z",
+      "source_display_name": "Position Z",
+      "source_description": "Meters.",
+      "translation_display_name": "위치 Z",
+      "translation_description": "미터 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Rotation X",
+      "source_display_name": "Rotation X",
+      "source_description": "Degrees.",
+      "translation_display_name": "회전 X",
+      "translation_description": "도 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Rotation Y",
+      "source_display_name": "Rotation Y",
+      "source_description": "Degrees.",
+      "translation_display_name": "회전 Y",
+      "translation_description": "도 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Rotation Z",
+      "source_display_name": "Rotation Z",
+      "source_description": "Degrees.",
+      "translation_display_name": "회전 Z",
+      "translation_description": "도 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Scale X",
+      "source_display_name": "Scale X",
+      "source_description": "Meters.",
+      "translation_display_name": "크기 X",
+      "translation_description": "미터 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Scale Y",
+      "source_display_name": "Scale Y",
+      "source_description": "Meters.",
+      "translation_display_name": "크기 Y",
+      "translation_description": "미터 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Transform",
+      "key": "Scale Z",
+      "source_display_name": "Scale Z",
+      "source_description": "Meters.",
+      "translation_display_name": "크기 Z",
+      "translation_description": "미터 단위입니다.",
+      "values": []
+    },
+    {
+      "section": "Actions",
+      "key": "New at crosshair",
+      "source_display_name": "New at crosshair",
+      "source_description": "",
+      "translation_display_name": "조준점에 새 상자 생성",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Actions",
+      "key": "Delete selected",
+      "source_display_name": "Delete selected",
+      "source_description": "",
+      "translation_display_name": "선택한 상자 삭제",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Actions",
+      "key": "Export",
+      "source_display_name": "Export",
+      "source_description": "",
+      "translation_display_name": "내보내기",
+      "translation_description": "",
+      "values": []
+    }
+  ]
+}

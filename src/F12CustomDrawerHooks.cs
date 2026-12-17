@@ -50,7 +50,7 @@ namespace SPT.ModKoreanAddon
             ["Plugin has been disabled!"] = "플러그인이 비활성화되었습니다!",
         };
 
-        // ORBIT 3.1.0: ConfigManager CustomDrawer renders live strings returned by these two
+        // ORBIT CustomDrawer: ConfigManager renders live strings returned by these two
         // Status getters. The static label dictionary above cannot translate those results.
         // Do not rewrite the underlying status or patch the global GUILayout/GUI API.
         private static readonly Dictionary<string, string> OrbitStatusKorean = new Dictionary<string, string>(StringComparer.Ordinal)
@@ -93,6 +93,30 @@ namespace SPT.ModKoreanAddon
             new KeyValuePair<string, string>("Already configured in ", "이미 설정된 방입니다. 프리셋: "),
         };
 
+        // R003 (ORBIT 3.5.0): These exact exception reasons originate in the
+        // DebugExport / DebugRelayTransfer sources and can be shown *inside* the
+        // F12 debug status. Never translate a dynamic server/OS exception, a path,
+        // a network identifier or the raw exception/log data itself.
+        private static readonly Dictionary<string, string> OrbitDebugErrorKorean = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["Update ORBIT on the SPT server to use Fika debug collection."] = "Fika 디버그 자료를 수집하려면 SPT 서버의 ORBIT을 업데이트하세요.",
+            ["Debug relay rejected the request."] = "디버그 중계 서버가 요청을 거부했습니다.",
+            ["Host ZIP exceeds the 256 MiB transfer limit."] = "호스트 ZIP 파일이 전송 제한인 256 MiB를 초과했습니다.",
+            ["The host transfer was replaced. Export again."] = "호스트 전송 요청이 대체되었습니다. 다시 내보내세요.",
+            ["Host snapshot unavailable."] = "호스트 스냅샷을 사용할 수 없습니다.",
+            ["Invalid host archive metadata."] = "호스트 압축파일의 메타데이터가 올바르지 않습니다.",
+            ["Host download changed during transfer."] = "전송 중 호스트 다운로드 내용이 변경되었습니다.",
+            ["Invalid host download chunk."] = "호스트 다운로드 데이터 조각이 올바르지 않습니다.",
+            ["Host archive checksum mismatch."] = "호스트 압축파일의 체크섬이 일치하지 않습니다.",
+            ["Host collection timed out or was cancelled."] = "호스트 자료 수집 시간이 초과되었거나 취소되었습니다.",
+            ["Missing or oversized host report."] = "호스트 보고서가 없거나 크기 제한을 초과했습니다.",
+            ["Host archive belongs to a different raid."] = "다른 레이드의 호스트 압축파일입니다.",
+            ["Host archive contains unsupported or oversized files."] = "호스트 압축파일에 지원하지 않는 파일 또는 크기 제한을 초과한 파일이 있습니다.",
+            ["ZIP entry exceeds its declared size."] = "ZIP 항목이 선언된 크기를 초과했습니다.",
+            ["Truncated ZIP entry."] = "ZIP 항목의 데이터가 잘렸습니다.",
+            ["Oversized debug relay response."] = "디버그 중계 응답이 크기 제한을 초과했습니다.",
+        };
+
         private static readonly Dictionary<string, string> UiFixesValueKorean = new Dictionary<string, string>(StringComparer.Ordinal)
         {
             ["Enabled"] = "활성화",
@@ -121,6 +145,14 @@ namespace SPT.ModKoreanAddon
             nameof(AfterMakeDisabledDrawer), BindingFlags.Static | BindingFlags.NonPublic)) { priority = Priority.Last };
         private static readonly HarmonyMethod OrbitStatusPostfix = new HarmonyMethod(typeof(F12CustomDrawerHooks).GetMethod(
             nameof(AfterOrbitStatus), BindingFlags.Static | BindingFlags.NonPublic)) { priority = Priority.Last };
+        private static readonly HarmonyMethod OrbitDoorStatusPostfix = new HarmonyMethod(typeof(F12CustomDrawerHooks).GetMethod(
+            nameof(AfterOrbitDoorStatus), BindingFlags.Static | BindingFlags.NonPublic)) { priority = Priority.Last };
+        private static readonly HarmonyMethod OrbitDoorToastTranspiler = new HarmonyMethod(typeof(F12CustomDrawerHooks).GetMethod(
+            nameof(TranslateOrbitDoorToast), BindingFlags.Static | BindingFlags.NonPublic)) { priority = Priority.Last };
+        private static readonly MethodInfo OrbitDoorHeaderTranslator = typeof(OrbitDoorCaptureDisplay).GetMethod(
+            nameof(OrbitDoorCaptureDisplay.TranslateHeader), BindingFlags.Static | BindingFlags.NonPublic);
+        private static readonly MethodInfo OrbitDoorStatusTranslator = typeof(OrbitDoorCaptureDisplay).GetMethod(
+            nameof(OrbitDoorCaptureDisplay.TranslateStatus), BindingFlags.Static | BindingFlags.NonPublic);
 
         internal static int Enable(Harmony patcher, IEnumerable<Assembly> loadedAssemblies)
         {
@@ -184,13 +216,18 @@ namespace SPT.ModKoreanAddon
                         count += PatchNamed(assembly, "HollywoodFX.Plugin", "SelfDestructDrawer");
                         break;
                     case "ORBIT":
-                        count += PatchNamed(assembly, "Orbit.Plugin", "DrawWebConfigButton");
-                        count += PatchNamed(assembly, "Orbit.Plugin", "DrawDebugExportButton");
-                        // The two getters are used only by the F12 custom drawers in ORBIT 3.1.0.
-                        // A source string in an external status/progress object does not pass the
-                        // drawer's literal transpiler, so translate the returned UI value instead.
+                        // The source-verified 3.5.0 plugin only: other releases need their own
+                        // CustomDrawer / Status consumer audit before installing UI patches.
+                        if (!IsOrbit350(assembly)) break;
+                        count += PatchOrbitDrawer(assembly, "DrawWebConfigButton", "Open web config UI");
+                        count += PatchOrbitDrawer(assembly, "DrawDebugExportButton", "Create debug ZIP");
+                        // Debug status uses the R003 display-only converter; R004
+                        // separately handles the DoorCapture Status getter and IMGUI toast.
                         count += PatchOrbitStatusGetter(assembly, "Orbit.Helpers.DebugExport");
                         count += PatchOrbitStatusGetter(assembly, "Orbit.Helpers.DoorCaptureTool");
+                        // R004: DrawStatus reads the raw field (not the patched F12 getter).
+                        // Translate only the toast heading and status field at draw time.
+                        count += PatchOrbitDoorToast(assembly);
                         break;
                     case "TraumaCore":
                         count += PatchNamed(assembly, "TraumaCore.Plugin", "DrawDefaultPresetButton");
@@ -252,6 +289,47 @@ namespace SPT.ModKoreanAddon
             return count;
         }
 
+        // BepInPlugin is the upstream release identifier. Orbit.csproj disables
+        // generated AssemblyInfo, so AssemblyName.Version is NOT a reliable 3.5.0 check.
+        // Do not load or invoke the plugin merely to inspect its metadata.
+        private static bool IsOrbit350(Assembly assembly)
+        {
+            var plugin = assembly?.GetType("Orbit.Plugin", false);
+            if (plugin == null) return false;
+            foreach (var attribute in CustomAttributeData.GetCustomAttributes(plugin))
+            {
+                if (attribute.AttributeType.FullName != "BepInEx.BepInPlugin" ||
+                    attribute.ConstructorArguments.Count != 3) continue;
+                var args = attribute.ConstructorArguments;
+                return string.Equals(args[0].Value as string, "com.chazut.orbit", StringComparison.Ordinal) &&
+                       string.Equals(args[1].Value as string, "ORBIT", StringComparison.Ordinal) &&
+                       string.Equals(args[2].Value as string, "3.5.0", StringComparison.Ordinal);
+            }
+            return false;
+        }
+
+        // Only the confirmed private static void (ConfigEntryBase) drawers are eligible.
+        // These methods render labels; their button click callbacks and setting values
+        // are left untouched by the existing literal-only translator.
+        private static int PatchOrbitDrawer(Assembly assembly, string methodName, string expectedLabel)
+        {
+            var plugin = assembly.GetType("Orbit.Plugin", false);
+            var method = plugin?.GetMethod(methodName, BindingFlags.Static | BindingFlags.NonPublic,
+                null, new[] { typeof(ConfigEntryBase) }, null);
+            var allDebugCaptionsPresent = methodName != "DrawDebugExportButton" ||
+                new[] { "Create debug ZIP", "Creating debug ZIP...",
+                        "Cancel host transfer (keep local ZIP)", "Open debug folder" }
+                .All(label => ContainsAnyLiteral(method, new[] { label }));
+            if (method == null || method.ReturnType != typeof(void) ||
+                !ContainsAnyLiteral(method, new[] { expectedLabel }) || !allDebugCaptionsPresent)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("F12CustomDrawerHooks:Orbit350:" + methodName,
+                    () => "[F12 CustomDrawer] ORBIT 3.5.0 drawer signature/label mismatch: " + methodName);
+                return 0;
+            }
+            return PatchLiteralMethod(method) ? 1 : 0;
+        }
+
         private static int PatchOrbitStatusGetter(Assembly assembly, string typeName)
         {
             var type = assembly.GetType(typeName, false);
@@ -260,12 +338,13 @@ namespace SPT.ModKoreanAddon
             if (method == null)
             {
                 SPT.EditableTranslations.MinimalLog.WarnOnce("F12CustomDrawerHooks:OrbitGetter:" + typeName,
-                    () => "[F12 CustomDrawer] ORBIT 3.1.0 status getter missing: " + typeName);
+                    () => "[F12 CustomDrawer] ORBIT 3.5.0 status getter missing: " + typeName);
                 return 0;
             }
             try
             {
-                harmony.Patch(method, postfix: OrbitStatusPostfix);
+                harmony.Patch(method, postfix: typeName == "Orbit.Helpers.DoorCaptureTool"
+                    ? OrbitDoorStatusPostfix : OrbitStatusPostfix);
                 return 1;
             }
             catch (Exception ex)
@@ -276,8 +355,61 @@ namespace SPT.ModKoreanAddon
             }
         }
 
-        // Only changes the return value displayed by ORBIT's F12 CustomDrawer; never
-        // modifies fields, error logs, saved config or the web UI. English is untouched.
+        private static int PatchOrbitDoorToast(Assembly assembly)
+        {
+            var type = assembly.GetType("Orbit.Helpers.DoorCaptureTool", false);
+            var method = type?.GetMethod("DrawStatus", BindingFlags.Static | BindingFlags.NonPublic,
+                null, Type.EmptyTypes, null);
+            var statusField = type?.GetField("_status", BindingFlags.Static | BindingFlags.NonPublic);
+            if (method == null || method.ReturnType != typeof(void) || statusField?.FieldType != typeof(string) ||
+                !ContainsAnyLiteral(method, new[] { "ORBIT door capture\n" }))
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("F12CustomDrawerHooks:OrbitDoorToastSignature",
+                    () => "[F12 CustomDrawer] ORBIT 3.5.0 door toast source contract mismatch.");
+                return 0;
+            }
+            try
+            {
+                harmony.Patch(method, transpiler: OrbitDoorToastTranspiler);
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                SPT.EditableTranslations.MinimalLog.WarnOnce("F12CustomDrawerHooks:OrbitDoorToastPatch",
+                    () => "[F12 CustomDrawer] ORBIT door toast patch failed: " + ex.Message);
+                return 0;
+            }
+        }
+
+        private static IEnumerable<CodeInstruction> TranslateOrbitDoorToast(IEnumerable<CodeInstruction> instructions)
+        {
+            var items = instructions.ToList();
+            // Do not produce a partial replacement if a later ORBIT build differs.
+            if (!items.Any(i => i.opcode == OpCodes.Ldstr && (i.operand as string) == "ORBIT door capture\n") ||
+                !items.Any(i => i.opcode == OpCodes.Ldsfld && i.operand is FieldInfo field &&
+                    field.Name == "_status" && field.DeclaringType?.FullName == "Orbit.Helpers.DoorCaptureTool"))
+                return items;
+            var result = new List<CodeInstruction>();
+            foreach (var instruction in items)
+            {
+                result.Add(instruction);
+                if (instruction.opcode == OpCodes.Ldstr && (instruction.operand as string) == "ORBIT door capture\n")
+                    result.Add(new CodeInstruction(OpCodes.Call, OrbitDoorHeaderTranslator));
+                else if (instruction.opcode == OpCodes.Ldsfld && instruction.operand is FieldInfo field &&
+                         field.Name == "_status" && field.DeclaringType?.FullName == "Orbit.Helpers.DoorCaptureTool")
+                    result.Add(new CodeInstruction(OpCodes.Call, OrbitDoorStatusTranslator));
+            }
+            return result;
+        }
+
+        private static void AfterOrbitDoorStatus(ref string __result)
+        {
+            // Getter is read by F12 only. The toast reads _status directly; its
+            // separate transpiler translates at GUI draw time instead.
+            __result = OrbitDoorCaptureDisplay.TranslateStatus(__result);
+        }
+
+        // DebugExport Status getter only: leave all underlying state intact.
         private static void AfterOrbitStatus(ref string __result)
         {
             if (string.IsNullOrEmpty(__result) || !LocaleMode.IsKoreanMode()) return;
@@ -298,7 +430,15 @@ namespace SPT.ModKoreanAddon
             foreach (var pair in OrbitStatusPrefixes)
             {
                 if (!__result.StartsWith(pair.Key, StringComparison.Ordinal)) continue;
-                __result = pair.Value + __result.Substring(pair.Key.Length);
+                var detail = __result.Substring(pair.Key.Length);
+                // Only two ORBIT debug status prefixes carry a controlled failure
+                // reason. Full-string exact match protects arbitrary exception
+                // messages, paths, user/server values and unrelated UI text.
+                if ((pair.Key == "Could not create debug ZIP: " ||
+                     pair.Key == "Local ZIP saved; host files unavailable: ") &&
+                    OrbitDebugErrorKorean.TryGetValue(detail, out var translatedDetail))
+                    detail = translatedDetail;
+                __result = pair.Value + detail;
                 return;
             }
         }

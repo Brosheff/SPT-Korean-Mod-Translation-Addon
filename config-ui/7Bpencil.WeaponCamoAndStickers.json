@@ -3,8 +3,8 @@
   "target_spt": "4.1.6",
   "plugin_guid": "7Bpencil.WeaponCamoAndStickers",
   "plugin_name": "7Bpencil.WeaponCamoAndStickers",
-  "mod_version": "1.20.0",
-  "_note": "SPT 4.1.6 F12 표시 전용 번역. 사용자 제공 Weapon Camo & Stickers 1.20.0 Plugin.cs의 9개 Config.Bind를 대조함. 저장 키와 값을 변경하지 않음.",
+  "mod_version": "1.22.0-preview.6",
+  "_note": "원본 ZIP 릴리스 표기 1.22.0-preview.6, Plugin.cs PluginVersion=1.22.0; Main Config.Bind 10개를 정적으로 대조함. 저장 키·값 변경 없음. 실제 F12 표시 및 게임 호환 미검증.",
   "categories": [
     {
       "source": "Main",
@@ -90,6 +90,15 @@
       "source_display_name": "Video | Play Audio",
       "source_description": "",
       "translation_display_name": "비디오 | 오디오 재생",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Main",
+      "key": "Raid | Allow videos for random bot camos",
+      "source_display_name": "Raid | Allow videos for random bot camos",
+      "source_description": "",
+      "translation_display_name": "레이드 | 무작위 봇 위장에 비디오 허용",
       "translation_description": "",
       "values": []
     }

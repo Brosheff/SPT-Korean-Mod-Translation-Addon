@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "BodyCamera",
   "mod_name": "BodyCamera",
-  "mod_version": "1.0.0",
+  "mod_version": "1.1.0",
   "channels": {
     "small_ui": [
       {
@@ -886,12 +886,6 @@
         "id": "bodycam_menu_r002_035",
         "source": "Turn Roll",
         "translation": "회전 시 화면 기울기",
-        "match_mode": "exact"
-      },
-      {
-        "id": "bodycam_menu_r002_036",
-        "source": "Look Shake",
-        "translation": "시점 이동 흔들림",
         "match_mode": "exact"
       },
       {
@@ -1850,14 +1844,14 @@
       },
       {
         "id": "bodycam_menu_r002_196",
-        "source": " — Выкл, стоит камера или стоит оружие.",
-        "translation": " — 끔, 카메라 고정, 무기 고정 중에서 선택합니다.",
+        "source": " — Выкл, камера или оружие. В спринте отключается.",
+        "translation": " — 끔, 카메라 고정, 무기 고정 중에서 선택합니다. 전력 질주 중에는 데드존이 비활성화됩니다.",
         "match_mode": "exact"
       },
       {
         "id": "bodycam_menu_r002_197",
-        "source": " — Off, camera stays or gun stays.",
-        "translation": " — 끔, 카메라 고정, 무기 고정 중에서 선택합니다.",
+        "source": " — Off, camera or weapon. Disabled while sprinting.",
+        "translation": " — 끔, 카메라 고정, 무기 고정 중에서 선택합니다. 전력 질주 중에는 데드존이 비활성화됩니다.",
         "match_mode": "exact"
       },
       {
@@ -1882,18 +1876,6 @@
         "id": "bodycam_menu_r002_201",
         "source": " — Roll outward in turns.",
         "translation": " — 방향을 전환할 때 화면이 바깥쪽으로 기울어집니다.",
-        "match_mode": "exact"
-      },
-      {
-        "id": "bodycam_menu_r002_202",
-        "source": " — Дрожание при движении мыши.",
-        "translation": " — 마우스를 움직일 때 화면이 흔들립니다.",
-        "match_mode": "exact"
-      },
-      {
-        "id": "bodycam_menu_r002_203",
-        "source": " — Shake while moving the mouse.",
-        "translation": " — 마우스를 움직일 때 화면이 흔들립니다.",
         "match_mode": "exact"
       },
       {
@@ -2482,6 +2464,42 @@
         "id": "bodycam_menu_r003_028",
         "source": "None",
         "translation": "없음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r004_001",
+        "source": "Vibration",
+        "translation": "이동 중 미세 진동",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r004_002",
+        "source": "Vibration Smoothing",
+        "translation": "미세 진동 완화",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r004_003",
+        "source": " — Сила мелкой вибрации камеры в движении.",
+        "translation": " — 움직이는 동안 발생하는 카메라의 미세 진동 강도를 설정합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r004_004",
+        "source": " — Strength of the fine camera vibration while moving.",
+        "translation": " — 움직이는 동안 발생하는 카메라의 미세 진동 강도를 설정합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r004_005",
+        "source": " — Смягчает только вибрацию камеры.",
+        "translation": " — 카메라의 미세 진동만 부드럽게 완화합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "bodycam_menu_r004_006",
+        "source": " — Softens the camera vibration only.",
+        "translation": " — 카메라의 미세 진동만 부드럽게 완화합니다.",
         "match_mode": "exact"
       }
     ]

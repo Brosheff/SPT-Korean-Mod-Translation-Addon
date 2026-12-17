@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.fontaine.spt-plates-overhaul",
+  "plugin_name": "Fontaine-SPTPlatesOverhaul",
+  "mod_version": "0.1.0",
+  "_note": "Original spt-plates-overhaul-main.zip Plugin.cs GUID/Version; F12 display-only (3 Debug, 18 advanced editor). Enum values, config keys, geometry and data unchanged. Static audit only; game not verified.",
+  "categories": [
+    {
+      "source": "Debug",
+      "translation": "디버그"
+    },
+    {
+      "source": "Dev - Plate Shape Editor",
+      "translation": "개발 - 방탄판 형상 편집기"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Debug",
+      "key": "Enable Diagnostic Logging",
+      "source_display_name": "Enable Diagnostic Logging",
+      "source_description": "Logs plate hits and every shot on a player or bot, with the armour that processed it.",
+      "translation_display_name": "진단 로그 활성화",
+      "translation_description": "플레이어와 봇이 맞은 모든 탄환과 방탄판 피격을 기록하고, 어떤 방어구가 피격을 처리했는지도 로그에 남깁니다.",
+      "values": []
+    },
+    {
+      "section": "Debug",
+      "key": "Show Plate Gizmos",
+      "source_display_name": "Show Plate Gizmos",
+      "source_description": "Draws every plate box collider as a coloured cube on the local player and bots. Chest main red, Left yellow, Right cyan, Top white, back blue, side high green, side low orange.",
+      "translation_display_name": "방탄판 충돌체 표시",
+      "translation_description": "플레이어와 봇의 방탄판 상자형 충돌체를 색상 큐브로 표시합니다. 가슴 중앙은 빨간색, 왼쪽은 노란색, 오른쪽은 청록색, 위쪽은 흰색, 등은 파란색, 옆구리 위쪽은 초록색, 아래쪽은 주황색입니다.",
+      "values": []
+    },
+    {
+      "section": "Debug",
+      "key": "Show Body Part Gizmos",
+      "source_display_name": "Show Body Part Gizmos",
+      "source_description": "Draws every body-part hitbox (soft armour zones) on the local player and bots, including custom armpit boxes. Armpits teal (left) / olive (right), front torso brown, back navy, lower sides lime, neck light blue, head pink, arms tan, legs slate, pelvis grey. Stays on corpses until the next redraw.",
+      "translation_display_name": "신체 부위 충돌체 표시",
+      "translation_description": "플레이어와 봇의 신체 부위 피격 판정 상자(연질 방탄 구역)를 겨드랑이의 사용자 정의 상자까지 포함해 표시합니다. 겨드랑이는 왼쪽 청록색·오른쪽 올리브색, 몸통 앞면은 갈색, 등은 남색, 옆구리 아래쪽은 연두색, 목은 하늘색, 머리는 분홍색, 팔은 황갈색, 다리는 회청색, 골반은 회색입니다. 다음에 다시 그릴 때까지 시체에도 표시됩니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Shapes File Directory",
+      "source_display_name": "Shapes File Directory",
+      "source_description": "Folder plate_shapes.json is loaded from and saved to. Leave blank for the plugin folder. Set it to the project's src\\Resources folder so saves go straight into the source file (builds then deploy it). Press Reload From File after changing it.",
+      "translation_display_name": "형상 파일 폴더",
+      "translation_description": "plate_shapes.json을 읽어 오고 저장할 폴더입니다. 비워 두면 플러그인 폴더를 사용합니다. 프로젝트의 src\\Resources 폴더로 지정하면 소스 파일에 직접 저장되며, 빌드 시 해당 파일이 배포됩니다. 폴더를 변경한 뒤에는 「파일에서 다시 불러오기」를 실행하십시오.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Enable Shape Editor",
+      "source_display_name": "Enable Shape Editor",
+      "source_description": "Dev only. Enables every entry in this section and turns on the gizmos for the selected target (plate or body part gizmos). The selected box is drawn magenta.",
+      "translation_display_name": "형상 편집기 활성화",
+      "translation_description": "개발용 기능입니다. 이 분류의 모든 편집 설정을 활성화하고 선택된 대상(방탄판 또는 신체 부위)의 충돌체 표시를 켭니다. 선택한 상자는 자홍색으로 표시됩니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Plate Type",
+      "source_display_name": "Plate Type",
+      "source_description": "Plate type to edit, or an armpit hitbox (LeftSideChestUp, RightSideChestUp). Armpit boxes can't be rotated: they share the body part's rotation.",
+      "translation_display_name": "방탄판·겨드랑이 충돌체 종류",
+      "translation_description": "편집할 방탄판 종류 또는 겨드랑이 피격 상자(LeftSideChestUp, RightSideChestUp)를 선택합니다. 겨드랑이 상자는 신체 부위의 회전을 공유하므로 개별 회전할 수 없습니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Box Index",
+      "source_display_name": "Box Index",
+      "source_description": "Box of the selected plate type to edit (clamped to the type's box count).",
+      "translation_display_name": "상자 번호",
+      "translation_description": "선택한 방탄판 종류에서 편집할 상자의 번호입니다. 해당 종류의 상자 개수에 맞게 범위가 제한됩니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Remove Vanilla Children",
+      "source_display_name": "Remove Vanilla Children",
+      "source_description": "Turn off the vanilla child boxes (chest Left/Right/Top) for the selected type. Plates only.",
+      "translation_display_name": "기본 하위 충돌체 비활성화",
+      "translation_description": "선택한 방탄판 종류의 기본 하위 상자(가슴 왼쪽·오른쪽·위쪽)를 비활성화합니다. 방탄판에만 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Position X",
+      "source_display_name": "Position X",
+      "source_description": "Box centre in the plate's (or body part's) local space (m).",
+      "translation_display_name": "위치 X",
+      "translation_description": "상자 중심의 X 좌표입니다. 방탄판 또는 신체 부위의 로컬 좌표계 기준이며 단위는 미터(m)입니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Position Y",
+      "source_display_name": "Position Y",
+      "source_description": "Box centre in the plate's (or body part's) local space (m).",
+      "translation_display_name": "위치 Y",
+      "translation_description": "상자 중심의 Y 좌표입니다. 방탄판 또는 신체 부위의 로컬 좌표계 기준이며 단위는 미터(m)입니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Position Z",
+      "source_display_name": "Position Z",
+      "source_description": "Box centre in the plate's (or body part's) local space (m).",
+      "translation_display_name": "위치 Z",
+      "translation_description": "상자 중심의 Z 좌표입니다. 방탄판 또는 신체 부위의 로컬 좌표계 기준이며 단위는 미터(m)입니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Rotation X",
+      "source_display_name": "Rotation X",
+      "source_description": "Box rotation in the plate's local space (Euler degrees). Ignored for armpit boxes.",
+      "translation_display_name": "회전 X",
+      "translation_description": "방탄판 로컬 좌표계에서 상자의 X축 회전 각도(오일러 각도)를 설정합니다. 겨드랑이 상자에는 적용되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Rotation Y",
+      "source_display_name": "Rotation Y",
+      "source_description": "Box rotation in the plate's local space (Euler degrees). Ignored for armpit boxes.",
+      "translation_display_name": "회전 Y",
+      "translation_description": "방탄판 로컬 좌표계에서 상자의 Y축 회전 각도(오일러 각도)를 설정합니다. 겨드랑이 상자에는 적용되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Rotation Z",
+      "source_display_name": "Rotation Z",
+      "source_description": "Box rotation in the plate's local space (Euler degrees). Ignored for armpit boxes.",
+      "translation_display_name": "회전 Z",
+      "translation_description": "방탄판 로컬 좌표계에서 상자의 Z축 회전 각도(오일러 각도)를 설정합니다. 겨드랑이 상자에는 적용되지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Size X",
+      "source_display_name": "Size X",
+      "source_description": "Full box size (m).",
+      "translation_display_name": "크기 X",
+      "translation_description": "상자의 X축 전체 길이를 설정합니다. 단위는 미터(m)입니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Size Y",
+      "source_display_name": "Size Y",
+      "source_description": "Full box size (m).",
+      "translation_display_name": "크기 Y",
+      "translation_description": "상자의 Y축 전체 길이를 설정합니다. 단위는 미터(m)입니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Size Z",
+      "source_display_name": "Size Z",
+      "source_description": "Full box size (m).",
+      "translation_display_name": "크기 Z",
+      "translation_description": "상자의 Z축 전체 길이를 설정합니다. 단위는 미터(m)입니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Add Box",
+      "source_display_name": "Add Box",
+      "source_description": "Adds a box to the selected type and selects it: a copy of the selected box offset 2 cm, or of the vanilla main box (armpit: the vanilla collider's bounds) if the type has none.",
+      "translation_display_name": "상자 추가",
+      "translation_description": "선택한 종류에 상자를 추가하고 선택합니다. 기존 상자가 있으면 선택한 상자를 복제해 2cm 옮기고, 없으면 기본 중앙 상자(겨드랑이는 기본 충돌체의 경계)를 복제합니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Delete Box",
+      "source_display_name": "Delete Box",
+      "source_description": "Deletes the selected box. Deleting the last one brings back the vanilla main box (armpit: the vanilla collider).",
+      "translation_display_name": "상자 삭제",
+      "translation_description": "선택한 상자를 삭제합니다. 마지막 상자를 삭제하면 기본 중앙 상자(겨드랑이는 기본 충돌체)가 다시 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Reload From File",
+      "source_display_name": "Reload From File",
+      "source_description": "Reloads plate_shapes.json and rebuilds every plate.",
+      "translation_display_name": "파일에서 다시 불러오기",
+      "translation_description": "plate_shapes.json을 다시 읽고 모든 방탄판의 충돌체를 재구성합니다.",
+      "values": []
+    },
+    {
+      "section": "Dev - Plate Shape Editor",
+      "key": "Save To File",
+      "source_display_name": "Save To File",
+      "source_description": "Writes the current shapes to plate_shapes.json in the Shapes File Directory (plugin folder if blank; a build overwrites that copy).",
+      "translation_display_name": "파일에 저장",
+      "translation_description": "현재 형상 데이터를 「형상 파일 폴더」에서 지정한 plate_shapes.json에 저장합니다. 폴더가 비어 있으면 플러그인 폴더를 사용하며, 빌드하면 해당 복사본을 덮어쓸 수 있습니다.",
+      "values": []
+    }
+  ]
+}

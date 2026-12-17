@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "Better Tactical Devices Handling",
   "mod_name": "Better Tactical Devices Handling",
-  "mod_version": "1.0.0",
+  "mod_version": "1.2.0",
   "channels": {
     "small_ui": [
       {
@@ -28,6 +28,12 @@
         "id": "wheel.ir_illuminator",
         "source": "IR ILLUMINATOR",
         "translation": "적외선 조사기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "wheel.helmet_header",
+        "source": "HELMET",
+        "translation": "헬멧",
         "match_mode": "exact"
       },
       {
@@ -112,6 +118,12 @@
         "id": "inspect.locked_hint",
         "source": "Take the weapon in hands to switch",
         "translation": "전환하려면 무기를 손에 들어야 합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "inspect.helmet_locked_hint",
+        "source": "Put the helmet on to switch",
+        "translation": "전환하려면 헬멧을 착용해야 합니다.",
         "match_mode": "exact"
       },
       {

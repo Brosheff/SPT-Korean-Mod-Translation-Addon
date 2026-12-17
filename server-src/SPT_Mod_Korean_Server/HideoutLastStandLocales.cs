@@ -7,7 +7,7 @@ using SPTarkov.Server.Core.Models.Spt.Tables;
 
 namespace SPT_Mod_Korean_Server;
 
-// Hideout Last Stand 0.1.0-0.1.3 reuses the Suburbs map slot and the developer junkbox
+// Hideout Last Stand 0.1.x and source-verified 1.0.2 reuse the Suburbs map slot and the developer junkbox
 // template. Only its confirmed siege scene is eligible for these translations.
 // The original mod registers its locale transformers at Preload+50; this
 // optional adapter registers afterwards, without patching the original mod.
@@ -33,6 +33,13 @@ public sealed class HideoutLastStandLocales(
     private const string LegacyBoxDescriptionTranslation =
         "방어전 중 이 보관함에 넣은 물품은 방어전이 끝난 뒤 실제 은신처 보관함에 보관됩니다.";
 
+    // 0.1.3 used a different description. Retain the guarded historical
+    // path instead of changing English from other mods or user translations.
+    private const string PriorBoxDescriptionSource =
+        "Your stash. Take what you need: what you take out and lose is gone from it. Whatever you put in here is in your real stash afterwards.";
+    private const string PriorBoxDescriptionTranslation =
+        "내 보관함입니다. 필요한 물품을 꺼내 사용할 수 있지만, 꺼낸 뒤 잃어버린 물품은 실제 보관함에서도 사라집니다. 이곳에 넣어 둔 물품은 방어전이 끝난 뒤에도 실제 보관함에 남습니다.";
+
     private sealed record Rule(string Source, string Translation, string DisplayType);
 
     private static readonly Dictionary<string, string> ExpectedSources = new(StringComparer.Ordinal)
@@ -41,7 +48,7 @@ public sealed class HideoutLastStandLocales(
         [MapDescriptionKey] = "Your hideout is under attack. Hold it.",
         [BoxNameKey] = "Stash",
         [BoxShortNameKey] = "Stash",
-        [BoxDescriptionKey] = "Your stash. Take what you need: what you take out and lose is gone from it. Whatever you put in here is in your real stash afterwards."
+        [BoxDescriptionKey] = "Your stash box for this siege. Whatever you put in here is in your real stash afterwards, if the hideout holds."
     };
 
     public Task OnLoadAsync(CancellationToken cancellationToken)
@@ -113,19 +120,41 @@ public sealed class HideoutLastStandLocales(
     {
         if (data.TryGetValue(key, out var current))
         {
-            // Never erase a Korean string supplied by another translator or
-            // an unknown future upstream version.
+            // Already-decorated values are idempotent when the transformer is
+            // invoked again. Do not append another original-name/mod suffix.
+            if (string.Equals(current, Format(rule, culture), StringComparison.Ordinal))
+            {
+                preserved++;
+                return;
+            }
             if (!string.Equals(current, rule.Source, StringComparison.Ordinal))
             {
-                // 0.1.0 installs a different, source-verified description.
-                // Apply only that original wording, and only to this item key.
-                if (key == BoxDescriptionKey &&
-                    string.Equals(current, LegacyBoxDescriptionSource, StringComparison.Ordinal))
+                // The native adapter returns Korean before this post-transformer.
+                // Recognize ONLY this addon's validated server translation for
+                // the actual matching key; unrelated Korean values stay intact.
+                var nativeKey = key == BoxNameKey || key == BoxShortNameKey ? "stashBox.name" :
+                    key == BoxDescriptionKey ? "stashBox.description" : null;
+                if (nativeKey is not null &&
+                    HideoutLastStandNativeLocales.IsOwnTranslation(nativeKey, current))
                 {
-                    data[key] = Format(new Rule(LegacyBoxDescriptionSource,
-                        LegacyBoxDescriptionTranslation, rule.DisplayType), culture);
+                    data[key] = Format(rule, culture);
                     localized++;
                     return;
+                }
+                // Preserve the two explicitly reviewed older descriptions.
+                if (key == BoxDescriptionKey)
+                {
+                    var historical = string.Equals(current, LegacyBoxDescriptionSource, StringComparison.Ordinal)
+                        ? new Rule(LegacyBoxDescriptionSource, LegacyBoxDescriptionTranslation, rule.DisplayType)
+                        : string.Equals(current, PriorBoxDescriptionSource, StringComparison.Ordinal)
+                            ? new Rule(PriorBoxDescriptionSource, PriorBoxDescriptionTranslation, rule.DisplayType)
+                            : null;
+                    if (historical is not null)
+                    {
+                        data[key] = Format(historical, culture);
+                        localized++;
+                        return;
+                    }
                 }
                 preserved++;
                 return;
@@ -188,11 +217,10 @@ public sealed class HideoutLastStandLocales(
         return rules;
     }
 
-    // Legacy profile 0.1.0 and reviewed 0.1.1-0.1.3 use identical
-    // localized source keys in the siege scene. Future versions must be
-    // separately audited before permitting their source payloads.
+    // Current 1.0.2 source is reviewed; retain the exact historical guards
+    // for earlier audited releases instead of enabling unknown future versions.
     private static bool KnownSourceVersion(string? version) =>
-        version is "0.1.0" or "0.1.1" or "0.1.2" or "0.1.3";
+        version is "0.1.0" or "0.1.1" or "0.1.2" or "0.1.3" or "1.0.2";
 
     private static bool IsKorean(string? culture) =>
         string.Equals(culture, "kr", StringComparison.OrdinalIgnoreCase) ||

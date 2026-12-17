@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "com.fontaine.spt-stance-overhaul",
   "mod_name": "Stance Overhaul",
-  "mod_version": "0.1.1",
+  "mod_version": "0.2.0",
   "channels": {
     "small_ui": [
       {
@@ -71,6 +71,109 @@
         "source": "PATROL",
         "translation": "순찰 자세",
         "match_mode": "exact"
+      }
+    ],
+    "locale": [
+      {
+        "key": "EItemAttributeId/RealismBlocksAds",
+        "source": "Blocks ADS",
+        "translation": "정조준 차단",
+        "match_mode": "exact"
+      },
+      {
+        "key": "EItemAttributeId/RealismBlocksAds/Value/WhenLowered",
+        "source": "When lowered",
+        "translation": "내렸을 때"
+      },
+      {
+        "key": "EItemAttributeId/RealismBlocksAds/Value/Always",
+        "source": "Always",
+        "translation": "항상"
+      },
+      {
+        "key": "EItemAttributeId/RealismBlocksAds/Tooltip/WhenLowered",
+        "source": "This faceshield does NOT allow the use of sights while using a stock in the extended/unfolded position, unless the weapon/stock allows it.",
+        "translation": "이 안면 보호대를 내리면 무기나 개머리판이 허용하지 않는 한, 개머리판을 펼쳐 견착한 상태에서 조준기를 사용할 수 없습니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismBlocksAds/Tooltip/Always",
+        "source": "This gear item blocks the use of sights while using a stock in the extended/unfolded position, unless the weapon/stock allows it.",
+        "translation": "이 장비를 착용하면 무기나 개머리판이 허용하지 않는 한, 개머리판을 펼쳐 견착한 상태에서 조준기를 사용할 수 없습니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismAllowsAds",
+        "source": "Allows ADS",
+        "translation": "정조준 허용"
+      },
+      {
+        "key": "EItemAttributeId/RealismAllowsAds/Tooltip",
+        "source": "This faceshield allows the use of sights while using any stock in the extended position.",
+        "translation": "이 안면 보호대는 펼친 개머리판의 종류에 관계없이 조준기를 사용할 수 있도록 허용합니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismAllowsFaceShieldAds",
+        "source": "Allows ADS with face shield",
+        "translation": "안면 보호대 착용 시 정조준 허용"
+      },
+      {
+        "key": "EItemAttributeId/RealismAllowsFaceShieldAds/Tooltip",
+        "source": "This stock allows aiming down sights with any faceshield.",
+        "translation": "이 개머리판을 사용하면 어떤 안면 보호대를 착용하더라도 정조준할 수 있습니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismShoulderContact",
+        "source": "Shoulder contact",
+        "translation": "어깨 견착"
+      },
+      {
+        "key": "EItemAttributeId/RealismShoulderContact/Tooltip",
+        "source": "This stock is shouldered while extended/unfolded, so gear that blocks the use of sights applies unless the weapon/stock allows it.",
+        "translation": "이 개머리판은 펼쳤을 때 어깨에 견착되므로, 무기나 개머리판이 허용하지 않는 한 조준을 차단하는 장비의 영향을 받습니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds",
+        "source": "Face shield ADS",
+        "translation": "안면 보호대 정조준"
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Value/Blocked",
+        "source": "Blocked",
+        "translation": "차단됨"
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Value/WeaponAllows",
+        "source": "Allowed (weapon)",
+        "translation": "허용됨(무기)"
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Value/StockAllows",
+        "source": "Allowed (stock)",
+        "translation": "허용됨(개머리판)"
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Value/NoShoulderContact",
+        "source": "Allowed (no shoulder contact)",
+        "translation": "허용됨(비견착)"
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Tooltip/Blocked",
+        "source": "Gear that blocks the use of sights, such as a lowered faceshield, prevents aiming down sights with this weapon while it is shouldered (stock extended/unfolded).",
+        "translation": "안면 보호대를 내리는 등 조준을 차단하는 장비를 사용하면, 개머리판을 펼쳐 견착한 상태에서 이 무기로 정조준할 수 없습니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Tooltip/WeaponAllows",
+        "source": "This weapon allows aiming down sights with any faceshield.",
+        "translation": "이 무기는 안면 보호대의 종류에 관계없이 정조준할 수 있습니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Tooltip/StockAllows",
+        "source": "A stock on this weapon allows aiming down sights with any faceshield.",
+        "translation": "이 무기의 개머리판은 안면 보호대의 종류에 관계없이 정조준을 허용합니다."
+      },
+      {
+        "key": "EItemAttributeId/RealismFaceShieldAds/Tooltip/NoShoulderContact",
+        "source": "This weapon isn't shouldered (no stock, or the stock is folded), so faceshields and other gear don't block the use of sights.",
+        "translation": "이 무기는 어깨에 견착하지 않으므로(개머리판이 없거나 접혀 있으므로), 안면 보호대 및 기타 장비가 조준기 사용을 차단하지 않습니다."
       }
     ]
   }

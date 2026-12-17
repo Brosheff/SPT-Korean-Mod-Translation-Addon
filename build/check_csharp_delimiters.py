@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail fast on mismatched C# (), [] and {} outside string/comment literals.
+"""Fail fast on mismatched delimiters and missing C# try handlers.
 
 This catches elementary syntax regressions (including ArenaMode's CS1026) before
 starting the multi-project build. It is not a replacement for dotnet build.
@@ -153,6 +153,36 @@ def code_without_literals(source):
     return ''.join(out)
 
 
+
+def missing_try_handler_errors(source):
+    """Detect a try block not immediately followed by catch or finally.
+
+    This targeted compiler preflight closes the CS1524 gap in delimiter checks.
+    It masks comments/strings and pairs braces, but does not replace compilation.
+    """
+    masked = code_without_literals(source)
+    errors = []
+    for match in re.finditer(r'\btry\s*\{', masked):
+        opening = masked.find('{', match.start(), match.end())
+        depth = 1
+        i = opening + 1
+        while i < len(masked) and depth:
+            if masked[i] == '{':
+                depth += 1
+            elif masked[i] == '}':
+                depth -= 1
+            i += 1
+        if depth:
+            # The pre-existing delimiter checker reports the unclosed brace.
+            continue
+        # A C# try statement MUST have at least one catch or finally clause.
+        # Do not allow a second try statement to stand in for either handler.
+        if not re.match(r'\s*(?:catch|finally)\b', masked[i:]):
+            line = masked.count('\n', 0, match.start()) + 1
+            errors.append(f'line {line}: try block requires catch or finally (CS1524)')
+    return errors
+
+
 def unreferenced_game_type_errors(source):
     """The client/server project does not reference EFT game assemblies.
 
@@ -170,7 +200,7 @@ def check_sources(root):
         for path in sorted((root / folder).rglob('*.cs')):
             try:
                 source = path.read_text(encoding='utf-8-sig')
-                for error in check_text(source) + unreferenced_game_type_errors(source):
+                for error in check_text(source) + missing_try_handler_errors(source) + unreferenced_game_type_errors(source):
                     errors.append(f'{path.relative_to(root)}: {error}')
             except OSError as ex:
                 errors.append(f'{path.relative_to(root)}: {ex}')

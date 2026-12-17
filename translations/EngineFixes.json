@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.odt.enginefixes",
+  "mod_name": "EngineFixes",
+  "mod_version": "0.30.0",
+  "channels": {
+    "notifications": [
+      {
+        "id": "enginefixes_r002_001",
+        "source": "EngineFixes disabled: remove Smoothie and restart.",
+        "translation": "EngineFixes가 비활성화되었습니다. Smoothie를 제거하고 게임을 다시 시작하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "enginefixes_r002_002",
+        "source": "EngineFixes disabled: remove {displayName} and restart.",
+        "translation": "EngineFixes가 비활성화되었습니다. {displayName}을(를) 제거하고 게임을 다시 시작하세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "enginefixes_r002_003",
+        "source": "EngineFixes disabled '{name}' after an error (see LogOutput.log).",
+        "translation": "오류가 발생하여 EngineFixes의 '{name}' 기능이 비활성화되었습니다. 자세한 내용은 LogOutput.log를 확인하세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "enginefixes_r002_004",
+        "source": "EngineFixes auto-disabled standalone {displayName}; you can safely delete it.",
+        "translation": "EngineFixes가 독립 실행형 {displayName}을(를) 자동으로 비활성화했습니다. 해당 모드를 안전하게 삭제할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "enginefixes_r002_005",
+        "source": "EngineFixes: Raid GC Pause requires >= {requiredGb} GB usable RAM (detected {detectedGb} GB); keeping normal GC active.",
+        "translation": "EngineFixes: 레이드 중 GC 일시 중지 기능에는 사용 가능한 RAM이 최소 {requiredGb}GB 필요합니다(감지됨: {detectedGb}GB). 일반 GC를 계속 사용합니다.",
+        "match_mode": "template"
+      }
+    ]
+  }
+}

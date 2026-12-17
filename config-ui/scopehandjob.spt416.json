@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "scopehandjob.spt416",
   "plugin_name": "Scope Handjob",
-  "mod_version": "1.0.3",
+  "mod_version": "1.4.4",
   "categories": [
     {
       "source": "1. General",
@@ -20,6 +20,10 @@
     {
       "source": "4. Gun Shake",
       "translation": "4. 총기 흔들림"
+    },
+    {
+      "source": "5. Hardcore Immersion",
+      "translation": "5. 하드코어 몰입"
     }
   ],
   "entries": [
@@ -39,6 +43,15 @@
       "source_description": "On = magnification only changes once the hand reaches the scope. Off = changes instantly, the hand is only for looks.",
       "translation_display_name": "손이 닿은 후 배율 변경",
       "translation_description": "켜면 손이 조준경에 닿은 뒤에만 배율이 변경됩니다. 끄면 배율이 즉시 변경되고 손동작은 시각적 효과로만 재생됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Release Hand From Ring Key (Double Tap)",
+      "source_display_name": "Release Hand From Ring Key (Double Tap)",
+      "source_description": "Double tap this key to take the hand off a scope's zoom ring now, instead of waiting for Let Go After No Zoom. Does nothing while the hand is not on a zoom ring. None = off.",
+      "translation_display_name": "배율 조절 링에서 손 떼기 키(두 번 누르기)",
+      "translation_description": "이 키를 두 번 누르면 '배율 조작 중단 후 손 떼는 시간'을 기다리지 않고 조준경 배율 조절 링에서 즉시 손을 뗍니다. 손이 배율 조절 링에 있지 않으면 작동하지 않습니다. None으로 설정하면 비활성화됩니다.",
       "values": []
     },
     {
@@ -69,6 +82,51 @@
       "values": []
     },
     {
+      "section": "1. General",
+      "key": "Gun Against Wall Blocks Sight Use",
+      "source_display_name": "Gun Against Wall Blocks Sight Use",
+      "source_description": "On = when a wall pushes your gun back: still able to aim = scopes / sights work as usual; too close to aim (or only flickering in and out of aim) = zoom, mode key and buttons do nothing, except with Stance Overhaul, where the gun first goes to Patrol stance, the change happens, and your stance comes back (in Short Stock: nothing); gun pushed all the way against your body = nothing, Stance Overhaul or not. Off = no limit.",
+      "translation_display_name": "벽에 밀린 총기의 조준경 조작 제한",
+      "translation_description": "켜면 벽에 의해 총기가 뒤로 밀렸을 때 조준 가능 여부에 따라 조준경 조작을 제한합니다. 여전히 조준할 수 있으면 조준경과 조준 장치를 평소대로 조작할 수 있습니다. 너무 가까워 조준할 수 없거나 조준 상태가 반복적으로 끊기면 배율·모드 키와 버튼이 작동하지 않습니다. 단, Stance Overhaul 사용 시에는 총기를 순찰(Patrol) 자세로 내린 뒤 조작하고 원래 자세로 돌아옵니다(단축 견착(Short Stock) 상태에서는 작동하지 않음). 총기가 몸에 완전히 밀착될 정도로 밀리면 Stance Overhaul 사용 여부와 관계없이 조작할 수 없습니다. 끄면 이 제한이 없습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Lever Scope Picture: Darken",
+      "source_display_name": "Lever Scope Picture: Darken",
+      "source_description": "Scopes whose lever changes magnification (Specter DR, ELCAN 1.5/6, PS-320): inside, a lens group turns when the lever is thrown, so the picture through the scope goes dark mid-throw. How dark at the darkest moment (half way, where the magnification changes). 0 = off, 1 = black. Only the picture through the scope.",
+      "translation_display_name": "레버식 조준경의 화면 어두워짐",
+      "translation_description": "레버로 배율을 전환하는 조준경(Specter DR, ELCAN 1.5/6, PS-320)은 레버를 움직일 때 내부 렌즈군이 회전해 조준경을 통해 보이는 화면이 일시적으로 어두워집니다. 가장 어두워지는 시점(레버 이동의 중간 지점이며 배율이 전환되는 순간)의 어두움 정도를 설정합니다. 0 = 비활성화, 1 = 완전히 검은 화면. 조준경을 통해 보이는 화면에만 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Lever Scope Picture: Blur",
+      "source_display_name": "Lever Scope Picture: Blur",
+      "source_description": "Same scopes: how blurred the picture through the scope gets mid-throw. 0 = off, 1 = most.",
+      "translation_display_name": "레버식 조준경의 화면 흐려짐",
+      "translation_description": "앞서 설명한 레버식 조준경에서 배율 전환 도중 조준경을 통해 보이는 화면이 얼마나 흐려지는지 설정합니다. 0 = 비활성화, 1 = 최대 흐림.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Thermal / Night Vision Screen When Not Aiming",
+      "source_display_name": "Thermal / Night Vision Screen When Not Aiming",
+      "source_description": "On = scopes with an electronic screen (thermal: FLIR RS-32, Zeus-Pro, REAP-IR, ECHO1...; night vision scopes) keep showing their picture when you are not aiming, whether or not you can see the screen from where you hold the gun. One scope at a time (the first one on the gun). Costs frame rate like aiming through it. Off = vanilla: the screen is only on while you aim through it.",
+      "translation_display_name": "비조준 시 열상·야간투시 화면 유지",
+      "translation_description": "켜면 전자식 화면이 있는 조준경(열상: FLIR RS-32, Zeus-Pro, REAP-IR, ECHO1 등 및 야간투시 조준경)이 정조준하지 않을 때도 영상을 계속 표시합니다. 현재 총기를 잡은 위치에서 화면이 보이는지와는 관계없이 적용됩니다. 한 번에 조준경 하나(총기에 장착된 첫 번째 조준경)만 처리합니다. 정조준 중 영상 표시와 마찬가지로 프레임 성능이 소모됩니다. 끄면 기본 게임처럼 조준경으로 정조준할 때만 화면이 켜집니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Thermal / Night Vision Screen FPS When Not Aiming",
+      "source_display_name": "Thermal / Night Vision Screen FPS When Not Aiming",
+      "source_description": "How many times a second that screen's picture is redrawn while you are NOT aiming (lower = more frame rate saved). Aiming through the scope is never limited. Higher than your frame rate = every frame.",
+      "translation_display_name": "비조준 시 열상·야간투시 화면 갱신 빈도(FPS)",
+      "translation_description": "정조준하지 않을 때 전자식 조준경 화면을 초당 몇 번 다시 그릴지 설정합니다. 값이 낮을수록 프레임 성능을 더 절약할 수 있습니다. 조준경으로 정조준할 때는 이 제한이 적용되지 않습니다. 설정값이 현재 게임 프레임 속도보다 높으면 매 프레임 갱신합니다.",
+      "values": []
+    },
+    {
       "section": "2. Timing",
       "key": "Reach Time",
       "source_display_name": "Reach Time",
@@ -88,11 +146,11 @@
     },
     {
       "section": "2. Timing",
-      "key": "Hold After Zoom",
-      "source_display_name": "Hold After Zoom",
-      "source_description": "Variable scopes: seconds the hand stays on the knob after the last scroll before going back.",
-      "translation_display_name": "배율 조절 후 손 유지 시간",
-      "translation_description": "가변 배율 조준경에서 마지막 휠 조작 후 손을 조절 링에 유지했다가 복귀하기까지의 시간(초)입니다.",
+      "key": "Let Go After No Zoom",
+      "source_display_name": "Let Go After No Zoom",
+      "source_description": "Variable scopes: seconds without zooming (no scroll, no zoom key) before the hand lets go of the zoom ring and goes back. It also lets go when you stop aiming (if it aimed meanwhile), when you fire, and with the Release Hand From Ring Key. A zoom-key twist alone, and Stance Overhaul's Short Stock, let go right away.",
+      "translation_display_name": "배율 조작 중단 후 손 떼는 시간",
+      "translation_description": "가변 배율 조준경에서 휠이나 배율 키로 조작하지 않은 상태가 몇 초 동안 이어지면 손이 배율 조절 링을 놓고 원래 위치로 돌아갈지 설정합니다. 그사이에 조준했다면 조준을 멈출 때도 손을 놓으며, 발사하거나 '배율 조절 링에서 손 떼기 키'를 사용해도 손을 놓습니다. 배율 키를 통한 단독 회전 동작과 Stance Overhaul의 단축 견착(Short Stock) 상태에서는 즉시 손을 놓습니다.",
       "values": []
     },
     {
@@ -165,6 +223,15 @@
       "source_description": "How strong the jolt is, for the mouse wheel and the mode key alike. 0 = none, 3 = strongest. Default 1.",
       "translation_display_name": "총기 흔들림 강도",
       "translation_description": "마우스 휠과 모드 키를 통한 조작에 모두 적용되는 총기 흔들림의 강도입니다. 0 = 흔들림 없음, 3 = 최대 강도. 기본값: 1.",
+      "values": []
+    },
+    {
+      "section": "5. Hardcore Immersion",
+      "key": "Hardcore Mode",
+      "source_display_name": "Hardcore Mode",
+      "source_description": "Off = the hand takes hold of a scope's zoom ring and turns its whole range in one wrist turn, with the mouse wheel and with the zoom key. On = the ring turns as far as the real one, so the hand lets go at the end of its wrist turn and grips again (mouse wheel), and the zoom key turns it stroke by stroke.",
+      "translation_display_name": "하드코어 모드",
+      "translation_description": "끄면 마우스 휠과 배율 키를 사용할 때 손이 조준경의 배율 조절 링을 잡고 손목을 한 번 돌리는 동작만으로 전체 배율 범위를 조절합니다. 켜면 실제 조절 링의 회전 범위만큼만 돌아가므로 손목 회전 한계에 도달하면 손을 놓았다가 다시 잡으며(마우스 휠 조작), 배율 키로도 한 번에 전체 범위를 돌리지 않고 나누어 회전합니다.",
       "values": []
     }
   ]

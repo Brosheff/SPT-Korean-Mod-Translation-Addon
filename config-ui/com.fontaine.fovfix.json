@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.fontaine.fovfix",
   "plugin_name": "Fontaine-FOVFix",
-  "mod_version": "4.1.0",
+  "mod_version": "5.0.1",
   "_note": "MODS.zip phase 3 source-audited F12 Configuration Manager display-only Korean translation. Saved config keys/values are never modified.",
   "categories": [
     {
@@ -434,11 +434,11 @@
     },
     {
       "section": "5. Camera Speed",
-      "key": "Rfile Camera Speed",
-      "source_display_name": "Rfile Camera Speed",
-      "source_description": "Global Multi For The Speed Of ADS Camera Transitions For Rifles Without Optics. A Low Value Can Be Used To Smoothen Out The Overly Snappy Transitions Some Scope And Weapon Combinations Can Have At High FOV.",
+      "key": "Rifle Camera Speed",
+      "source_display_name": "Rifle Camera Speed",
+      "source_description": "Global Multi For The Speed Of ADS Camera Transitions For Rifles. A Low Value Can Be Used To Smoothen Out The Overly Snappy Transitions Some Scope And Weapon Combinations Can Have At High FOV.",
       "translation_display_name": "소총 카메라 속도",
-      "translation_description": "광학 조준경이 없는 소총의 ADS 카메라 전환 속도 전역 배율입니다. 값을 낮추면 높은 FOV에서 일부 무기와 조준경 조합의 지나치게 빠른 전환을 부드럽게 만들 수 있습니다.",
+      "translation_description": "소총의 조준(ADS) 카메라 전환 속도에 적용할 전역 배율입니다. 값을 낮추면 높은 FOV에서 일부 조준경·무기 조합의 지나치게 빠른 전환을 부드럽게 만들 수 있습니다.",
       "values": []
     },
     {
@@ -454,15 +454,15 @@
       "section": "5. Camera Speed",
       "key": "Optic Camera Speed",
       "source_display_name": "Optic Camera Speed",
-      "source_description": "Global Multi For The Speed Of ADS Camera Transitions For Rifels With Optics. A Low Value Can Be Used To Smoothen Out The Overly Snappy Transitions Some Scope And Weapon Combinations Can Have At High FOV.",
+      "source_description": "Global Multi For The Speed Of ADS Camera Transitions With Optics, Stacks With Rifle And Pistol Speeds. A Low Value Can Be Used To Smoothen Out The Overly Snappy Transitions Some Scope And Weapon Combinations Can Have At High FOV.",
       "translation_display_name": "광학 조준경 카메라 속도",
-      "translation_description": "광학 조준경을 장착한 소총의 ADS 카메라 전환 속도 전역 배율입니다. 값을 낮추면 높은 FOV에서 일부 무기와 조준경 조합의 지나치게 빠른 전환을 부드럽게 만들 수 있습니다.",
+      "translation_description": "광학 조준경을 사용할 때의 조준(ADS) 카메라 전환 속도에 적용할 전역 배율이며, 소총·권총 카메라 속도에 중첩 적용됩니다. 값을 낮추면 높은 FOV에서 일부 조준경·무기 조합의 지나치게 빠른 전환을 부드럽게 만들 수 있습니다.",
       "values": []
     },
     {
       "section": "5. Camera Speed",
-      "key": "Rfile Camera Aim Speed X-Axis",
-      "source_display_name": "Rfile Camera Aim Speed X-Axis",
+      "key": "Rifle Camera Aim Speed X-Axis",
+      "source_display_name": "Rifle Camera Aim Speed X-Axis",
       "source_description": "The Speed Of The Player Camera When Aiming For The X-Axis Specifically",
       "translation_display_name": "소총 조준 카메라 X축 속도",
       "translation_description": "조준할 때 플레이어 카메라의 X축 이동 속도를 개별적으로 설정합니다.",
@@ -479,11 +479,20 @@
     },
     {
       "section": "5. Camera Speed",
-      "key": "Camera Un-Aim Speed X-Axis",
-      "source_display_name": "Camera Un-Aim Speed X-Axis",
+      "key": "Rifle Camera Un-Aim Speed X-Axis",
+      "source_display_name": "Rifle Camera Un-Aim Speed X-Axis",
       "source_description": "The Speed Of The Player Camera When Un-Aiming For The X-Axis Specifically",
-      "translation_display_name": "조준 해제 카메라 X축 속도",
-      "translation_description": "조준을 해제할 때 플레이어 카메라의 X축 이동 속도를 개별적으로 설정합니다.",
+      "translation_display_name": "소총 조준 해제 카메라 X축 속도",
+      "translation_description": "소총 조준을 해제할 때 플레이어 카메라의 X축 이동 속도를 개별적으로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Camera Speed",
+      "key": "Pistol Camera Un-Aim Speed X-Axis",
+      "source_display_name": "Pistol Camera Un-Aim Speed X-Axis",
+      "source_description": "The Speed Of The Player Camera When Un-Aiming For The X-Axis Specifically",
+      "translation_display_name": "권총 조준 해제 카메라 X축 속도",
+      "translation_description": "권총 조준을 해제할 때 플레이어 카메라의 X축 이동 속도를 개별적으로 설정합니다.",
       "values": []
     },
     {
@@ -506,11 +515,20 @@
     },
     {
       "section": "5. Camera Speed",
-      "key": "Camera Un-Aim Speed Y-Axis",
-      "source_display_name": "Camera Un-Aim Speed Y-Axis",
+      "key": "Rifle Camera Un-Aim Speed Y-Axis",
+      "source_display_name": "Rifle Camera Un-Aim Speed Y-Axis",
       "source_description": "The Speed Of The Player Camera When Un-Aiming For The Y-Axis Specifically",
-      "translation_display_name": "조준 해제 카메라 Y축 속도",
-      "translation_description": "조준을 해제할 때 플레이어 카메라의 Y축 이동 속도를 개별적으로 설정합니다.",
+      "translation_display_name": "소총 조준 해제 카메라 Y축 속도",
+      "translation_description": "소총 조준을 해제할 때 플레이어 카메라의 Y축 이동 속도를 개별적으로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Camera Speed",
+      "key": "Pistol Camera Un-Aim Speed Y-Axis",
+      "source_display_name": "Pistol Camera Un-Aim Speed Y-Axis",
+      "source_description": "The Speed Of The Player Camera When Un-Aiming For The Y-Axis Specifically",
+      "translation_display_name": "권총 조준 해제 카메라 Y축 속도",
+      "translation_description": "권총 조준을 해제할 때 플레이어 카메라의 Y축 이동 속도를 개별적으로 설정합니다.",
       "values": []
     },
     {
@@ -533,11 +551,20 @@
     },
     {
       "section": "5. Camera Speed",
-      "key": "Camera Un-Aim Speed Z-Axis",
-      "source_display_name": "Camera Un-Aim Speed Z-Axis",
+      "key": "Rifle Camera Un-Aim Speed Z-Axis",
+      "source_display_name": "Rifle Camera Un-Aim Speed Z-Axis",
       "source_description": "The Speed Of The Player Camera When Un-Aiming For The Z-Axis Specifically",
-      "translation_display_name": "조준 해제 카메라 Z축 속도",
-      "translation_description": "조준을 해제할 때 플레이어 카메라의 Z축 이동 속도를 개별적으로 설정합니다.",
+      "translation_display_name": "소총 조준 해제 카메라 Z축 속도",
+      "translation_description": "소총 조준을 해제할 때 플레이어 카메라의 Z축 이동 속도를 개별적으로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Camera Speed",
+      "key": "Pistol Camera Un-Aim Speed Z-Axis",
+      "source_display_name": "Pistol Camera Un-Aim Speed Z-Axis",
+      "source_description": "The Speed Of The Player Camera When Un-Aiming For The Z-Axis Specifically",
+      "translation_display_name": "권총 조준 해제 카메라 Z축 속도",
+      "translation_description": "권총 조준을 해제할 때 플레이어 카메라의 Z축 이동 속도를 개별적으로 설정합니다.",
       "values": []
     }
   ]

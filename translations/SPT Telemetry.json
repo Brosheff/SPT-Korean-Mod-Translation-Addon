@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.odt.telemetry",
+  "mod_name": "SPT Telemetry",
+  "mod_version": "1.0.0",
+  "channels": {
+    "small_ui": [
+      {
+        "id": "telemetry_r002_001",
+        "source": "BENCH {name} [WAITING DistantShadow]",
+        "translation": "벤치마크 {name} [원거리 그림자 대기 중]",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_002",
+        "source": "BENCH {name} [{step}/{total}] {phase} (MEAS)",
+        "translation": "벤치마크 {name} [{step}/{total}] {phase} (측정 중)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_003",
+        "source": "BENCH {name} [{step}/{total}] {phase} (SETTLE)",
+        "translation": "벤치마크 {name} [{step}/{total}] {phase} (안정화 중)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_004",
+        "source": "Bench ABORTED ({reason})",
+        "translation": "벤치마크 중단됨 ({reason})",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_005",
+        "source": "Bench DONE: {name} ({frames} frames)",
+        "translation": "벤치마크 완료: {name} ({frames}프레임)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_006",
+        "source": "PROBE {name} ({targets} targets)",
+        "translation": "프로브 조사 {name} ({targets}개 대상)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_007",
+        "source": "Probe DONE: {name} ({frames} frames)",
+        "translation": "프로브 조사 완료: {name} ({frames}프레임)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_008",
+        "source": "CAPTURING {tag}",
+        "translation": "캡처 중: {tag}",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_009",
+        "source": "Saved {frames} frames -> {id}",
+        "translation": "{frames}프레임 저장됨 → {id}",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_010",
+        "source": "Flushed {frames} frames ({seconds}s){extras} -> {id}",
+        "translation": "{frames}프레임 기록 저장 ({seconds}초){extras} → {id}",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_020",
+        "source": "Flushed {frames} frames ({seconds}s) -> {id}",
+        "translation": "{frames}프레임 기록 저장 ({seconds}초) → {id}",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_011",
+        "source": "Hotkey error: {message}",
+        "translation": "단축키 오류: {message}",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_012",
+        "source": "Freeze captured ({seconds}s) -> {symbol}",
+        "translation": "멈춤 기록 완료 ({seconds}초) → {symbol}",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_013",
+        "source": "UI DIAG ({seconds}s)",
+        "translation": "UI 진단 중 ({seconds}초)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_014",
+        "source": "UI Diag DONE: {setters} setters ({redundant}% red), {rebuilds} rebuilds",
+        "translation": "UI 진단 완료: 설정 호출 {setters}회(중복 {redundant}%), 재구성 {rebuilds}회",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_015",
+        "source": "Alloc profiler ({seconds}s)...",
+        "translation": "메모리 할당 분석 중 ({seconds}초)…",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_016",
+        "source": "Alloc done: {rate} MB/s",
+        "translation": "메모리 할당 분석 완료: {rate}MB/s",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_017",
+        "source": "Invalid host watch port ({port})",
+        "translation": "호스트 감시 포트가 올바르지 않습니다 ({port})",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "telemetry_r002_018",
+        "source": "Host deep capture triggered!",
+        "translation": "호스트 심층 캡처를 시작했습니다!",
+        "match_mode": "segment"
+      },
+      {
+        "id": "telemetry_r002_019",
+        "source": "Host watch unreachable (:{port})",
+        "translation": "호스트 감시에 연결할 수 없습니다 (:{port})",
+        "match_mode": "segment_template"
+      }
+    ]
+  }
+}

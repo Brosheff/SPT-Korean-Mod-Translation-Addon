@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net48</TargetFramework>
     <LangVersion>latest</LangVersion>
-    <Version>1.0.7</Version>
+    <Version>1.0.8</Version>
     <AssemblyName>SPT_Mod_Korean_Addon</AssemblyName>
     <ReferenceRoot Condition="'$(ReferenceRoot)' == '' and '$(ADDON_REFERENCE_ROOT)' != ''">$(ADDON_REFERENCE_ROOT)</ReferenceRoot>
     <ReferenceRoot Condition="'$(ReferenceRoot)' == ''">$(MSBuildThisFileDirectory)references</ReferenceRoot>
@@ -15,6 +15,8 @@
          local staging folders, or nested repository copies from being compiled
          into the BepInEx client assembly. -->
     <Compile Include="src\**\*.cs" />
+    <!-- Hangul glyphs are pre-rasterised pixels; no font files are shipped. -->
+    <EmbeddedResource Include="assets\coti-370\*.rgba" />
 
     <Reference Include="BepInEx">
       <HintPath>$(ClientRefRoot)\BepInEx.dll</HintPath>

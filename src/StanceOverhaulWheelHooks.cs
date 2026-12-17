@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace SPT.ModKoreanAddon
 {
-    // Stance Overhaul 0.1.1 owns the radial HUD. Translate only its final
+    // Stance Overhaul 0.2.0 owns the radial HUD. Translate only its final
     // TextMeshPro labels after ApplyLayout; never change Slice.Label, the
     // stance enum, toggle delegates, selection angles or input handling.
     internal static class StanceOverhaulWheelHooks
@@ -18,7 +18,7 @@ namespace SPT.ModKoreanAddon
         private const string AssemblyName = "spt-stance-overhaul";
         private const string PluginTypeName = "StanceOverhaul.Plugin";
         private const string PluginGuid = "com.fontaine.spt-stance-overhaul";
-        private const string PluginVersion = "0.1.1";
+        private const string PluginVersion = "0.2.0";
         private const string WheelTypeName = "StanceOverhaul.SubSystem.StanceInput.StanceSelectionWheel";
         private const string ProfileId = "com.fontaine.spt-stance-overhaul";
         private const string Channel = "small_ui";

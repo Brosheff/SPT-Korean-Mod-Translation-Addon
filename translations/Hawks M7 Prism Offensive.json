@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "team.aminus.m7-prism",
+  "mod_name": "Hawks's M7 Prism Offensive",
+  "mod_version": "0.1.2",
+  "channels": {
+    "locale": [
+      {
+        "key": "86518a7cd34b4af42aac79c6 Name",
+        "source": "SIG MCX-SPEAR 6.8x51 assault rifle (Prism Offensive)",
+        "translation": "SIG MCX-SPEAR 6.8x51 돌격소총 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "86518a7cd34b4af42aac79c6 ShortName",
+        "source": "M7 Prism",
+        "translation": "M7 프리즘",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "86518a7cd34b4af42aac79c6 Description",
+        "source": "A 6.8x51 SPEAR from the Prism Offensive collection. The lower receiver carries the finish pattern shared by its fitted Prism parts.",
+        "translation": "프리즘 오펜시브 컬렉션의 6.8x51 SPEAR입니다. 하부 총몸에는 장착된 프리즘 부품들과 공유하는 마감 무늬가 저장됩니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "2035d3e105eb81718550f58c Name",
+        "source": "HAAVK Industries M7 6.8x51 upper receiver (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 M7 6.8x51 상부 총몸 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "2035d3e105eb81718550f58c ShortName",
+        "source": "Prism 6.8",
+        "translation": "프리즘 6.8",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "2035d3e105eb81718550f58c Description",
+        "source": "The Prism upper receiver houses the bolt assembly and carries the top rail and rear display.",
+        "translation": "프리즘 상부 총몸에는 노리쇠 조립체가 들어 있으며, 상단 레일과 후방 디스플레이가 장착되어 있습니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "cb32b2d3f08d747a32729eb0 Name",
+        "source": "HAAVK Industries M7 6.8x51 20-round magazine (Prism Offensive)",
+        "translation": "20발, HAAVK 인더스트리 M7 6.8x51 탄창 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "cb32b2d3f08d747a32729eb0 ShortName",
+        "source": "Prism 20",
+        "translation": "프리즘 20발",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "cb32b2d3f08d747a32729eb0 Description",
+        "source": "A 20-round magazine with a transparent body that reveals the cartridges and follower.",
+        "translation": "탄약과 탄창 밀대가 보이는 투명한 몸체의 20발 탄창입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "c8978522fde5d8b407b42d1e Name",
+        "source": "HAAVK Industries M7 6.8x51 30-round magazine (Prism Offensive)",
+        "translation": "30발, HAAVK 인더스트리 M7 6.8x51 탄창 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "c8978522fde5d8b407b42d1e ShortName",
+        "source": "Prism 30",
+        "translation": "프리즘 30발",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "c8978522fde5d8b407b42d1e Description",
+        "source": "An extended 30-round Prism magazine. The transparent housing exposes the spring and the full cartridge stack.",
+        "translation": "확장형 프리즘 30발 탄창입니다. 투명한 몸체를 통해 스프링과 탄약이 가득 들어 있는 모습이 보입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "32c4f65394531f64892c5a35 Name",
+        "source": "HAAVK Industries M7 charging handle (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 M7 장전 손잡이 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "32c4f65394531f64892c5a35 ShortName",
+        "source": "Prism CH",
+        "translation": "프리즘 장전 손잡이",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "32c4f65394531f64892c5a35 Description",
+        "source": "A removable charging handle for the Prism upper receiver. Its finish matches the fitted receiver.",
+        "translation": "프리즘 상부 총몸용 탈착식 장전 손잡이입니다. 표면 마감은 장착된 총몸의 마감과 일치합니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "8d404b7df93c884efc533c55 Name",
+        "source": "HAAVK Industries M7 Strike stock (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 M7 스트라이크 개머리판 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "8d404b7df93c884efc533c55 ShortName",
+        "source": "Strike",
+        "translation": "스트라이크",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "8d404b7df93c884efc533c55 Description",
+        "source": "The Strike stock favors recoil control over handling. Its open frame takes the receiver pattern.",
+        "translation": "스트라이크 개머리판은 조작성보다 반동 제어에 중점을 둡니다. 개방형 프레임에는 총몸의 마감 무늬가 적용됩니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "4cee41f4bd9fed9b0ad24c36 Name",
+        "source": "HAAVK Industries M7 pistol grip (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 M7 권총손잡이 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "4cee41f4bd9fed9b0ad24c36 ShortName",
+        "source": "Prism PG",
+        "translation": "프리즘 권총손잡이",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "4cee41f4bd9fed9b0ad24c36 Description",
+        "source": "A contoured Prism pistol grip with a pronounced palm shelf.",
+        "translation": "손바닥 형태에 맞춘 윤곽과 돌출된 손바닥 받침대를 갖춘 프리즘 권총손잡이입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "b4de0ea23239aac632fa3a97 Name",
+        "source": "HAAVK Industries M7 long handguard (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 M7 긴 총열덮개 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "b4de0ea23239aac632fa3a97 ShortName",
+        "source": "Prism HG",
+        "translation": "프리즘 총열덮개",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "b4de0ea23239aac632fa3a97 Description",
+        "source": "A long Prism handguard with mounting points for a foregrip and a folding front sight.",
+        "translation": "전방손잡이와 접이식 가늠쇠를 장착할 수 있는 위치가 마련된 긴 프리즘 총열덮개입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "5c66889aa3872881a7265245 Name",
+        "source": "HAAVK Industries M7 6.8x51 13 inch barrel (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 M7 6.8x51 13인치 총열 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "5c66889aa3872881a7265245 ShortName",
+        "source": "Prism 13\"",
+        "translation": "프리즘 13인치",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "5c66889aa3872881a7265245 Description",
+        "source": "A 330 mm barrel chambered in 6.8x51 for the Prism upper receiver.",
+        "translation": "프리즘 상부 총몸용 6.8x51 구경 330mm 총열입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "f6dd5bb04b79e881485067e6 Name",
+        "source": "HAAVK Industries M7 6.8x51 muzzle brake (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 M7 6.8x51 총구제퇴기 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "f6dd5bb04b79e881485067e6 ShortName",
+        "source": "Prism MB",
+        "translation": "프리즘 제퇴기",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "f6dd5bb04b79e881485067e6 Description",
+        "source": "A stand-alone Prism muzzle brake. Its ports help control recoil. It has no suppressor mount.",
+        "translation": "독립형 프리즘 총구제퇴기입니다. 가스 배출구가 반동 제어를 돕습니다. 소음기 장착부는 없습니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "b5a291ca29a2d6f20034673f Name",
+        "source": "HAAVK Industries Multi-Purpose Tactical Riser (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 다목적 전술 라이저 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "b5a291ca29a2d6f20034673f ShortName",
+        "source": "MPT Riser",
+        "translation": "MPT 라이저",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "b5a291ca29a2d6f20034673f Description",
+        "source": "A raised platform for a compact optic with a separate mounting position for a tactical device.",
+        "translation": "소형 조준경의 장착 높이를 높이고 전술 장비를 별도로 장착할 수 있는 플랫폼입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "fec860c0205011f805b305e5 Name",
+        "source": "HAAVK Industries CQR tactical foregrip (Prism Offensive)",
+        "translation": "HAAVK 인더스트리 CQR 전술 전방손잡이 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "fec860c0205011f805b305e5 ShortName",
+        "source": "CQR Prism",
+        "translation": "CQR 프리즘",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "fec860c0205011f805b305e5 Description",
+        "source": "A rail-mounted CQR foregrip with an angled, open frame and a broad supporting surface.",
+        "translation": "기울어진 개방형 프레임과 넓은 지지면을 갖춘 레일 장착식 CQR 전방손잡이입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "63bb1a4a6002268a78f400ae Name",
+        "source": "MCX-SPEAR flip-up front sight (Prism Offensive)",
+        "translation": "MCX-SPEAR 접이식 가늠쇠 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "63bb1a4a6002268a78f400ae ShortName",
+        "source": "Prism FS",
+        "translation": "프리즘 가늠쇠",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "63bb1a4a6002268a78f400ae Description",
+        "source": "A folding rail-mounted front post for the Prism handguard.",
+        "translation": "프리즘 총열덮개 레일에 장착하는 접이식 가늠쇠입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "7520013810cde69a42c6736c Name",
+        "source": "MCX-SPEAR flip-up rear sight (Prism Offensive)",
+        "translation": "MCX-SPEAR 접이식 가늠자 (프리즘 오펜시브)",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_name"
+      },
+      {
+        "key": "7520013810cde69a42c6736c ShortName",
+        "source": "Prism RS",
+        "translation": "프리즘 가늠자",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "7520013810cde69a42c6736c Description",
+        "source": "A folding rear aperture for the receiver rail, paired with the Prism front post.",
+        "translation": "프리즘 가늠쇠와 함께 사용하는 총몸 레일 장착식 접이식 조리개형 가늠자입니다.",
+        "match_mode": "exact",
+        "seed_missing": true,
+        "display_type": "item_description"
+      },
+      {
+        "key": "621f6a7727a465bc10e9cd9a successMessageText",
+        "source": "Good work. You earned this. Consider it a present.",
+        "translation": "잘했어. 네가 받을 만한 보상이야. 선물이라고 생각해.",
+        "match_mode": "exact",
+        "display_type": "default"
+      }
+    ],
+    "npc_messages": [
+      {
+        "id": "m7prism.collector.fence.gift.012",
+        "trader_id": "579dc571d53a0658a154fbec",
+        "source": "Good work. You earned this. Consider it a present.",
+        "translation": "잘했어. 네가 받을 만한 보상이야. 선물이라고 생각해.",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

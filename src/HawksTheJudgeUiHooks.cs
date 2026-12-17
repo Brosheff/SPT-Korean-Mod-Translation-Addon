@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace SPT.ModKoreanAddon
 {
-    // The Judge 0.1.0: only the final IMGUI display calls made by the
+    // The Judge 0.1.1: only the final IMGUI display calls made by the
     // Viewmodel F9 window and the same DrawControls custom F12 drawer.
     // Never translate ConfigDefinition, pose dictionary keys, action names,
     // input hooks, offsets, GUI event return values or saved configuration.
@@ -20,7 +20,7 @@ namespace SPT.ModKoreanAddon
         private const string ViewType = "Hawks.TheJudge.JudgeViewmodel";
         private const string AxisType = "Hawks.TheJudge.JudgeViewmodel+Axis";
         private const string PluginGuid = "team.aminus.thejudge.client";
-        private const string PluginVersion = "0.1.0";
+        private const string PluginVersion = "0.1.1";
         private const string ProfileId = "team.aminus.thejudge";
         private const string Channel = "small_ui";
         private static readonly object Gate = new object();

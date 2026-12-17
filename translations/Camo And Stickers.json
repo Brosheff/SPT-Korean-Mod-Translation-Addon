@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "7Bpencil.WeaponCamoAndStickers.UI",
   "mod_name": "Camo And Stickers",
-  "mod_version": "1.20.0",
+  "mod_version": "1.22.0-preview.6",
   "channels": {
     "ui_literals": [
       {
@@ -575,13 +575,61 @@
         "source": "CHANGE MATERIAL",
         "translation": "재질 변경",
         "match_mode": "exact"
+      },
+      {
+        "id": "ui_items_tab",
+        "source": "Items",
+        "translation": "아이템",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ui_origin_face",
+        "source": "Origin Mode: Face",
+        "translation": "기준점 모드: 면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ui_origin_center",
+        "source": "Origin Mode: Center",
+        "translation": "기준점 모드: 중심",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ui_projection_one",
+        "source": "Projection Mode: One side",
+        "translation": "투영 방식: 한쪽 면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ui_projection_two",
+        "source": "Projection Mode: Both sides",
+        "translation": "투영 방식: 양면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ui_projection_six",
+        "source": "Projection Mode: All sides",
+        "translation": "투영 방식: 모든 면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ui_enable_all",
+        "source": "Enable All",
+        "translation": "모두 활성화",
+        "match_mode": "exact"
+      },
+      {
+        "id": "ui_disable_all",
+        "source": "Disable All",
+        "translation": "모두 비활성화",
+        "match_mode": "exact"
       }
     ],
     "external_ui_literals": [
       {
         "id": "paintable_items_tooltip",
-        "source": "Only following items can be painted: Weapons, Knives, Helmets, Facemasks, Containers, Vests, Backpacks, Armbands, Battle Belts",
-        "translation": "다음 아이템에만 도색할 수 있습니다: 무기, 칼, 헬멧, 안면 장비, 컨테이너, 조끼, 배낭, 완장, 전술 벨트",
+        "source": "Only following items can be painted: Weapons, Magazines, Knives, Helmets, Facemasks, Containers, Vests, Backpacks, Armbands, Headphones, Battle Belts",
+        "translation": "다음 아이템만 도색할 수 있습니다: 무기, 탄창, 칼, 헬멧, 안면 장비, 컨테이너, 조끼, 배낭, 완장, 헤드셋, 전술 벨트",
         "match_mode": "exact"
       },
       {
@@ -776,6 +824,30 @@
         "id": "placement_left_toe",
         "source": "Left Toe",
         "translation": "왼쪽 발가락",
+        "match_mode": "exact"
+      },
+      {
+        "id": "placement_front_left",
+        "source": "Front Left",
+        "translation": "앞쪽 왼쪽",
+        "match_mode": "exact"
+      },
+      {
+        "id": "placement_front_right",
+        "source": "Front Right",
+        "translation": "앞쪽 오른쪽",
+        "match_mode": "exact"
+      },
+      {
+        "id": "placement_back_left",
+        "source": "Back Left",
+        "translation": "뒤쪽 왼쪽",
+        "match_mode": "exact"
+      },
+      {
+        "id": "placement_back_right",
+        "source": "Back Right",
+        "translation": "뒤쪽 오른쪽",
         "match_mode": "exact"
       }
     ]

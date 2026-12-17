@@ -11,6 +11,7 @@ from profile_metadata import recorded_version
 ROOT = Path(__file__).resolve().parents[1]
 # Exact config filenames -> stable mod_id, or readable F12-only name.
 CONFIG = dict(line.split('|', 1) for line in '''aero.binocularads|Aero.BinocularADS
+BodyCamera|BodyCamera
 com.automaticweaponsmith|com.automaticweaponsmith
 com.fums.bettercursors|Fums-BetterCursors
 viniHNS.CursedThings|viniHNS.CursedThings
@@ -20,8 +21,19 @@ jrs.hideoutextensions|jrs.hideoutextensions
 praedlab.hideoutposters|praedlab.hideoutposters
 7Bpencil.TransparentSights|smallui.transparentsights
 7Bpencil.WeaponCamoAndStickers|7Bpencil.WeaponCamoAndStickers.UI
+com.mybutthasarash.nomagazinecamo|com.mybutthasarash.nomagazinecamo
+com.odt.enginefixes|com.odt.enginefixes
+com.odt.telemetry|com.odt.telemetry
+com.runrunromeo.scopeglassplay|Scope Glassplay
+com.manimal.scourge|com.manimal.scourge
+com.tarkovacola.server|com.tarkovacola.server
+com.lovedoctor.akula|com.lovedoctor.akula
+bastudio.thatslit|bastudio.thatslit
+bastudio.thatslit.sync|bastudio.thatslit.sync
 com.20fpsguy.parmesan|Parmesan - Partizan Rework
 com.20fpsguy.backpackgunslot|Backpack Gun Slot
+com.20fpsguy.mp7extendedmag|com.20fpsguy.mp7extendedmag
+team.aminus.m7-prism.client|team.aminus.m7-prism
 com.hj.improvedtabui|com.hj.improvedtabui
 com.dmnv.bettertacticaldeviceshandling|Better Tactical Devices Handling
 scopehandjob.spt416|Scope Handjob
@@ -37,6 +49,7 @@ com.custom.flashlightmodifier|Better Flashlights
 com.pein.headshotdarkness|Headshot Darkness
 com.pein.attachmentscrolling|Scrollable Attachments
 com.softwyx.lootinvicinity|Loot In Vicinity
+com.acidphantasm.accessibilityindicators|com.acidphantasm.accessibilityindicators
 com.acidphantasm.botplacementsystem|BotPlacementSystem
 com.acidphantasm.brightlasers|Bright Lasers
 com.acidphantasm.previewsizer|Preview Sizer
@@ -52,11 +65,14 @@ com.cj.useFromAnywhere|smallui.useitemsanywhere
 com.danw.questingbots|QuestingBots
 com.danw.questingbotscustombotgenexample|QuestingBots
 com.dark.btrlightkeeperskipper|com.dark.btrlightkeeperskipper
+com.dark.bd.directorate|com.dark.bd.directorate
 com.deadlauncher.FlexibleBuilds|Flexible Builds
 com.flir.increaselookdirection|Increase Look Direction
 com.fontaine.fovfix|Fontaine's FOV Fix
+com.fontaine.spt-plates-overhaul|Plates Overhaul
 com.fontaine.spt-realism-common-lib|smallui.realismcurveeditor
 com.fontaine.spt-stance-overhaul|com.fontaine.spt-stance-overhaul
+com.pappysmokepole.tacticalselector|com.pappysmokepole.tacticalselector
 com.sankese.malorian3516|SankeseArms
 com.yama.stanceweaponexclude|SankeseArms
 com.harmonyzt.breakoutoutlines|Breakout Outlines
@@ -93,6 +109,7 @@ com.maschine.EasyMounting|Easy Mounting
 com.maschine.UnloadAllMagazines|UnloadAllMagazines
 com.maschine.WeaponBuilderSearch|smallui.weaponbuildersearch
 com.morebotsapi.tacticaltoaster|MoreBotsAPI
+com.moxxaart.hideoutcrafttabs|com.moxxaart.hideoutcrafttabs
 com.moxopixel.hideoutshootout|Hideout Shootout
 com.moxopixel.menuoverhaul|smallui.menuoverhaul
 com.mpstark.dynamicmaps|DynamicMaps
@@ -102,6 +119,8 @@ com.mybutthasarash.sptcasino|com.mybutthasarash.sptcasino
 com.mybutthasarash.platedurability|com.mybutthasarash.platedurability
 com.mybutthasarash.forecaster|com.mybutthasarash.forecaster
 com.mybutthasarash.mercy|Mercy
+com.mybutthasarash.smoker|com.mybutthasarash.smoker
+com.m98b.movableghillie|com.m98b.rifle
 com.nicotine.client|Nicotine
 com.amos.wristaccessories|com.amos.wristaccessories
 com.ozen.continuousloadammo|ContinuousLoadAmmo
@@ -230,13 +249,43 @@ def render_supported_mods(root=ROOT):
         assert p.exists()
         pit['files'].append(p.relative_to(root).as_posix())
     pit['scope'].insert(1,'자체 UI 언어팩')
+    # Tarkova-Cola: R013 expands native client language (Data.S/FinalTexts.S/Cfg.Texts)
+    # without replacing the F12-only language selector profile registered above.
+    cola = root/'native-locales'/'tarkovacola'/'client'/'kr.json'
+    if cola.exists():
+        entry = mods.setdefault('com.tarkovacola.server', {
+            'name': 'Tarkova-Cola', 'scope': [], 'files': [], 'versions': [],
+        })
+        entry['name'] = 'Tarkova-Cola'
+        if 'UI' not in entry['scope']:
+            entry['scope'].insert(0, 'UI')
+        entry['files'].append(cola.relative_to(root).as_posix())
+        entry['versions'].append(('번역', cola.name, '4.0.2'))
+    server_cola = root/'native-locales'/'tarkovacola'/'server'/'kr.json'
+    if server_cola.exists():
+        data = json.loads(server_cola.read_text(encoding='utf-8-sig'))
+        sources, texts = data['sources'], data['texts']
+        assert len(sources) == len(texts) == 482 and sources.keys() == texts.keys(), (
+            'Tarkova-Cola server native locale source mismatch')
+        entry = mods['com.tarkovacola.server']
+        if '로케일' not in entry['scope']:
+            entry['scope'].append('로케일')
+        entry['files'].append(server_cola.relative_to(root).as_posix())
+        entry['versions'].append(('번역', server_cola.name, '4.0.2'))
+    # Keep the combined Tarkova-Cola scope in its established public order.
+    if 'com.tarkovacola.server' in mods:
+        entry = mods['com.tarkovacola.server']
+        entry['scope'] = [name for name in ('UI', 'F12 설정', '로케일', '직접 메시지') if name in entry['scope']]
     notes={
         'mod_b03daac1dc68':'상인 정보만 번역',
         'DynamicMaps':'전용 UI 훅은 1.2.1 대상',
         'QuestingBots':'Custom Bot Generation Example 설정 포함',
         'Icebreaker':'Fika 연동 설정 포함',
         '7Bpencil.WeaponCamoAndStickers.UI':'Equipment Stickers 관련 UI 포함',
+        'jrs.hideoutinteriors':'인게임에서 일부 장식물 이름·분류의 영어 표시가 확인되어 후속 보완 예정',
         'smallui.sain':'에디터 UI 및 F12 설정',
+        'BodyCamera':'F8 자체 메뉴 번역 416개(1.1.0 전용 훅 소스 대응), F12 설정 135/135개(10개 분류) 및 BetterBepInEx 1.0.4 숨김 설정 번역 훅 소스 대응. 최신 누적 소스의 C# 재빌드는 별도 확인 필요. 사용자 인게임 점검에서 문제 미발견(세부 F8/F12 전수 점검 범위는 미확인)',
+        'com.tarkovacola.server':'클라이언트 자체 언어팩 933개 고유 문구 키 및 F12 설정 59개 표시 지원. 서버 업적 127종·아이템/무기 76종 로케일 482개, VisitAPI 조건부 스토리 퀘스트 10개(비공백 97개), 시스템 우편 3종의 번역 데이터 추가. 사용자 인게임 점검에서 문제 미발견(모든 화면·조건의 전수 검증은 별도)',
     }
     main_rows=sorted((k for k,v in mods.items() if v['scope']!=['F12 설정']),key=lambda k:mods[k]['name'].casefold())
     f12_rows=sorted((k for k,v in mods.items() if v['scope']==['F12 설정']),key=lambda k:mods[k]['name'].casefold())

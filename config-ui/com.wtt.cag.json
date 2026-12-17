@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.wtt.cag",
   "plugin_name": "WTT-CAG",
-  "mod_version": "1.1.0",
+  "mod_version": "1.2.0",
   "categories": [
     {
       "source": "Keyboard",
@@ -12,6 +12,158 @@
     {
       "source": "Thermal",
       "translation": "열상"
+    },
+    {
+      "source": "Thermal - Diagnostics",
+      "translation": "열상 - 진단"
+    },
+    {
+      "source": "Thermal - Heat",
+      "translation": "열상 - 열"
+    },
+    {
+      "source": "Thermal - Trace Mode",
+      "translation": "열상 - 열 흔적 모드"
+    },
+    {
+      "source": "Thermal - Outline Mode",
+      "translation": "열상 - 윤곽선 모드"
+    },
+    {
+      "source": "Thermal - Colours",
+      "translation": "열상 - 색상"
+    },
+    {
+      "source": "Thermal - Compositing",
+      "translation": "열상 - 영상 합성"
+    },
+    {
+      "source": "Thermal - HUD",
+      "translation": "열상 - HUD"
+    },
+    {
+      "source": "Thermal - Debug",
+      "translation": "열상 - 디버그"
+    },
+    {
+      "source": "PSQ-42 — Zone Camera",
+      "translation": "PSQ-42 — 영역 카메라"
+    },
+    {
+      "source": "PSQ-42 — Zone Placement",
+      "translation": "PSQ-42 — 영역 배치"
+    },
+    {
+      "source": "PSQ-42 — Zone 1",
+      "translation": "PSQ-42 — 영역 1"
+    },
+    {
+      "source": "PSQ-42 — Zone 2",
+      "translation": "PSQ-42 — 영역 2"
+    },
+    {
+      "source": "PSQ-42 — Zone 3",
+      "translation": "PSQ-42 — 영역 3"
+    },
+    {
+      "source": "PSQ-42 — Zone 4",
+      "translation": "PSQ-42 — 영역 4"
+    },
+    {
+      "source": "PSQ-42 — Zone Image",
+      "translation": "PSQ-42 — 영역 영상"
+    },
+    {
+      "source": "PSQ-42 — Sensor",
+      "translation": "PSQ-42 — 센서"
+    },
+    {
+      "source": "PSQ-42 — HUD",
+      "translation": "PSQ-42 — HUD"
+    },
+    {
+      "source": "PSQ-42 — Device Overlay",
+      "translation": "PSQ-42 — 장치 오버레이"
+    },
+    {
+      "source": "F-PANO Fused — Zone Camera",
+      "translation": "F-PANO Fused — 영역 카메라"
+    },
+    {
+      "source": "F-PANO Fused — Zone Placement",
+      "translation": "F-PANO Fused — 영역 배치"
+    },
+    {
+      "source": "F-PANO Fused — Zone 1",
+      "translation": "F-PANO Fused — 영역 1"
+    },
+    {
+      "source": "F-PANO Fused — Zone 2",
+      "translation": "F-PANO Fused — 영역 2"
+    },
+    {
+      "source": "F-PANO Fused — Zone 3",
+      "translation": "F-PANO Fused — 영역 3"
+    },
+    {
+      "source": "F-PANO Fused — Zone 4",
+      "translation": "F-PANO Fused — 영역 4"
+    },
+    {
+      "source": "F-PANO Fused — Zone Image",
+      "translation": "F-PANO Fused — 영역 영상"
+    },
+    {
+      "source": "F-PANO Fused — Sensor",
+      "translation": "F-PANO Fused — 센서"
+    },
+    {
+      "source": "F-PANO Fused — HUD",
+      "translation": "F-PANO Fused — HUD"
+    },
+    {
+      "source": "F-PANO Fused — Device Overlay",
+      "translation": "F-PANO Fused — 장치 오버레이"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Zone Camera",
+      "translation": "SkeetIR / PVS-14 — 영역 카메라"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Zone Placement",
+      "translation": "SkeetIR / PVS-14 — 영역 배치"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Zone 1",
+      "translation": "SkeetIR / PVS-14 — 영역 1"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Zone 2",
+      "translation": "SkeetIR / PVS-14 — 영역 2"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Zone 3",
+      "translation": "SkeetIR / PVS-14 — 영역 3"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Zone 4",
+      "translation": "SkeetIR / PVS-14 — 영역 4"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Zone Image",
+      "translation": "SkeetIR / PVS-14 — 영역 영상"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Sensor",
+      "translation": "SkeetIR / PVS-14 — 센서"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — HUD",
+      "translation": "SkeetIR / PVS-14 — HUD"
+    },
+    {
+      "source": "SkeetIR / PVS-14 — Device Overlay",
+      "translation": "SkeetIR / PVS-14 — 장치 오버레이"
     }
   ],
   "entries": [
@@ -25,12 +177,2226 @@
       "values": []
     },
     {
+      "section": "Keyboard",
+      "key": "Thermal Zoom",
+      "source_display_name": "Thermal Zoom",
+      "source_description": "Steps the worn goggle through its digital zoom levels, on goggles that have them.",
+      "translation_display_name": "열상 디지털 확대 전환",
+      "translation_description": "디지털 확대 단계를 지원하는 고글에서 착용 중인 고글의 확대 배율을 순서대로 전환합니다.",
+      "values": []
+    },
+    {
       "section": "Thermal",
       "key": "Disable Thermal Overlays",
       "source_display_name": "Disable Thermal Overlays",
       "source_description": "Turn off the thermal overlay and HUD on the fusion night vision goggles, leaving plain night vision.",
       "translation_display_name": "열상 오버레이 비활성화",
       "translation_description": "융합형 야간투시경의 열상 오버레이와 HUD를 끄고 일반 야간투시 기능만 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "Thermal - Diagnostics",
+      "key": "1. Skip Overlay Camera",
+      "source_display_name": "1. Skip Overlay Camera",
+      "source_description": "Do not build the camera that draws the thermal and HUD onto the screen. The view will have no overlay. Takes effect the next time the goggles go on.",
+      "translation_display_name": "1. 오버레이 카메라 건너뛰기",
+      "translation_description": "열상과 HUD를 화면에 그리는 카메라를 만들지 않습니다. 오버레이가 표시되지 않습니다. 다음에 고글을 착용할 때 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Thermal - Diagnostics",
+      "key": "2. Skip HUD",
+      "source_display_name": "2. Skip HUD",
+      "source_description": "Do not build the HUD or its camera. Takes effect the next time the goggles go on.",
+      "translation_display_name": "2. HUD 건너뛰기",
+      "translation_description": "HUD와 HUD 카메라를 생성하지 않습니다. 다음에 고글을 착용할 때 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Thermal - Diagnostics",
+      "key": "3. Skip Thermal Camera",
+      "source_display_name": "3. Skip Thermal Camera",
+      "source_description": "Do not build the thermal camera. The overlay will have no thermal image. Takes effect the next time the goggles go on.",
+      "translation_display_name": "3. 열상 카메라 건너뛰기",
+      "translation_description": "열상 카메라를 만들지 않습니다. 오버레이에 열상 영상이 표시되지 않습니다. 다음에 고글을 착용할 때 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Thermal - Diagnostics",
+      "key": "4. Skip Thermal Camera Extras",
+      "source_display_name": "4. Skip Thermal Camera Extras",
+      "source_description": "Build the thermal camera without the VolumetricLightRenderer and ChromaticAberration it normally gets. The thermal camera may fail to build; the log will say. Takes effect the next time the goggles go on.",
+      "translation_display_name": "4. 열상 카메라 추가 효과 건너뛰기",
+      "translation_description": "열상 카메라에 볼류메트릭 라이트 렌더러와 색수차 효과를 추가하지 않습니다. 카메라 생성이 실패할 수 있으며 로그에서 확인할 수 있습니다. 다음에 고글을 착용할 때 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Thermal - Heat",
+      "key": "Heat Floor",
+      "source_display_name": "Heat Floor",
+      "source_description": "",
+      "translation_display_name": "열 하한",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Heat",
+      "key": "Heat Gain",
+      "source_display_name": "Heat Gain",
+      "source_description": "",
+      "translation_display_name": "열 이득",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Heat",
+      "key": "Heat Contrast",
+      "source_display_name": "Heat Contrast",
+      "source_description": "",
+      "translation_display_name": "열 대비",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Trace Mode",
+      "key": "Trace Threshold",
+      "source_display_name": "Trace Threshold",
+      "source_description": "",
+      "translation_display_name": "열 흔적 임계값",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Trace Mode",
+      "key": "Trace Softness",
+      "source_display_name": "Trace Softness",
+      "source_description": "",
+      "translation_display_name": "열 흔적 경계 부드러움",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Trace Mode",
+      "key": "Trace Brightness",
+      "source_display_name": "Trace Brightness",
+      "source_description": "",
+      "translation_display_name": "열 흔적 밝기",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Trace Mode",
+      "key": "Glow Width",
+      "source_display_name": "Glow Width",
+      "source_description": "",
+      "translation_display_name": "발광 범위",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Trace Mode",
+      "key": "Glow Intensity",
+      "source_display_name": "Glow Intensity",
+      "source_description": "",
+      "translation_display_name": "발광 강도",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Outline Mode",
+      "key": "Outline Intensity",
+      "source_display_name": "Outline Intensity",
+      "source_description": "",
+      "translation_display_name": "윤곽선 강도",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Outline Mode",
+      "key": "Outline Width",
+      "source_display_name": "Outline Width",
+      "source_description": "",
+      "translation_display_name": "윤곽선 두께",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Colours",
+      "key": "Hot Colour",
+      "source_display_name": "Hot Colour",
+      "source_description": "",
+      "translation_display_name": "고온 색상",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Colours",
+      "key": "Cold Colour",
+      "source_display_name": "Cold Colour",
+      "source_description": "",
+      "translation_display_name": "저온 색상",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Compositing",
+      "key": "Composite Mode",
+      "source_display_name": "Composite Mode",
+      "source_description": "",
+      "translation_display_name": "영상 합성 모드",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - HUD",
+      "key": "Compass North Offset",
+      "source_display_name": "Compass North Offset",
+      "source_description": "Degrees added to the HUD compass heading. Adjust until it agrees with the in-game compass.",
+      "translation_display_name": "나침반 북쪽 보정",
+      "translation_description": "HUD 나침반의 방위각에 더하는 값(도)입니다. 게임 내 나침반과 일치하도록 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "Thermal - Debug",
+      "key": "Zone Debug Fill",
+      "source_display_name": "Zone Debug Fill",
+      "source_description": "",
+      "translation_display_name": "영역 디버그 채우기",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "Thermal - Debug",
+      "key": "Show Raw Heat",
+      "source_display_name": "Show Raw Heat",
+      "source_description": "",
+      "translation_display_name": "원시 열 영상 표시",
+      "translation_description": "",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "FOV",
+      "source_display_name": "FOV",
+      "source_description": "Field of view of the thermal camera. Narrower than the NVG view means the circle is magnified, as on the real device.",
+      "translation_display_name": "시야각",
+      "translation_description": "열상 카메라의 시야각입니다. 야간투시 시야보다 좁으면 실제 장비처럼 열상 영상 원이 확대되어 보입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Resolution",
+      "source_display_name": "Resolution",
+      "source_description": "Horizontal resolution of the thermal render. Lower is cheaper; 320 approximates a real device's sensor.",
+      "translation_display_name": "해상도",
+      "translation_description": "열상 렌더링의 가로 해상도입니다. 낮을수록 성능 부담이 적으며, 320은 실제 장비 센서의 해상도에 가깝습니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Zoom",
+      "source_display_name": "Zoom",
+      "source_description": "1 keeps the thermal aligned 1:1 with the world behind the circle. Above 1 magnifies.",
+      "translation_display_name": "확대 배율",
+      "translation_description": "1이면 열상 영상과 원래 시야가 1:1로 맞으며, 1보다 크면 확대됩니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Hold Zoom When Aiming",
+      "source_display_name": "Hold Zoom When Aiming",
+      "source_description": "On: the thermal keeps its hip-fire size when aiming down sights. Off: it zooms with the view and stays lined up with the night vision.",
+      "translation_display_name": "조준 중 확대 배율 유지",
+      "translation_description": "켜면 정조준할 때도 열상 영상의 크기가 비조준 상태와 같습니다. 끄면 시야와 함께 확대되어 야간투시 영상에 맞춰집니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Refresh Rate",
+      "source_display_name": "Refresh Rate",
+      "source_description": "Sensor refresh rate in Hz. The thermal camera only renders this often.",
+      "translation_display_name": "갱신 주사율",
+      "translation_description": "열상 센서의 갱신 빈도(Hz)입니다. 열상 카메라는 지정한 빈도로만 렌더링합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Range",
+      "source_display_name": "Range",
+      "source_description": "How far the thermal camera sees, in metres.",
+      "translation_display_name": "감지 거리",
+      "translation_description": "열상 카메라의 최대 감지 거리입니다. 단위는 미터입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Distance Fade",
+      "source_display_name": "Distance Fade",
+      "source_description": "Heat fades with distance, as in the game's thermal (the T-7 uses 0.03). 0 disables.",
+      "translation_display_name": "거리별 열 감쇠",
+      "translation_description": "게임의 열상과 같이 거리가 멀수록 열 신호가 약해집니다. T-7은 0.03을 사용하며, 0이면 비활성화됩니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Cull Layers",
+      "source_display_name": "Cull Layers",
+      "source_description": "Off by default: a real thermal sees whatever is in front of it, including your own hands.",
+      "translation_display_name": "레이어 제외 사용",
+      "translation_description": "기본값은 꺼짐입니다. 실제 열상 장비는 손을 포함해 전방에 있는 물체를 모두 관측합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Camera",
+      "key": "Exclude Layers",
+      "source_display_name": "Exclude Layers",
+      "source_description": "Comma-separated layer names to hide when Cull Layers is on. Unknown names are ignored and listed in the log.",
+      "translation_display_name": "제외할 레이어",
+      "translation_description": "레이어 이름을 쉼표로 구분하여 지정합니다. 레이어 제외가 켜졌을 때 숨기며, 알 수 없는 이름은 무시하고 로그에 남깁니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Master switch for this goggle's thermal channel.",
+      "translation_display_name": "열상 채널 사용",
+      "translation_description": "이 고글의 열상 채널을 켜거나 끄는 주 설정입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Zone Count",
+      "source_display_name": "Zone Count",
+      "source_description": "How many thermal circles to draw. 1 for a single clip-on module, 2 for a dual-tube set, 4 for a panoramic.",
+      "translation_display_name": "열상 영역 수",
+      "translation_description": "표시할 열상 원의 개수입니다. 1은 단안 부착형, 2는 쌍안형, 4는 파노라마형에 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Zone Shape",
+      "source_display_name": "Zone Shape",
+      "source_description": "0 = circles, set by Zone Count and the Zone sections. 1 = one rectangle, set by the Rectangle settings below.",
+      "translation_display_name": "열상 영역 형태",
+      "translation_description": "0은 원형입니다. 영역 수와 각 영역 설정을 따릅니다. 1은 아래 사각형 설정에 따른 단일 직사각형입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Rectangle Follows HUD",
+      "source_display_name": "Rectangle Follows HUD",
+      "source_description": "Fit the rectangle to the HUD's Display panel, so thermal and HUD always line up. The size and offset settings are only used when this is off or the goggle has no HUD.",
+      "translation_display_name": "사각형을 HUD에 맞춤",
+      "translation_description": "사각형을 HUD 표시 패널에 맞춰 열상과 HUD를 정렬합니다. 이 옵션이 꺼져 있거나 HUD가 없는 고글에서만 크기·위치 설정을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Rectangle Width",
+      "source_display_name": "Rectangle Width",
+      "source_description": "In HUD canvas units, where the screen is 1080 tall.",
+      "translation_display_name": "사각형 너비",
+      "translation_description": "HUD 캔버스 단위의 너비입니다. 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Rectangle Height",
+      "source_display_name": "Rectangle Height",
+      "source_description": "In HUD canvas units, where the screen is 1080 tall.",
+      "translation_display_name": "사각형 높이",
+      "translation_description": "HUD 캔버스 단위의 높이입니다. 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Rectangle Offset X",
+      "source_display_name": "Rectangle Offset X",
+      "source_description": "Moves the rectangle from screen centre, in HUD canvas units.",
+      "translation_display_name": "사각형 가로 위치",
+      "translation_description": "화면 중앙을 기준으로 사각형을 가로로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Rectangle Offset Y",
+      "source_display_name": "Rectangle Offset Y",
+      "source_description": "Moves the rectangle from screen centre, in HUD canvas units.",
+      "translation_display_name": "사각형 세로 위치",
+      "translation_description": "화면 중앙을 기준으로 사각형을 세로로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Rectangle Inset",
+      "source_display_name": "Rectangle Inset",
+      "source_description": "Shrinks the rectangle on every side, in HUD canvas units. Use it to keep the thermal inside a frame drawn on the HUD.",
+      "translation_display_name": "사각형 안쪽 여백",
+      "translation_description": "사각형의 네 변을 안쪽으로 줄입니다. HUD에 그려진 테두리 안에 열상 영상을 넣을 때 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Rectangle Edge",
+      "source_display_name": "Rectangle Edge",
+      "source_description": "Edge softness of the rectangle. 0 is a hard edge.",
+      "translation_display_name": "사각형 가장자리 부드러움",
+      "translation_description": "사각형 가장자리의 부드러운 정도입니다. 0이면 가장자리가 선명합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Opacity",
+      "source_display_name": "Opacity",
+      "source_description": "How strongly the thermal replaces the night vision image, across all zones.",
+      "translation_display_name": "열상 불투명도",
+      "translation_description": "모든 영역에서 열상 영상이 야간투시 영상을 대체하는 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 1",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 2",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 3",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 4",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 1",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 2",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 3",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 4",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 1",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 2",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 3",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 4",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 1",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 2",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 3",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 4",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 1",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 2",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 3",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone 4",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Clip To Tubes",
+      "source_display_name": "Clip To Tubes",
+      "source_description": "Clip thermal to the goggle's own tube mask, so nothing spills into the black outside the tubes. Uses the same mask texture BSG cuts the night vision with, so it aligns by construction.",
+      "translation_display_name": "투시관 영역으로 제한",
+      "translation_description": "열상 영상을 고글의 투시관 마스크 안으로 제한해 관 바깥의 검은 영역에 표시되지 않도록 합니다. 게임의 야간투시 마스크 텍스처를 이용해 위치를 맞춥니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Tube Mask Scale",
+      "source_display_name": "Tube Mask Scale",
+      "source_description": "Fine adjustment if the clip does not line up with the tubes. 1 uses the game's own mask size unmodified.",
+      "translation_display_name": "투시관 마스크 배율",
+      "translation_description": "마스크와 투시관이 어긋날 때 미세 조정합니다. 1은 게임의 원래 마스크 크기입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Tube Mask Edge",
+      "source_display_name": "Tube Mask Edge",
+      "source_description": "Softens the clip edge so thermal fades into the tube rim.",
+      "translation_display_name": "투시관 마스크 가장자리",
+      "translation_description": "열상 영상이 투시관 가장자리에서 자연스럽게 사라지도록 합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Use Goggle Tube Mask",
+      "source_display_name": "Use Goggle Tube Mask",
+      "source_description": "Off: Clip To Tubes cuts with the game's thermal mask, which the baked values were tuned against. On: it cuts with this goggle's own tube mask, which needs Tube Mask Scale and Tube Mask Edge retuning.",
+      "translation_display_name": "고글 자체 투시관 마스크 사용",
+      "translation_description": "끄면 조정 기준으로 삼은 게임의 열상 마스크를 사용합니다. 켜면 고글 자체 마스크를 사용하므로 마스크 배율·가장자리를 다시 조정해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Soft Tube Mask",
+      "source_display_name": "Soft Tube Mask",
+      "source_description": "Fade the clip with the mask's own alpha, like the game draws its tubes, instead of a hard cut.",
+      "translation_display_name": "부드러운 투시관 마스크",
+      "translation_description": "딱 잘라내지 않고 마스크 자체의 알파값에 따라 열상 영상을 점진적으로 사라지게 합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Tube Mask Channel",
+      "source_display_name": "Tube Mask Channel",
+      "source_description": "Which channel of the mask texture is the tube shape. 0 = alpha, 1 = red. Try 1 if clipping removes everything.",
+      "translation_display_name": "투시관 마스크 채널",
+      "translation_description": "투시관 모양을 읽을 텍스처 채널입니다. 0은 알파, 1은 빨강입니다. 화면이 모두 잘리면 1을 시험해 보십시오.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Heat Only",
+      "source_display_name": "Heat Only",
+      "source_description": "ON: draw only hot pixels and let the night vision show through the cold ones, so the circle is an overlay rather than a cutout. OFF: the circle replaces the NVG image, cold areas included, which reads as black.",
+      "translation_display_name": "고온 부분만 표시",
+      "translation_description": "켜면 뜨거운 픽셀만 표시하고 차가운 영역에서는 야간투시 화면이 비칩니다. 끄면 차가운 영역까지 열상 영상이 대체하여 검게 보일 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Heat Only Threshold",
+      "source_display_name": "Heat Only Threshold",
+      "source_description": "How bright a thermal pixel must be to be drawn when Heat Only is on. Raise to show only the hottest objects.",
+      "translation_display_name": "고온 영역 임계값",
+      "translation_description": "고온 부분만 표시할 때 픽셀을 표시하기 위한 밝기 기준입니다. 높이면 더 뜨거운 물체만 보입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Heat Only Softness",
+      "source_display_name": "Heat Only Softness",
+      "source_description": "Edge softness of the Heat Only cutoff. Higher fades hot areas into the night vision instead of cutting sharply.",
+      "translation_display_name": "고온 영역 가장자리",
+      "translation_description": "고온 픽셀을 자르는 경계의 부드러운 정도입니다. 높이면 열 영역이 야간투시 영상에 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Placement",
+      "key": "Heat Only Background",
+      "source_display_name": "Heat Only Background",
+      "source_description": "How opaque the cold areas are in a heat-keyed mode. 0 is fully see-through. On the SkeetIR this is the opacity of the black behind Edge Detect's outlines.",
+      "translation_display_name": "고온 영역 배경 불투명도",
+      "translation_description": "고온 부분만 표시할 때 차가운 영역의 불투명도입니다. 0은 완전히 투명합니다. SkeetIR에서는 경계선 감지 모드의 검은 배경 불투명도입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Hot Color",
+      "source_display_name": "Hot Color",
+      "source_description": "Colour of hot objects.",
+      "translation_display_name": "고온 색상",
+      "translation_description": "뜨거운 물체에 표시할 색상입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Cold Color",
+      "source_display_name": "Cold Color",
+      "source_description": "Colour of cold areas. Near-black unless Heat Only is on, in which case cold is transparent and this barely matters.",
+      "translation_display_name": "저온 색상",
+      "translation_description": "차가운 영역에 표시할 색상입니다. 고온 부분만 표시할 때는 차가운 영역이 투명하므로 영향이 적습니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Auto Gain",
+      "source_display_name": "Auto Gain",
+      "source_description": "Automatic gain control, as on a real thermal imager: the scene's coldest and hottest heat are stretched to the full range, so the hottest thing in view always reads as hot and Heat Floor cuts a share of the scene's range instead of a fixed value. Off: fixed gain, heat read as-is.",
+      "translation_display_name": "자동 이득",
+      "translation_description": "실제 열상 장비처럼 가장 낮고 높은 열을 전체 표시 범위에 맞춰 자동 보정합니다. 켜면 열 하한은 고정값이 아닌 장면의 열 범위를 기준으로 작동합니다. 끄면 원래 열값에 고정 이득을 적용합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Heat Floor",
+      "source_display_name": "Heat Floor",
+      "source_description": "Cold cutoff. Raise to reject cool objects. With Auto Gain on, it is the share of the scene's heat range to drop (0.3 = the coolest 30%).",
+      "translation_display_name": "열 하한",
+      "translation_description": "차가운 부분을 잘라내는 기준입니다. 높이면 저온 물체가 제외됩니다. 자동 이득을 켜면 장면 열 범위에서 제외할 비율을 뜻합니다(0.3은 가장 차가운 30%).",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Heat Gain",
+      "source_display_name": "Heat Gain",
+      "source_description": "Overall heat strength multiplier.",
+      "translation_display_name": "열 이득",
+      "translation_description": "전체 열 신호의 강도 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Heat Power",
+      "source_display_name": "Heat Power",
+      "source_description": "Contrast curve. Below 1 brightens mid heat.",
+      "translation_display_name": "열 대비 곡선",
+      "translation_description": "열 신호의 대비 곡선입니다. 1보다 낮으면 중간 정도의 열이 밝아집니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Trace Threshold",
+      "source_display_name": "Trace Threshold",
+      "source_description": "How hot something must be to show in Trace/Outline modes.",
+      "translation_display_name": "열 흔적 임계값",
+      "translation_description": "열 흔적·윤곽선 모드에서 물체가 나타나기 위한 열 기준입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Trace Softness",
+      "source_display_name": "Trace Softness",
+      "source_description": "Threshold band softness.",
+      "translation_display_name": "열 흔적 경계 부드러움",
+      "translation_description": "임계값 경계가 부드럽게 전환되는 정도입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Trace Brightness",
+      "source_display_name": "Trace Brightness",
+      "source_description": "Brightness of the thermal colour.",
+      "translation_display_name": "열 흔적 밝기",
+      "translation_description": "열상 색상의 밝기입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Outline Intensity",
+      "source_display_name": "Outline Intensity",
+      "source_description": "Sobel edge strength in Outline mode.",
+      "translation_display_name": "윤곽선 강도",
+      "translation_description": "윤곽선 모드에서 소벨 가장자리 검출 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Zone Image",
+      "key": "Outline Width",
+      "source_display_name": "Outline Width",
+      "source_description": "Edge sampling thickness.",
+      "translation_display_name": "윤곽선 두께",
+      "translation_description": "가장자리 검출 시 샘플링하는 두께입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Noise",
+      "source_display_name": "Noise",
+      "source_description": "Sensor noise, using the game's own thermal noise rather than a reimplementation. Uncooled microbolometers are noisier than cooled ones, so a cheap clip-on wants this and a dedicated sight may not.",
+      "translation_display_name": "센서 노이즈",
+      "translation_description": "열상 센서 노이즈를 게임의 기존 열상 효과로 재현합니다. 비냉각식 마이크로볼로미터는 냉각식보다 노이즈가 커 저가형 부착식 장비에 적합할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Noise Intensity",
+      "source_display_name": "Noise Intensity",
+      "source_description": "Strength of the sensor noise while Noise is on. The game's T-7 uses 0.07.",
+      "translation_display_name": "노이즈 강도",
+      "translation_description": "센서 노이즈 사용 시 노이즈의 강도입니다. 게임의 T-7은 0.07을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Low Refresh Rate",
+      "source_display_name": "Low Refresh Rate",
+      "source_description": "Emulate a slow sensor refresh, so the thermal image updates in steps rather than every frame. This is the single most recognisable thermal artefact — export-restricted civilian units in particular run far below display framerate.",
+      "translation_display_name": "낮은 갱신 빈도",
+      "translation_description": "느린 센서의 갱신을 모사하여 프레임마다가 아니라 단계적으로 영상이 바뀌게 합니다. 특히 수출 규제로 제한된 민간용 장비는 표시 프레임보다 센서 갱신이 크게 느립니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Motion Blur",
+      "source_display_name": "Motion Blur",
+      "source_description": "Smearing as the sensor integrates across a frame. Pairs with a low refresh rate; on its own it tends to look like a post effect rather than a sensor.",
+      "translation_display_name": "모션 블러",
+      "translation_description": "센서가 한 프레임을 수집할 때 발생하는 번짐입니다. 낮은 갱신 빈도와 함께 사용하면 좋으며 단독으로 사용하면 후처리 효과처럼 보일 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Glitch",
+      "source_display_name": "Glitch",
+      "source_description": "Occasional frame corruption. Sparing use only — constant glitching reads as broken hardware rather than a working device.",
+      "translation_display_name": "화면 결함",
+      "translation_description": "간헐적인 프레임 손상을 재현합니다. 계속 켜면 정상 장비보다는 고장 난 장비처럼 보이므로 적절히 사용하십시오.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Pixelate",
+      "source_display_name": "Pixelate",
+      "source_description": "Coarsen the image to suggest a low sensor resolution. Consider lowering Zone Camera Resolution instead, which is the same idea applied at the source and costs less.",
+      "translation_display_name": "화소화",
+      "translation_description": "낮은 센서 해상도를 표현하도록 화소를 거칠게 만듭니다. 대신 열상 카메라 해상도를 낮추면 동일한 효과를 원본 단계에서 더 적은 비용으로 얻을 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Sharpen Radius",
+      "source_display_name": "Sharpen Radius",
+      "source_description": "Edge sharpening radius. Thermal imagers apply their own edge enhancement; 0 disables.",
+      "translation_display_name": "선명화 반경",
+      "translation_description": "열상 장비의 가장자리 선명화 반경입니다. 0이면 비활성화됩니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Sensor",
+      "key": "Sharpen Bias",
+      "source_display_name": "Sharpen Bias",
+      "source_description": "Strength of the edge sharpening.",
+      "translation_display_name": "선명화 강도",
+      "translation_description": "가장자리 선명화 효과의 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — HUD",
+      "key": "Offset X",
+      "source_display_name": "Offset X",
+      "source_description": "Moves the HUD sideways, in HUD canvas units (the screen is 1080 tall). Independent of the thermal zones.",
+      "translation_display_name": "HUD 가로 위치",
+      "translation_description": "열상 영역과 별개로 HUD 전체를 가로로 이동합니다. 단위는 HUD 캔버스이며 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — HUD",
+      "key": "Offset Y",
+      "source_display_name": "Offset Y",
+      "source_description": "Moves the HUD up and down, in HUD canvas units.",
+      "translation_display_name": "HUD 세로 위치",
+      "translation_description": "HUD를 위아래로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — HUD",
+      "key": "Scale",
+      "source_display_name": "Scale",
+      "source_description": "Scales the whole HUD about its centre.",
+      "translation_display_name": "HUD 배율",
+      "translation_description": "HUD 전체를 중심을 기준으로 확대하거나 축소합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Device Overlay",
+      "key": "Overlay Texture",
+      "source_display_name": "Overlay Texture",
+      "source_description": "Asset name of an RGBA texture in the bundle to draw over the whole view — bezel, reticle, tube artwork, dirt. Leave empty for none. Names that fail to load are reported once in the log.",
+      "translation_display_name": "오버레이 텍스처",
+      "translation_description": "전체 시야 위에 표시할 번들의 RGBA 텍스처 자산 이름입니다. 테두리·조준선·투시관 이미지·오염 등을 표시할 수 있습니다. 비워 두면 사용하지 않으며, 없는 이름은 로그에 한 번 기록됩니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Device Overlay",
+      "key": "Overlay Opacity",
+      "source_display_name": "Overlay Opacity",
+      "source_description": "How strongly the overlay texture is drawn.",
+      "translation_display_name": "오버레이 불투명도",
+      "translation_description": "오버레이 텍스처를 얼마나 강하게 표시할지 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "PSQ-42 — Device Overlay",
+      "key": "Overlay Tint",
+      "source_display_name": "Overlay Tint",
+      "source_description": "Multiplied into the overlay texture. Lets one shared faceplate be recoloured per goggle instead of authoring several.",
+      "translation_display_name": "오버레이 색조",
+      "translation_description": "오버레이 텍스처에 곱할 색상입니다. 텍스처 하나를 고글마다 다른 색상으로 표현할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "FOV",
+      "source_display_name": "FOV",
+      "source_description": "Field of view of the thermal camera. Narrower than the NVG view means the circle is magnified, as on the real device.",
+      "translation_display_name": "시야각",
+      "translation_description": "열상 카메라의 시야각입니다. 야간투시 시야보다 좁으면 실제 장비처럼 열상 영상 원이 확대되어 보입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Resolution",
+      "source_display_name": "Resolution",
+      "source_description": "Horizontal resolution of the thermal render. Lower is cheaper; 320 approximates a real device's sensor.",
+      "translation_display_name": "해상도",
+      "translation_description": "열상 렌더링의 가로 해상도입니다. 낮을수록 성능 부담이 적으며, 320은 실제 장비 센서의 해상도에 가깝습니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Zoom",
+      "source_display_name": "Zoom",
+      "source_description": "1 keeps the thermal aligned 1:1 with the world behind the circle. Above 1 magnifies.",
+      "translation_display_name": "확대 배율",
+      "translation_description": "1이면 열상 영상과 원래 시야가 1:1로 맞으며, 1보다 크면 확대됩니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Hold Zoom When Aiming",
+      "source_display_name": "Hold Zoom When Aiming",
+      "source_description": "On: the thermal keeps its hip-fire size when aiming down sights. Off: it zooms with the view and stays lined up with the night vision.",
+      "translation_display_name": "조준 중 확대 배율 유지",
+      "translation_description": "켜면 정조준할 때도 열상 영상의 크기가 비조준 상태와 같습니다. 끄면 시야와 함께 확대되어 야간투시 영상에 맞춰집니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Refresh Rate",
+      "source_display_name": "Refresh Rate",
+      "source_description": "Sensor refresh rate in Hz. The thermal camera only renders this often.",
+      "translation_display_name": "갱신 주사율",
+      "translation_description": "열상 센서의 갱신 빈도(Hz)입니다. 열상 카메라는 지정한 빈도로만 렌더링합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Range",
+      "source_display_name": "Range",
+      "source_description": "How far the thermal camera sees, in metres.",
+      "translation_display_name": "감지 거리",
+      "translation_description": "열상 카메라의 최대 감지 거리입니다. 단위는 미터입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Distance Fade",
+      "source_display_name": "Distance Fade",
+      "source_description": "Heat fades with distance, as in the game's thermal (the T-7 uses 0.03). 0 disables.",
+      "translation_display_name": "거리별 열 감쇠",
+      "translation_description": "게임의 열상과 같이 거리가 멀수록 열 신호가 약해집니다. T-7은 0.03을 사용하며, 0이면 비활성화됩니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Cull Layers",
+      "source_display_name": "Cull Layers",
+      "source_description": "Off by default: a real thermal sees whatever is in front of it, including your own hands.",
+      "translation_display_name": "레이어 제외 사용",
+      "translation_description": "기본값은 꺼짐입니다. 실제 열상 장비는 손을 포함해 전방에 있는 물체를 모두 관측합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Camera",
+      "key": "Exclude Layers",
+      "source_display_name": "Exclude Layers",
+      "source_description": "Comma-separated layer names to hide when Cull Layers is on. Unknown names are ignored and listed in the log.",
+      "translation_display_name": "제외할 레이어",
+      "translation_description": "레이어 이름을 쉼표로 구분하여 지정합니다. 레이어 제외가 켜졌을 때 숨기며, 알 수 없는 이름은 무시하고 로그에 남깁니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Master switch for this goggle's thermal channel.",
+      "translation_display_name": "열상 채널 사용",
+      "translation_description": "이 고글의 열상 채널을 켜거나 끄는 주 설정입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Zone Count",
+      "source_display_name": "Zone Count",
+      "source_description": "How many thermal circles to draw. 1 for a single clip-on module, 2 for a dual-tube set, 4 for a panoramic.",
+      "translation_display_name": "열상 영역 수",
+      "translation_description": "표시할 열상 원의 개수입니다. 1은 단안 부착형, 2는 쌍안형, 4는 파노라마형에 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Zone Shape",
+      "source_display_name": "Zone Shape",
+      "source_description": "0 = circles, set by Zone Count and the Zone sections. 1 = one rectangle, set by the Rectangle settings below.",
+      "translation_display_name": "열상 영역 형태",
+      "translation_description": "0은 원형입니다. 영역 수와 각 영역 설정을 따릅니다. 1은 아래 사각형 설정에 따른 단일 직사각형입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Rectangle Follows HUD",
+      "source_display_name": "Rectangle Follows HUD",
+      "source_description": "Fit the rectangle to the HUD's Display panel, so thermal and HUD always line up. The size and offset settings are only used when this is off or the goggle has no HUD.",
+      "translation_display_name": "사각형을 HUD에 맞춤",
+      "translation_description": "사각형을 HUD 표시 패널에 맞춰 열상과 HUD를 정렬합니다. 이 옵션이 꺼져 있거나 HUD가 없는 고글에서만 크기·위치 설정을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Rectangle Width",
+      "source_display_name": "Rectangle Width",
+      "source_description": "In HUD canvas units, where the screen is 1080 tall.",
+      "translation_display_name": "사각형 너비",
+      "translation_description": "HUD 캔버스 단위의 너비입니다. 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Rectangle Height",
+      "source_display_name": "Rectangle Height",
+      "source_description": "In HUD canvas units, where the screen is 1080 tall.",
+      "translation_display_name": "사각형 높이",
+      "translation_description": "HUD 캔버스 단위의 높이입니다. 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Rectangle Offset X",
+      "source_display_name": "Rectangle Offset X",
+      "source_description": "Moves the rectangle from screen centre, in HUD canvas units.",
+      "translation_display_name": "사각형 가로 위치",
+      "translation_description": "화면 중앙을 기준으로 사각형을 가로로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Rectangle Offset Y",
+      "source_display_name": "Rectangle Offset Y",
+      "source_description": "Moves the rectangle from screen centre, in HUD canvas units.",
+      "translation_display_name": "사각형 세로 위치",
+      "translation_description": "화면 중앙을 기준으로 사각형을 세로로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Rectangle Inset",
+      "source_display_name": "Rectangle Inset",
+      "source_description": "Shrinks the rectangle on every side, in HUD canvas units. Use it to keep the thermal inside a frame drawn on the HUD.",
+      "translation_display_name": "사각형 안쪽 여백",
+      "translation_description": "사각형의 네 변을 안쪽으로 줄입니다. HUD에 그려진 테두리 안에 열상 영상을 넣을 때 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Rectangle Edge",
+      "source_display_name": "Rectangle Edge",
+      "source_description": "Edge softness of the rectangle. 0 is a hard edge.",
+      "translation_display_name": "사각형 가장자리 부드러움",
+      "translation_description": "사각형 가장자리의 부드러운 정도입니다. 0이면 가장자리가 선명합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Opacity",
+      "source_display_name": "Opacity",
+      "source_description": "How strongly the thermal replaces the night vision image, across all zones.",
+      "translation_display_name": "열상 불투명도",
+      "translation_description": "모든 영역에서 열상 영상이 야간투시 영상을 대체하는 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 1",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 2",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 3",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 4",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 1",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 2",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 3",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 4",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 1",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 2",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 3",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 4",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 1",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 2",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 3",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 4",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 1",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 2",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 3",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone 4",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Clip To Tubes",
+      "source_display_name": "Clip To Tubes",
+      "source_description": "Clip thermal to the goggle's own tube mask, so nothing spills into the black outside the tubes. Uses the same mask texture BSG cuts the night vision with, so it aligns by construction.",
+      "translation_display_name": "투시관 영역으로 제한",
+      "translation_description": "열상 영상을 고글의 투시관 마스크 안으로 제한해 관 바깥의 검은 영역에 표시되지 않도록 합니다. 게임의 야간투시 마스크 텍스처를 이용해 위치를 맞춥니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Tube Mask Scale",
+      "source_display_name": "Tube Mask Scale",
+      "source_description": "Fine adjustment if the clip does not line up with the tubes. 1 uses the game's own mask size unmodified.",
+      "translation_display_name": "투시관 마스크 배율",
+      "translation_description": "마스크와 투시관이 어긋날 때 미세 조정합니다. 1은 게임의 원래 마스크 크기입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Tube Mask Edge",
+      "source_display_name": "Tube Mask Edge",
+      "source_description": "Softens the clip edge so thermal fades into the tube rim.",
+      "translation_display_name": "투시관 마스크 가장자리",
+      "translation_description": "열상 영상이 투시관 가장자리에서 자연스럽게 사라지도록 합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Use Goggle Tube Mask",
+      "source_display_name": "Use Goggle Tube Mask",
+      "source_description": "Off: Clip To Tubes cuts with the game's thermal mask, which the baked values were tuned against. On: it cuts with this goggle's own tube mask, which needs Tube Mask Scale and Tube Mask Edge retuning.",
+      "translation_display_name": "고글 자체 투시관 마스크 사용",
+      "translation_description": "끄면 조정 기준으로 삼은 게임의 열상 마스크를 사용합니다. 켜면 고글 자체 마스크를 사용하므로 마스크 배율·가장자리를 다시 조정해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Soft Tube Mask",
+      "source_display_name": "Soft Tube Mask",
+      "source_description": "Fade the clip with the mask's own alpha, like the game draws its tubes, instead of a hard cut.",
+      "translation_display_name": "부드러운 투시관 마스크",
+      "translation_description": "딱 잘라내지 않고 마스크 자체의 알파값에 따라 열상 영상을 점진적으로 사라지게 합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Tube Mask Channel",
+      "source_display_name": "Tube Mask Channel",
+      "source_description": "Which channel of the mask texture is the tube shape. 0 = alpha, 1 = red. Try 1 if clipping removes everything.",
+      "translation_display_name": "투시관 마스크 채널",
+      "translation_description": "투시관 모양을 읽을 텍스처 채널입니다. 0은 알파, 1은 빨강입니다. 화면이 모두 잘리면 1을 시험해 보십시오.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Heat Only",
+      "source_display_name": "Heat Only",
+      "source_description": "ON: draw only hot pixels and let the night vision show through the cold ones, so the circle is an overlay rather than a cutout. OFF: the circle replaces the NVG image, cold areas included, which reads as black.",
+      "translation_display_name": "고온 부분만 표시",
+      "translation_description": "켜면 뜨거운 픽셀만 표시하고 차가운 영역에서는 야간투시 화면이 비칩니다. 끄면 차가운 영역까지 열상 영상이 대체하여 검게 보일 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Heat Only Threshold",
+      "source_display_name": "Heat Only Threshold",
+      "source_description": "How bright a thermal pixel must be to be drawn when Heat Only is on. Raise to show only the hottest objects.",
+      "translation_display_name": "고온 영역 임계값",
+      "translation_description": "고온 부분만 표시할 때 픽셀을 표시하기 위한 밝기 기준입니다. 높이면 더 뜨거운 물체만 보입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Heat Only Softness",
+      "source_display_name": "Heat Only Softness",
+      "source_description": "Edge softness of the Heat Only cutoff. Higher fades hot areas into the night vision instead of cutting sharply.",
+      "translation_display_name": "고온 영역 가장자리",
+      "translation_description": "고온 픽셀을 자르는 경계의 부드러운 정도입니다. 높이면 열 영역이 야간투시 영상에 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Placement",
+      "key": "Heat Only Background",
+      "source_display_name": "Heat Only Background",
+      "source_description": "How opaque the cold areas are in a heat-keyed mode. 0 is fully see-through. On the SkeetIR this is the opacity of the black behind Edge Detect's outlines.",
+      "translation_display_name": "고온 영역 배경 불투명도",
+      "translation_description": "고온 부분만 표시할 때 차가운 영역의 불투명도입니다. 0은 완전히 투명합니다. SkeetIR에서는 경계선 감지 모드의 검은 배경 불투명도입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Hot Color",
+      "source_display_name": "Hot Color",
+      "source_description": "Colour of hot objects.",
+      "translation_display_name": "고온 색상",
+      "translation_description": "뜨거운 물체에 표시할 색상입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Cold Color",
+      "source_display_name": "Cold Color",
+      "source_description": "Colour of cold areas. Near-black unless Heat Only is on, in which case cold is transparent and this barely matters.",
+      "translation_display_name": "저온 색상",
+      "translation_description": "차가운 영역에 표시할 색상입니다. 고온 부분만 표시할 때는 차가운 영역이 투명하므로 영향이 적습니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Auto Gain",
+      "source_display_name": "Auto Gain",
+      "source_description": "Automatic gain control, as on a real thermal imager: the scene's coldest and hottest heat are stretched to the full range, so the hottest thing in view always reads as hot and Heat Floor cuts a share of the scene's range instead of a fixed value. Off: fixed gain, heat read as-is.",
+      "translation_display_name": "자동 이득",
+      "translation_description": "실제 열상 장비처럼 가장 낮고 높은 열을 전체 표시 범위에 맞춰 자동 보정합니다. 켜면 열 하한은 고정값이 아닌 장면의 열 범위를 기준으로 작동합니다. 끄면 원래 열값에 고정 이득을 적용합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Heat Floor",
+      "source_display_name": "Heat Floor",
+      "source_description": "Cold cutoff. Raise to reject cool objects. With Auto Gain on, it is the share of the scene's heat range to drop (0.3 = the coolest 30%).",
+      "translation_display_name": "열 하한",
+      "translation_description": "차가운 부분을 잘라내는 기준입니다. 높이면 저온 물체가 제외됩니다. 자동 이득을 켜면 장면 열 범위에서 제외할 비율을 뜻합니다(0.3은 가장 차가운 30%).",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Heat Gain",
+      "source_display_name": "Heat Gain",
+      "source_description": "Overall heat strength multiplier.",
+      "translation_display_name": "열 이득",
+      "translation_description": "전체 열 신호의 강도 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Heat Power",
+      "source_display_name": "Heat Power",
+      "source_description": "Contrast curve. Below 1 brightens mid heat.",
+      "translation_display_name": "열 대비 곡선",
+      "translation_description": "열 신호의 대비 곡선입니다. 1보다 낮으면 중간 정도의 열이 밝아집니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Trace Threshold",
+      "source_display_name": "Trace Threshold",
+      "source_description": "How hot something must be to show in Trace/Outline modes.",
+      "translation_display_name": "열 흔적 임계값",
+      "translation_description": "열 흔적·윤곽선 모드에서 물체가 나타나기 위한 열 기준입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Trace Softness",
+      "source_display_name": "Trace Softness",
+      "source_description": "Threshold band softness.",
+      "translation_display_name": "열 흔적 경계 부드러움",
+      "translation_description": "임계값 경계가 부드럽게 전환되는 정도입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Trace Brightness",
+      "source_display_name": "Trace Brightness",
+      "source_description": "Brightness of the thermal colour.",
+      "translation_display_name": "열 흔적 밝기",
+      "translation_description": "열상 색상의 밝기입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Outline Intensity",
+      "source_display_name": "Outline Intensity",
+      "source_description": "Sobel edge strength in Outline mode.",
+      "translation_display_name": "윤곽선 강도",
+      "translation_description": "윤곽선 모드에서 소벨 가장자리 검출 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Zone Image",
+      "key": "Outline Width",
+      "source_display_name": "Outline Width",
+      "source_description": "Edge sampling thickness.",
+      "translation_display_name": "윤곽선 두께",
+      "translation_description": "가장자리 검출 시 샘플링하는 두께입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Noise",
+      "source_display_name": "Noise",
+      "source_description": "Sensor noise, using the game's own thermal noise rather than a reimplementation. Uncooled microbolometers are noisier than cooled ones, so a cheap clip-on wants this and a dedicated sight may not.",
+      "translation_display_name": "센서 노이즈",
+      "translation_description": "열상 센서 노이즈를 게임의 기존 열상 효과로 재현합니다. 비냉각식 마이크로볼로미터는 냉각식보다 노이즈가 커 저가형 부착식 장비에 적합할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Noise Intensity",
+      "source_display_name": "Noise Intensity",
+      "source_description": "Strength of the sensor noise while Noise is on. The game's T-7 uses 0.07.",
+      "translation_display_name": "노이즈 강도",
+      "translation_description": "센서 노이즈 사용 시 노이즈의 강도입니다. 게임의 T-7은 0.07을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Low Refresh Rate",
+      "source_display_name": "Low Refresh Rate",
+      "source_description": "Emulate a slow sensor refresh, so the thermal image updates in steps rather than every frame. This is the single most recognisable thermal artefact — export-restricted civilian units in particular run far below display framerate.",
+      "translation_display_name": "낮은 갱신 빈도",
+      "translation_description": "느린 센서의 갱신을 모사하여 프레임마다가 아니라 단계적으로 영상이 바뀌게 합니다. 특히 수출 규제로 제한된 민간용 장비는 표시 프레임보다 센서 갱신이 크게 느립니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Motion Blur",
+      "source_display_name": "Motion Blur",
+      "source_description": "Smearing as the sensor integrates across a frame. Pairs with a low refresh rate; on its own it tends to look like a post effect rather than a sensor.",
+      "translation_display_name": "모션 블러",
+      "translation_description": "센서가 한 프레임을 수집할 때 발생하는 번짐입니다. 낮은 갱신 빈도와 함께 사용하면 좋으며 단독으로 사용하면 후처리 효과처럼 보일 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Glitch",
+      "source_display_name": "Glitch",
+      "source_description": "Occasional frame corruption. Sparing use only — constant glitching reads as broken hardware rather than a working device.",
+      "translation_display_name": "화면 결함",
+      "translation_description": "간헐적인 프레임 손상을 재현합니다. 계속 켜면 정상 장비보다는 고장 난 장비처럼 보이므로 적절히 사용하십시오.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Pixelate",
+      "source_display_name": "Pixelate",
+      "source_description": "Coarsen the image to suggest a low sensor resolution. Consider lowering Zone Camera Resolution instead, which is the same idea applied at the source and costs less.",
+      "translation_display_name": "화소화",
+      "translation_description": "낮은 센서 해상도를 표현하도록 화소를 거칠게 만듭니다. 대신 열상 카메라 해상도를 낮추면 동일한 효과를 원본 단계에서 더 적은 비용으로 얻을 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Sharpen Radius",
+      "source_display_name": "Sharpen Radius",
+      "source_description": "Edge sharpening radius. Thermal imagers apply their own edge enhancement; 0 disables.",
+      "translation_display_name": "선명화 반경",
+      "translation_description": "열상 장비의 가장자리 선명화 반경입니다. 0이면 비활성화됩니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Sensor",
+      "key": "Sharpen Bias",
+      "source_display_name": "Sharpen Bias",
+      "source_description": "Strength of the edge sharpening.",
+      "translation_display_name": "선명화 강도",
+      "translation_description": "가장자리 선명화 효과의 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — HUD",
+      "key": "Offset X",
+      "source_display_name": "Offset X",
+      "source_description": "Moves the HUD sideways, in HUD canvas units (the screen is 1080 tall). Independent of the thermal zones.",
+      "translation_display_name": "HUD 가로 위치",
+      "translation_description": "열상 영역과 별개로 HUD 전체를 가로로 이동합니다. 단위는 HUD 캔버스이며 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — HUD",
+      "key": "Offset Y",
+      "source_display_name": "Offset Y",
+      "source_description": "Moves the HUD up and down, in HUD canvas units.",
+      "translation_display_name": "HUD 세로 위치",
+      "translation_description": "HUD를 위아래로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — HUD",
+      "key": "Scale",
+      "source_display_name": "Scale",
+      "source_description": "Scales the whole HUD about its centre.",
+      "translation_display_name": "HUD 배율",
+      "translation_description": "HUD 전체를 중심을 기준으로 확대하거나 축소합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Device Overlay",
+      "key": "Overlay Texture",
+      "source_display_name": "Overlay Texture",
+      "source_description": "Asset name of an RGBA texture in the bundle to draw over the whole view — bezel, reticle, tube artwork, dirt. Leave empty for none. Names that fail to load are reported once in the log.",
+      "translation_display_name": "오버레이 텍스처",
+      "translation_description": "전체 시야 위에 표시할 번들의 RGBA 텍스처 자산 이름입니다. 테두리·조준선·투시관 이미지·오염 등을 표시할 수 있습니다. 비워 두면 사용하지 않으며, 없는 이름은 로그에 한 번 기록됩니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Device Overlay",
+      "key": "Overlay Opacity",
+      "source_display_name": "Overlay Opacity",
+      "source_description": "How strongly the overlay texture is drawn.",
+      "translation_display_name": "오버레이 불투명도",
+      "translation_description": "오버레이 텍스처를 얼마나 강하게 표시할지 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "F-PANO Fused — Device Overlay",
+      "key": "Overlay Tint",
+      "source_display_name": "Overlay Tint",
+      "source_description": "Multiplied into the overlay texture. Lets one shared faceplate be recoloured per goggle instead of authoring several.",
+      "translation_display_name": "오버레이 색조",
+      "translation_description": "오버레이 텍스처에 곱할 색상입니다. 텍스처 하나를 고글마다 다른 색상으로 표현할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "FOV",
+      "source_display_name": "FOV",
+      "source_description": "Field of view of the thermal camera. Narrower than the NVG view means the circle is magnified, as on the real device.",
+      "translation_display_name": "시야각",
+      "translation_description": "열상 카메라의 시야각입니다. 야간투시 시야보다 좁으면 실제 장비처럼 열상 영상 원이 확대되어 보입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Resolution",
+      "source_display_name": "Resolution",
+      "source_description": "Horizontal resolution of the thermal render. Lower is cheaper; 320 approximates a real device's sensor.",
+      "translation_display_name": "해상도",
+      "translation_description": "열상 렌더링의 가로 해상도입니다. 낮을수록 성능 부담이 적으며, 320은 실제 장비 센서의 해상도에 가깝습니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Zoom",
+      "source_display_name": "Zoom",
+      "source_description": "1 keeps the thermal aligned 1:1 with the world behind the circle. Above 1 magnifies.",
+      "translation_display_name": "확대 배율",
+      "translation_description": "1이면 열상 영상과 원래 시야가 1:1로 맞으며, 1보다 크면 확대됩니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Hold Zoom When Aiming",
+      "source_display_name": "Hold Zoom When Aiming",
+      "source_description": "On: the thermal keeps its hip-fire size when aiming down sights. Off: it zooms with the view and stays lined up with the night vision.",
+      "translation_display_name": "조준 중 확대 배율 유지",
+      "translation_description": "켜면 정조준할 때도 열상 영상의 크기가 비조준 상태와 같습니다. 끄면 시야와 함께 확대되어 야간투시 영상에 맞춰집니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Refresh Rate",
+      "source_display_name": "Refresh Rate",
+      "source_description": "Sensor refresh rate in Hz. The thermal camera only renders this often.",
+      "translation_display_name": "갱신 주사율",
+      "translation_description": "열상 센서의 갱신 빈도(Hz)입니다. 열상 카메라는 지정한 빈도로만 렌더링합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Range",
+      "source_display_name": "Range",
+      "source_description": "How far the thermal camera sees, in metres.",
+      "translation_display_name": "감지 거리",
+      "translation_description": "열상 카메라의 최대 감지 거리입니다. 단위는 미터입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Distance Fade",
+      "source_display_name": "Distance Fade",
+      "source_description": "Heat fades with distance, as in the game's thermal (the T-7 uses 0.03). 0 disables.",
+      "translation_display_name": "거리별 열 감쇠",
+      "translation_description": "게임의 열상과 같이 거리가 멀수록 열 신호가 약해집니다. T-7은 0.03을 사용하며, 0이면 비활성화됩니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Cull Layers",
+      "source_display_name": "Cull Layers",
+      "source_description": "Off by default: a real thermal sees whatever is in front of it, including your own hands.",
+      "translation_display_name": "레이어 제외 사용",
+      "translation_description": "기본값은 꺼짐입니다. 실제 열상 장비는 손을 포함해 전방에 있는 물체를 모두 관측합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Camera",
+      "key": "Exclude Layers",
+      "source_display_name": "Exclude Layers",
+      "source_description": "Comma-separated layer names to hide when Cull Layers is on. Unknown names are ignored and listed in the log.",
+      "translation_display_name": "제외할 레이어",
+      "translation_description": "레이어 이름을 쉼표로 구분하여 지정합니다. 레이어 제외가 켜졌을 때 숨기며, 알 수 없는 이름은 무시하고 로그에 남깁니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Master switch for this goggle's thermal channel.",
+      "translation_display_name": "열상 채널 사용",
+      "translation_description": "이 고글의 열상 채널을 켜거나 끄는 주 설정입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Zone Count",
+      "source_display_name": "Zone Count",
+      "source_description": "How many thermal circles to draw. 1 for a single clip-on module, 2 for a dual-tube set, 4 for a panoramic.",
+      "translation_display_name": "열상 영역 수",
+      "translation_description": "표시할 열상 원의 개수입니다. 1은 단안 부착형, 2는 쌍안형, 4는 파노라마형에 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Zone Shape",
+      "source_display_name": "Zone Shape",
+      "source_description": "0 = circles, set by Zone Count and the Zone sections. 1 = one rectangle, set by the Rectangle settings below.",
+      "translation_display_name": "열상 영역 형태",
+      "translation_description": "0은 원형입니다. 영역 수와 각 영역 설정을 따릅니다. 1은 아래 사각형 설정에 따른 단일 직사각형입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Rectangle Follows HUD",
+      "source_display_name": "Rectangle Follows HUD",
+      "source_description": "Fit the rectangle to the HUD's Display panel, so thermal and HUD always line up. The size and offset settings are only used when this is off or the goggle has no HUD.",
+      "translation_display_name": "사각형을 HUD에 맞춤",
+      "translation_description": "사각형을 HUD 표시 패널에 맞춰 열상과 HUD를 정렬합니다. 이 옵션이 꺼져 있거나 HUD가 없는 고글에서만 크기·위치 설정을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Rectangle Width",
+      "source_display_name": "Rectangle Width",
+      "source_description": "In HUD canvas units, where the screen is 1080 tall.",
+      "translation_display_name": "사각형 너비",
+      "translation_description": "HUD 캔버스 단위의 너비입니다. 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Rectangle Height",
+      "source_display_name": "Rectangle Height",
+      "source_description": "In HUD canvas units, where the screen is 1080 tall.",
+      "translation_display_name": "사각형 높이",
+      "translation_description": "HUD 캔버스 단위의 높이입니다. 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Rectangle Offset X",
+      "source_display_name": "Rectangle Offset X",
+      "source_description": "Moves the rectangle from screen centre, in HUD canvas units.",
+      "translation_display_name": "사각형 가로 위치",
+      "translation_description": "화면 중앙을 기준으로 사각형을 가로로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Rectangle Offset Y",
+      "source_display_name": "Rectangle Offset Y",
+      "source_description": "Moves the rectangle from screen centre, in HUD canvas units.",
+      "translation_display_name": "사각형 세로 위치",
+      "translation_description": "화면 중앙을 기준으로 사각형을 세로로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Rectangle Inset",
+      "source_display_name": "Rectangle Inset",
+      "source_description": "Shrinks the rectangle on every side, in HUD canvas units. Use it to keep the thermal inside a frame drawn on the HUD.",
+      "translation_display_name": "사각형 안쪽 여백",
+      "translation_description": "사각형의 네 변을 안쪽으로 줄입니다. HUD에 그려진 테두리 안에 열상 영상을 넣을 때 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Rectangle Edge",
+      "source_display_name": "Rectangle Edge",
+      "source_description": "Edge softness of the rectangle. 0 is a hard edge.",
+      "translation_display_name": "사각형 가장자리 부드러움",
+      "translation_description": "사각형 가장자리의 부드러운 정도입니다. 0이면 가장자리가 선명합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Opacity",
+      "source_display_name": "Opacity",
+      "source_description": "How strongly the thermal replaces the night vision image, across all zones.",
+      "translation_display_name": "열상 불투명도",
+      "translation_description": "모든 영역에서 열상 영상이 야간투시 영상을 대체하는 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 1",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 2",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 3",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 4",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Draw thermal in this zone. A dual-tube goggle with thermal in one eye only leaves the other zone off.",
+      "translation_display_name": "영역 사용",
+      "translation_description": "이 영역에 열상 영상을 표시합니다. 한쪽 눈에만 열상이 있는 쌍안형 장비는 나머지 영역을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 1",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 2",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 3",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 4",
+      "key": "Center X",
+      "source_display_name": "Center X",
+      "source_description": "Horizontal centre, in screen fractions.",
+      "translation_display_name": "가로 중심",
+      "translation_description": "화면 너비를 0~1 비율로 나타낸 가로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 1",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 2",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 3",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 4",
+      "key": "Center Y",
+      "source_display_name": "Center Y",
+      "source_description": "Vertical centre, in screen fractions.",
+      "translation_display_name": "세로 중심",
+      "translation_description": "화면 높이를 0~1 비율로 나타낸 세로 중심 위치입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 1",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 2",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 3",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 4",
+      "key": "Radius",
+      "source_display_name": "Radius",
+      "source_description": "Radius of this circle.",
+      "translation_display_name": "반지름",
+      "translation_description": "원형 열상 영역의 반지름입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 1",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 2",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 3",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone 4",
+      "key": "Edge",
+      "source_display_name": "Edge",
+      "source_description": "Edge softness. Raise on adjacent tubes so their thermal blends where they meet rather than butting hard.",
+      "translation_display_name": "가장자리 부드러움",
+      "translation_description": "가장자리의 부드러운 정도입니다. 인접한 원의 값을 높이면 열상 영상이 경계에서 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Clip To Tubes",
+      "source_display_name": "Clip To Tubes",
+      "source_description": "Clip thermal to the goggle's own tube mask, so nothing spills into the black outside the tubes. Uses the same mask texture BSG cuts the night vision with, so it aligns by construction.",
+      "translation_display_name": "투시관 영역으로 제한",
+      "translation_description": "열상 영상을 고글의 투시관 마스크 안으로 제한해 관 바깥의 검은 영역에 표시되지 않도록 합니다. 게임의 야간투시 마스크 텍스처를 이용해 위치를 맞춥니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Tube Mask Scale",
+      "source_display_name": "Tube Mask Scale",
+      "source_description": "Fine adjustment if the clip does not line up with the tubes. 1 uses the game's own mask size unmodified.",
+      "translation_display_name": "투시관 마스크 배율",
+      "translation_description": "마스크와 투시관이 어긋날 때 미세 조정합니다. 1은 게임의 원래 마스크 크기입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Tube Mask Edge",
+      "source_display_name": "Tube Mask Edge",
+      "source_description": "Softens the clip edge so thermal fades into the tube rim.",
+      "translation_display_name": "투시관 마스크 가장자리",
+      "translation_description": "열상 영상이 투시관 가장자리에서 자연스럽게 사라지도록 합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Use Goggle Tube Mask",
+      "source_display_name": "Use Goggle Tube Mask",
+      "source_description": "Off: Clip To Tubes cuts with the game's thermal mask, which the baked values were tuned against. On: it cuts with this goggle's own tube mask, which needs Tube Mask Scale and Tube Mask Edge retuning.",
+      "translation_display_name": "고글 자체 투시관 마스크 사용",
+      "translation_description": "끄면 조정 기준으로 삼은 게임의 열상 마스크를 사용합니다. 켜면 고글 자체 마스크를 사용하므로 마스크 배율·가장자리를 다시 조정해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Soft Tube Mask",
+      "source_display_name": "Soft Tube Mask",
+      "source_description": "Fade the clip with the mask's own alpha, like the game draws its tubes, instead of a hard cut.",
+      "translation_display_name": "부드러운 투시관 마스크",
+      "translation_description": "딱 잘라내지 않고 마스크 자체의 알파값에 따라 열상 영상을 점진적으로 사라지게 합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Tube Mask Channel",
+      "source_display_name": "Tube Mask Channel",
+      "source_description": "Which channel of the mask texture is the tube shape. 0 = alpha, 1 = red. Try 1 if clipping removes everything.",
+      "translation_display_name": "투시관 마스크 채널",
+      "translation_description": "투시관 모양을 읽을 텍스처 채널입니다. 0은 알파, 1은 빨강입니다. 화면이 모두 잘리면 1을 시험해 보십시오.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Heat Only",
+      "source_display_name": "Heat Only",
+      "source_description": "ON: draw only hot pixels and let the night vision show through the cold ones, so the circle is an overlay rather than a cutout. OFF: the circle replaces the NVG image, cold areas included, which reads as black.",
+      "translation_display_name": "고온 부분만 표시",
+      "translation_description": "켜면 뜨거운 픽셀만 표시하고 차가운 영역에서는 야간투시 화면이 비칩니다. 끄면 차가운 영역까지 열상 영상이 대체하여 검게 보일 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Heat Only Threshold",
+      "source_display_name": "Heat Only Threshold",
+      "source_description": "How bright a thermal pixel must be to be drawn when Heat Only is on. Raise to show only the hottest objects.",
+      "translation_display_name": "고온 영역 임계값",
+      "translation_description": "고온 부분만 표시할 때 픽셀을 표시하기 위한 밝기 기준입니다. 높이면 더 뜨거운 물체만 보입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Heat Only Softness",
+      "source_display_name": "Heat Only Softness",
+      "source_description": "Edge softness of the Heat Only cutoff. Higher fades hot areas into the night vision instead of cutting sharply.",
+      "translation_display_name": "고온 영역 가장자리",
+      "translation_description": "고온 픽셀을 자르는 경계의 부드러운 정도입니다. 높이면 열 영역이 야간투시 영상에 자연스럽게 섞입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Placement",
+      "key": "Heat Only Background",
+      "source_display_name": "Heat Only Background",
+      "source_description": "How opaque the cold areas are in a heat-keyed mode. 0 is fully see-through. On the SkeetIR this is the opacity of the black behind Edge Detect's outlines.",
+      "translation_display_name": "고온 영역 배경 불투명도",
+      "translation_description": "고온 부분만 표시할 때 차가운 영역의 불투명도입니다. 0은 완전히 투명합니다. SkeetIR에서는 경계선 감지 모드의 검은 배경 불투명도입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Hot Color",
+      "source_display_name": "Hot Color",
+      "source_description": "Colour of hot objects.",
+      "translation_display_name": "고온 색상",
+      "translation_description": "뜨거운 물체에 표시할 색상입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Cold Color",
+      "source_display_name": "Cold Color",
+      "source_description": "Colour of cold areas. Near-black unless Heat Only is on, in which case cold is transparent and this barely matters.",
+      "translation_display_name": "저온 색상",
+      "translation_description": "차가운 영역에 표시할 색상입니다. 고온 부분만 표시할 때는 차가운 영역이 투명하므로 영향이 적습니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Auto Gain",
+      "source_display_name": "Auto Gain",
+      "source_description": "Automatic gain control, as on a real thermal imager: the scene's coldest and hottest heat are stretched to the full range, so the hottest thing in view always reads as hot and Heat Floor cuts a share of the scene's range instead of a fixed value. Off: fixed gain, heat read as-is.",
+      "translation_display_name": "자동 이득",
+      "translation_description": "실제 열상 장비처럼 가장 낮고 높은 열을 전체 표시 범위에 맞춰 자동 보정합니다. 켜면 열 하한은 고정값이 아닌 장면의 열 범위를 기준으로 작동합니다. 끄면 원래 열값에 고정 이득을 적용합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Heat Floor",
+      "source_display_name": "Heat Floor",
+      "source_description": "Cold cutoff. Raise to reject cool objects. With Auto Gain on, it is the share of the scene's heat range to drop (0.3 = the coolest 30%).",
+      "translation_display_name": "열 하한",
+      "translation_description": "차가운 부분을 잘라내는 기준입니다. 높이면 저온 물체가 제외됩니다. 자동 이득을 켜면 장면 열 범위에서 제외할 비율을 뜻합니다(0.3은 가장 차가운 30%).",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Heat Gain",
+      "source_display_name": "Heat Gain",
+      "source_description": "Overall heat strength multiplier.",
+      "translation_display_name": "열 이득",
+      "translation_description": "전체 열 신호의 강도 배율입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Heat Power",
+      "source_display_name": "Heat Power",
+      "source_description": "Contrast curve. Below 1 brightens mid heat.",
+      "translation_display_name": "열 대비 곡선",
+      "translation_description": "열 신호의 대비 곡선입니다. 1보다 낮으면 중간 정도의 열이 밝아집니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Trace Threshold",
+      "source_display_name": "Trace Threshold",
+      "source_description": "How hot something must be to show in Trace/Outline modes.",
+      "translation_display_name": "열 흔적 임계값",
+      "translation_description": "열 흔적·윤곽선 모드에서 물체가 나타나기 위한 열 기준입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Trace Softness",
+      "source_display_name": "Trace Softness",
+      "source_description": "Threshold band softness.",
+      "translation_display_name": "열 흔적 경계 부드러움",
+      "translation_description": "임계값 경계가 부드럽게 전환되는 정도입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Trace Brightness",
+      "source_display_name": "Trace Brightness",
+      "source_description": "Brightness of the thermal colour.",
+      "translation_display_name": "열 흔적 밝기",
+      "translation_description": "열상 색상의 밝기입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Outline Intensity",
+      "source_display_name": "Outline Intensity",
+      "source_description": "Sobel edge strength in Outline mode.",
+      "translation_display_name": "윤곽선 강도",
+      "translation_description": "윤곽선 모드에서 소벨 가장자리 검출 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Zone Image",
+      "key": "Outline Width",
+      "source_display_name": "Outline Width",
+      "source_description": "Edge sampling thickness.",
+      "translation_display_name": "윤곽선 두께",
+      "translation_description": "가장자리 검출 시 샘플링하는 두께입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Noise",
+      "source_display_name": "Noise",
+      "source_description": "Sensor noise, using the game's own thermal noise rather than a reimplementation. Uncooled microbolometers are noisier than cooled ones, so a cheap clip-on wants this and a dedicated sight may not.",
+      "translation_display_name": "센서 노이즈",
+      "translation_description": "열상 센서 노이즈를 게임의 기존 열상 효과로 재현합니다. 비냉각식 마이크로볼로미터는 냉각식보다 노이즈가 커 저가형 부착식 장비에 적합할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Noise Intensity",
+      "source_display_name": "Noise Intensity",
+      "source_description": "Strength of the sensor noise while Noise is on. The game's T-7 uses 0.07.",
+      "translation_display_name": "노이즈 강도",
+      "translation_description": "센서 노이즈 사용 시 노이즈의 강도입니다. 게임의 T-7은 0.07을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Low Refresh Rate",
+      "source_display_name": "Low Refresh Rate",
+      "source_description": "Emulate a slow sensor refresh, so the thermal image updates in steps rather than every frame. This is the single most recognisable thermal artefact — export-restricted civilian units in particular run far below display framerate.",
+      "translation_display_name": "낮은 갱신 빈도",
+      "translation_description": "느린 센서의 갱신을 모사하여 프레임마다가 아니라 단계적으로 영상이 바뀌게 합니다. 특히 수출 규제로 제한된 민간용 장비는 표시 프레임보다 센서 갱신이 크게 느립니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Motion Blur",
+      "source_display_name": "Motion Blur",
+      "source_description": "Smearing as the sensor integrates across a frame. Pairs with a low refresh rate; on its own it tends to look like a post effect rather than a sensor.",
+      "translation_display_name": "모션 블러",
+      "translation_description": "센서가 한 프레임을 수집할 때 발생하는 번짐입니다. 낮은 갱신 빈도와 함께 사용하면 좋으며 단독으로 사용하면 후처리 효과처럼 보일 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Glitch",
+      "source_display_name": "Glitch",
+      "source_description": "Occasional frame corruption. Sparing use only — constant glitching reads as broken hardware rather than a working device.",
+      "translation_display_name": "화면 결함",
+      "translation_description": "간헐적인 프레임 손상을 재현합니다. 계속 켜면 정상 장비보다는 고장 난 장비처럼 보이므로 적절히 사용하십시오.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Pixelate",
+      "source_display_name": "Pixelate",
+      "source_description": "Coarsen the image to suggest a low sensor resolution. Consider lowering Zone Camera Resolution instead, which is the same idea applied at the source and costs less.",
+      "translation_display_name": "화소화",
+      "translation_description": "낮은 센서 해상도를 표현하도록 화소를 거칠게 만듭니다. 대신 열상 카메라 해상도를 낮추면 동일한 효과를 원본 단계에서 더 적은 비용으로 얻을 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Sharpen Radius",
+      "source_display_name": "Sharpen Radius",
+      "source_description": "Edge sharpening radius. Thermal imagers apply their own edge enhancement; 0 disables.",
+      "translation_display_name": "선명화 반경",
+      "translation_description": "열상 장비의 가장자리 선명화 반경입니다. 0이면 비활성화됩니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Sensor",
+      "key": "Sharpen Bias",
+      "source_display_name": "Sharpen Bias",
+      "source_description": "Strength of the edge sharpening.",
+      "translation_display_name": "선명화 강도",
+      "translation_description": "가장자리 선명화 효과의 강도입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — HUD",
+      "key": "Offset X",
+      "source_display_name": "Offset X",
+      "source_description": "Moves the HUD sideways, in HUD canvas units (the screen is 1080 tall). Independent of the thermal zones.",
+      "translation_display_name": "HUD 가로 위치",
+      "translation_description": "열상 영역과 별개로 HUD 전체를 가로로 이동합니다. 단위는 HUD 캔버스이며 화면 높이 1080을 기준으로 합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — HUD",
+      "key": "Offset Y",
+      "source_display_name": "Offset Y",
+      "source_description": "Moves the HUD up and down, in HUD canvas units.",
+      "translation_display_name": "HUD 세로 위치",
+      "translation_description": "HUD를 위아래로 이동합니다. 단위는 HUD 캔버스입니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — HUD",
+      "key": "Scale",
+      "source_display_name": "Scale",
+      "source_description": "Scales the whole HUD about its centre.",
+      "translation_display_name": "HUD 배율",
+      "translation_description": "HUD 전체를 중심을 기준으로 확대하거나 축소합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Device Overlay",
+      "key": "Overlay Texture",
+      "source_display_name": "Overlay Texture",
+      "source_description": "Asset name of an RGBA texture in the bundle to draw over the whole view — bezel, reticle, tube artwork, dirt. Leave empty for none. Names that fail to load are reported once in the log.",
+      "translation_display_name": "오버레이 텍스처",
+      "translation_description": "전체 시야 위에 표시할 번들의 RGBA 텍스처 자산 이름입니다. 테두리·조준선·투시관 이미지·오염 등을 표시할 수 있습니다. 비워 두면 사용하지 않으며, 없는 이름은 로그에 한 번 기록됩니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Device Overlay",
+      "key": "Overlay Opacity",
+      "source_display_name": "Overlay Opacity",
+      "source_description": "How strongly the overlay texture is drawn.",
+      "translation_display_name": "오버레이 불투명도",
+      "translation_description": "오버레이 텍스처를 얼마나 강하게 표시할지 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "SkeetIR / PVS-14 — Device Overlay",
+      "key": "Overlay Tint",
+      "source_display_name": "Overlay Tint",
+      "source_description": "Multiplied into the overlay texture. Lets one shared faceplate be recoloured per goggle instead of authoring several.",
+      "translation_display_name": "오버레이 색조",
+      "translation_description": "오버레이 텍스처에 곱할 색상입니다. 텍스처 하나를 고글마다 다른 색상으로 표현할 수 있습니다.",
       "values": []
     }
   ]

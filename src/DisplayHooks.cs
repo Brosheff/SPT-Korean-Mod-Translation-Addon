@@ -23,6 +23,7 @@ namespace SPT.ModKoreanAddon
                 ["com.choochoo.tradermodding"] = "ChooChoo.TraderModding",
                 ["com.janky.hollywoodfx"] = "HollywoodFX",
                 ["ekky.raidreview"] = "RaidReview",
+                ["com.cj.useFromAnywhere"] = "smallui.useitemsanywhere",
                 ["com.ozen.continuousloadammo"] = "ContinuousLoadAmmo",
                 ["com.maschine.UnloadAllMagazines"] = "UnloadAllMagazines",
                 ["com.tyfon.weaponcustomizer"] = "WeaponCustomizer",
@@ -38,8 +39,10 @@ namespace SPT.ModKoreanAddon
                 ["com.danw.questingbots"] = "QuestingBots",
                 ["com.tyfon.uifixes"] = "UIFixes",
                 ["com.manimal.icebreaker"] = "Icebreaker",
+                ["scopehandjob.spt416"] = "Scope Handjob",
                 ["com.tyfon.hideoutinprogress"] = "HideoutInProgress",
                 ["com.manimal.terminal"] = "com.manimal.terminal",
+                ["com.lovedoctor.akula"] = "com.lovedoctor.akula",
                 ["com.vinihns.makeshotgunsgreatagain"] = "source3.make_shotguns_great_again",
                 ["jrs.hideoutinteriors"] = "jrs.hideoutinteriors",
                 ["jrs.hideoutextensions"] = "jrs.hideoutextensions",
@@ -47,10 +50,16 @@ namespace SPT.ModKoreanAddon
                 ["com.kennerz.raygun"] = "com.kennerz.raygun",
                 ["com.kennerz.thundergun"] = "com.kennerz.thundergun",
                 ["jrs.k9companion"] = "jrs.k9companion",
+                ["com.mybutthasarash.smoker"] = "com.mybutthasarash.smoker",
                 ["com.minesettimi.territories"] = "com.minesettimi.territories",
                 ["com.harmonyzt.winteroutbreak"] = "com.harmonyzt.winteroutbreak",
                 ["com.nicotine.client"] = "Nicotine",
-                ["com.hawks.ronshields.client"] = "com.hawks.ronshields"
+                ["com.hawks.ronshields.client"] = "com.hawks.ronshields",
+                ["com.sankese.m1garand.client"] = "com.sankese.m1garand",
+                ["com.dark.bd.directorate"] = "com.dark.bd.directorate",
+                ["com.odt.enginefixes"] = "com.odt.enginefixes",
+                ["bastudio.thatslit"] = "bastudio.thatslit",
+                ["bastudio.thatslit.sync"] = "bastudio.thatslit.sync"
             };
 
         private static readonly Dictionary<Assembly, string> ProfileByAssembly =
@@ -128,6 +137,14 @@ namespace SPT.ModKoreanAddon
                     if (K9CompanionLangHooks.AllowsKoreanNotice() && profiles.HasRules(profile, "notifications"))
                         input = profiles.Translate(profile, "notifications", input, culture);
                 }
+                else if (string.Equals(profile, "source3.make_shotguns_great_again", StringComparison.Ordinal) &&
+                         profiles.HasRules(profile, "notifications"))
+                {
+                    // MSGA's debug malfunction notices embed enum values inside five known
+                    // message shapes. Translate only those argument slots before the
+                    // existing outer template/reason rules. Never rewrite weapon names.
+                    input = MsgaMalfunctionDisplay.TranslateNotice(input, profiles, culture);
+                }
                 else if (profile != null && profiles.HasRules(profile, "notifications"))
                     input = profiles.Translate(profile, "notifications", input, culture);
 
@@ -135,6 +152,13 @@ namespace SPT.ModKoreanAddon
                 // deliberately explicit and remain scoped by exact source strings in their JSON.
                 input = profiles.Translate("Vagabond", "server_errors", input, culture);
                 input = profiles.Translate("Croupier", "server_errors", input, culture);
+                // K9 kennel upgrade errors originate on the SPT server, so no K9
+                // BepInEx frame is present when the backend reports them. Only
+                // source-verified exact "K9 Kennel: ..." messages may match.
+                // Honor the K9 plugin's own language preference as for its notices.
+                if (K9CompanionLangHooks.AllowsKoreanNotice() &&
+                    profiles.HasRules("jrs.k9companion", "server_errors"))
+                    input = profiles.Translate("jrs.k9companion", "server_errors", input, culture);
                 __0 = input;
             }
             catch (Exception ex)

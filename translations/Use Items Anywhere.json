@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "smallui.useitemsanywhere",
   "mod_name": "Use Items Anywhere",
-  "mod_version": "2.1.5",
+  "mod_version": "2.1.6",
   "channels": {
     "small_ui": [
       {
@@ -599,6 +599,80 @@
         "source": "SECURE CONTAINER",
         "translation": "보안 컨테이너",
         "match_mode": "exact"
+      },
+      {
+        "id": "r100",
+        "source": "Tactical Vest",
+        "translation": "전술 조끼",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r101",
+        "source": "Pockets",
+        "translation": "주머니",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r102",
+        "source": "Backpack",
+        "translation": "배낭",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r103",
+        "source": "Secured Container",
+        "translation": "보안 컨테이너",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r104",
+        "source": "Arm Band",
+        "translation": "완장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r105",
+        "source": "Plugin has been disabled!",
+        "translation": "플러그인이 비활성화되었습니다!",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r106",
+        "source": "ERROR: This version of R.A.T. - Radial Access Toolkit was built for Tarkov {buildVersion}, but you are running {currentVersion}. Please download the correct plugin version.",
+        "translation": "오류: 이 버전의 R.A.T. - Radial Access Toolkit은 타르코프 {buildVersion}용으로 제작되었지만 현재 실행 중인 버전은 {currentVersion}입니다. 올바른 플러그인 버전을 다운로드하세요.",
+        "match_mode": "template"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "uia_fika_missing",
+        "source": "Use Items Anywhere: The Use Items Anywhere Fika addon is missing. Mod features are disabled for this raid.",
+        "translation": "Use Items Anywhere: Fika 연동 애드온이 없습니다. 이번 레이드에서는 모드 기능이 비활성화됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "uia_fika_timeout",
+        "source": "Use Items Anywhere: Host rules did not synchronize within 10 seconds. Install matching Use Items Anywhere core and Fika addon on the host and all clients.",
+        "translation": "Use Items Anywhere: 10초 안에 호스트 규칙을 동기화하지 못했습니다. 호스트와 모든 클라이언트에 버전이 일치하는 Use Items Anywhere 본체와 Fika 애드온을 설치하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "uia_fika_disconnected",
+        "source": "Use Items Anywhere: Connection to the host was lost. Mod features are disabled for this raid.",
+        "translation": "Use Items Anywhere: 호스트 연결이 끊어졌습니다. 이번 레이드에서는 모드 기능이 비활성화됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "uia_fika_host_config_invalid",
+        "source": "Use Items Anywhere: The host's item-access configuration is invalid: {reason}",
+        "translation": "Use Items Anywhere: 호스트의 아이템 접근 설정이 올바르지 않습니다: {reason}",
+        "match_mode": "template"
+      },
+      {
+        "id": "uia_fika_rules_rejected",
+        "source": "Use Items Anywhere: Host rules were rejected: {reason}",
+        "translation": "Use Items Anywhere: 호스트 규칙이 거부되었습니다: {reason}",
+        "match_mode": "template"
       }
     ]
   }

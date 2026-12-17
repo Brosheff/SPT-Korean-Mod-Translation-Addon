@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "jrs.hideoutinteriors",
   "plugin_name": "JRS-HideoutInteriors",
-  "mod_version": "0.1.0",
+  "mod_version": "1.2.0",
   "categories": [
     {
       "source": "General",
@@ -12,6 +12,14 @@
     {
       "source": "Decorating",
       "translation": "꾸미기"
+    },
+    {
+      "source": "Photo mode",
+      "translation": "사진 모드"
+    },
+    {
+      "source": "Sharing",
+      "translation": "공유"
     }
   ],
   "entries": [
@@ -55,9 +63,125 @@
       "section": "Decorating",
       "key": "Switch move / turn",
       "source_display_name": "Switch move / turn",
-      "source_description": "The key that switches decor mode's gizmo between moving and turning.",
-      "translation_display_name": "이동·회전 전환 키",
-      "translation_description": "꾸미기 모드의 조작 핸들을 이동 모드와 회전 모드 사이에서 전환하는 키입니다.",
+      "source_description": "The key that switches decor mode's gizmo between moving, turning and sizing.",
+      "translation_display_name": "이동·회전·크기 조절 전환 키",
+      "translation_description": "꾸미기 모드의 조작 핸들을 이동·회전·크기 조절 모드 사이에서 전환하는 키입니다.",
+      "values": []
+    },
+    {
+      "section": "Decorating",
+      "key": "Panel size",
+      "source_display_name": "Panel size",
+      "source_description": "How big decor mode's panel and its line of keys are (1 = as made).",
+      "translation_display_name": "꾸미기 패널 크기",
+      "translation_description": "꾸미기 모드의 패널과 단축키 안내 크기를 조정합니다. 1은 기본 크기입니다.",
+      "values": []
+    },
+    {
+      "section": "Decorating",
+      "key": "Snapping",
+      "source_display_name": "Snapping",
+      "source_description": "What carried things snap to: a grid, other things' edges, or both (N in decor mode goes through them; hold Alt while carrying for none).",
+      "translation_display_name": "배치 맞춤",
+      "translation_description": "물건을 운반할 때 격자 또는 다른 물건의 가장자리에 맞춥니다. N으로 방식을 전환하며, Alt를 누르면 임시로 끕니다.",
+      "values": [
+        {
+          "source": "Off",
+          "translation": "끔"
+        },
+        {
+          "source": "Grid",
+          "translation": "격자"
+        },
+        {
+          "source": "Edges",
+          "translation": "가장자리"
+        },
+        {
+          "source": "Both",
+          "translation": "둘 다"
+        }
+      ]
+    },
+    {
+      "section": "Decorating",
+      "key": "Grid size",
+      "source_display_name": "Grid size",
+      "source_description": "The snapping grid's step, in metres.",
+      "translation_display_name": "격자 간격",
+      "translation_description": "배치 맞춤 격자의 간격을 미터 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "Decorating",
+      "key": "Video volume",
+      "source_display_name": "Video volume",
+      "source_description": "How loud the videos on TV screens are.",
+      "translation_display_name": "비디오 음량",
+      "translation_description": "TV 화면에서 재생하는 비디오의 음량을 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "Decorating",
+      "key": "Screen brightness",
+      "source_display_name": "Screen brightness",
+      "source_description": "How bright TV screens and computers are (1: the picture at full strength, which the hideout's camera blows out). Each screen can be made dimmer or brighter than this from its bar (DIMMER / BRIGHTER, or [ and ] while watching).",
+      "translation_display_name": "화면 밝기",
+      "translation_description": "TV 화면과 컴퓨터의 기본 밝기를 설정합니다. 1은 원본 영상의 밝기이며, 비디오 시청 중 [ 및 ] 키 또는 밝기 버튼으로 개별 화면을 조절할 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Decorating",
+      "key": "Use key in first person",
+      "source_display_name": "Use key in first person",
+      "source_description": "Walking about the hideout: look at a poster, TV screen or computer and press this to use it (on the overview, click it).",
+      "translation_display_name": "1인칭 사용 키",
+      "translation_description": "은신처를 돌아다닐 때 포스터, TV 화면 또는 컴퓨터를 바라보고 누르면 사용합니다. 개요 화면에서는 클릭합니다.",
+      "values": []
+    },
+    {
+      "section": "Photo mode",
+      "key": "Take a picture",
+      "source_display_name": "Take a picture",
+      "source_description": "In photo mode (C in decor mode), the key that takes a picture.",
+      "translation_display_name": "사진 촬영 키",
+      "translation_description": "사진 모드(꾸미기 모드에서 C)에서 사진을 촬영할 때 사용하는 키입니다.",
+      "values": []
+    },
+    {
+      "section": "Photo mode",
+      "key": "Picture size",
+      "source_display_name": "Picture size",
+      "source_description": "How many times the screen's size a picture is (2 on a 1080p screen is a 4K picture).",
+      "translation_display_name": "사진 크기 배율",
+      "translation_description": "화면 해상도 대비 저장할 사진의 크기 배율입니다. 1080p 화면에서 2배로 설정하면 4K 이미지가 됩니다.",
+      "values": []
+    },
+    {
+      "section": "Photo mode",
+      "key": "Tour seconds per spot",
+      "source_display_name": "Tour seconds per spot",
+      "source_description": "How long the walkthrough takes to fly from one camera spot to the next.",
+      "translation_display_name": "둘러보기 지점 간 이동 시간",
+      "translation_description": "카메라가 둘러보기 지점 사이를 이동하는 데 걸리는 시간을 초 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "Sharing",
+      "key": "Show my layout in hideout raids",
+      "source_display_name": "Show my layout in hideout raids",
+      "source_description": "In a raid whose map is a copy of the hideout (another mod's), the things you moved, hid and put in are there too, without that mod having to ask for them. In co-op with Fika everyone sees the host's.",
+      "translation_display_name": "은신처 레이드에서 내 배치 표시",
+      "translation_description": "은신처를 복제한 맵에서 진행하는 레이드에도 이동·숨김·배치한 물건을 표시합니다. Fika 협동 플레이에서는 호스트의 배치가 모든 플레이어에게 표시됩니다.",
+      "values": []
+    },
+    {
+      "section": "Sharing",
+      "key": "Share layouts with co-op teammates",
+      "source_display_name": "Share layouts with co-op teammates",
+      "source_description": "With Fika: in a raid, your layout is sent to the other players and theirs to you. Each is kept in the Layouts tab as \"From <name>\", to load in your own hideout.",
+      "translation_display_name": "협동 플레이어와 배치 공유",
+      "translation_description": "Fika 레이드에서 자신의 은신처 배치를 다른 플레이어에게 전송하고 상대방의 배치도 받습니다. 받은 배치는 배치 목록에서 보관하여 자신의 은신처에 불러올 수 있습니다.",
       "values": []
     }
   ]

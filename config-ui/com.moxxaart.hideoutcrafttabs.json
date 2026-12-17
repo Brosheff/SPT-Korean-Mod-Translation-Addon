@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.moxxaart.hideoutcrafttabs",
+  "plugin_name": "Hideout Craft Tabs",
+  "mod_version": "0.4.19",
+  "categories": [
+    {
+      "source": "Hideout",
+      "translation": "은신처"
+    },
+    {
+      "source": "Recipe grid",
+      "translation": "제작 레시피 격자"
+    },
+    {
+      "source": "Performance",
+      "translation": "성능"
+    },
+    {
+      "source": "Tabs",
+      "translation": "탭"
+    },
+    {
+      "source": "Colors and backgrounds",
+      "translation": "색상 및 배경"
+    },
+    {
+      "source": "Tooltips",
+      "translation": "툴팁"
+    },
+    {
+      "source": "Compatibility",
+      "translation": "호환성"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Interface",
+      "key": "EnableRecipeGrid",
+      "source_display_name": "Use the recipe grid at crafting stations",
+      "source_description": "Shows recipes in a grid with category icons. Close and reopen the station to apply.",
+      "translation_display_name": "제작 시설에서 레시피 격자 사용",
+      "translation_description": "레시피를 종류별 아이콘이 있는 격자로 표시합니다. 적용하려면 제작 시설 화면을 닫았다가 다시 여세요."
+    },
+    {
+      "section": "Interface",
+      "key": "OpenStationMenuWithoutZoom",
+      "source_display_name": "Open stations without zooming",
+      "source_description": "Opens the station panel directly from the hideout overview. Applies the next time you select a station.",
+      "translation_display_name": "확대하지 않고 제작 시설 열기",
+      "translation_description": "은신처 전체 보기에서 제작 시설 화면을 바로 엽니다. 다음 시설 선택부터 적용됩니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "AutoFitColumns",
+      "source_display_name": "Fit columns to the window",
+      "source_description": "Uses the available width of the station window.",
+      "translation_display_name": "창 너비에 맞게 열 자동 조정",
+      "translation_description": "제작 시설 창에서 사용할 수 있는 너비에 맞춰 열을 배치합니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "ColumnCount",
+      "source_display_name": "Fixed column count",
+      "source_description": "Column count when auto-fit is off. Cells shrink to fit a narrow window.",
+      "translation_display_name": "고정 열 개수",
+      "translation_description": "열 자동 조정을 해제했을 때의 열 개수입니다. 창이 좁으면 셀 크기가 줄어듭니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "RowCount",
+      "source_display_name": "Maximum visible rows",
+      "source_description": "Grid height in rows. Scroll to see the remaining recipes.",
+      "translation_display_name": "최대 표시 행 개수",
+      "translation_description": "격자 높이를 행 단위로 설정합니다. 나머지 레시피는 스크롤하여 확인합니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "DimUnfulfilled",
+      "source_display_name": "Dim unavailable recipes",
+      "source_description": "Dims recipes that lack the required components.",
+      "translation_display_name": "제작 불가능한 레시피 어둡게 표시",
+      "translation_description": "필요한 재료가 부족한 레시피를 어둡게 표시합니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "BatchSize",
+      "source_display_name": "Recipe icons loaded per frame",
+      "source_description": "Maximum recipe cells created per frame. Only the visible rows and a small scroll buffer are created.",
+      "translation_display_name": "프레임당 불러올 레시피 아이콘 수",
+      "translation_description": "프레임마다 생성할 레시피 셀의 최대 개수입니다. 보이는 행과 스크롤 여유분만 생성합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "DynamicTabWidth",
+      "source_display_name": "Fit tabs to their names",
+      "source_description": "Uses the length of each tab name to set its width.",
+      "translation_display_name": "탭 이름에 맞춰 너비 조정",
+      "translation_description": "탭 이름의 길이에 따라 탭 너비를 설정합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "FixedTabWidth",
+      "source_display_name": "Fixed tab width",
+      "source_description": "Width in pixels when automatic tab sizing is off.",
+      "translation_display_name": "고정 탭 너비",
+      "translation_description": "탭 자동 너비 조정을 사용하지 않을 때의 너비입니다(픽셀)."
+    },
+    {
+      "section": "Appearance",
+      "key": "DefaultTabColor",
+      "source_display_name": "Default tab background",
+      "source_description": "Applies to All and custom tabs using the default color.",
+      "translation_display_name": "기본 탭 배경색",
+      "translation_description": "'전체' 탭과 기본 색상을 사용하는 사용자 탭에 적용합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "ActiveTabColor",
+      "source_display_name": "Active tab background",
+      "source_description": "Colors the active tab and adds a tint to active custom-colored tabs.",
+      "translation_display_name": "활성 탭 배경색",
+      "translation_description": "선택한 탭의 색상을 변경하고 사용자 지정 색상 탭에는 색조를 더합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "TabPalette",
+      "source_display_name": "Tab color palette",
+      "source_description": "Select any of the 20 swatches to edit it.",
+      "translation_display_name": "탭 색상 팔레트",
+      "translation_description": "색상 견본 20개 중 하나를 선택하여 편집합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "TabLabelOutlineColor",
+      "source_display_name": "Tab text outline color",
+      "source_description": "Use the opacity slider to adjust the outline's visibility.",
+      "translation_display_name": "탭 글자 외곽선 색상",
+      "translation_description": "불투명도 슬라이더로 외곽선의 가시성을 조정합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "TabLabelOutlineWidth",
+      "source_display_name": "Tab text outline width",
+      "source_description": "Measured in UI pixels. Set to 0 to hide the outline.",
+      "translation_display_name": "탭 글자 외곽선 두께",
+      "translation_description": "UI 픽셀 단위입니다. 외곽선을 숨기려면 0으로 설정합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "GridBackgroundColor",
+      "source_display_name": "Recipe grid background color",
+      "source_description": "The background behind recipe cells. Applies the next time you open a station.",
+      "translation_display_name": "레시피 격자 배경색",
+      "translation_description": "레시피 셀 뒤에 표시되는 배경입니다. 다음에 제작 시설을 열 때 적용됩니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "GridBackgroundOpacity",
+      "source_display_name": "Recipe grid background opacity",
+      "source_description": "Controls the background behind recipe icons.",
+      "translation_display_name": "레시피 격자 배경 불투명도",
+      "translation_description": "레시피 아이콘 뒤에 표시되는 배경을 조정합니다."
+    },
+    {
+      "section": "Appearance",
+      "key": "TabBarBackgroundOpacity",
+      "source_display_name": "Tab bar background opacity",
+      "source_description": "Controls the background behind the row of tabs.",
+      "translation_display_name": "탭 바 배경 불투명도",
+      "translation_description": "탭이 배치된 줄의 배경을 조정합니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "FulfilledBorderColor",
+      "source_display_name": "Available recipe border",
+      "source_description": "Marks a recipe with all required components.",
+      "translation_display_name": "제작 가능 레시피 테두리 색상",
+      "translation_description": "필요한 재료를 모두 갖춘 레시피를 표시합니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "SelectedBorderColor",
+      "source_display_name": "Selected recipe border",
+      "source_description": "Highlights the recipe currently open in the details panel.",
+      "translation_display_name": "선택한 레시피 테두리 색상",
+      "translation_description": "현재 상세 정보 창에 열린 레시피를 강조합니다."
+    },
+    {
+      "section": "CraftPanel",
+      "key": "FinishedColor",
+      "source_display_name": "Finished craft highlight",
+      "source_description": "Highlights crafts that are ready to collect.",
+      "translation_display_name": "제작 완료 강조 색상",
+      "translation_description": "완료되어 수령할 수 있는 제작물을 강조합니다."
+    },
+    {
+      "section": "Tooltips",
+      "key": "RecipeTooltip",
+      "source_display_name": "Recipe tooltip",
+      "source_description": "Shows the ingredients, result and craft time when hovering over a recipe.",
+      "translation_display_name": "레시피 툴팁",
+      "translation_description": "레시피에 마우스를 올리면 재료, 결과물, 제작 시간을 표시합니다."
+    },
+    {
+      "section": "Tooltips",
+      "key": "StationTooltip",
+      "source_display_name": "Active craft tooltip",
+      "source_description": "Shows the current craft and its progress when hovering over an active station in the overview.",
+      "translation_display_name": "진행 중인 제작 툴팁",
+      "translation_description": "전체 보기에서 작동 중인 시설에 마우스를 올리면 현재 제작물과 진행 상태를 표시합니다."
+    },
+    {
+      "section": "Tooltips",
+      "key": "Delay",
+      "source_display_name": "Hover delay",
+      "source_description": "Time in seconds before a tooltip appears.",
+      "translation_display_name": "툴팁 표시 지연",
+      "translation_description": "마우스를 올린 뒤 툴팁이 나타날 때까지의 시간(초)입니다."
+    },
+    {
+      "section": "Tooltips",
+      "key": "Opacity",
+      "source_display_name": "Tooltip background opacity",
+      "source_description": "Controls the background of both tooltip types.",
+      "translation_display_name": "툴팁 배경 불투명도",
+      "translation_description": "두 종류의 툴팁 배경을 조정합니다."
+    },
+    {
+      "section": "Tooltips",
+      "key": "IconSize",
+      "source_display_name": "Tooltip icon size",
+      "source_description": "Sets the size of ingredient and result icons.",
+      "translation_display_name": "툴팁 아이콘 크기",
+      "translation_description": "재료와 결과물 아이콘의 크기를 설정합니다."
+    },
+    {
+      "section": "Tooltips",
+      "key": "FontSize",
+      "source_display_name": "Tooltip text size",
+      "source_description": "Sets the text size in recipe and station tooltips.",
+      "translation_display_name": "툴팁 글자 크기",
+      "translation_description": "레시피와 제작 시설 툴팁의 글자 크기를 설정합니다."
+    },
+    {
+      "section": "Compatibility",
+      "key": "ShowResultPrice",
+      "source_display_name": "Show the crafted item price",
+      "source_description": "Shows the Price Index tag for one crafted item. The tag is hidden if Price Index is missing or its item tags are off.",
+      "translation_display_name": "제작 결과물 가격 표시",
+      "translation_description": "제작 결과물 1개의 Price Index 가격표를 표시합니다. Price Index가 없거나 아이템 가격표가 꺼져 있으면 표시하지 않습니다."
+    },
+    {
+      "section": "Compatibility",
+      "key": "UseItemBackground",
+      "source_display_name": "Use item background colors",
+      "source_description": "Uses item template colors, including changes from mods such as ODT. Applies the Price Index color when ready and keeps it while you scroll.",
+      "translation_display_name": "아이템 배경색 사용",
+      "translation_description": "ODT 등의 모드가 변경한 색상을 포함하여 아이템 템플릿의 배경색을 사용합니다. 준비되면 Price Index의 색상을 적용하고, 스크롤해도 유지합니다."
+    }
+  ]
+}

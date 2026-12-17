@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.mybutthasarash.nomagazinecamo",
+  "plugin_name": "No Magazine Camo",
+  "mod_version": "1.3.2",
+  "_note": "공개 원본 JoelHauser/CamoPatch main의 NoMagazineCamoPlugin.cs (PluginVersion=1.3.2) 기준. 사용자 설치 DLL 버전 및 SPT 4.1.6 게임 실행 미확인.",
+  "categories": [
+    {
+      "source": "Magazines",
+      "translation": "탄창"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Magazines",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Off: magazines take camo exactly as they would without this addon. Takes effect immediately.",
+      "translation_display_name": "활성화",
+      "translation_description": "끄면 이 애드온이 없는 상태와 동일하게 탄창에 위장무늬가 적용됩니다. 변경 사항은 즉시 반영됩니다.",
+      "values": []
+    },
+    {
+      "section": "Magazines",
+      "key": "Camo on magazines",
+      "source_display_name": "Camo on magazines",
+      "source_description": "None: magazines are never painted.\nStick to magazine: magazines wear the gun's camo, and it stays on them when a reload pulls them out of the camo's box.\nTakes effect immediately. Revolver and grenade launcher cylinders are never touched.\nA weapon set to something other than Default in the camo editor ignores this.",
+      "translation_display_name": "탄창 위장무늬",
+      "translation_description": "없음: 탄창에 위장무늬가 적용되지 않습니다.\n탄창에 유지: 재장전 중 탄창이 무기에서 분리되어도 위장무늬가 유지됩니다.\n설정은 즉시 적용되며 리볼버와 유탄발사기 실린더에는 영향을 주지 않습니다.\n위장 편집기에서 해당 무기에 별도로 지정한 설정이 있다면 이 F12 설정보다 우선합니다.",
+      "values": [
+        {
+          "source": "None",
+          "translation": "없음"
+        },
+        {
+          "source": "Stick to magazine",
+          "translation": "탄창에 유지"
+        },
+        {
+          "source": "StickToMagazine",
+          "translation": "탄창에 유지"
+        }
+      ]
+    }
+  ]
+}

@@ -264,6 +264,47 @@ namespace SPT.ModKoreanAddon
             return prefix + body.Substring(0, start) + translation + body.Substring(end) + suffix;
         }
 
+        // Natalya: a 2026-12-13 live KR locale audit showed these three
+        // specific groin-front soft-armor Description keys carrying opaque
+        // 24-character IDs instead of the original English item descriptions.
+        // This is NOT a generic ID translator or a source_variants alias: IDs
+        // are not English descriptions. Apply only the three observed key/value
+        // pairs and only when the live Name still proves the same item template.
+        // Never override an earlier translator (checked in Apply beforehand).
+        private static readonly Dictionary<string, string[]> NatalyaOpaqueDescriptions =
+            new Dictionary<string, string[]>(StringComparer.Ordinal)
+            {
+                { "674815ecb6ec0fc993474613 Description", new [] {
+                    "939245c9869ec98332c30740", "Level 4 Groin Front Soft", "Level 4 Groin Front" } },
+                { "67481bf4cc9bed5d1db21528 Description", new [] {
+                    "7c9c18e012eec4fb50b02703", "Level 5 Groin Front Soft", "Level 5 Groin Front" } },
+                { "67481bf4cc19dfda170096f1 Description", new [] {
+                    "9fc5e82f7b70e740566d8c3d", "Level 6 Groin Front Soft", "Level 6 Groin Front" } }
+            };
+
+        private static string TranslateNatalyaOpaqueDescription(string key, string incoming,
+            JObject candidate, string locale, IDictionary<string, string> raw)
+        {
+            if (!string.Equals((string)candidate["mod_id"], "mod_ad343123d690", StringComparison.Ordinal) ||
+                !string.Equals((string)candidate["display_type"], LocaleDisplayRules.ItemDescription, StringComparison.Ordinal) ||
+                !NatalyaOpaqueDescriptions.TryGetValue(key, out var proof) ||
+                !string.Equals(incoming, proof[0], StringComparison.Ordinal) ||
+                !string.Equals((string)candidate["source"], proof[1], StringComparison.Ordinal) ||
+                !string.Equals((string)candidate["name_source"], proof[2], StringComparison.Ordinal))
+                return null;
+
+            // The English name has to be present under the same item's own key.
+            // An unknown/other localised name is not evidence for rewriting this ID.
+            var nameKey = (string)candidate["name_key"];
+            if (string.IsNullOrEmpty(nameKey) || !raw.TryGetValue(nameKey, out var liveName) ||
+                !string.Equals(liveName, proof[2], StringComparison.Ordinal))
+                return null;
+
+            return LocaleDisplayRules.Select(proof[1], (string)candidate["translation"],
+                (string)candidate["translation_bilingual"], (string)candidate["display_type"],
+                (string)candidate["mod_name"], locale, liveName);
+        }
+
         private static bool VerifiedSource(JObject candidate, string runtimeSource)
         {
             if (string.Equals((string)candidate["source"], runtimeSource, StringComparison.Ordinal)) return true;
@@ -408,6 +449,76 @@ namespace SPT.ModKoreanAddon
                         incoming = actualEnglish;
                     }
                 }
+                // Smoker 1.0.6 registers new pack locales in EN; the seed path below Seed a
+                // missing KR key only if this same exact source exists in the
+                // live English dictionary; missing optional mods add no keys.
+                if (!presentInRaw && candidates.Any(e =>
+                    (string)e["mod_id"] == "com.mybutthasarash.smoker" && (bool)e["seed_missing"]))
+                {
+                    if (english == null || !english.TryGetValue(key, out var smokerEnglish) ||
+                        !candidates.Any(e => (string)e["mod_id"] == "com.mybutthasarash.smoker" &&
+                            (bool)e["seed_missing"] && VerifiedSource(e, smokerEnglish)) ||
+                        (result.TryGetValue(key, out var existingValue) &&
+                         existingValue != key && existingValue != smokerEnglish))
+                        continue;
+                    incoming = smokerEnglish;
+                }
+                // Hawks C7 LSW 0.1.3 registers its ten custom items in EN/CH/JP only.
+                // When KR is missing, do not create ghost entries unless this EXACT
+                // registered source is present in the live English locale dictionary.
+                // Leave any other Korean translation untouched; this guard is scoped
+                // to the source-audited C7 profile and does not affect other mods.
+                if (!presentInRaw && candidates.Any(e =>
+                    (string)e["mod_id"] == "team.aminus.c7-lsw" && (bool)e["seed_missing"]))
+                {
+                    if (english == null || !english.TryGetValue(key, out var c7English) ||
+                        !candidates.Any(e => (string)e["mod_id"] == "team.aminus.c7-lsw" &&
+                            (bool)e["seed_missing"] && VerifiedSource(e, c7English)) ||
+                        (result.TryGetValue(key, out var existingC7Value) &&
+                         existingC7Value != key && existingC7Value != c7English))
+                        continue;
+                    incoming = c7English;
+                }
+                // Barrett MRAD 1.0.0 (WTT 3.0.8) and MP7 Extended Mag 1.0.0
+                // register their custom item text from EN-only source definitions.
+                // WTT/CustomItemService may or may not have populated the active KR
+                // payload by the time the client merges it. Supply a missing item
+                // key ONLY when the live English dictionary independently proves
+                // the identical item id + source. Optional mods must not create
+                // phantom names when absent; existing translations win.
+                if (!presentInRaw && candidates.Any(e =>
+                    ((string)e["mod_id"] == "com.eco.mrad" ||
+                     (string)e["mod_id"] == "com.20fpsguy.mp7extendedmag") &&
+                    (bool)e["seed_missing"]))
+                {
+                    if (english == null || !english.TryGetValue(key, out var verifiedEnglish) ||
+                        !candidates.Any(e =>
+                            ((string)e["mod_id"] == "com.eco.mrad" ||
+                             (string)e["mod_id"] == "com.20fpsguy.mp7extendedmag") &&
+                            (bool)e["seed_missing"] && VerifiedSource(e, verifiedEnglish)) ||
+                        (result.TryGetValue(key, out var priorTranslation) &&
+                         priorTranslation != key && priorTranslation != verifiedEnglish))
+                        continue;
+                    incoming = verifiedEnglish;
+                }
+                // Hawks M7 Prism Offensive 0.1.2 registers EN/CH/JP only.
+                // The `english` map here is the *base parent en.json*, not all
+                // dynamically registered mod entries. This client-side guard
+                // therefore fails closed when M7 source keys are absent; the
+                // optional HawksM7PrismLocales SERVER adapter is responsible for
+                // filling installed-mod kr/kr-en keys from registered templates.
+                // Leave already translated values untouched in either path.
+                if (!presentInRaw && candidates.Any(e =>
+                    (string)e["mod_id"] == "team.aminus.m7-prism" && (bool)e["seed_missing"]))
+                {
+                    if (english == null || !english.TryGetValue(key, out var m7English) ||
+                        !candidates.Any(e => (string)e["mod_id"] == "team.aminus.m7-prism" &&
+                            (bool)e["seed_missing"] && VerifiedSource(e, m7English)) ||
+                        (result.TryGetValue(key, out var existingM7Value) &&
+                         existingM7Value != key && existingM7Value != m7English))
+                        continue;
+                    incoming = m7English;
+                }
                 // MergeGlobal may already have localized this key through the parent
                 // Korean patch or another earlier translator. Compare the merged
                 // output with the raw server value before applying a mod profile:
@@ -474,6 +585,11 @@ namespace SPT.ModKoreanAddon
                         if (Translate(key, incoming, translation, translation, allowDecorations) != null) isAlreadyTranslated = true;
 #endif
                     }
+                    // Natalya's three audited opaque Description values are an
+                    // independent, key-scoped recovery path. Do not weaken the
+                    // ordinary source guard for any other item or mod.
+                    if (value == null)
+                        value = TranslateNatalyaOpaqueDescription(key, candidateIncoming, e, locale, raw);
                     // Gambler Trader's numeric odds are evaluated on the server after
                     // LootBoxInfo.json is loaded. The ordinary exact source guard remains
                     // authoritative unless only the per-line numeric odds changed.

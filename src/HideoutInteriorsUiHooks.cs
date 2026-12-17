@@ -4,13 +4,14 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
+using System.Text.RegularExpressions;
 using HarmonyLib;
 using TMPro;
 using UnityEngine;
 
 namespace SPT.ModKoreanAddon
 {
-    // Hideout Interiors 0.1.0 — R002 fixed, R003 dynamic, R004 names, R005 search display.
+    // Hideout Interiors 1.2.0: scoped panel, catalog, search and dynamic labels.
     // Translate only the mod's final TMP/UI notification presentation. Do not alter
     // object names, stored keys, original filter comparisons, timers, or user input.
     internal static class HideoutInteriorsUiHooks
@@ -30,6 +31,10 @@ namespace SPT.ModKoreanAddon
             internal string Source, Applied;
             internal TMP_FontAsset OriginalFont, AppliedFont;
             internal bool IsCatalogCell;
+            // R037: only a category display label; Item4 remains the English key.
+            internal string CategoryKind;
+            internal string LibraryPrefix;
+            internal bool IsMediaHint;
         }
         private static ConditionalWeakTable<TextMeshProUGUI, LabelState> states =
             new ConditionalWeakTable<TextMeshProUGUI, LabelState>();
@@ -40,6 +45,31 @@ namespace SPT.ModKoreanAddon
         private static TMP_FontAsset[] loadedFonts;
         private static int fontCheckFrame = -1000;
         private static FieldInfo tabButtonsField;
+        // R038: source-owned media UI fields, never mutate dictionary keys or media source URLs.
+        private static FieldInfo mediaBarRectField, mediaPartsField, mediaAddressField, mediaLibraryContentField;
+        private static readonly string[] LibraryPrefixes = {
+            "<color=#ffb840>SAVED</color>  ",
+            "<color=#8a877f>VIDEO</color>  ",
+            "<color=#8a877f>PICTURE</color>  "
+        };
+        private static readonly string[] MediaAddressHints = {
+            "Click here: an address or a search",
+            "Click here: a link to a video, YouTube, Twitch, a stream... or words to search YouTube for (Ctrl+V pastes)",
+            "Click here and paste a link to a picture (Ctrl+V), or pick one of your files from LIBRARY"
+        };
+        // R038: only exact upstream media bar labels, never arbitrary screen text.
+        private static readonly HashSet<string> MediaFixedLabels = new HashSet<string>(StringComparer.Ordinal) {
+            "LIBRARY", "PASTE", "BACK", "FORWARD", "RELOAD", "HOME", "PAUSE", "-10 s", "+10 s", "MUTE",
+            "DIMMER", "BRIGHTER", "PREV", "NEXT", "SAVE", "SMALLER", "BIGGER", "OWN SHAPE", "FRAME",
+            "ADD TO LIST", "ALL FILES", "EVERY 10 s", "NO LIST", "WHOLE PAGE", "FOLDER", "DONE", "USE", "WATCH",
+            "PLAY", "MUTED", "SAVED", "VIDEO ONLY", "REMOVE", "VIDEO", "PICTURE", "COMPUTER", "POSTER", "TV SCREEN"
+        };
+        private static readonly HashSet<string> MediaPartIds = new HashSet<string>(StringComparer.Ordinal) {
+            "PAUSE", "MUTE", "BRIGHTER", "SAVE", "FRAME", "EVERY", "LISTCLEAR", "PAGE"
+        };
+        private static readonly HashSet<string> MediaFrameNames = new HashSet<string>(StringComparer.Ordinal) {
+            "OWN", "NONE", "BLACK", "WHITE", "WOOD", "DARK WOOD", "GOLD", "SILVER"
+        };
         private static FieldInfo statusTextField, tipTextField, resetLabelField, decorButtonField;
         // R003: Read-only upstream collection counts distinguish a multi-item status
         // from an actual object whose displayed name happens to contain "THINGS".
@@ -49,12 +79,20 @@ namespace SPT.ModKoreanAddon
         private static FieldInfo queryField, tabField, catalogField, itemLayoutField;
         private static FieldInfo cellsField, hiddenCellsField, contentField, searchTextField;
         private static MethodInfo cellMethod, prettyMethod, fillTabMethod, searchLookMethod;
-        private static float searchPanelWidth, searchCellWidth, searchCellHeight, searchGap;
+        private static float searchCellWidth, searchCellHeight, searchGap;
+        private static PropertyInfo gridWidth;
+        private static MethodInfo extraLabel, ownTabEntries, isFavourite, metaOf;
+        private static FieldInfo amber, hoveredField;
+        private static volatile bool siegeReady;
+        private static readonly Regex LimitLabel = new Regex(
+            @"\A([^\r\n]+)(\n<size=11><color=#(?:a8a49a|d0674f)>)([0-9]+) of ([1-9][0-9]*)(</color></size>)\z",
+            RegexOptions.CultureInvariant);
         private static bool lastSearchKoreanMode;
         private static object tooltipAttached, tooltipFailed;
         // Exactly verified Pretty(Transform.name) display names only. Populated from the
         // mod-specific exact-rule channel, not from a word dictionary or scene scan.
         private static readonly HashSet<string> verifiedNames = new HashSet<string>(StringComparer.Ordinal);
+        private static readonly HashSet<string> siegeTranslatedNames = new HashSet<string>(StringComparer.Ordinal);
         private static readonly HashSet<string> siegeDecorNames = new HashSet<string>(StringComparer.Ordinal);
         private static readonly Dictionary<string, string> uppercaseNames = new Dictionary<string, string>(StringComparer.Ordinal);
 
@@ -89,14 +127,17 @@ namespace SPT.ModKoreanAddon
             labels.Clear(); states = new ConditionalWeakTable<TextMeshProUGUI, LabelState>();
             Patched.Clear(); harmony = null; profiles = null;
             tabButtonsField = statusTextField = tipTextField = resetLabelField = decorButtonField = null;
+            mediaBarRectField = mediaPartsField = mediaAddressField = mediaLibraryContentField = null;
             selectionField = carryingField = null;
             queryField = tabField = catalogField = itemLayoutField = null;
             cellsField = hiddenCellsField = contentField = searchTextField = null;
             cellMethod = prettyMethod = fillTabMethod = searchLookMethod = null;
-            searchPanelWidth = searchCellWidth = searchCellHeight = searchGap = 0;
+            searchCellWidth = searchCellHeight = searchGap = 0;
+            gridWidth = null; extraLabel = ownTabEntries = isFavourite = metaOf = null;
+            amber = hoveredField = null; siegeReady = false;
             lastSearchKoreanMode = false;
             tooltipAttached = tooltipFailed = null; loadedFonts = null; fontCheckFrame = -1000;
-            verifiedNames.Clear(); siegeDecorNames.Clear(); uppercaseNames.Clear();
+            verifiedNames.Clear(); siegeDecorNames.Clear(); siegeTranslatedNames.Clear(); uppercaseNames.Clear();
         }
 
         // Called by the addon's existing locale-change dispatch; no per-frame Canvas scan.
@@ -146,6 +187,13 @@ namespace SPT.ModKoreanAddon
                 var owner = assembly.GetType(TypeName, false);
                 if (owner == null) { Warn("owner", new TypeLoadException(TypeName)); return 0; }
                 const BindingFlags flags = BindingFlags.NonPublic | BindingFlags.Static;
+                var plugin = assembly.GetType("HideoutInteriors.Plugin", false);
+                const BindingFlags identity = BindingFlags.Public | BindingFlags.Static;
+                var id = plugin?.GetField("Id", identity);
+                var version = plugin?.GetField("Version", identity);
+                if (id?.IsLiteral != true || version?.IsLiteral != true ||
+                    (id.GetRawConstantValue() as string) != ProfileId ||
+                    (version.GetRawConstantValue() as string) != "1.2.0") return 0;
                 var text = owner.GetMethod("Text", flags, null, new[] {
                     typeof(string), typeof(Transform), typeof(string), typeof(float),
                     typeof(Vector2), typeof(Vector2), typeof(TextAlignmentOptions),
@@ -153,7 +201,7 @@ namespace SPT.ModKoreanAddon
                 var fillTab = owner.GetMethod("FillTab", flags, null, Type.EmptyTypes, null);
                 var tabs = owner.GetField("tabButtons", flags);
                 var cell = owner.GetMethod("Cell", flags, null, new[] {
-                    typeof(int), typeof(int), typeof(string), typeof(Texture2D), typeof(UnityEngine.UI.RawImage).MakeByRefType()}, null);
+                    typeof(int), typeof(int), typeof(string), typeof(Texture2D), typeof(UnityEngine.UI.RawImage).MakeByRefType(), typeof(TextMeshProUGUI).MakeByRefType()}, null);
                 if (text == null || text.ReturnType != typeof(TextMeshProUGUI) ||
                     fillTab == null || fillTab.ReturnType != typeof(void) || tabs == null)
                 {
@@ -190,7 +238,7 @@ namespace SPT.ModKoreanAddon
                     try { harmony.Patch(cell, postfix: new HarmonyMethod(typeof(HideoutInteriorsUiHooks), nameof(AfterCell))); cellInstalled = true; }
                     catch (Exception ex) { Warn("r004-cell-patch", ex); }
                 }
-                else Warn("r004-cell-signature", new MissingMethodException("Cell(int,int,string,Texture2D,out RawImage)"));
+                else Warn("r004-cell-signature", new MissingMethodException("Cell(int,int,string,Texture2D,out RawImage,out TextMeshProUGUI)"));
 
                 // The input string is never intercepted. SearchLook owns just the
                 // exact empty search placeholder. Search result extension is attached
@@ -210,7 +258,79 @@ namespace SPT.ModKoreanAddon
                     catch (Exception ex) { Warn("r005-search-look", ex); }
                 }
                 else Warn("r005-search-look-signature", new MissingMethodException("SearchLook() or searchText"));
+                var boundCells = owner.GetField("cells", flags);
+                if (boundCells != null && typeof(IList).IsAssignableFrom(boundCells.FieldType)) cellsField = boundCells;
                 if (cellInstalled) ConfigureSearch(owner, flags, cell, fillTab);
+                // The mod rewrites limited cards in-place after placement/removal.
+                var limits = owner.GetMethod("RefreshLimits", flags, null, Type.EmptyTypes, null);
+                if (limits != null && limits.ReturnType == typeof(void))
+                {
+                    try { harmony.Patch(limits, postfix: new HarmonyMethod(typeof(HideoutInteriorsUiHooks), nameof(AfterRefreshLimits))); }
+                    catch (Exception ex) { Warn("r042-limits", ex); }
+                }
+                metaOf = owner.GetMethod("MetaOf", flags, null, new[] { typeof(Transform), typeof(bool) }, null);
+                hoveredField = owner.GetField("hovered", flags);
+
+                // RefreshRows rewrites the panel's list-tab counts without calling FillTab.
+                // This optional patch must not disable the existing R002/R005 hooks.
+                var refreshRows = owner.GetMethod("RefreshRows", flags, null, Type.EmptyTypes, null);
+                if (refreshRows != null && refreshRows.ReturnType == typeof(void))
+                {
+                    try { harmony.Patch(refreshRows, postfix: new HarmonyMethod(typeof(HideoutInteriorsUiHooks), nameof(AfterRefreshRows))); }
+                    catch (Exception ex) { Warn("r037-refresh-rows", ex); }
+                }
+
+                // R041: Tools/Layouts/Prefabs RowItem has narrow side controls
+                // (LOOK/DELETE/SAVE). The *main* row text is a user-supplied name;
+                // translate only the side controls with the upstream 58px width.
+                var rowCell = owner.GetMethod("RowCell", flags, null, new[] {
+                    typeof(float), typeof(float), typeof(string), typeof(Action), typeof(bool),
+                    typeof(float), typeof(TextAlignmentOptions) }, null);
+                if (rowCell != null && rowCell.ReturnType == typeof(UnityEngine.UI.Image))
+                {
+                    try { harmony.Patch(rowCell, postfix: new HarmonyMethod(typeof(HideoutInteriorsUiHooks), nameof(AfterRowCell))); }
+                    catch (Exception ex) { Warn("r041-row-cell", ex); }
+                }
+                else Warn("r041-row-cell-signature", new MissingMethodException("RowCell(float,float,string,Action,bool,float,TextAlignmentOptions)"));
+
+                // R038 media UI: creation, periodic state rewrite and library entries.
+                // This independent patch group cannot disable R037 catalog/search hooks.
+                var buildBar = owner.GetMethods(flags).SingleOrDefault(m => m.Name == "BuildBar" &&
+                    m.ReturnType == typeof(void) && m.GetParameters().Length == 1);
+                var barLook = owner.GetMethod("BarLook", flags, null, Type.EmptyTypes, null);
+                var openLibrary = owner.GetMethod("OpenLibrary", flags, null, Type.EmptyTypes, null);
+                var mediaRect = owner.GetField("barRect", flags);
+                var parts = owner.GetField("barParts", flags);
+                var addressText = owner.GetField("addressText", flags);
+                var libraryContent = owner.GetField("libraryContent", flags);
+                if (buildBar != null && barLook?.ReturnType == typeof(void) &&
+                    openLibrary?.ReturnType == typeof(void) &&
+                    mediaRect?.FieldType == typeof(RectTransform) &&
+                    typeof(IDictionary).IsAssignableFrom(parts?.FieldType) &&
+                    addressText?.FieldType == typeof(TextMeshProUGUI) &&
+                    libraryContent?.FieldType == typeof(RectTransform))
+                {
+                    var mediaMethods = new[] { buildBar, barLook, openLibrary };
+                    var mediaHooks = new[] { nameof(AfterBuildBar), nameof(AfterBarLook), nameof(AfterOpenLibrary) };
+                    var mediaInstalled = new List<MethodInfo>();
+                    try
+                    {
+                        for (int i = 0; i < mediaMethods.Length; i++)
+                        {
+                            harmony.Patch(mediaMethods[i], postfix: new HarmonyMethod(typeof(HideoutInteriorsUiHooks), mediaHooks[i]));
+                            mediaInstalled.Add(mediaMethods[i]);
+                        }
+                        mediaBarRectField = mediaRect; mediaPartsField = parts;
+                        mediaAddressField = addressText; mediaLibraryContentField = libraryContent;
+                    }
+                    catch (Exception ex)
+                    {
+                        foreach (var method in mediaInstalled)
+                            try { harmony.Unpatch(method, HarmonyPatchType.Postfix, harmony.Id); } catch { }
+                        Warn("r038-media-patch", ex);
+                    }
+                }
+                else Warn("r038-media-signature", new MissingMethodException("BuildBar/BarLook/OpenLibrary or required media display fields"));
 
                 var status = owner.GetMethod("Status", flags, null, Type.EmptyTypes, null);
                 var tip = owner.GetMethod("DecorTip", flags, null, new[] { typeof(Transform) }, null);
@@ -272,7 +392,7 @@ namespace SPT.ModKoreanAddon
         // scene object names. Empty channel means no names are guessed/transformed.
         private static void LoadVerifiedNames(EditableProfiles data)
         {
-            verifiedNames.Clear(); siegeDecorNames.Clear(); uppercaseNames.Clear();
+            verifiedNames.Clear(); siegeDecorNames.Clear(); siegeTranslatedNames.Clear(); uppercaseNames.Clear();
             foreach (var doc in data.Documents)
             {
                 if (doc.channels == null ||
@@ -282,7 +402,11 @@ namespace SPT.ModKoreanAddon
                 {
                     if (!row.enabled || string.IsNullOrEmpty(row.source) ||
                         string.IsNullOrEmpty(row.translation) || row.match_mode != "exact") continue;
-                    if (doc.mod_id == SiegeProfileId) siegeDecorNames.Add(row.source);
+                    if (doc.mod_id == SiegeProfileId)
+                    {
+                        siegeDecorNames.Add(row.source);
+                        siegeTranslatedNames.Add(row.translation);
+                    }
                     else verifiedNames.Add(row.source);
                 }
             }
@@ -300,6 +424,7 @@ namespace SPT.ModKoreanAddon
 
         private static bool SiegeSourceLoaded()
         {
+            if (siegeReady) return true;
             foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
             {
                 var plugin = assembly.GetType("HideoutSiege.Plugin", false);
@@ -307,9 +432,14 @@ namespace SPT.ModKoreanAddon
                 const BindingFlags flags = BindingFlags.Public | BindingFlags.Static;
                 var id = plugin.GetField("Id", flags);
                 var version = plugin.GetField("Version", flags);
-                return id?.IsLiteral == true && version?.IsLiteral == true &&
+                if (id?.IsLiteral == true && version?.IsLiteral == true &&
                     string.Equals(id.GetRawConstantValue() as string, SiegeProfileId, StringComparison.Ordinal) &&
-                    HideoutLastStandVersionGuard.IsSupported(version.GetRawConstantValue() as string);
+                    (HideoutLastStandVersionGuard.IsSupported(version.GetRawConstantValue() as string) ||
+                     string.Equals(version.GetRawConstantValue() as string, "1.0.2", StringComparison.Ordinal)))
+                {
+                    siegeReady = true;
+                    return true;
+                }
             }
             return false;
         }
@@ -332,8 +462,8 @@ namespace SPT.ModKoreanAddon
         {
             var translated = profiles.Translate(ProfileId, Channel, english);
             if (!string.Equals(translated, english, StringComparison.Ordinal)) return translated;
-            if (SiegeSourceLoaded() && (string.Equals(english, "Defences", StringComparison.Ordinal) ||
-                                        english.StartsWith("Defences (", StringComparison.Ordinal)))
+            if ((string.Equals(english, "Defences", StringComparison.Ordinal) ||
+                 english.StartsWith("Defences (", StringComparison.Ordinal)) && SiegeSourceLoaded())
                 return profiles.Translate(SiegeProfileId, Channel, english);
             return english;
         }
@@ -346,23 +476,99 @@ namespace SPT.ModKoreanAddon
             try
             {
                 const string hintSuffix = "\n<size=11>click to show</size>";
-                if (!__2.EndsWith(hintSuffix, StringComparison.Ordinal) &&
-                    !IsVerifiedName(__2)) return;
+                // Media cards use their own formatted label, not a catalog Entry.Name.
+                // This does not touch user file names, catalog keys, or the click action.
+                bool ownMediaCard = __2.StartsWith("<b>Poster</b>\n", StringComparison.Ordinal) ||
+                    __2.StartsWith("<b>TV screen</b>\n", StringComparison.Ordinal) ||
+                    __2.StartsWith("<b>Computer</b>\n", StringComparison.Ordinal) ||
+                    __2.StartsWith("<b>Open the media folder</b>\n", StringComparison.Ordinal);
+                // Normal cards are bound only AFTER FillTab associates them with
+                // an Entry. A bare Cell string could also be a media filename.
+                if (!ownMediaCard && !__2.EndsWith(hintSuffix, StringComparison.Ordinal)) return;
                 var child = __result.Find("Name");
                 var label = child != null ? child.GetComponent<TextMeshProUGUI>() : null;
                 if (label == null || !string.Equals(label.text, __2, StringComparison.Ordinal)) return;
-                Capture(label, __2, true);
+                Capture(label, __2, !ownMediaCard);
             }
             catch (Exception ex) { Warn("r004-cell", ex); }
         }
 
+        // BuildCatalog adds " 2", " 3", ... to repeats BEFORE adding mod entries.
+        // Give the complete name priority (e.g. PlayStation 4).
+        private static string NumberedBase(string name)
+        {
+            int pos = name.LastIndexOf(' ');
+            if (pos < 1 || pos == name.Length - 1 || name[pos + 1] < '1' || name[pos + 1] > '9') return null;
+            for (int i = pos + 2; i < name.Length; i++)
+                if (name[i] < '0' || name[i] > '9') return null;
+            if (!int.TryParse(name.Substring(pos + 1), out var n) || n < 2) return null;
+            string stem = name.Substring(0, pos);
+            return verifiedNames.Contains(stem) ? stem : null;
+        }
+
+        private static string CatalogName(string name)
+        {
+            if (!LocaleMode.IsKoreanMode() || string.IsNullOrEmpty(name)) return name;
+            if (IsVerifiedName(name)) return ExactDisplayName(name);
+            string stem = NumberedBase(name);
+            return stem == null ? name : ExactDisplayName(stem) + name.Substring(stem.Length);
+        }
+
+        private static bool OwnsName(string key, string kind, string name)
+        {
+            if (string.IsNullOrEmpty(key) || string.IsNullOrEmpty(name)) return false;
+            if (!key.StartsWith("mod:", StringComparison.Ordinal))
+                return verifiedNames.Contains(name) || NumberedBase(name) != null;
+            if (key == "mod:hideoutinteriors.lamp" || key == "mod:hideoutinteriors.spot")
+                return verifiedNames.Contains(name);
+            return kind == "Defences" && (siegeDecorNames.Contains(name) || siegeTranslatedNames.Contains(name)) && SiegeSourceLoaded();
+        }
+
+        private static void CaptureCatalogCells(bool limitsOnly)
+        {
+            if (!(cellsField?.GetValue(null) is IList list)) return;
+            foreach (var tuple in list)
+            {
+                var entry = TuplePart(tuple, "Item2");
+                if (entry == null) continue;
+                var t = entry.GetType();
+                var label = t.GetField("Label")?.GetValue(entry) as TextMeshProUGUI;
+                if (label == null || string.IsNullOrEmpty(label.text)) continue;
+                string source = label.text;
+                if (limitsOnly && source.IndexOf('\n') < 0) continue;
+                string name = t.GetField("Name")?.GetValue(entry) as string;
+                string key = t.GetField("Key")?.GetValue(entry) as string;
+                string kind = t.GetField("Kind")?.GetValue(entry) as string;
+                if (source != name && (kind != "Defences" || key == null || !key.StartsWith("mod:", StringComparison.Ordinal)
+                    || !source.StartsWith(name + "\n", StringComparison.Ordinal)
+                    || !LimitLabel.IsMatch(source))) continue;
+                if (OwnsName(key, kind, name)) Capture(label, source, true);
+            }
+        }
+
+        private static void AfterRefreshLimits()
+        {
+            if (!enabled) return;
+            try { CaptureCatalogCells(true); }
+            catch (Exception ex) { Warn("r042-refresh-limits", ex); }
+        }
+
         private static string TranslateCell(string english)
         {
+            if (!LocaleMode.IsKoreanMode()) return english;
+            var limit = LimitLabel.Match(english);
+            if (limit.Success)
+            {
+                var groups = limit.Groups;
+                string item = ExactDisplayName(groups[1].Value);
+                if (item == groups[1].Value && !siegeTranslatedNames.Contains(item)) return english;
+                return item + groups[2].Value + groups[3].Value + " / " + groups[4].Value + groups[5].Value;
+            }
             const string suffix = "\n<size=11>click to show</size>";
             bool hidden = english.EndsWith(suffix, StringComparison.Ordinal);
             string name = hidden ? english.Substring(0, english.Length - suffix.Length) : english;
+            if (!hidden) return CatalogName(name);
             string translated = ExactDisplayName(name);
-            if (!hidden) return translated;
             string hint = profiles.Translate(ProfileId, Channel, "click to show");
             return translated + "\n<size=11>" + hint + "</size>";
         }
@@ -406,6 +612,18 @@ namespace SPT.ModKoreanAddon
                 tail.StartsWith(" · along ", StringComparison.Ordinal)));
             // Area icon header is followed by a newline, not an object slot.
             bool objectHead = moving || tail.StartsWith(" · ", StringComparison.Ordinal);
+            // NameOf can supply an F2 user label equal to a stock object name.
+            // Moving and axis descriptions use Pretty directly.
+            if (objectHead && !aggregateContext && uppercaseNames.ContainsKey(originalHead))
+            {
+                var selection = selectionField?.GetValue(null) as IList;
+                var thing = !tip && selection != null && selection.Count == 1
+                    ? selection[0] as Transform : hoveredField?.GetValue(null) as Transform;
+                if (thing == null || metaOf == null) return translated;
+                var meta = metaOf.Invoke(null, new object[] { thing, false });
+                if (!string.IsNullOrEmpty(meta?.GetType().GetField("Label")?.GetValue(meta) as string))
+                    return translated;
+            }
             if (objectHead)
             {
                 string objectName = moving ? originalHead.Substring("MOVING ".Length) : originalHead;
@@ -447,14 +665,191 @@ namespace SPT.ModKoreanAddon
             return translated;
         }
 
+        // R038: initial labels that Text("Kind") does not send to AfterText.
+        private static bool MediaLabelOwned(TextMeshProUGUI label)
+        {
+            if (label == null) return false;
+            var bar = mediaBarRectField?.GetValue(null) as RectTransform;
+            var library = mediaLibraryContentField?.GetValue(null) as RectTransform;
+            return (bar != null && label.transform.IsChildOf(bar)) ||
+                   (library != null && label.transform.IsChildOf(library));
+        }
+
+        private static void AfterBuildBar()
+        {
+            if (!enabled) return;
+            try
+            {
+                var bar = mediaBarRectField?.GetValue(null) as RectTransform;
+                var kind = bar?.Find("Kind")?.GetComponent<TextMeshProUGUI>();
+                if (kind == null) return;
+                string english = kind.text;
+                if (english.StartsWith("<b>", StringComparison.Ordinal) && english.EndsWith("</b>", StringComparison.Ordinal))
+                    english = english.Substring(3, english.Length - 7);
+                if ((english == "COMPUTER" || english == "POSTER" || english == "TV SCREEN") &&
+                    profiles.CanTranslate(ProfileId, Channel, english)) Capture(kind, kind.text);
+            }
+            catch (Exception ex) { Warn("r038-build-bar", ex); }
+        }
+
+        // Upstream BarLook()/Part() writes to the *same* TMP labels every few frames.
+        // Translate only audited barParts values after the original update.
+        private static void AfterBarLook()
+        {
+            if (!enabled) return;
+            try
+            {
+                var parts = mediaPartsField?.GetValue(null) as IDictionary;
+                if (parts != null)
+                {
+                    foreach (DictionaryEntry entry in parts)
+                    {
+                        string id = entry.Key as string;
+                        if (id == null || !MediaPartIds.Contains(id)) continue;
+                        var label = TuplePart(entry.Value, "Item2") as TextMeshProUGUI;
+                        if (label == null || !MediaLabelOwned(label)) continue;
+                        string source = label.text;
+                        if (states.TryGetValue(label, out var previous) &&
+                            string.Equals(source, previous.Applied, StringComparison.Ordinal) &&
+                            !string.Equals(previous.Applied, previous.Source, StringComparison.Ordinal)) continue;
+                        if (!source.StartsWith("<b>", StringComparison.Ordinal) ||
+                            !source.EndsWith("</b>", StringComparison.Ordinal)) continue;
+                        string raw = source.Substring(3, source.Length - 7);
+                        if (!IsAuditedMediaState(id, raw) || !profiles.CanTranslate(ProfileId, Channel, raw)) continue;
+                        Capture(label, source);
+                    }
+                }
+                var hintLabel = mediaAddressField?.GetValue(null) as TextMeshProUGUI;
+                if (hintLabel == null) return;
+                string text = hintLabel.text;
+                const string open = "<color=#8a877f>";
+                const string close = "</color>";
+                if (!text.StartsWith(open, StringComparison.Ordinal) || !text.EndsWith(close, StringComparison.Ordinal)) return;
+                string inner = text.Substring(open.Length, text.Length - open.Length - close.Length);
+                if (!MediaAddressHints.Contains(inner) || !profiles.CanTranslate(ProfileId, Channel, inner)) return;
+                Capture(hintLabel, text, mediaHint: true);
+            }
+            catch (Exception ex) { Warn("r038-bar-look", ex); }
+        }
+
+        private static bool IsAuditedMediaState(string id, string source)
+        {
+            switch (id)
+            {
+                case "PAUSE": return source == "PAUSE" || source == "PLAY";
+                case "MUTE": return source == "MUTE" || source == "MUTED";
+                case "SAVE": return source == "SAVE" || source == "SAVED";
+                case "PAGE": return source == "VIDEO ONLY" || source == "WHOLE PAGE";
+                case "BRIGHTER": return Regex.IsMatch(source, @"\ABRIGHTER [0-9]+%\z", RegexOptions.CultureInvariant);
+                case "FRAME": return source.StartsWith("FRAME: ", StringComparison.Ordinal) &&
+                    MediaFrameNames.Contains(source.Substring("FRAME: ".Length));
+                case "EVERY": return Regex.IsMatch(source, @"\AEVERY [0-9]+ (min|s)\z", RegexOptions.CultureInvariant);
+                case "LISTCLEAR": return source == "NO LIST" ||
+                    Regex.IsMatch(source, @"\ALIST OF [0-9]+: CLEAR\z", RegexOptions.CultureInvariant);
+                default: return false;
+            }
+        }
+
+        // Keep user-defined library entry names/URLs byte-for-byte; translate only
+        // the known colored SAVED/VIDEO/PICTURE prefix and the fixed REMOVE control.
+        private static void AfterOpenLibrary()
+        {
+            if (!enabled) return;
+            try
+            {
+                var content = mediaLibraryContentField?.GetValue(null) as RectTransform;
+                if (content == null) return;
+                var none = content.Find("None")?.GetComponent<TextMeshProUGUI>();
+                if (none != null && profiles.CanTranslate(ProfileId, Channel, none.text)) Capture(none, none.text);
+                for (int i = 0; i < content.childCount; i++)
+                {
+                    var row = content.GetChild(i);
+                    if (row.name != "Row") continue;
+                    var name = row.Find("Name")?.GetComponent<TextMeshProUGUI>();
+                    if (name != null)
+                    {
+                        foreach (var prefix in LibraryPrefixes)
+                        {
+                            if (!name.text.StartsWith(prefix, StringComparison.Ordinal)) continue;
+                            string sourceWord = prefix.Contains("SAVED") ? "SAVED" :
+                                                prefix.Contains("VIDEO") ? "VIDEO" : "PICTURE";
+                            if (profiles.CanTranslate(ProfileId, Channel, sourceWord))
+                                Capture(name, name.text, libraryPrefix: prefix);
+                            break;
+                        }
+                    }
+                    var remove = row.Find("Remove/Label")?.GetComponent<TextMeshProUGUI>();
+                    if (remove != null && remove.text == "REMOVE" && profiles.CanTranslate(ProfileId, Channel, "REMOVE"))
+                        Capture(remove, remove.text);
+                }
+            }
+            catch (Exception ex) { Warn("r038-library", ex); }
+        }
+
+        // RowItem names may be entered by the player (layouts, prefabs, groups).
+        // Only the fixed side control has the original 58px width; never translate
+        // the main row label or use a segment rule against a saved name.
+        private static void AfterRowCell(UnityEngine.UI.Image __result, float __1, string __2)
+        {
+            if (!enabled || __result == null || Mathf.Abs(__1 - 58f) > .01f ||
+                (__2 != "LOOK" && __2 != "DELETE" && __2 != "SAVE")) return;
+            try
+            {
+                var label = __result.GetComponentInChildren<TextMeshProUGUI>();
+                if (label != null && string.Equals(label.text, __2, StringComparison.Ordinal) &&
+                    profiles.CanTranslate(ProfileId, Channel, __2)) Capture(label, __2);
+            }
+            catch (Exception ex) { Warn("r041-side-control", ex); }
+        }
+
         private static void AfterText(TextMeshProUGUI __result, string __0, string __2, bool __8)
         {
             if (!enabled || __result == null || string.IsNullOrEmpty(__2)) return;
-            // 'Name' is an object name, and 'Text' is the search/status widget.
-            // R002 owns only fixed Title/Info/Label literals.
-            if (__0 != "Title" && __0 != "Info" && __0 != "Label") return;
+            // R041: ToolRows/PlacedRows/LayoutRows/PrefabRows create headers, captions,
+            // notes and empty-state labels through Text(), not the existing Status hook.
+            // Never translate the input field (Text) or arbitrary named catalog rows (Name).
+            bool rowDisplay = __0 == "Header" || __0 == "Note" || __0 == "Caption" || __0 == "None" ||
+                (__0 == "View" && __2 == "VIEW" && __8);
+            bool boldToolButton = __0 == "Label" && !__8 &&
+                __2.StartsWith("<b>", StringComparison.Ordinal) &&
+                __2.EndsWith("</b>", StringComparison.Ordinal) &&
+                __result.transform.parent != null &&
+                string.Equals(__result.transform.parent.name, "Row " + __2, StringComparison.Ordinal);
+            // Both RowButtons and RowItem call RowCell; only RowButtons supplies
+            // the <b>...</b> wrapper. A plain RowCell is a saved/user-defined
+            // row name or a side control handled by AfterRowCell above. Never run
+            // generic segment translation against it (e.g. 'Poster' in filename).
+            bool plainRowCell = __0 == "Label" && !boldToolButton &&
+                __result.transform.parent != null &&
+                string.Equals(__result.transform.parent.name, "Row " + __2, StringComparison.Ordinal);
+            if (plainRowCell) return;
+            if (!rowDisplay && !boldToolButton && __0 != "Title" && __0 != "Info" && __0 != "Label") return;
             try
             {
+                if (boldToolButton)
+                {
+                    // Only RowButtons wraps the static option in <b>...</b> before
+                    // RowCell creates a "Row <b>...</b>" parent. RowItem uses plain
+                    // filenames and remains untouched even if a user calls a file SAVE.
+                    string englishButton = __2.Substring(3, __2.Length - 7);
+                    if (profiles.CanTranslate(ProfileId, Channel, englishButton)) Capture(__result, __2);
+                    return;
+                }
+                if (rowDisplay)
+                {
+                    // Only known source-owned row strings; no user text, URL or
+                    // user-supplied file/prefab name is rewritten.
+                    if (profiles.CanTranslate(ProfileId, Channel, __2))
+                        Capture(__result, __8 ? "<b>" + __2 + "</b>" : __2);
+                    return;
+                }
+                // These labels can have the same spelling on unrelated mod screens.
+                // R038 bar-specific rules run only under the original media bar/library.
+                if (MediaFixedLabels.Contains(__2) && !MediaLabelOwned(__result))
+                {
+                    // Existing R037 labels (e.g. DONE) retain their previous behavior.
+                    if (__2 != "DONE" && __2 != "DIMMER" && __2 != "BRIGHTER") return;
+                }
                 if (!profiles.CanTranslate(ProfileId, Channel, __2)) return;
                 Capture(__result, __8 ? "<b>" + __2 + "</b>" : __2);
             }
@@ -468,14 +863,18 @@ namespace SPT.ModKoreanAddon
             try
             {
                 var label = searchTextField.GetValue(null) as TextMeshProUGUI;
-                const string original = "<color=#8a877f>Search...</color>";
+                const string searchHint = "<color=#8a877f>Search...</color>";
+                const string mediaHint = "<color=#8a877f>Search your files...</color>";
                 if (label == null) return;
                 if (LocaleMode.IsKoreanMode() &&
-                    string.Equals(label.text, original, StringComparison.Ordinal) &&
-                    profiles.CanTranslate(ProfileId, Channel, "Search..."))
+                    (string.Equals(label.text, searchHint, StringComparison.Ordinal) ||
+                     string.Equals(label.text, mediaHint, StringComparison.Ordinal)) &&
+                    profiles.CanTranslate(ProfileId, Channel,
+                        string.Equals(label.text, searchHint, StringComparison.Ordinal)
+                            ? "Search..." : "Search your files..."))
                 {
-                    // The placeholder is the only source text changed here.
-                    Capture(label, original);
+                    // Only the upstream empty-search hint is translated; never the typed query.
+                    Capture(label, label.text);
                 }
                 else if (LocaleMode.IsKoreanMode() && ContainsHangul(label.text))
                 {
@@ -527,7 +926,13 @@ namespace SPT.ModKoreanAddon
                 var hidden = owner.GetField("hiddenCells", flags);
                 var content = owner.GetField("content", flags);
                 var pretty = owner.GetMethod("Pretty", flags, null, new[] { typeof(string) }, null);
-                var panelWidth = owner.GetField("PanelWidth", flags);
+                var width = owner.GetProperty("GridWidth", flags);
+                var entryType = owner.GetNestedType("Entry", BindingFlags.NonPublic);
+                if (entryType == null) throw new MissingMemberException("Entry");
+                var format = owner.GetMethod("ExtraLabel", flags, null, new[] { entryType }, null);
+                var own = owner.GetMethod("OwnTabEntries", flags, null, new[] { typeof(string) }, null);
+                var fav = owner.GetMethod("IsFavourite", flags, null, new[] { typeof(string) }, null);
+                var colour = owner.GetField("Amber", flags);
                 var cellWidth = owner.GetField("CellWidth", flags);
                 var cellHeight = owner.GetField("CellHeight", flags);
                 var gap = owner.GetField("Gap", flags);
@@ -538,8 +943,11 @@ namespace SPT.ModKoreanAddon
                     !typeof(IList).IsAssignableFrom(cells.FieldType) ||
                     !typeof(IList).IsAssignableFrom(hidden.FieldType) ||
                     !typeof(IDictionary).IsAssignableFrom(layout.FieldType) ||
-                    panelWidth == null || cellWidth == null || cellHeight == null || gap == null ||
-                    !panelWidth.IsLiteral || !cellWidth.IsLiteral || !cellHeight.IsLiteral || !gap.IsLiteral)
+                    width?.PropertyType != typeof(float) || format?.ReturnType != typeof(string) ||
+                    own == null || !typeof(IEnumerable).IsAssignableFrom(own.ReturnType) ||
+                    fav?.ReturnType != typeof(bool) || colour?.FieldType != typeof(Color) ||
+                    cellWidth == null || cellHeight == null || gap == null ||
+                    !cellWidth.IsLiteral || !cellHeight.IsLiteral || !gap.IsLiteral)
                 {
                     Warn("r005-search-signature", new MissingMemberException("Search backing members changed"));
                     return;
@@ -547,7 +955,7 @@ namespace SPT.ModKoreanAddon
                 queryField = query; tabField = tab; catalogField = catalog; itemLayoutField = layout;
                 cellsField = cells; hiddenCellsField = hidden; contentField = content;
                 prettyMethod = pretty; cellMethod = cell; fillTabMethod = fillTab;
-                searchPanelWidth = (float)panelWidth.GetRawConstantValue();
+                gridWidth = width; extraLabel = format; ownTabEntries = own; isFavourite = fav; amber = colour;
                 searchCellWidth = (float)cellWidth.GetRawConstantValue();
                 searchCellHeight = (float)cellHeight.GetRawConstantValue();
                 searchGap = (float)gap.GetRawConstantValue();
@@ -591,8 +999,9 @@ namespace SPT.ModKoreanAddon
                 if (rect != null) originalCardPositions[rect] = rect.anchoredPosition;
             }
             var newRects = new List<RectTransform>();
-            var changedEntries = new List<Tuple<object, FieldInfo, object, FieldInfo, object>>();
-            int columns = Mathf.Max(1, Mathf.FloorToInt((searchPanelWidth - 24 + searchGap) / (searchCellWidth + searchGap)));
+            var changedEntries = new List<Tuple<object, FieldInfo, object, FieldInfo, object, FieldInfo, object>>();
+            float width = (float)gridWidth.GetValue(null, null);
+            int columns = Mathf.Max(1, Mathf.FloorToInt((width + searchGap) / (searchCellWidth + searchGap)));
             try
             {
                 if (hidden)
@@ -616,7 +1025,7 @@ namespace SPT.ModKoreanAddon
                         string translated = ExactDisplayName(name);
                         if (string.Equals(name, translated, StringComparison.Ordinal) ||
                             translated.IndexOf(search, StringComparison.OrdinalIgnoreCase) < 0 || included.ContainsKey(key)) continue;
-                        var args = new object[] { list.Count, columns, name + "\n<size=11>click to show</size>", null, null };
+                        var args = new object[] { list.Count, columns, name + "\n<size=11>click to show</size>", null, null, null };
                         var rect = cellMethod.Invoke(null, args) as RectTransform;
                         if (rect == null) throw new InvalidOperationException("Hideout Cell returned null");
                         newRects.Add(rect);
@@ -630,7 +1039,10 @@ namespace SPT.ModKoreanAddon
                 }
                 else
                 {
-                    var catalog = catalogField.GetValue(null) as IEnumerable;
+                    if (activeTab == "Media" || activeTab == "Tools" || activeTab == "Placed" ||
+                        activeTab == "Prefabs" || activeTab == "Layouts") return;
+                    var own = ownTabEntries.Invoke(null, new object[] { activeTab }) as IEnumerable;
+                    var catalog = own ?? (catalogField.GetValue(null) as IEnumerable);
                     if (catalog == null) return;
                     var included = new Dictionary<object, object>();
                     foreach (var tuple in saved)
@@ -648,30 +1060,38 @@ namespace SPT.ModKoreanAddon
                         var sourceField = t.GetField("Source");
                         var cardField = t.GetField("Cell");
                         var imageField = t.GetField("Image");
+                        var labelField = t.GetField("Label");
                         if (nameField == null || kindField == null || sourceField == null ||
-                            cardField == null || imageField == null) throw new MissingFieldException("Entry display fields changed");
+                            cardField == null || imageField == null || labelField == null) throw new MissingFieldException("Entry display fields changed");
                         var name = nameField.GetValue(entry) as string;
                         var kind = kindField.GetValue(entry) as string;
-                        if (!string.Equals(activeTab, "All", StringComparison.Ordinal) &&
+                        var key = t.GetField("Key")?.GetValue(entry) as string;
+                        if (own == null && !string.Equals(activeTab, "All", StringComparison.Ordinal) &&
                             !string.Equals(activeTab, kind, StringComparison.Ordinal)) continue;
-                        if (sourceField.GetValue(entry) == null) continue;
-                        if (!included.ContainsKey(entry) && name != null && IsVerifiedName(name))
+                        if ((sourceField.GetValue(entry) as Transform) == null) continue;
+                        if (!included.ContainsKey(entry) && OwnsName(key, kind, name))
                         {
-                            string translated = ExactDisplayName(name);
+                            string translated = CatalogName(name);
                             if (!string.Equals(translated, name, StringComparison.Ordinal) &&
                                 translated.IndexOf(search, StringComparison.OrdinalIgnoreCase) >= 0)
                             {
                                 var picture = t.GetField("Picture")?.GetValue(entry);
-                                var args = new object[] { list.Count, columns, name, picture, null };
+                                var caption = extraLabel.Invoke(null, new[] { entry }) as string;
+                                if (string.IsNullOrEmpty(caption)) continue;
+                                var args = new object[] { list.Count, columns, caption, picture, null, null };
                                 var rect = cellMethod.Invoke(null, args) as RectTransform;
                                 if (rect == null) throw new InvalidOperationException("Hideout Cell returned null");
                                 newRects.Add(rect);
                                 var tuple = MakeTuple(list, rect, entry);
                                 list.Add(tuple); included[entry] = tuple;
                                 changedEntries.Add(Tuple.Create(entry, cardField, cardField.GetValue(entry),
-                                    imageField, imageField.GetValue(entry)));
+                                    imageField, imageField.GetValue(entry), labelField, labelField.GetValue(entry)));
                                 cardField.SetValue(entry, rect);
                                 imageField.SetValue(entry, args[4]);
+                                labelField.SetValue(entry, args[5]);
+                                if (args[5] is TextMeshProUGUI cardLabel &&
+                                    (bool)isFavourite.Invoke(null, new object[] { key }))
+                                    cardLabel.color = (Color)amber.GetValue(null);
                             }
                         }
                         if (included.TryGetValue(entry, out var existing)) ordered.Add(existing);
@@ -690,6 +1110,16 @@ namespace SPT.ModKoreanAddon
                 int rows = (list.Count + columns - 1) / columns;
                 view.sizeDelta = new Vector2(0, rows * (searchCellHeight + searchGap));
                 view.anchoredPosition = Vector2.zero;
+                // FillTab creates the empty-state message before this postfix.
+                if (saved.Count == 0 && (activeTab == "Favourites" || activeTab == "Recent"))
+                {
+                    for (int i = view.childCount - 1; i >= 0; i--)
+                    {
+                        var child = view.GetChild(i);
+                        if (child.name == "None" && child.GetComponent<TextMeshProUGUI>() != null)
+                        { child.gameObject.SetActive(false); break; }
+                    }
+                }
             }
             catch (Exception ex)
             {
@@ -701,6 +1131,7 @@ namespace SPT.ModKoreanAddon
                 {
                     original.Item2.SetValue(original.Item1, original.Item3);
                     original.Item4.SetValue(original.Item1, original.Item5);
+                    original.Item6.SetValue(original.Item1, original.Item7);
                 }
                 foreach (var rect in newRects)
                     if (rect != null) UnityEngine.Object.Destroy(rect.gameObject);
@@ -712,33 +1143,71 @@ namespace SPT.ModKoreanAddon
             }
         }
 
+        // CategoryLabel() rewrites each label as "kind <color=#8a877f>N</color>".
+        // Preserve the original numeric suffix and metadata. No modification of
+        // tab, Item4, source filters or click delegates.
+        private static void CaptureCategoryLabel(TextMeshProUGUI label, string kind)
+        {
+            if (label == null || string.IsNullOrEmpty(kind)) return;
+            var source = label.text;
+            const string countOpen = " <color=#8a877f>";
+            bool isPlain = string.Equals(source, kind, StringComparison.Ordinal);
+            bool hasCount = source != null &&
+                source.StartsWith(kind + countOpen, StringComparison.Ordinal) &&
+                source.EndsWith("</color>", StringComparison.Ordinal) &&
+                source.Length > kind.Length + countOpen.Length + 8;
+            // CategoryLabel supplies only a non-negative decimal count. Ignore
+            // lookalike labels from other mods rather than translating their prefix.
+            if (hasCount)
+            {
+                string count = source.Substring(kind.Length + countOpen.Length,
+                    source.Length - kind.Length - countOpen.Length - "</color>".Length);
+                if (!int.TryParse(count, out var number) || number < 0) hasCount = false;
+            }
+            if (!isPlain && !hasCount) return;
+            if (!profiles.CanTranslate(ProfileId, Channel, kind) &&
+                !(string.Equals(kind, "Defences", StringComparison.Ordinal) && SiegeSourceLoaded())) return;
+            Capture(label, source, categoryKind: kind);
+        }
+
+        private static void CaptureTabButtons(bool hiddenOnly = false, bool ownOnly = false)
+        {
+            if (!enabled || tabButtonsField == null) return;
+            var buttons = tabButtonsField.GetValue(null) as IEnumerable;
+            if (buttons == null) return;
+            foreach (var tuple in buttons)
+            {
+                if (tuple == null) continue;
+                var type = tuple.GetType();
+                var label = type.GetField("Item2")?.GetValue(tuple) as TextMeshProUGUI;
+                var kind = type.GetField("Item4")?.GetValue(tuple) as string;
+                if (hiddenOnly && kind != "Hidden") continue;
+                if (ownOnly && kind != "Favourites" && kind != "Recent" &&
+                    kind != "Prefabs" && kind != "Placed" && kind != "Layouts" && kind != "Tools") continue;
+                CaptureCategoryLabel(label, kind);
+            }
+        }
+
         private static void AfterFillTab()
         {
             if (!enabled || tabButtonsField == null) return;
-            // Only the mod's own 10 category buttons. Their tuple.Item4 keeps
-            // the English classification key, while Item2 is the UI label.
-            try
-            {
-                var buttons = tabButtonsField.GetValue(null) as IEnumerable;
-                if (buttons == null) return;
-                foreach (var tuple in buttons)
-                {
-                    if (tuple == null) continue;
-                    var type = tuple.GetType();
-                    var label = type.GetField("Item2")?.GetValue(tuple) as TextMeshProUGUI;
-                    var kind = type.GetField("Item4")?.GetValue(tuple) as string;
-                    if (label == null || string.IsNullOrEmpty(kind)) continue;
-                    if (!profiles.CanTranslate(ProfileId, Channel, kind) &&
-                        !(string.Equals(kind, "Defences", StringComparison.Ordinal) && SiegeSourceLoaded())) continue;
-                    // FillTab overwrote text in English; keep the source including
-                    // the hidden count, without touching tab, Kind or Kinds.
-                    Capture(label, label.text);
-                }
-            }
+            // A fresh tab can replace hundreds of TMP objects in one search.
+            if (labels.Count > 1024) labels.RemoveAll(reference => (reference.Target as TextMeshProUGUI) == null);
+            try { CaptureTabButtons(); }
             catch (Exception ex) { Warn("tabs", ex); }
-            // Runs after the original filter and preserves its English results.
-            // The extra cards are built by the original mod's Cell method.
-            AppendKoreanSearchMatches();
+            // The original English results/keys are unchanged; Korean-only names
+            // are appended by the existing separately verified search code.
+            try { AppendKoreanSearchMatches(); }
+            catch (Exception ex) { Warn("r042-search", ex); }
+            try { CaptureCatalogCells(false); }
+            catch (Exception ex) { Warn("r042-catalog", ex); }
+        }
+
+        private static void AfterRefreshRows()
+        {
+            if (!enabled || tabButtonsField == null) return;
+            try { CaptureTabButtons(ownOnly: true); }
+            catch (Exception ex) { Warn("r037-refresh-rows", ex); }
         }
 
         // Status/tooltip are rewritten by their upstream methods on different branches.
@@ -790,23 +1259,9 @@ namespace SPT.ModKoreanAddon
 
         private static void AfterRefreshHiddenTab()
         {
-            if (!enabled || tabButtonsField == null) return;
-            try
-            {
-                var buttons = tabButtonsField.GetValue(null) as IEnumerable;
-                if (buttons == null) return;
-                foreach (var entry in buttons)
-                {
-                    if (entry == null) continue;
-                    var type = entry.GetType();
-                    if (!string.Equals(type.GetField("Item4")?.GetValue(entry) as string, "Hidden", StringComparison.Ordinal)) continue;
-                    var label = type.GetField("Item2")?.GetValue(entry) as TextMeshProUGUI;
-                    // FillTab() has its own Postfix. Translate only the actual fresh
-                    // English from RefreshHiddenTab's non-Hidden branch.
-                    if (label != null && label.text.StartsWith("Hidden (", StringComparison.Ordinal))
-                        Capture(label, label.text);
-                }
-            }
+            // When Hidden is selected, FillTab's Postfix already handles it.
+            // Otherwise RefreshHiddenTab writes this label directly.
+            try { CaptureTabButtons(hiddenOnly: true); }
             catch (Exception ex) { Warn("hidden-tab", ex); }
         }
 
@@ -842,7 +1297,8 @@ namespace SPT.ModKoreanAddon
             catch (Exception ex) { tooltipFailed = decorButtonField.GetValue(null); Warn("tooltip", ex); }
         }
 
-        private static void Capture(TextMeshProUGUI label, string original, bool isCatalogCell = false)
+        private static void Capture(TextMeshProUGUI label, string original, bool isCatalogCell = false, string categoryKind = null,
+            string libraryPrefix = null, bool mediaHint = false)
         {
             if (label == null || string.IsNullOrEmpty(original)) return;
             if (!states.TryGetValue(label, out var state))
@@ -851,6 +1307,9 @@ namespace SPT.ModKoreanAddon
             }
             state.Source = original;
             state.IsCatalogCell = isCatalogCell;
+            state.CategoryKind = categoryKind;
+            state.LibraryPrefix = libraryPrefix;
+            state.IsMediaHint = mediaHint;
             Apply(label, state, original);
         }
 
@@ -864,10 +1323,42 @@ namespace SPT.ModKoreanAddon
             try
             {
                 const string searchPlaceholder = "<color=#8a877f>Search...</color>";
-                translated = state.IsCatalogCell ? TranslateCell(english) :
-                    string.Equals(english, searchPlaceholder, StringComparison.Ordinal)
-                        ? "<color=#8a877f>" + profiles.Translate(ProfileId, Channel, "Search...") + "</color>"
-                        : TranslateOwnOrSiege(raw);
+                const string mediaPlaceholder = "<color=#8a877f>Search your files...</color>";
+                if (state.IsCatalogCell)
+                    translated = TranslateCell(english);
+                else if (!string.IsNullOrEmpty(state.LibraryPrefix))
+                {
+                    var prefix = state.LibraryPrefix;
+                    string sourceWord = prefix.Contains("SAVED") ? "SAVED" :
+                                        prefix.Contains("VIDEO") ? "VIDEO" : "PICTURE";
+                    // Do not translate the user's saved bookmark or media filename.
+                    string translatedWord = profiles.Translate(ProfileId, Channel, sourceWord);
+                    translated = english.StartsWith(prefix, StringComparison.Ordinal)
+                        ? prefix.Replace(sourceWord, translatedWord) + english.Substring(prefix.Length) : english;
+                }
+                else if (state.IsMediaHint)
+                {
+                    const string begin = "<color=#8a877f>";
+                    const string end = "</color>";
+                    string hint = english.Substring(begin.Length, english.Length - begin.Length - end.Length);
+                    translated = begin + profiles.Translate(ProfileId, Channel, hint) + end;
+                }
+                else if (!string.IsNullOrEmpty(state.CategoryKind))
+                {
+                    // Translate only the original kind, retain color tags and count verbatim.
+                    string kind = state.CategoryKind;
+                    translated = english.StartsWith(kind, StringComparison.Ordinal)
+                        ? TranslateOwnOrSiege(kind) + english.Substring(kind.Length)
+                        : english;
+                }
+                else if (string.Equals(english, searchPlaceholder, StringComparison.Ordinal) ||
+                         string.Equals(english, mediaPlaceholder, StringComparison.Ordinal))
+                {
+                    string hint = string.Equals(english, searchPlaceholder, StringComparison.Ordinal)
+                        ? "Search..." : "Search your files...";
+                    translated = "<color=#8a877f>" + profiles.Translate(ProfileId, Channel, hint) + "</color>";
+                }
+                else translated = TranslateOwnOrSiege(raw);
                 if (!state.IsCatalogCell) translated = TranslateDynamicItemName(label, english, translated);
             }
             catch (Exception ex) { Warn("translation", ex); translated = english; }

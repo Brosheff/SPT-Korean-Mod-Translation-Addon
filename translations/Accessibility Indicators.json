@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.acidphantasm.accessibilityindicators",
+  "mod_name": "Accessibility Indicators",
+  "mod_version": "2.2.0",
+  "channels": {
+    "small_ui": [
+      {
+        "id": "r001",
+        "source": "Plugin has been disabled!",
+        "translation": "플러그인이 비활성화되었습니다!",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r002",
+        "source": "ERROR: This version of acidphantasm-AccessibilityIndicators v2.2.0 was built for Tarkov {buildVersion}, but you are running {currentVersion}. Please download the correct plugin version.",
+        "translation": "오류: acidphantasm-AccessibilityIndicators 2.2.0은 타르코프 {buildVersion} 버전용으로 제작되었지만, 현재 실행 중인 버전은 {currentVersion}입니다. 호환되는 플러그인 버전을 다운로드하세요.",
+        "match_mode": "template"
+      }
+    ]
+  }
+}

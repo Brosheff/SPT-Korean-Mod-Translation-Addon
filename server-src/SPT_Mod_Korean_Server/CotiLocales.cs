@@ -7,7 +7,7 @@ using SPTarkov.Server.Core.Models.Spt.Tables;
 
 namespace SPT_Mod_Korean_Server;
 
-// COTI 3.4.1 creates its nine custom templates with English-only LocaleDetails.
+// COTI 3.7.0 creates its nine custom templates with English-only LocaleDetails.
 // The ordinary client locale overlay may run before a missing Korean locale is
 // resolved by the game; complete these exact keys in the server's lazy locale map.
 // Never edit the COTI mod, its templates or any existing non-English text.
@@ -18,7 +18,7 @@ public sealed class CotiLocales(
     TemplateTable templateTable) : IOnLoad
 {
     private const string ProfileId = "mod_3b2b877cc80c";
-    private const string SourceVersion = "3.4.1";
+    private const string SourceVersion = "3.7.0";
     private const string ModName = "ECOTI - Enhanced Clip-On Thermal Imager";
     private const string MainTemplateId = "6a7f15387b68c336e18e8977";
     private static readonly HashSet<string> VerifiedItemIds = new(StringComparer.Ordinal)
@@ -88,7 +88,7 @@ public sealed class CotiLocales(
                 });
                 count++;
             }
-            logger.Info($"[COTI Korean] {rules.Count} verified COTI 3.4.1 item locale rules; {count} Korean transformers registered.");
+            logger.Info($"[COTI Korean] {rules.Count} verified COTI 3.7.0 item locale rules; {count} Korean transformers registered.");
         }
         catch (Exception error)
         {
@@ -136,7 +136,7 @@ public sealed class CotiLocales(
                 throw new InvalidDataException("Invalid/duplicate COTI locale rule: " + key);
         }
         if (rules.Count != 26)
-            throw new InvalidDataException($"COTI 3.4.1 expected 26 item locale rules; found {rules.Count}");
+            throw new InvalidDataException($"COTI 3.7.0 expected 26 item locale rules; found {rules.Count}");
         return rules;
     }
 

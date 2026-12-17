@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.manimal.scourge",
+  "plugin_name": "Manimal-Scourge",
+  "mod_version": "1.0.4",
+  "categories": [
+    {
+      "source": "Scourge AI",
+      "translation": "스커지 AI"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Scourge AI",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Enable Scourge squad tactics. Restart the game after changing this setting.",
+      "translation_display_name": "분대 전술 활성화",
+      "translation_description": "스커지 분대 전술을 활성화합니다. 이 설정을 변경한 뒤에는 게임을 다시 시작해야 합니다.",
+      "values": []
+    },
+    {
+      "section": "Scourge AI",
+      "key": "Contact memory seconds",
+      "source_display_name": "Contact memory seconds",
+      "source_description": "Standalone Scourge combat only: how long soldiers search a last observed enemy position. SAIN-controlled bots use SAIN contact memory.",
+      "translation_display_name": "접촉 기억 시간(초)",
+      "translation_description": "독립 스커지 전투 AI에만 적용됩니다. 마지막으로 관찰한 적의 위치를 수색하는 시간입니다. SAIN이 제어하는 봇은 SAIN의 접촉 기억 설정을 사용합니다.",
+      "values": []
+    },
+    {
+      "section": "Scourge AI",
+      "key": "Opening fire seconds",
+      "source_display_name": "Opening fire seconds",
+      "source_description": "Standalone Scourge combat only: time to establish covering fire before a squad member maneuvers. SAIN controls this for SAIN-owned bots.",
+      "translation_display_name": "엄호사격 준비 시간(초)",
+      "translation_description": "독립 스커지 전투 AI에만 적용됩니다. 분대원이 기동하기 전에 엄호사격 태세를 갖추는 시간입니다. SAIN이 제어하는 봇은 SAIN 설정을 따릅니다.",
+      "values": []
+    },
+    {
+      "section": "Scourge AI",
+      "key": "Combat aggression multiplier",
+      "source_display_name": "Combat aggression multiplier",
+      "source_description": "Standalone Scourge combat only: scales combat ranges, opening fire delay, and contact memory. SAIN presets control SAIN-owned bots. 1 is the prior baseline.",
+      "translation_display_name": "전투 공격성 배율",
+      "translation_description": "독립 스커지 전투 AI에만 적용됩니다. 교전 거리, 엄호사격 시작 지연 시간, 접촉 기억 시간을 조정합니다. SAIN이 제어하는 봇은 SAIN 프리셋을 따릅니다. 1은 기존 기준값입니다.",
+      "values": []
+    },
+    {
+      "section": "Scourge AI",
+      "key": "Protection leash radius",
+      "source_display_name": "Protection leash radius",
+      "source_description": "Distance from the living Scourge boss at which guards regroup. SAIN survival actions take priority.",
+      "translation_display_name": "호위병 재집결 반경",
+      "translation_description": "생존한 스커지 보스를 기준으로 호위병이 다시 모이는 거리입니다. SAIN의 생존 행동이 우선 적용됩니다.",
+      "values": []
+    },
+    {
+      "section": "Scourge AI",
+      "key": "Close guard radius",
+      "source_display_name": "Close guard radius",
+      "source_description": "Distance within which one follower maintains close protection.",
+      "translation_display_name": "근접 호위 반경",
+      "translation_description": "호위병 한 명이 보스 곁에서 근접 호위를 유지하는 거리입니다.",
+      "values": []
+    },
+    {
+      "section": "Scourge AI",
+      "key": "Log decisions",
+      "source_display_name": "Log decisions",
+      "source_description": "Log standalone Scourge tactic changes and navigation failures; SAIN-owned combat is logged by SAIN.",
+      "translation_display_name": "전술 판단 로그 기록",
+      "translation_description": "독립 스커지 전술 변경과 이동 경로 탐색 실패를 로그에 기록합니다. SAIN이 제어하는 전투는 SAIN에서 기록합니다.",
+      "values": []
+    }
+  ]
+}

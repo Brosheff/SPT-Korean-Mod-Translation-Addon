@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.20fpsguy.mp7extendedmag",
+  "plugin_name": "MP7ExtendedMag.Client",
+  "mod_version": "1.0.0",
+  "categories": [
+    {
+      "source": "Reload",
+      "translation": "재장전"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Reload",
+      "key": "Mag60ReloadSpeed",
+      "source_display_name": "Mag60ReloadSpeed",
+      "translation_display_name": "60발 탄창 재장전 속도",
+      "source_description": "Reload and mag-check animation speed with the 60-round magazine. 1 is the stock speed.",
+      "translation_description": "60발 탄창 사용 시 재장전 및 탄창 확인 애니메이션의 속도를 조절합니다. 1은 기본 속도입니다.",
+      "values": []
+    }
+  ]
+}

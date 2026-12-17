@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.mybutthasarash.smoker",
+  "mod_name": "Smoker",
+  "mod_version": "1.0.6",
+  "channels": {
+    "locale": [
+      {
+        "key": "6b10c8a307694cabf3d31063 Name",
+        "source": "American Spirit",
+        "translation": "아메리칸 스피릿",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b10c8a307694cabf3d31063 ShortName",
+        "source": "American",
+        "translation": "아메리칸",
+        "seed_missing": true
+      },
+      {
+        "key": "6b10c8a307694cabf3d31063 Description",
+        "source": "Natural American Spirit Blue is an American filter cigarette produced by the Santa Fe Natural Tobacco Company, known for its densely packed, additive-free whole-leaf tobacco blend.",
+        "translation": "내추럴 아메리칸 스피릿 블루는 미국 산타페 내추럴 토바코 컴퍼니에서 생산하는 필터 담배입니다. 첨가물을 넣지 않은 잎담배를 촘촘하게 채운 혼합 원료로 알려져 있습니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b13b6a19812521f657de2c7 Name",
+        "source": "Camel Filters (Turkish & Domestic Blend)",
+        "translation": "카멜 필터 (터키산·미국산 블렌드)",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b13b6a19812521f657de2c7 ShortName",
+        "source": "Camel",
+        "translation": "카멜",
+        "seed_missing": true
+      },
+      {
+        "key": "6b13b6a19812521f657de2c7 Description",
+        "source": "This is a pack of Camel Filters (Turkish & Domestic Blend) cigarettes, featuring the brand's classic desert illustration with a dromedary camel (\"Old Joe\"), palm trees, and pyramids.",
+        "translation": "터키산과 미국산 담배를 혼합한 카멜 필터 담배 한 갑입니다. 포장에는 단봉낙타 ‘올드 조’, 야자수, 피라미드가 등장하는 이 브랜드 특유의 사막 그림이 그려져 있습니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b0f635b2099cc9289415178 Name",
+        "source": "Gold Flake",
+        "translation": "골드 플레이크",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b0f635b2099cc9289415178 ShortName",
+        "source": "Gold Flake",
+        "translation": "골드 플레이크",
+        "seed_missing": true
+      },
+      {
+        "key": "6b0f635b2099cc9289415178 Description",
+        "source": "W.D. & H.O. Wills' Gold Flake Honey Dew is a historic British cigarette brand originally introduced in Bristol and London in the late 19th century, renowned for its rich, full-bodied flavor.",
+        "translation": "W.D. & H.O. 윌스의 골드 플레이크 허니 듀는 19세기 후반 영국 브리스틀과 런던에서 처음 선보인 유서 깊은 영국 담배 브랜드입니다. 진하고 묵직한 풍미로 유명합니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b12d538b037dcf27055b2b5 Name",
+        "source": "Kentucky Ace",
+        "translation": "켄터키 에이스",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b12d538b037dcf27055b2b5 ShortName",
+        "source": "Kentucky",
+        "translation": "켄터키",
+        "seed_missing": true
+      },
+      {
+        "key": "6b12d538b037dcf27055b2b5 Description",
+        "source": "American cigarette brand crafted from air-cured Kentucky burley and toasted Virginia tobaccos for a bold, earthy, slow-burning smoke. Packaged in vintage cream, crimson, and gold packs featuring an Ace of Spades crest, it offers a straightforward, full-bodied lineup built around traditional Southern tobacco craftsmanship.",
+        "translation": "공기 건조 방식으로 숙성한 켄터키 버리종 담배와 볶은 버지니아종 담배를 사용하여 진하고 흙내음이 느껴지며 천천히 타도록 만든 미국 담배 브랜드입니다. 스페이드 에이스 문장이 그려진 크림색·진홍색·금색의 복고풍 갑에 담겨 있으며, 전통적인 미국 남부의 담배 제조 방식을 바탕으로 묵직한 풍미를 추구합니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b17585703a82f7619562ebf Name",
+        "source": "Magna Silver",
+        "translation": "마그나 실버",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b17585703a82f7619562ebf ShortName",
+        "source": "Magna Silver",
+        "translation": "마그나 실버",
+        "seed_missing": true
+      },
+      {
+        "key": "6b17585703a82f7619562ebf Description",
+        "source": "Magna Silver is a lighter-strength filter cigarette originally introduced by R.J. Reynolds and produced internationally by Japan Tobacco International (JTI) as a smoother, value-oriented alternative to full-flavor varieties.",
+        "translation": "마그나 실버는 R.J. 레이놀즈가 처음 선보인 순한 필터 담배입니다. 이후 일본담배산업(JTI)이 여러 국가에서 생산했으며, 일반적인 진한 맛 제품보다 부드럽고 가격 부담이 적은 대안으로 판매되었습니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b0c9d445af6a930b6d70082 Name",
+        "source": "Manchester Extra",
+        "translation": "맨체스터 엑스트라",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b0c9d445af6a930b6d70082 ShortName",
+        "source": "Manchester",
+        "translation": "맨체스터",
+        "seed_missing": true
+      },
+      {
+        "key": "6b0c9d445af6a930b6d70082 Description",
+        "source": "Manchester Extra is a lighter-strength king-size filter cigarette produced by Dubai-based Manchester Cigarettes (J.S.S. Tobacco) as a smooth, lower-tar alternative in its classic lineup.",
+        "translation": "맨체스터 엑스트라는 두바이에 본사를 둔 맨체스터 시가렛(J.S.S. 토바코)이 생산하는 순한 킹사이즈 필터 담배입니다. 브랜드의 기존 제품군에서 타르 함량이 더 낮고 부드러운 대안으로 출시되었습니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1746ea649dcaa5af12118b Name",
+        "source": "Marlboro Gold",
+        "translation": "말보로 골드",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1746ea649dcaa5af12118b ShortName",
+        "source": "M. Gold",
+        "translation": "M. 골드",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1746ea649dcaa5af12118b Description",
+        "source": "Marlboro Gold, formerly known as Marlboro Lights, is a filter cigarette produced by Philip Morris International as a smoother, milder alternative to the full-flavor Marlboro Red.",
+        "translation": "과거 말보로 라이트라는 이름으로 알려졌던 말보로 골드는 필립모리스 인터내셔널이 생산하는 필터 담배입니다. 풍미가 진한 말보로 레드보다 부드럽고 순한 제품입니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1752f9eb77c0e85054eb5d Name",
+        "source": "Pall Mall",
+        "translation": "팔 말",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1752f9eb77c0e85054eb5d ShortName",
+        "source": "Pall Mall",
+        "translation": "팔 말",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1752f9eb77c0e85054eb5d Description",
+        "source": "Pall Mall Blue is a smooth, lighter-strength filter cigarette produced by British American Tobacco for international markets as a milder alternative to the full-flavor Pall Mall Red.",
+        "translation": "팔 말 블루는 브리티시 아메리칸 토바코가 국제 시장을 위해 생산하는 부드럽고 순한 필터 담배입니다. 풍미가 진한 팔 말 레드보다 순한 제품입니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b13b82b48d2c8b059769aa2 Name",
+        "source": "Parisienne Mild",
+        "translation": "파리지엔 마일드",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b13b82b48d2c8b059769aa2 ShortName",
+        "source": "Parisienne",
+        "translation": "파리지엔",
+        "seed_missing": true
+      },
+      {
+        "key": "6b13b82b48d2c8b059769aa2 Description",
+        "source": "Packaged in its iconic yellow box accented with a red stripe and the heritage FJB crest, this balanced blend delivers a smooth, approachable draw with a medium-strength tobacco flavor.",
+        "translation": "빨간 줄무늬와 전통적인 FJB 문장이 장식된 상징적인 노란색 갑에 담겨 있습니다. 균형 잡힌 담배 혼합 원료로 만들어 부드럽고 부담 없이 흡입할 수 있으며, 중간 정도로 진한 담배 풍미를 냅니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b17526d3b0ebb2890cba558 Name",
+        "source": "Mine (峰)",
+        "translation": "미네(峰)",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b17526d3b0ebb2890cba558 ShortName",
+        "source": "Mine (峰)",
+        "translation": "미네(峰)",
+        "seed_missing": true
+      },
+      {
+        "key": "6b17526d3b0ebb2890cba558 Description",
+        "source": "Mine (峰) is a Japanese cigarette brand originally created by Japan Tobacco and widely produced for the Taiwanese market, known for its rich, smooth charcoal-filtered tobacco blend.",
+        "translation": "미네(峰)는 일본담배산업이 처음 개발한 일본 담배 브랜드로, 대만 시장에서도 널리 생산되었습니다. 숯 필터를 거친 진하면서도 부드러운 담배 혼합 원료로 알려져 있습니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1751b130cf023877ebb434 Name",
+        "source": "Red Hawk Cigarettes",
+        "translation": "레드 호크 담배",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1751b130cf023877ebb434 ShortName",
+        "source": "Red Hawk",
+        "translation": "레드 호크",
+        "seed_missing": true
+      },
+      {
+        "key": "6b1751b130cf023877ebb434 Description",
+        "source": "Red Hawk Cigarettes are a classic, unfiltered American cigarette crafted with traditional roll-cut tobacco to deliver a bold yet smooth smoking experience.",
+        "translation": "레드 호크 담배는 전통적인 절단 담뱃잎으로 만든 미국산 무필터 담배입니다. 클래식한 제품으로, 진하면서도 부드러운 흡연 경험을 제공합니다.",
+        "display_type": "item_description",
+        "seed_missing": true
+      }
+    ],
+    "notifications": [
+      {
+        "source": "Already smoking.",
+        "translation": "이미 담배를 피우고 있습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-01"
+      },
+      {
+        "source": "You can't smoke now.",
+        "translation": "지금은 담배를 피울 수 없습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-02"
+      },
+      {
+        "source": "This pack is empty.",
+        "translation": "담배갑이 비어 있습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-03"
+      },
+      {
+        "source": "You need a lighter to smoke.",
+        "translation": "담배를 피우려면 라이터가 필요합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-04"
+      },
+      {
+        "source": "Something you're wearing covers your mouth.",
+        "translation": "착용한 장비가 입을 가리고 있습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-05"
+      },
+      {
+        "source": "Raise your face shield to smoke.",
+        "translation": "담배를 피우려면 안면 보호대를 올리세요.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-06"
+      },
+      {
+        "source": "Your hands are busy.",
+        "translation": "지금은 손을 사용할 수 없습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-07"
+      },
+      {
+        "source": "Put a cigarette pack in your pockets, rig or backpack.",
+        "translation": "담배갑을 주머니, 전술 조끼 또는 배낭에 넣으세요.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-08"
+      },
+      {
+        "source": "You have no cigarettes.",
+        "translation": "담배가 없습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-09"
+      },
+      {
+        "source": "No gun in your hands: smoking with both hands.",
+        "translation": "손에 총이 없어 양손으로 담배를 피웁니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-10"
+      },
+      {
+        "source": "You can't keep the weapon up like this: smoking with both hands.",
+        "translation": "현재는 무기를 든 채 흡연할 수 없어 양손으로 담배를 피웁니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-11"
+      },
+      {
+        "source": "Throwing away the cigarette in your mouth.",
+        "translation": "입에 물고 있던 담배를 버립니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-12"
+      },
+      {
+        "source": "Finish the cigarette in your mouth first.",
+        "translation": "먼저 입에 물고 있는 담배를 다 피우세요.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-13"
+      },
+      {
+        "source": "You spit out your cigarette.",
+        "translation": "담배를 입에서 뱉었습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-14"
+      },
+      {
+        "source": "Wait until the cigarette is thrown away.",
+        "translation": "담배를 버릴 때까지 기다리세요.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-15"
+      },
+      {
+        "source": "Toss your cigarette first (use the pack again).",
+        "translation": "먼저 담배를 버리세요(담배갑을 다시 사용).",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-16"
+      },
+      {
+        "source": "Smoking with weapon UP",
+        "translation": "무기를 든 상태로 흡연합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-17"
+      },
+      {
+        "source": "Smoking with weapon DOWN",
+        "translation": "무기를 내린 상태로 흡연합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-18"
+      },
+      {
+        "source": "Smoking with weapon UP from the next cigarette",
+        "translation": "다음 담배부터 무기를 든 상태로 흡연합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-19"
+      },
+      {
+        "source": "Smoking with weapon DOWN from the next cigarette",
+        "translation": "다음 담배부터 무기를 내린 상태로 흡연합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-20"
+      },
+      {
+        "source": "Couldn't bring the weapon up: still smoking with both hands.",
+        "translation": "무기를 들지 못해 양손으로 계속 흡연합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-21"
+      },
+      {
+        "source": "Your mouth is covered: you stop smoking.",
+        "translation": "입이 가려져 흡연을 중단합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-22"
+      },
+      {
+        "source": "Your mouth is covered: the cigarette fell.",
+        "translation": "입이 가려져 담배가 떨어졌습니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-23"
+      },
+      {
+        "source": "Couldn't lower the weapon: still smoking with it up.",
+        "translation": "무기를 내리지 못해 든 상태로 계속 흡연합니다.",
+        "match_mode": "exact",
+        "id": "smoker-103-r002-24"
+      },
+      {
+        "id": "smoker-103-r002-busy-weapon",
+        "source": "Weapon stays up: Your hands are busy..",
+        "translation": "지금은 손을 사용할 수 없어 무기를 든 상태를 유지합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "source": "Toss your cigarette first ({key}).",
+        "translation": "먼저 담배를 버리세요({key}).",
+        "match_mode": "template",
+        "id": "smoker-103-r002-25"
+      },
+      {
+        "source": "{count} left in the pack",
+        "translation": "담배갑에 {count}개비 남았습니다.",
+        "match_mode": "template",
+        "id": "smoker-103-r002-26"
+      },
+      {
+        "source": "Weapon stays up: {reason}.",
+        "translation": "무기를 든 상태로 유지합니다. 사유: {reason}.",
+        "match_mode": "template",
+        "id": "smoker-103-r002-27"
+      },
+      {
+        "source": "Smoking with weapon UP from the next cigarette ({reason})",
+        "translation": "다음 담배부터 무기를 든 상태로 흡연합니다. (사유: {reason})",
+        "match_mode": "template",
+        "id": "smoker-103-r002-28"
+      },
+      {
+        "source": "Smoking with weapon DOWN from the next cigarette ({reason})",
+        "translation": "다음 담배부터 무기를 내린 상태로 흡연합니다. (사유: {reason})",
+        "match_mode": "template",
+        "id": "smoker-103-r002-29"
+      },
+      {
+        "source": "it's almost finished",
+        "translation": "담배가 거의 다 타 들어갔습니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-30"
+      },
+      {
+        "source": "it's on its way out",
+        "translation": "담배를 곧 버릴 예정입니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-31"
+      },
+      {
+        "source": "the hands are still taking it",
+        "translation": "손으로 담배를 집어 드는 중입니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-32"
+      },
+      {
+        "source": "no gun to bring up",
+        "translation": "다시 들 총이 없습니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-33"
+      },
+      {
+        "source": "the weapon can't stay up like this",
+        "translation": "현재는 무기를 든 상태를 유지할 수 없습니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-34"
+      },
+      {
+        "source": "already changing over",
+        "translation": "이미 모드를 전환하는 중입니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-35"
+      },
+      {
+        "source": "you need a cigarette pack on you to smoke with the weapon down",
+        "translation": "무기를 내리고 흡연하려면 담배갑을 소지해야 합니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-36"
+      },
+      {
+        "source": "you can't use the pack now",
+        "translation": "지금은 담배갑을 사용할 수 없습니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-37"
+      },
+      {
+        "source": "the pack couldn't be used",
+        "translation": "담배갑을 사용할 수 없었습니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-38"
+      },
+      {
+        "source": "something went wrong",
+        "translation": "알 수 없는 오류가 발생했습니다",
+        "match_mode": "segment",
+        "id": "smoker-103-r002-39"
+      }
+    ],
+    "small_ui": [
+      {
+        "id": "smoker-103-r003-energy-time",
+        "source": "Energy drains {percent}% slower ({seconds})",
+        "translation": "에너지 소모 속도 {percent}% 감소 ({seconds}초 남음)",
+        "match_mode": "template"
+      },
+      {
+        "id": "smoker-103-r003-energy",
+        "source": "Energy drains {percent}% slower",
+        "translation": "에너지 소모 속도 {percent}% 감소",
+        "match_mode": "template"
+      }
+    ]
+  }
+}

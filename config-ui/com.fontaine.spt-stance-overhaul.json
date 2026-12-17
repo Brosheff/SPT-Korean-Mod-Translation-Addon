@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.fontaine.spt-stance-overhaul",
   "plugin_name": "Stance Overhaul",
-  "mod_version": "0.1.1",
+  "mod_version": "0.2.0",
   "categories": [
     {
       "source": "0. Dev.",
@@ -313,9 +313,9 @@
       "section": "1. General.",
       "key": "Enable Faceshield Aim Block",
       "source_display_name": "Enable Faceshield Aim Block",
-      "source_description": "Faceshields Block ADS Unless The Specfic Stock/Weapon/Faceshield Allows It.",
+      "source_description": "Lowered Faceshields (And Other Gear Marked As Blocking ADS) Block Aiming With A Shouldered Weapon, Unless The Faceshield/Gear, Weapon Or Its Stock Allows It.",
       "translation_display_name": "안면 보호구 정조준 제한",
-      "translation_description": "특정 개머리판·무기·안면 보호구 조합에서 허용하지 않는 한, 안면 보호구 착용 시 정조준이 제한됩니다.",
+      "translation_description": "내린 상태의 안면 보호대(및 정조준을 차단하도록 지정된 다른 장비)는 어깨에 견착한 무기의 조준을 차단합니다. 단, 안면 보호대·장비·무기 또는 개머리판이 이를 허용하면 조준할 수 있습니다.",
       "values": []
     },
     {
@@ -343,6 +343,15 @@
       "source_description": "Gear rattle volume modifer when doing stance related things",
       "translation_display_name": "자세 변경 효과음 음량 배율",
       "translation_description": "자세 관련 동작을 할 때 장비가 덜그럭거리는 소리의 음량을 조정합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General.",
+      "key": "ADS Displacement Strength",
+      "source_display_name": "ADS Displacement Strength",
+      "source_description": "With the Alternative Aiming System on, multiplier on how much the weapon displaces or sways on ADS.",
+      "translation_display_name": "정조준 시 무기 변위 강도",
+      "translation_description": "대체 조준 시스템을 켰을 때 정조준(ADS) 중 무기가 위치에서 벗어나거나 흔들리는 정도에 적용하는 배율입니다.",
       "values": []
     },
     {

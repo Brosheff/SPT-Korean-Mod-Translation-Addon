@@ -3,13 +3,31 @@
   "target_spt": "4.1.6",
   "mod_id": "ChooChoo.TraderModding",
   "mod_name": "Trader Modding And Improved Weapon Building",
-  "mod_version": "2.1.2",
+  "mod_version": "2.2.0",
   "channels": {
     "notifications": [
       {
-        "id": "skip_flea",
-        "source": "Skipping flea item: {item}",
-        "translation": "플리마켓 아이템 건너뜀: {item}",
+        "id": "not_everything_bought",
+        "source": "Not everything could be bought, check the missing parts.",
+        "translation": "일부 부품을 구매하지 못했습니다. 누락된 부품을 확인하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "parts_bought_no_body",
+        "source": "Parts bought. No fitting weapon to assemble them on.",
+        "translation": "부품을 구매했습니다. 조립할 수 있는 무기가 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "trading_banned",
+        "source": "You are banned from trading, can not buy from traders.",
+        "translation": "거래가 금지되어 상인에게서 구매할 수 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "trader_not_available",
+        "source": "Trader not available for: {item}",
+        "translation": "해당 아이템의 상인을 이용할 수 없습니다: {item}",
         "match_mode": "template"
       },
       {
@@ -19,15 +37,81 @@
         "match_mode": "template"
       },
       {
+        "id": "not_enough_money_flea",
+        "source": "Not enough money for: {item} (flea)",
+        "translation": "플리마켓 구매 자금 부족: {item}",
+        "match_mode": "template"
+      },
+      {
         "id": "not_enough_money",
         "source": "Not enough money for: {item}",
         "translation": "구매 자금 부족: {item}",
         "match_mode": "template"
       },
       {
+        "id": "no_flea_offer",
+        "source": "No flea offer found for: {item}",
+        "translation": "플리마켓 판매 제안을 찾지 못했습니다: {item}",
+        "match_mode": "template"
+      },
+      {
+        "id": "bought_flea",
+        "source": "Bought {item} from flea for {cost}",
+        "translation": "플리마켓에서 {item} 구매 완료: {cost}",
+        "match_mode": "template"
+      },
+      {
         "id": "bought",
         "source": "Bought {item} for {cost}",
         "translation": "{item} 구매 완료: {cost}",
+        "match_mode": "template"
+      },
+      {
+        "id": "buy_failed",
+        "source": "Buying {item} failed!",
+        "translation": "구매 실패: {item}",
+        "match_mode": "template"
+      },
+      {
+        "id": "barter_missing_item",
+        "source": "Not enough {ingredient} for the {item} barter",
+        "translation": "{item} 물물교환에 필요한 {ingredient}이(가) 부족합니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "bartered",
+        "source": "Bartered {item} for {paid}",
+        "translation": "물물교환 완료: {item} (지불: {paid})",
+        "match_mode": "template"
+      },
+      {
+        "id": "barter_failed",
+        "source": "Bartering {item} failed!",
+        "translation": "물물교환 실패: {item}",
+        "match_mode": "template"
+      },
+      {
+        "id": "flea_buy_failed_error",
+        "source": "Buying {item} from flea failed! {error}",
+        "translation": "플리마켓에서 {item} 구매 실패! {error}",
+        "match_mode": "template"
+      },
+      {
+        "id": "flea_buy_failed_no_error",
+        "source": "Buying {item} from flea failed! ",
+        "translation": "플리마켓에서 {item} 구매 실패!",
+        "match_mode": "template"
+      },
+      {
+        "id": "no_detach_target",
+        "source": "Could not find any appropriate item to detach!",
+        "translation": "분리할 수 있는 적절한 아이템을 찾지 못했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "equipped_skip",
+        "source": "Did not detach {item}, because it is equipped!",
+        "translation": "장착 중인 아이템은 분리하지 않았습니다: {item}",
         "match_mode": "template"
       },
       {
@@ -41,41 +125,218 @@
         "source": "Detaching of {item} from {parent} failed!",
         "translation": "{parent}에서 {item} 분리 실패!",
         "match_mode": "template"
-      },
-      {
-        "id": "equipped_skip",
-        "source": "Did not detach {item}, because it is equipped!",
-        "translation": "장착 중인 아이템은 분리하지 않았습니다: {item}",
-        "match_mode": "template"
-      },
-      {
-        "id": "no_detach_target",
-        "source": "Could not find any appropriate item to detach!",
-        "translation": "분리할 수 있는 적절한 아이템을 찾지 못했습니다.",
-        "match_mode": "exact"
       }
     ],
     "small_ui": [
       {
-        "id": "detach",
-        "source": "DETACH MODS IN USE",
-        "translation": "사용 중인 부품 분리",
+        "id": "build_cost_header",
+        "source": "BUILD COST",
+        "translation": "조립 비용",
         "match_mode": "exact",
-        "note": "현재 다른 장비에 장착된 부품을 분리하는 버튼"
+        "note": "조립 비용 패널 제목 (BuildCostPanelStyle.AddCaptionAndFrame)"
       },
       {
         "id": "quick_buy",
         "source": "QUICK BUY ITEMS",
         "translation": "아이템 빠른 구매",
         "match_mode": "exact",
-        "note": "필요 아이템을 빠르게 구매하는 버튼"
+        "note": "빠른 구매 버튼 제목 (UpdateQuickBuyLabel)"
       },
       {
-        "id": "build_cost_header",
-        "source": "Build Cost",
-        "translation": "조립 비용",
-        "match_mode": "segment",
-        "note": "무기 프리셋 화면의 커스텀 총 조립 비용 패널 제목"
+        "id": "detach",
+        "source": "DETACH MODS IN USE",
+        "translation": "사용 중인 부품 분리",
+        "match_mode": "exact",
+        "note": "사용 중 부품 분리 버튼"
+      },
+      {
+        "id": "quick_no_build",
+        "source": "NO BUILD SELECTED",
+        "translation": "선택한 조립 구성이 없습니다",
+        "match_mode": "exact",
+        "note": "선택 프리셋 없음"
+      },
+      {
+        "id": "quick_nothing_to_buy",
+        "source": "NOTHING TO BUY",
+        "translation": "구매할 부품 없음",
+        "match_mode": "exact",
+        "note": "구매 항목이 없을 때"
+      },
+      {
+        "id": "quick_no_weapon",
+        "source": "NO WEAPON TO ASSEMBLE",
+        "translation": "조립할 무기 없음",
+        "match_mode": "exact",
+        "note": "조립할 총몸 없음"
+      },
+      {
+        "id": "quick_nothing_to_do",
+        "source": "NOTHING TO DO",
+        "translation": "진행할 작업 없음",
+        "match_mode": "exact",
+        "note": "이미 조립되고 구매할 항목도 없음"
+      },
+      {
+        "id": "quick_built",
+        "source": "WEAPON IS BUILT",
+        "translation": "무기 조립 완료",
+        "match_mode": "exact",
+        "note": "무기가 이미 조립됨"
+      },
+      {
+        "id": "quick_buy_assemble",
+        "source": "BUY + ASSEMBLE",
+        "translation": "구매 후 조립",
+        "match_mode": "exact",
+        "note": "구매·조립 동작"
+      },
+      {
+        "id": "quick_assemble",
+        "source": "ASSEMBLE",
+        "translation": "조립",
+        "match_mode": "exact",
+        "note": "구매할 부품 없이 조립 가능"
+      },
+      {
+        "id": "quick_shift_buy",
+        "source": "SHIFT + CLICK: ONLY BUY",
+        "translation": "SHIFT + 클릭: 구매만",
+        "match_mode": "exact",
+        "note": "Shift를 누른 구매 전용 안내"
+      },
+      {
+        "id": "quick_shift_assemble",
+        "source": "SHIFT + CLICK: ALSO ASSEMBLE",
+        "translation": "SHIFT + 클릭: 조립도 수행",
+        "match_mode": "exact",
+        "note": "Shift를 누른 추가 조립 안내"
+      },
+      {
+        "id": "build_cost_flea",
+        "source": "Flea (",
+        "translation": "플리마켓 (",
+        "match_mode": "exact",
+        "note": "플리마켓 수량 앞의 고정 접두부"
+      },
+      {
+        "id": "build_cost_total",
+        "source": "Total",
+        "translation": "합계",
+        "match_mode": "exact",
+        "note": "총 비용 제목"
+      },
+      {
+        "id": "build_cost_barter",
+        "source": "Barter",
+        "translation": "물물교환",
+        "match_mode": "exact",
+        "note": "물물교환 비용 제목"
+      },
+      {
+        "id": "build_cost_part",
+        "source": " part",
+        "translation": "개의 부품",
+        "match_mode": "exact",
+        "note": "구매 불가능한 부품 1개"
+      },
+      {
+        "id": "build_cost_parts",
+        "source": " parts",
+        "translation": "개의 부품",
+        "match_mode": "exact",
+        "note": "구매 불가능한 부품 여러 개"
+      },
+      {
+        "id": "build_cost_unavailable",
+        "source": " not buyable",
+        "translation": " 구매 불가",
+        "match_mode": "exact",
+        "note": "구매 불가 접미부"
+      },
+      {
+        "id": "sort_label",
+        "source": "Sort",
+        "translation": "정렬",
+        "match_mode": "exact",
+        "note": "정렬 버튼 행 제목"
+      },
+      {
+        "id": "sort_name",
+        "source": "NAME",
+        "translation": "이름순",
+        "match_mode": "exact",
+        "note": "정렬 모드 선택"
+      },
+      {
+        "id": "sort_price",
+        "source": "PRICE",
+        "translation": "가격순",
+        "match_mode": "exact",
+        "note": "정렬 모드 선택"
+      },
+      {
+        "id": "sort_game",
+        "source": "GAME",
+        "translation": "기본순",
+        "match_mode": "exact",
+        "note": "게임 기본 순서 정렬"
+      },
+      {
+        "id": "stat_recoil",
+        "source": "Recoil",
+        "translation": "반동",
+        "match_mode": "exact",
+        "note": "Alt 능력치 비교명"
+      },
+      {
+        "id": "stat_ergo",
+        "source": "Ergo",
+        "translation": "인체공학",
+        "match_mode": "exact",
+        "note": "Alt 능력치 비교명"
+      },
+      {
+        "id": "stat_weight",
+        "source": "Weight",
+        "translation": "무게",
+        "match_mode": "exact",
+        "note": "Alt 능력치 비교명"
+      },
+      {
+        "id": "stat_best",
+        "source": "Best ",
+        "translation": "최적 ",
+        "match_mode": "exact",
+        "note": "Alt 최적 정렬 안내 앞부분"
+      },
+      {
+        "id": "stat_best_suffix",
+        "source": " first\n<color=#9a9a9a>vs current, wheel: next</color>",
+        "translation": " 우선\n<color=#9a9a9a>현재 부품과 비교, 휠: 다음 능력치</color>",
+        "match_mode": "exact",
+        "note": "Alt 최적 정렬 안내 끝부분"
+      },
+      {
+        "id": "stat_now_by",
+        "source": "<color=#9a9a9a>now by</color> ",
+        "translation": "<color=#9a9a9a>현재 기준:</color> ",
+        "match_mode": "exact",
+        "note": "Alt 비교 기준 표시"
+      },
+      {
+        "id": "stat_alt_switch",
+        "source": "<color=#9a9a9a>, Alt: stats</color>",
+        "translation": "<color=#9a9a9a>, Alt: 능력치 전환</color>",
+        "match_mode": "exact",
+        "note": "Alt로 능력치 정렬 선택"
+      },
+      {
+        "id": "stat_alt_hint",
+        "source": "<color=#9a9a9a>hold <b>Alt</b>: sort by stats</color>",
+        "translation": "<color=#9a9a9a><b>Alt</b> 누르기: 능력치순 정렬</color>",
+        "match_mode": "exact",
+        "note": "Alt를 누르지 않은 상태의 도움말"
       }
     ],
     "locale_additions": [

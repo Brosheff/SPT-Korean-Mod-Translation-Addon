@@ -3,8 +3,8 @@
   "target_spt": "4.1.6",
   "plugin_guid": "com.harmonyzt.BringBackConcussion",
   "plugin_name": "Bring Back Concussion",
-  "mod_version": "1.2.2",
-  "_note": "SPT 4.1.6 F12 Configuration Manager display-only Korean translation. Config keys and saved values are not modified.",
+  "mod_version": "1.4.0",
+  "_note": "SPT 4.1.6 F12 Configuration Manager 표시 전용 번역. Bring Back Concussion 1.4.0 원본 Config.Bind 51개 기준. 상태 효과(EMF) 이름·설명은 별도 작업이며 게임 내 미검증. 설정 키·값은 변경하지 않습니다.",
   "categories": [
     {
       "source": "Audio",
@@ -17,6 +17,10 @@
     {
       "source": "Misc",
       "translation": "기타"
+    },
+    {
+      "source": "Hearing Damage",
+      "translation": "청각 손상"
     }
   ],
   "entries": [
@@ -165,40 +169,22 @@
       "translation_description": "근처 폭발로 뇌진탕·이명·환경음 차단 효과가 발생하는 최대 거리(미터)입니다. 모드의 효과 판정에는 수류탄의 기본 폭발 반경 대신 이 값을 사용하지만 실제 폭발 피해는 변경하지 않습니다."
     },
     {
-      "section": "General",
-      "key": "Adrenaline Effect",
-      "values": [],
-      "source_display_name": "Adrenaline Effect",
-      "source_description": "Enable/Disable chance-based adrenaline (painkiller) effect upon receiving a head hit. Chance scales with Stress Resistance skill level",
-      "translation_display_name": "아드레날린 효과",
-      "translation_description": "머리에 피격될 때 일정 확률로 아드레날린(진통제) 효과가 발동합니다. 발동 확률은 스트레스 저항 스킬에 따라 달라집니다."
-    },
-    {
-      "section": "General",
-      "key": "Adrenaline Duration",
-      "values": [],
-      "source_display_name": "Adrenaline Duration",
-      "source_description": "Determines how long the adrenaline (painkiller) effect lasts in seconds",
-      "translation_display_name": "아드레날린 지속 시간",
-      "translation_description": "아드레날린(진통제) 효과가 지속되는 시간(초)입니다."
-    },
-    {
       "section": "Audio",
       "key": "Cut Off Sound On Explosion",
       "values": [],
       "source_display_name": "Cut Off Sound On Explosion",
-      "source_description": "Cut off world sound when an explosion happens nearby. The closer the explosion, the deeper the cut; sound then fades back in. A concurrent tinnitus ring is preserved",
+      "source_description": "Muffle world sound when an explosion happens nearby. The closer the explosion, the deeper the muffling, and it lingers like hearing loss before clearing up. Tinnitus keeps its normal volume",
       "translation_display_name": "폭발 시 주변 소리 차단",
-      "translation_description": "근처에서 폭발이 발생하면 주변 환경음을 차단합니다. 가까울수록 차단 정도가 크며 소리가 서서히 돌아옵니다. 동시에 발생한 이명은 유지됩니다."
+      "translation_description": "근처에서 폭발이 발생하면 주변 환경음이 먹먹하게 들립니다. 폭발이 가까울수록 효과가 강하며, 청력 저하처럼 한동안 지속됐다가 서서히 해소됩니다. 이명의 음량은 그대로 유지됩니다."
     },
     {
       "section": "Audio",
       "key": "Explosion Sound Fade In Time",
       "values": [],
       "source_display_name": "Explosion Sound Fade In Time",
-      "source_description": "Determines how many seconds the sound takes to fade back in after an explosion cut off",
+      "source_description": "Determines how many seconds the sound takes to clear up at the very end of the hearing loss",
       "translation_display_name": "폭발음 차단 후 소리 복귀 시간",
-      "translation_description": "폭발로 차단된 주변 소리가 점진적으로 원래 음량으로 돌아오는 데 걸리는 시간(초)을 설정합니다."
+      "translation_description": "청력 저하가 끝나는 마지막 구간에서 먹먹해진 소리가 정상으로 돌아오는 데 걸리는 시간(초)입니다."
     },
     {
       "section": "General",
@@ -206,7 +192,7 @@
       "source_display_name": "Panic Stress Resistance XP",
       "source_description": "Base Stress Resistance XP per new panic effect. Set to 0 to disable.",
       "translation_display_name": "공황 시 스트레스 저항 경험치",
-      "translation_description": "머리 피격으로 새로운 공황 효과가 적용될 때 획득하는 스트레스 저항 경험치의 기본값입니다. 0으로 설정하면 경험치를 지급하지 않습니다.",
+      "translation_description": "새로운 공황 효과가 발생할 때 획득하는 스트레스 저항 경험치의 기본값입니다. 공황을 유발한 상황에 관계없이 적용되며, 0으로 설정하면 경험치를 지급하지 않습니다.",
       "values": []
     },
     {
@@ -217,6 +203,285 @@
       "translation_display_name": "상세 진단 로그",
       "translation_description": "머리 피격·폭발에 따른 뇌진탕 발생과 효과 억제 내역을 자세히 기록합니다. 제작자에게 문제를 신고할 때 유용하며, 평소에는 끄는 것이 좋습니다.",
       "values": []
+    },
+    {
+      "section": "Audio",
+      "key": "Muffle Level",
+      "values": [],
+      "source_display_name": "Muffle Level",
+      "source_description": "How muffled sound gets after explosions and head hits.",
+      "translation_display_name": "소리 먹먹함 강도 배율",
+      "translation_description": "폭발과 머리 피격 후 소리가 얼마나 먹먹하게 들리는지 조절합니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Muffle Sound On Head Hit",
+      "values": [],
+      "source_display_name": "Muffle Sound On Head Hit",
+      "source_description": "Muffle sound the same way as a nearby explosion. Needs Cut Off Sound On Explosion enabled",
+      "translation_display_name": "머리 피격 시 소리 먹먹함",
+      "translation_description": "머리에 피격됐을 때 근접 폭발과 같은 방식으로 주변 소리를 먹먹하게 만듭니다. 「폭발 시 주변 소리 차단」 설정이 켜져 있어야 합니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Head Hit Muffle Strength",
+      "values": [],
+      "source_display_name": "Head Hit Muffle Strength",
+      "source_description": "How hard a head hit muffles sound. 1 is point blank.",
+      "translation_display_name": "머리 피격 시 소리 먹먹함 강도",
+      "translation_description": "머리 피격으로 소리가 먹먹해지는 강도를 조절합니다. 1은 매우 가까운 거리에서 발생한 효과에 해당합니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Hearing Loss Duration",
+      "values": [],
+      "source_display_name": "Hearing Loss Duration",
+      "source_description": "How many seconds sound stays muffled after shock. Shorter for farther explosions",
+      "translation_display_name": "청력 저하 지속 시간",
+      "translation_description": "충격 이후 소리가 먹먹하게 들리는 지속 시간(초)입니다. 더 멀리서 발생한 폭발은 지속 시간이 짧아집니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshots Damage Hearing",
+      "values": [],
+      "source_display_name": "Gunshots Damage Hearing",
+      "source_description": "Every gunshot (yours or nearby) slowly builds up muffling. Without headphones, repeative shots can also bring noise that grows and lasts longer with each shot",
+      "translation_display_name": "총성에 의한 청력 손상",
+      "translation_description": "자신이나 주변의 총성이 누적되면 소리가 점차 먹먹해집니다. 헤드셋을 착용하지 않으면 연속 사격으로 잡음이 발생하고, 발사할수록 잡음이 커지고 오래 지속될 수 있습니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Muffle Recovery Per Second",
+      "values": [],
+      "source_display_name": "Gunshot Muffle Recovery Per Second",
+      "source_description": "How much built-up gunshot muffling clears up per second",
+      "translation_display_name": "총성 청력 저하 초당 회복량",
+      "translation_description": "총성으로 누적된 소리 먹먹함이 매초 얼마나 회복되는지 설정합니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Hearing Radius",
+      "values": [],
+      "source_display_name": "Gunshot Hearing Radius",
+      "source_description": "Gunshots from other players or bots farther away than this (in meters) do not add muffling",
+      "translation_display_name": "총성 청력 손상 반경",
+      "translation_description": "다른 플레이어나 봇의 총성이 청력 저하에 영향을 주는 최대 거리(미터)입니다. 이 거리 밖의 총성은 누적되지 않습니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Outdoor Multiplier",
+      "values": [],
+      "source_display_name": "Gunshot Outdoor Multiplier",
+      "source_description": "Gunshot muffling multiplier while you are outside",
+      "translation_display_name": "실외 총성 청력 손상 배율",
+      "translation_description": "실외에 있을 때 총성으로 발생하는 소리 먹먹함에 적용할 배율입니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Indoor Multiplier",
+      "values": [],
+      "source_display_name": "Gunshot Indoor Multiplier",
+      "source_description": "Gunshot muffling multiplier while you are inside",
+      "translation_display_name": "실내 총성 청력 손상 배율",
+      "translation_description": "실내에 있을 때 총성으로 발생하는 소리 먹먹함에 적용할 배율입니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Headset Multiplier",
+      "values": [],
+      "source_display_name": "Gunshot Headset Multiplier",
+      "source_description": "Gunshot hearing damage multiplier while wearing headset. 0 means a headset fully protects your ears",
+      "translation_display_name": "헤드셋 착용 시 총성 손상 배율",
+      "translation_description": "헤드셋을 착용했을 때 총성에 의한 청력 손상에 적용하는 배율입니다. 0으로 설정하면 헤드셋이 총성으로부터 귀를 완전히 보호합니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Own Shot Multiplier",
+      "values": [],
+      "source_display_name": "Own Shot Multiplier",
+      "source_description": "Extra gunshot muffling multiplier for your own shots",
+      "translation_display_name": "자신의 총성 손상 배율",
+      "translation_description": "자신이 발사한 총성으로 발생하는 소리 먹먹함에 추가로 적용하는 배율입니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Silenced Multiplier",
+      "values": [],
+      "source_display_name": "Gunshot Silenced Multiplier",
+      "source_description": "Gunshot muffling multiplier for suppressed weapons",
+      "translation_display_name": "소음기 총성 손상 배율",
+      "translation_description": "소음기를 장착한 무기로 발사했을 때 소리 먹먹함에 적용하는 배율입니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Noise Threshold",
+      "values": [],
+      "source_display_name": "Gunshot Noise Threshold",
+      "source_description": "Gunshot muffling level where the Hearing loss appears.",
+      "translation_display_name": "총성 청력 저하 표시 임계값",
+      "translation_description": "총성으로 누적된 소리 먹먹함이 어느 수준에 이르면 「청력 저하」 상태 효과가 표시되는지 설정합니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Noise Per Shot",
+      "values": [],
+      "source_display_name": "Gunshot Noise Per Shot",
+      "source_description": "Seconds added to gunshot tinnitus for every shot past the Ring Start Muffle Level. The noise volume grows with it",
+      "translation_display_name": "총성 1회당 잡음 지속 시간",
+      "translation_description": "소리 먹먹함이 「잡음 시작 임계값」을 넘은 상태에서 발사할 때마다 총성 잡음에 추가되는 시간(초)입니다. 잡음 음량도 함께 커집니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Noise Max Duration",
+      "values": [],
+      "source_display_name": "Gunshot Noise Max Duration",
+      "source_description": "Maximum noise duration in seconds",
+      "translation_display_name": "총성 잡음 최대 지속 시간",
+      "translation_description": "총성으로 발생하는 잡음의 최대 지속 시간(초)을 설정합니다."
+    },
+    {
+      "section": "Audio",
+      "key": "Gunshot Noise Volume",
+      "values": [],
+      "source_display_name": "Gunshot Noise Volume",
+      "source_description": "Volume of the noise",
+      "translation_display_name": "총성 잡음 음량",
+      "translation_description": "총성으로 발생하는 잡음의 음량을 설정합니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Muffle Per Shot",
+      "values": [],
+      "source_display_name": "Muffle Per Shot",
+      "source_description": "How much muffling a shot adds at point blank with no ear protection, before caliber, environment and protection multipliers. 1 is fully muffled",
+      "translation_display_name": "총성 1발당 소리 먹먹함 증가량",
+      "translation_description": "방음 장비 없이 아주 가까이에서 총성이 발생했을 때 1발마다 증가하는 소리 먹먹함의 기본값입니다. 탄종·실내외 환경·청각 보호 배율 적용 전의 값이며, 1은 완전히 먹먹한 상태입니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Caliber Scaling",
+      "values": [],
+      "source_display_name": "Caliber Scaling",
+      "source_description": "On: a .50 cal hurts more than a 9mm. Off: every shot muffs your hearing the same.",
+      "translation_display_name": "탄종별 청력 손상 보정",
+      "translation_description": "켜면 .50구경 탄환의 청력 손상이 9mm보다 크게 계산됩니다. 끄면 모든 총성이 청력 저하에 같은 기본 영향력을 줍니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Caliber Reference Energy",
+      "values": [],
+      "source_display_name": "Caliber Reference Energy",
+      "source_description": "A round with this much muzzle speed counts as 1x. Lower it to make weaker guns louder.",
+      "translation_display_name": "탄환 운동에너지 기준값",
+      "translation_description": "탄두 질량과 탄속으로 계산한 탄환의 운동에너지가 이 값과 같으면 손상 배율을 1배로 계산합니다. 값을 낮추면 에너지가 작은 탄환의 영향도 더 커집니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Caliber Energy Power",
+      "values": [],
+      "source_display_name": "Caliber Energy Power",
+      "source_description": "0.5: a round with 4x (for example) the energy hits only 2x as hard. 1.0: 4x energy = 4x as hard. Lower to bring all guns closer together; higher to make big guns feel much worse.",
+      "translation_display_name": "탄환 운동에너지 영향 지수",
+      "translation_description": "0.5에서는 운동에너지가 4배인 탄환의 영향이 2배가 되고, 1.0에서는 4배가 됩니다. 낮추면 탄환 간 차이가 줄고, 높이면 강한 탄환의 영향이 커집니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Caliber Min Multiplier",
+      "values": [],
+      "source_display_name": "Caliber Min Multiplier",
+      "source_description": "The quietest a shot can ever be. 0.25 means even a tiny round still counts as at least 25% of normal.",
+      "translation_display_name": "탄종 손상 배율 최솟값",
+      "translation_description": "총성의 청력 손상 배율이 내려갈 수 있는 최솟값입니다. 0.25로 설정하면 작은 탄환도 기본 영향의 최소 25%로 계산됩니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Caliber Max Multiplier",
+      "values": [],
+      "source_display_name": "Caliber Max Multiplier",
+      "source_description": "The loudest a shot can ever be. 4 means even a giant round counts as at most 4x normal, so one shot can't instantly max you out.",
+      "translation_display_name": "탄종 손상 배율 최댓값",
+      "translation_description": "총성의 청력 손상 배율이 올라갈 수 있는 최댓값입니다. 4로 설정하면 큰 탄환도 기본 영향의 최대 4배까지만 계산되어 한 발로 최대 누적치에 도달하는 상황을 줄입니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Gunshot Vignette",
+      "values": [],
+      "source_display_name": "Gunshot Vignette",
+      "source_description": "Darken the screen edges as gunshot muffling builds up. Requires EFT Effect Manager 1.3 or newer.",
+      "translation_display_name": "총성 청력 저하 화면 가장자리 어둡게",
+      "translation_description": "총성에 의한 소리 먹먹함이 누적될수록 화면 가장자리를 어둡게 합니다. EFT Effect Manager 1.3 이상이 필요합니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Gunshot Vignette Strength",
+      "values": [],
+      "source_display_name": "Gunshot Vignette Strength",
+      "source_description": "Maximum darkness of the gunshot vignette.",
+      "translation_display_name": "총성 비네트 최대 강도",
+      "translation_description": "총성으로 인한 화면 가장자리 어두워짐 효과의 최대 강도입니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Gunshot Blur",
+      "values": [],
+      "source_display_name": "Gunshot Blur",
+      "source_description": "Blur the screen edges as gunshot muffling builds up. Requires EFT Effect Manager 1.3 or newer.",
+      "translation_display_name": "총성 청력 저하 화면 가장자리 흐림",
+      "translation_description": "총성에 의한 소리 먹먹함이 누적될수록 화면 가장자리를 흐리게 합니다. EFT Effect Manager 1.3 이상이 필요합니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Gunshot Blur Strength",
+      "values": [],
+      "source_display_name": "Gunshot Blur Strength",
+      "source_description": "Maximum opacity of the gunshot edge blur.",
+      "translation_display_name": "총성 화면 흐림 최대 불투명도",
+      "translation_description": "총성으로 인한 화면 가장자리 흐림 효과의 최대 불투명도입니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Gunshot Blur Size",
+      "values": [],
+      "source_display_name": "Gunshot Blur Size",
+      "source_description": "Blur radius. 0 is a light blur, 1 is a strong blur.",
+      "translation_display_name": "총성 화면 흐림 범위",
+      "translation_description": "총성으로 발생하는 흐림 효과의 반경을 설정합니다. 0은 약한 흐림, 1은 강한 흐림입니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Noise Start at Muffle Level",
+      "values": [],
+      "source_display_name": "Noise Start at Muffle Level",
+      "source_description": "Gunshot muffling level needed before shots add to the Ear damage. Near 1 means do when fully muffled",
+      "translation_display_name": "잡음 시작 임계값",
+      "translation_description": "총성에 의한 소리 먹먹함이 이 수준에 도달해야 추가 사격이 「청각 손상」 잡음을 누적시킵니다. 1에 가까울수록 거의 완전히 먹먹해졌을 때 시작됩니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Noise Ramp Seconds",
+      "values": [],
+      "source_display_name": "Noise Ramp Seconds",
+      "source_description": "Time needed for the noise to reach full volume. Higher means the noise grows more slowly with each shot",
+      "translation_display_name": "잡음 최대 음량 도달 시간",
+      "translation_description": "잡음의 음량이 최대치까지 커지는 데 필요한 시간(초)입니다. 높일수록 사격을 반복해도 잡음 음량이 더 천천히 커집니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Noise Fade In Seconds",
+      "values": [],
+      "source_display_name": "Noise Fade In Seconds",
+      "source_description": "How long the noise takes to the louder level",
+      "translation_display_name": "잡음 음량 증가 시간",
+      "translation_description": "잡음이 더 큰 음량으로 변하는 데 걸리는 시간(초)입니다."
+    },
+    {
+      "section": "Hearing Damage",
+      "key": "Noise Fade Out Seconds",
+      "values": [],
+      "source_display_name": "Noise Fade Out Seconds",
+      "source_description": "How long the noise takes to fade down once it starts going away",
+      "translation_display_name": "잡음 음량 감소 시간",
+      "translation_description": "잡음이 잦아들기 시작한 뒤 음량이 낮아지는 데 걸리는 시간(초)입니다."
     }
   ]
 }

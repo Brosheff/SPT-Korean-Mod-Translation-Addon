@@ -1,0 +1,829 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.acidphantasm.accessibilityindicators",
+  "plugin_name": "acidphantasm-AccessibilityIndicators",
+  "mod_version": "2.2.0",
+  "categories": [
+    {
+      "source": "1. General",
+      "translation": "1. 일반"
+    },
+    {
+      "source": "2. HUD Layout & Readability",
+      "translation": "2. HUD 배치 및 가독성"
+    },
+    {
+      "source": "3. Distance & Elevation",
+      "translation": "3. 거리 및 고도"
+    },
+    {
+      "source": "4. Animation",
+      "translation": "4. 애니메이션"
+    },
+    {
+      "source": "5. Gunshots",
+      "translation": "5. 총성"
+    },
+    {
+      "source": "6. Sprinting",
+      "translation": "6. 달리기"
+    },
+    {
+      "source": "7. Walking",
+      "translation": "7. 걷기"
+    },
+    {
+      "source": "8. Sneaking",
+      "translation": "8. 은신 이동"
+    },
+    {
+      "source": "9. Voice Lines",
+      "translation": "9. 음성 대사"
+    },
+    {
+      "source": "10. Grenades",
+      "translation": "10. 수류탄"
+    },
+    {
+      "source": "11. Death",
+      "translation": "11. 사망"
+    }
+  ],
+  "entries": [
+    {
+      "section": "1. General",
+      "key": "Enable Mod",
+      "source_display_name": "Enable Mod",
+      "source_description": "Enable or disable the mod.",
+      "translation_display_name": "모드 활성화",
+      "translation_description": "모드를 켜거나 끕니다.",
+      "values": []
+    },
+    {
+      "section": "2. HUD Layout & Readability",
+      "key": "Ring Offset",
+      "source_display_name": "Ring Offset",
+      "source_description": "Move the indicator rings toward or away from the centre. Positive values move them outward.",
+      "translation_display_name": "표시 링 위치",
+      "translation_description": "표시 링을 화면 중심 쪽으로 당기거나 바깥쪽으로 이동합니다. 양수로 설정하면 바깥쪽으로 이동합니다.",
+      "values": []
+    },
+    {
+      "section": "2. HUD Layout & Readability",
+      "key": "Max Visible indicators",
+      "source_display_name": "Max Visible indicators",
+      "source_description": "Limit active sound indicators.",
+      "translation_display_name": "최대 표시기 수",
+      "translation_description": "동시에 표시되는 소리 표시기의 최대 개수를 제한합니다.",
+      "values": []
+    },
+    {
+      "section": "2. HUD Layout & Readability",
+      "key": "Indicator Opacity",
+      "source_display_name": "Indicator Opacity",
+      "source_description": "Set the overall opacity in percent.",
+      "translation_display_name": "표시기 불투명도",
+      "translation_description": "표시기의 전체 불투명도를 백분율로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. HUD Layout & Readability",
+      "key": "Icon Scale",
+      "source_display_name": "Icon Scale",
+      "source_description": "Set the size of source icons and elevation chevrons in percent.",
+      "translation_display_name": "아이콘 크기",
+      "translation_description": "소리 출처 아이콘과 고도 표시 화살표의 크기를 백분율로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Show Distance Text",
+      "source_display_name": "Show Distance Text",
+      "source_description": "Show the sound distance beside each indicator.",
+      "translation_display_name": "거리 텍스트 표시",
+      "translation_description": "각 표시기 옆에 소리 출처까지의 거리를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Show Grenade Distance Text",
+      "source_display_name": "Show Grenade Distance Text",
+      "source_description": "Show the distance on world-space and off-screen grenade icons.",
+      "translation_display_name": "수류탄 거리 텍스트 표시",
+      "translation_description": "월드 공간과 화면 밖 수류탄 아이콘에 거리를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Distance Text Max Range",
+      "source_display_name": "Distance Text Max Range",
+      "source_description": "Set the maximum distance in meters for distance labels. Use 0 to show labels at any detected range.",
+      "translation_display_name": "거리 텍스트 최대 범위",
+      "translation_description": "거리 텍스트를 표시할 최대 거리를 미터 단위로 설정합니다. 0으로 설정하면 감지되는 모든 거리에서 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Label Scale",
+      "source_display_name": "Label Scale",
+      "source_description": "Set the size of the distance text and its backing in percent.",
+      "translation_display_name": "거리 텍스트 크기",
+      "translation_description": "거리 텍스트와 그 배경의 크기를 백분율로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Show Elevation",
+      "source_display_name": "Show Elevation",
+      "source_description": "Show chevrons when sound sources are above or below you.",
+      "translation_display_name": "고도 차이 표시",
+      "translation_description": "소리 출처가 플레이어보다 높거나 낮을 때 갈매기형 화살표를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Single Chevron Height Threshold",
+      "source_display_name": "Single Chevron Height Threshold",
+      "source_description": "Show single chevrons when the vertical difference exceeds this many meters.",
+      "translation_display_name": "단일 화살표 높이 차이 기준",
+      "translation_description": "수직 높이 차이가 설정한 미터 수를 초과하면 화살표 하나를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Double Chevron Height Threshold",
+      "source_display_name": "Double Chevron Height Threshold",
+      "source_description": "Show double chevrons when the vertical difference exceeds this many meters.",
+      "translation_display_name": "이중 화살표 높이 차이 기준",
+      "translation_description": "수직 높이 차이가 설정한 미터 수를 초과하면 화살표 두 개를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Distance & Elevation",
+      "key": "Triple Chevron Height Threshold",
+      "source_display_name": "Triple Chevron Height Threshold",
+      "source_description": "Show triple chevrons when the vertical difference exceeds this many meters.",
+      "translation_display_name": "삼중 화살표 높이 차이 기준",
+      "translation_description": "수직 높이 차이가 설정한 미터 수를 초과하면 화살표 세 개를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "4. Animation",
+      "key": "Disable Animation",
+      "source_display_name": "Disable Animation",
+      "source_description": "Does what it says, turns off the animations on indicators.",
+      "translation_display_name": "애니메이션 비활성화",
+      "translation_description": "표시기의 애니메이션을 끕니다.",
+      "values": []
+    },
+    {
+      "section": "4. Animation",
+      "key": "Wave Intensity",
+      "source_display_name": "Wave Intensity",
+      "source_description": "Set wave strength. Use 0 to remove the wave effect.",
+      "translation_display_name": "물결 효과 강도",
+      "translation_description": "물결 효과의 강도를 설정합니다. 0으로 설정하면 효과가 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "4. Animation",
+      "key": "Pulse Intensity",
+      "source_display_name": "Pulse Intensity",
+      "source_description": "Set the strength of travelling brightness pulses, gunshot flashes, and the death skull pulse in percent. Use 0 to remove these effects.",
+      "translation_display_name": "맥동 효과 강도",
+      "translation_description": "이동하는 밝기 맥동, 총성 섬광, 사망 해골의 맥동 강도를 백분율로 설정합니다. 0으로 설정하면 해당 효과가 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Enable Gunshots",
+      "source_display_name": "Enable Gunshots",
+      "source_description": "Show indicators for gunshot sounds.",
+      "translation_display_name": "총성 표시 활성화",
+      "translation_description": "총성의 방향 표시기를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Show Teammate Gunshots",
+      "source_display_name": "Show Teammate Gunshots",
+      "source_description": "Show indicators from teammates for gunshot sounds.",
+      "translation_display_name": "아군 총성 표시",
+      "translation_description": "아군이 낸 총성도 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Show Gunshot Icon",
+      "source_display_name": "Show Gunshot Icon",
+      "source_description": "Show the icon on gunshot indicators.",
+      "translation_display_name": "총성 아이콘 표시",
+      "translation_description": "총성 표시기에 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Max Gunshot Distance",
+      "source_display_name": "Max Gunshot Distance",
+      "source_description": "Set the maximum distance in meters for gunshot indicators.",
+      "translation_display_name": "총성 표시 최대 거리",
+      "translation_description": "총성 표시기의 최대 감지 거리를 미터 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Gunshot Duration",
+      "source_display_name": "Gunshot Duration",
+      "source_description": "Set how many seconds the indicator holds at full opacity after the last sound.",
+      "translation_display_name": "총성 표시 유지 시간",
+      "translation_description": "마지막 소리가 발생한 후 표시기가 최대 불투명도로 유지되는 시간을 초 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Gunshot Fade Time",
+      "source_display_name": "Gunshot Fade Time",
+      "source_description": "Set how many seconds the indicator takes to fade out after the hold. Use 0 for an instant cutoff.",
+      "translation_display_name": "총성 표시 사라짐 시간",
+      "translation_description": "유지 시간이 끝난 뒤 표시기가 서서히 사라지는 시간을 초 단위로 설정합니다. 0이면 즉시 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Enemy Gunshot Colour",
+      "source_display_name": "Enemy Gunshot Colour",
+      "source_description": "Set the colour of gunshot indicators from enemies.",
+      "translation_display_name": "적 총성 표시 색상",
+      "translation_description": "적이 낸 총성 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "5. Gunshots",
+      "key": "Teammate Gunshot Colour",
+      "source_display_name": "Teammate Gunshot Colour",
+      "source_description": "Set the colour of gunshot indicators from teammates.",
+      "translation_display_name": "아군 총성 표시 색상",
+      "translation_description": "아군이 낸 총성 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Enable Sprinting",
+      "source_display_name": "Enable Sprinting",
+      "source_description": "Show indicators for sprint sounds.",
+      "translation_display_name": "달리기 소리 표시 활성화",
+      "translation_description": "달리기 소리의 방향 표시기를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Show Teammate Sprint indicators",
+      "source_display_name": "Show Teammate Sprint indicators",
+      "source_description": "Show indicators from teammates for sprint sounds.",
+      "translation_display_name": "아군 달리기 소리 표시",
+      "translation_description": "아군이 낸 달리기 소리도 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Show Sprint Icon",
+      "source_display_name": "Show Sprint Icon",
+      "source_description": "Show the icon on sprint indicators.",
+      "translation_display_name": "달리기 아이콘 표시",
+      "translation_description": "달리기 소리 표시기에 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Max Sprint Distance",
+      "source_display_name": "Max Sprint Distance",
+      "source_description": "Set the maximum distance in meters for sprint indicators.",
+      "translation_display_name": "달리기 표시 최대 거리",
+      "translation_description": "달리기 소리 표시기의 최대 감지 거리를 미터 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Sprint Duration",
+      "source_display_name": "Sprint Duration",
+      "source_description": "Set how many seconds the indicator holds at full opacity after the last sound.",
+      "translation_display_name": "달리기 표시 유지 시간",
+      "translation_description": "마지막 소리가 발생한 후 표시기가 최대 불투명도로 유지되는 시간을 초 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Sprint Fade Time",
+      "source_display_name": "Sprint Fade Time",
+      "source_description": "Set how many seconds the indicator takes to fade out after the hold. Use 0 for an instant cutoff.",
+      "translation_display_name": "달리기 표시 사라짐 시간",
+      "translation_description": "유지 시간이 끝난 뒤 표시기가 서서히 사라지는 시간을 초 단위로 설정합니다. 0이면 즉시 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Enemy Sprint Colour",
+      "source_display_name": "Enemy Sprint Colour",
+      "source_description": "Set the colour of sprint indicators from enemies.",
+      "translation_display_name": "적 달리기 표시 색상",
+      "translation_description": "적이 낸 달리기 소리 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "6. Sprinting",
+      "key": "Teammate Sprint Colour",
+      "source_display_name": "Teammate Sprint Colour",
+      "source_description": "Set the colour of sprint indicators from teammates.",
+      "translation_display_name": "아군 달리기 표시 색상",
+      "translation_description": "아군이 낸 달리기 소리 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Enable Walking",
+      "source_display_name": "Enable Walking",
+      "source_description": "Show indicators for walk sounds.",
+      "translation_display_name": "걷기 소리 표시 활성화",
+      "translation_description": "걷기 소리의 방향 표시기를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Show Teammate Walk indicators",
+      "source_display_name": "Show Teammate Walk indicators",
+      "source_description": "Show indicators from teammates for walk sounds.",
+      "translation_display_name": "아군 걷기 소리 표시",
+      "translation_description": "아군이 낸 걷기 소리도 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Show Walk Icon",
+      "source_display_name": "Show Walk Icon",
+      "source_description": "Show the icon on walk indicators.",
+      "translation_display_name": "걷기 아이콘 표시",
+      "translation_description": "걷기 소리 표시기에 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Max Walk Distance",
+      "source_display_name": "Max Walk Distance",
+      "source_description": "Set the maximum distance in meters for walk indicators.",
+      "translation_display_name": "걷기 표시 최대 거리",
+      "translation_description": "걷기 소리 표시기의 최대 감지 거리를 미터 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Walk Duration",
+      "source_display_name": "Walk Duration",
+      "source_description": "Set how many seconds the indicator holds at full opacity after the last sound.",
+      "translation_display_name": "걷기 표시 유지 시간",
+      "translation_description": "마지막 소리가 발생한 후 표시기가 최대 불투명도로 유지되는 시간을 초 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Walk Fade Time",
+      "source_display_name": "Walk Fade Time",
+      "source_description": "Set how many seconds the indicator takes to fade out after the hold. Use 0 for an instant cutoff.",
+      "translation_display_name": "걷기 표시 사라짐 시간",
+      "translation_description": "유지 시간이 끝난 뒤 표시기가 서서히 사라지는 시간을 초 단위로 설정합니다. 0이면 즉시 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Enemy Walk Colour",
+      "source_display_name": "Enemy Walk Colour",
+      "source_description": "Set the colour of walk indicators from enemies.",
+      "translation_display_name": "적 걷기 표시 색상",
+      "translation_description": "적이 낸 걷기 소리 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "7. Walking",
+      "key": "Teammate Walk Colour",
+      "source_display_name": "Teammate Walk Colour",
+      "source_description": "Set the colour of walk indicators from teammates.",
+      "translation_display_name": "아군 걷기 표시 색상",
+      "translation_description": "아군이 낸 걷기 소리 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Enable Sneaking",
+      "source_display_name": "Enable Sneaking",
+      "source_description": "Show indicators for sneak sounds.",
+      "translation_display_name": "은신 이동 소리 표시 활성화",
+      "translation_description": "은신 이동 소리의 방향 표시기를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Show Teammate Sneak indicators",
+      "source_display_name": "Show Teammate Sneak indicators",
+      "source_description": "Show indicators from teammates for sneak sounds.",
+      "translation_display_name": "아군 은신 이동 소리 표시",
+      "translation_description": "아군이 낸 은신 이동 소리도 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Show Sneak Icon",
+      "source_display_name": "Show Sneak Icon",
+      "source_description": "Show the icon on sneak indicators.",
+      "translation_display_name": "은신 이동 아이콘 표시",
+      "translation_description": "은신 이동 소리 표시기에 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Max Sneak Distance",
+      "source_display_name": "Max Sneak Distance",
+      "source_description": "Set the maximum distance in meters for sneak indicators.",
+      "translation_display_name": "은신 이동 표시 최대 거리",
+      "translation_description": "은신 이동 소리 표시기의 최대 감지 거리를 미터 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Sneak Duration",
+      "source_display_name": "Sneak Duration",
+      "source_description": "Set how many seconds the indicator holds at full opacity after the last sound.",
+      "translation_display_name": "은신 이동 표시 유지 시간",
+      "translation_description": "마지막 소리가 발생한 후 표시기가 최대 불투명도로 유지되는 시간을 초 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Sneak Fade Time",
+      "source_display_name": "Sneak Fade Time",
+      "source_description": "Set how many seconds the indicator takes to fade out after the hold. Use 0 for an instant cutoff.",
+      "translation_display_name": "은신 이동 표시 사라짐 시간",
+      "translation_description": "유지 시간이 끝난 뒤 표시기가 서서히 사라지는 시간을 초 단위로 설정합니다. 0이면 즉시 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Enemy Sneak Colour",
+      "source_display_name": "Enemy Sneak Colour",
+      "source_description": "Set the colour of sneak indicators from enemies.",
+      "translation_display_name": "적 은신 이동 표시 색상",
+      "translation_description": "적이 낸 은신 이동 소리 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "8. Sneaking",
+      "key": "Teammate Sneak Colour",
+      "source_display_name": "Teammate Sneak Colour",
+      "source_description": "Set the colour of sneak indicators from teammates.",
+      "translation_display_name": "아군 은신 이동 표시 색상",
+      "translation_description": "아군이 낸 은신 이동 소리 표시기의 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Enable Voice Lines",
+      "source_display_name": "Enable Voice Lines",
+      "source_description": "Show indicators for voice line sounds.",
+      "translation_display_name": "음성 표시 활성화",
+      "translation_description": "음성 대사가 발생한 위치의 방향 표시기를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Show Teammate Voice Lines",
+      "source_display_name": "Show Teammate Voice Lines",
+      "source_description": "Show indicators from teammates for voice line sounds.",
+      "translation_display_name": "아군 음성 표시",
+      "translation_description": "아군의 음성 대사도 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Show Voice Icon",
+      "source_display_name": "Show Voice Icon",
+      "source_description": "Show the icon on voice line indicators.",
+      "translation_display_name": "음성 아이콘 표시",
+      "translation_description": "음성 표시기에 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Max Voice Distance",
+      "source_display_name": "Max Voice Distance",
+      "source_description": "Set the maximum distance in meters for voice line indicators.",
+      "translation_display_name": "음성 표시 최대 거리",
+      "translation_description": "음성 표시기의 최대 감지 거리를 미터 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Voice Duration",
+      "source_display_name": "Voice Duration",
+      "source_description": "Set how many seconds the indicator holds at full opacity after the last sound.",
+      "translation_display_name": "음성 표시 유지 시간",
+      "translation_description": "마지막 소리가 발생한 후 표시기가 최대 불투명도로 유지되는 시간을 초 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Voice Fade Time",
+      "source_display_name": "Voice Fade Time",
+      "source_description": "Set how many seconds the indicator takes to fade out after the hold. Use 0 for an instant cutoff.",
+      "translation_display_name": "음성 표시 사라짐 시간",
+      "translation_description": "유지 시간이 끝난 뒤 표시기가 서서히 사라지는 시간을 초 단위로 설정합니다. 0이면 즉시 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Enemy Voice Colour",
+      "source_display_name": "Enemy Voice Colour",
+      "source_description": "Set the colour of voice indicators from enemies.",
+      "translation_display_name": "적 음성 표시 색상",
+      "translation_description": "적의 음성 표시기 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "9. Voice Lines",
+      "key": "Teammate Voice Colour",
+      "source_display_name": "Teammate Voice Colour",
+      "source_description": "Set the colour of voice indicators from teammates.",
+      "translation_display_name": "아군 음성 표시 색상",
+      "translation_description": "아군의 음성 표시기 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Show Explosive Grenades",
+      "source_display_name": "Show Explosive Grenades",
+      "source_description": "Show the pin-pull pulse, trail, and icon for explosive grenades.",
+      "translation_display_name": "폭발성 수류탄 표시",
+      "translation_description": "폭발성 수류탄의 안전핀 제거 맥동, 이동 궤적, 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Explosive Grenade Icon",
+      "source_display_name": "Explosive Grenade Icon",
+      "source_description": "Choose the icon for explosive grenades.",
+      "translation_display_name": "폭발성 수류탄 아이콘",
+      "translation_description": "폭발성 수류탄에 사용할 아이콘을 선택합니다.",
+      "values": [
+        {
+          "source": "Danger",
+          "translation": "위험"
+        },
+        {
+          "source": "Explosive",
+          "translation": "폭발성"
+        },
+        {
+          "source": "Smoke",
+          "translation": "연막"
+        },
+        {
+          "source": "Flash",
+          "translation": "섬광"
+        },
+        {
+          "source": "Grenade",
+          "translation": "수류탄"
+        }
+      ]
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Show Smoke Grenades",
+      "source_display_name": "Show Smoke Grenades",
+      "source_description": "Show the pin-pull pulse, trail, and icon for smoke grenades.",
+      "translation_display_name": "연막탄 표시",
+      "translation_description": "연막탄의 안전핀 제거 맥동, 이동 궤적, 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Smoke Grenade Icon",
+      "source_display_name": "Smoke Grenade Icon",
+      "source_description": "Choose the icon for smoke grenades.",
+      "translation_display_name": "연막탄 아이콘",
+      "translation_description": "연막탄에 사용할 아이콘을 선택합니다.",
+      "values": [
+        {
+          "source": "Danger",
+          "translation": "위험"
+        },
+        {
+          "source": "Explosive",
+          "translation": "폭발성"
+        },
+        {
+          "source": "Smoke",
+          "translation": "연막"
+        },
+        {
+          "source": "Flash",
+          "translation": "섬광"
+        },
+        {
+          "source": "Grenade",
+          "translation": "수류탄"
+        }
+      ]
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Show Flashbangs",
+      "source_display_name": "Show Flashbangs",
+      "source_description": "Show the pin-pull pulse, trail, and icon for flashbangs.",
+      "translation_display_name": "섬광탄 표시",
+      "translation_description": "섬광탄의 안전핀 제거 맥동, 이동 궤적, 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Flashbang Icon",
+      "source_display_name": "Flashbang Icon",
+      "source_description": "Choose the icon for flashbangs.",
+      "translation_display_name": "섬광탄 아이콘",
+      "translation_description": "섬광탄에 사용할 아이콘을 선택합니다.",
+      "values": [
+        {
+          "source": "Danger",
+          "translation": "위험"
+        },
+        {
+          "source": "Explosive",
+          "translation": "폭발성"
+        },
+        {
+          "source": "Smoke",
+          "translation": "연막"
+        },
+        {
+          "source": "Flash",
+          "translation": "섬광"
+        },
+        {
+          "source": "Grenade",
+          "translation": "수류탄"
+        }
+      ]
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Grenade Icon Fill Opacity",
+      "source_display_name": "Grenade Icon Fill Opacity",
+      "source_description": "Set the opacity of the icon fill in percent. The outline and symbol stay fully visible.",
+      "translation_display_name": "수류탄 아이콘 채우기 불투명도",
+      "translation_description": "수류탄 아이콘 내부 채우기의 불투명도를 백분율로 설정합니다. 외곽선과 기호는 항상 완전히 표시됩니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Grenade Icon Fill Colour",
+      "source_display_name": "Grenade Icon Fill Colour",
+      "source_description": "Set the icon fill colour for all grenade types.",
+      "translation_display_name": "수류탄 아이콘 채우기 색상",
+      "translation_description": "모든 종류의 수류탄 아이콘 내부 채우기 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Pin Pull Distance",
+      "source_display_name": "Pin Pull Distance",
+      "source_description": "Set the maximum distance in meters for grenade draw and pin-pull pulses. Use 0 to hide them.",
+      "translation_display_name": "안전핀 제거 표시 최대 거리",
+      "translation_description": "수류탄을 꺼내거나 안전핀을 뽑을 때 나타나는 맥동 효과의 최대 표시 거리를 미터 단위로 설정합니다. 0이면 표시하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Show Grenade Trail",
+      "source_display_name": "Show Grenade Trail",
+      "source_description": "Show the trail behind moving grenades.",
+      "translation_display_name": "수류탄 궤적 표시",
+      "translation_description": "움직이는 수류탄 뒤에 이동 궤적을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Trail Distance",
+      "source_display_name": "Trail Distance",
+      "source_description": "Set the maximum distance in meters for the airborne grenade trail. Use 0 to hide it.",
+      "translation_display_name": "수류탄 궤적 표시 최대 거리",
+      "translation_description": "공중에서 이동하는 수류탄의 궤적을 표시할 최대 거리를 미터 단위로 설정합니다. 0이면 표시하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Show Grenade Icon",
+      "source_display_name": "Show Grenade Icon",
+      "source_description": "Show the icon on grenades inside the viewport.",
+      "translation_display_name": "수류탄 아이콘 표시",
+      "translation_description": "화면 안에 있는 수류탄에 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Show Off-Screen Grenade Indicators",
+      "source_display_name": "Show Off-Screen Grenade Indicators",
+      "source_description": "Show the edge icon and arrow for grenades outside the viewport.",
+      "translation_display_name": "화면 밖 수류탄 표시",
+      "translation_description": "화면 밖에 있는 수류탄을 화면 가장자리의 아이콘과 화살표로 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Grenade Icon Distance",
+      "source_display_name": "Grenade Icon Distance",
+      "source_description": "Set the maximum distance in meters for the grenade icon. Use 0 to hide it.",
+      "translation_display_name": "수류탄 아이콘 최대 표시 거리",
+      "translation_description": "수류탄 아이콘의 최대 표시 거리를 미터 단위로 설정합니다. 0이면 표시하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "10. Grenades",
+      "key": "Occlusion",
+      "source_display_name": "Occlusion",
+      "source_description": "Allow walls to hide the world-space grenade trail and icon. Pin pulls and off-screen edge markers remain visible.",
+      "translation_display_name": "벽에 의한 시야 차단",
+      "translation_description": "벽에 가려진 월드 공간의 수류탄 궤적과 아이콘을 숨깁니다. 안전핀 제거 효과와 화면 가장자리의 방향 표시는 계속 보입니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Enable Death Indicators",
+      "source_display_name": "Enable Death Indicators",
+      "source_description": "Show death indicators for deaths.",
+      "translation_display_name": "사망 표시 활성화",
+      "translation_description": "사망한 대상의 위치 표시기를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Show Teammate Death Indicators",
+      "source_display_name": "Show Teammate Death Indicators",
+      "source_description": "Show death indicators for teammate deaths.",
+      "translation_display_name": "아군 사망 표시",
+      "translation_description": "아군이 사망했을 때도 사망 표시기를 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Show Death Icon",
+      "source_display_name": "Show Death Icon",
+      "source_description": "Show the skull icon on death indicators.",
+      "translation_display_name": "사망 아이콘 표시",
+      "translation_description": "사망 표시기에 해골 아이콘을 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Max Death Distance",
+      "source_display_name": "Max Death Distance",
+      "source_description": "Set the maximum distance in meters for death indicators.",
+      "translation_display_name": "사망 표시 최대 거리",
+      "translation_description": "사망 표시기의 최대 감지 거리를 미터 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Death Duration",
+      "source_display_name": "Death Duration",
+      "source_description": "Set how many seconds the indicator holds at full opacity after the death.",
+      "translation_display_name": "사망 표시 유지 시간",
+      "translation_description": "사망 후 표시기가 최대 불투명도로 유지되는 시간을 초 단위로 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Death Fade Time",
+      "source_display_name": "Death Fade Time",
+      "source_description": "Set how many seconds the indicator takes to fade out after the hold. Use 0 for an instant cutoff.",
+      "translation_display_name": "사망 표시 사라짐 시간",
+      "translation_description": "유지 시간이 끝난 뒤 표시기가 서서히 사라지는 시간을 초 단위로 설정합니다. 0이면 즉시 사라집니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Enemy Death Colour",
+      "source_display_name": "Enemy Death Colour",
+      "source_description": "Set the colour of death indicators from enemies.",
+      "translation_display_name": "적 사망 표시 색상",
+      "translation_description": "적의 사망 표시기 색상을 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "11. Death",
+      "key": "Teammate Death Colour",
+      "source_display_name": "Teammate Death Colour",
+      "source_description": "Set the colour of death indicators from teammates.",
+      "translation_display_name": "아군 사망 표시 색상",
+      "translation_description": "아군의 사망 표시기 색상을 설정합니다.",
+      "values": []
+    }
+  ]
+}

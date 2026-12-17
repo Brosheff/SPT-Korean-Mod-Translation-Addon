@@ -10,20 +10,23 @@ using UnityEngine;
 
 namespace SPT.ModKoreanAddon
 {
-    // Better Tactical Devices Handling 1.0.0: only labels written by the mod's
-    // WheelTile.Refresh and InspectPanel.RefreshChips/Rebuild. The original
-    // DeviceAction values, click handlers, IDs and server state are untouched.
+    // Better Tactical Devices Handling 1.2.0: translate only confirmed
+    // wheel title/footer, helmet header and inspect-panel labels.
+    // Device actions, click handlers, identifiers and server state are untouched.
     internal static class BetterTacticalDevicesHandlingUiHooks
     {
         private const string AssemblyName = "BetterTacticalDevicesHandling.Client";
         private const string PluginTypeName = "BetterTacticalDevicesHandling.Client.Plugin";
         private const string PluginGuid = "com.dmnv.bettertacticaldeviceshandling";
-        private const string PluginVersion = "1.0.0";
+        private const string PluginVersion = "1.2.0";
         private const string WheelTileTypeName = "BetterTacticalDevicesHandling.Client.Wheel.WheelTile";
         private const string InspectPanelTypeName = "BetterTacticalDevicesHandling.Client.Inspect.InspectPanel";
         private const string ProfileId = "Better Tactical Devices Handling";
         private const string Channel = "small_ui";
         private const string LockedHint = "Take the weapon in hands to switch";
+        private const string HelmetLockedHint = "Put the helmet on to switch";
+        private const string HelmetHeader = "HELMET";
+        private const string HeaderObjectName = "Header";
         private const string Separator = " · ";
         private const BindingFlags InstanceFlags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance;
         private static readonly object Gate = new object();
@@ -120,6 +123,8 @@ namespace SPT.ModKoreanAddon
                 !string.Equals(meta.Version.ToString(), PluginVersion, StringComparison.Ordinal)) return 0;
 
             var wheelRefresh = wheelTile.GetMethod("Refresh", InstanceFlags, null, Type.EmptyTypes, null);
+            var createHeader = wheelTile.GetMethod("CreateHeader", BindingFlags.Public | BindingFlags.Static,
+                null, new[] { typeof(RectTransform), typeof(TMP_FontAsset), typeof(Vector2), typeof(string) }, null);
             var panelRebuild = panel.GetMethod("Rebuild", InstanceFlags, null, Type.EmptyTypes, null);
             var panelRefresh = panel.GetMethod("RefreshChips", InstanceFlags, null, Type.EmptyTypes, null);
             var title = wheelTile.GetField("_title", InstanceFlags);
@@ -127,6 +132,7 @@ namespace SPT.ModKoreanAddon
             var chips = panel.GetField("_chips", InstanceFlags);
             var label = chip.GetField("Label", InstanceFlags);
             if (wheelRefresh == null || wheelRefresh.IsStatic || wheelRefresh.ReturnType != typeof(void) ||
+                createHeader == null || !createHeader.IsStatic || createHeader.ReturnType != typeof(void) ||
                 panelRebuild == null || panelRebuild.IsStatic || panelRebuild.ReturnType != typeof(void) ||
                 panelRefresh == null || panelRefresh.IsStatic || panelRefresh.ReturnType != typeof(void) ||
                 title == null || !typeof(TMP_Text).IsAssignableFrom(title.FieldType) ||
@@ -144,6 +150,7 @@ namespace SPT.ModKoreanAddon
                     chipsField = chips;
                     chipLabelField = label;
                     owner.Patch(wheelRefresh, postfix: new HarmonyMethod(typeof(BetterTacticalDevicesHandlingUiHooks), nameof(AfterWheelRefresh)));
+                    owner.Patch(createHeader, postfix: new HarmonyMethod(typeof(BetterTacticalDevicesHandlingUiHooks), nameof(AfterCreateHeader)));
                     owner.Patch(panelRebuild, postfix: new HarmonyMethod(typeof(BetterTacticalDevicesHandlingUiHooks), nameof(AfterPanelRebuild)));
                     owner.Patch(panelRefresh, postfix: new HarmonyMethod(typeof(BetterTacticalDevicesHandlingUiHooks), nameof(AfterChipRefresh)));
                 }
@@ -158,7 +165,7 @@ namespace SPT.ModKoreanAddon
                     throw;
                 }
             }
-            return 3;
+            return 4;
         }
 
         private static void AfterWheelRefresh(object __instance)
@@ -170,6 +177,26 @@ namespace SPT.ModKoreanAddon
                 ApplyOriginal(footerField?.GetValue(__instance) as TMP_Text, true);
             }
             catch (Exception ex) { Warn("btdh-r002-wheel", ex); }
+        }
+
+        // The original static CreateHeader creates one immediate child named
+        // "Header" and assigns its TMP text. Never translate other UI objects
+        // under the parent canvas or alter the caller's label argument.
+        private static void AfterCreateHeader(RectTransform __0, string __3)
+        {
+            if (!enabled || profiles == null || __0 == null ||
+                !string.Equals(__3, HelmetHeader, StringComparison.Ordinal)) return;
+            try
+            {
+                int count = __0.childCount;
+                if (count == 0) return;
+                Transform child = __0.GetChild(count - 1);
+                if (child == null || !string.Equals(child.name, HeaderObjectName, StringComparison.Ordinal)) return;
+                var label = child.GetComponent<TextMeshProUGUI>();
+                if (label != null && string.Equals(label.text, HelmetHeader, StringComparison.Ordinal))
+                    ApplyOriginal(label, false);
+            }
+            catch (Exception ex) { Warn("btdh-r005-helmet-header", ex); }
         }
 
         private static void AfterChipRefresh(object __instance)
@@ -193,7 +220,9 @@ namespace SPT.ModKoreanAddon
                 // The locked hint is created by Rebuild, after the individual
                 // chips. Only this exact label inside this panel is changed.
                 foreach (var label in __instance.GetComponentsInChildren<TMP_Text>(true))
-                    if (label != null && string.Equals(label.text, LockedHint, StringComparison.Ordinal))
+                    if (label != null &&
+                        (string.Equals(label.text, LockedHint, StringComparison.Ordinal) ||
+                         string.Equals(label.text, HelmetLockedHint, StringComparison.Ordinal)))
                         ApplyOriginal(label, false);
             }
             catch (Exception ex) { Warn("btdh-r002-rebuild", ex); }

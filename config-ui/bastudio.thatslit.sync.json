@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "bastudio.thatslit.sync",
+  "plugin_name": "That's Lit Sync",
+  "mod_version": "1.416.2",
+  "categories": [
+    {
+      "source": "Main",
+      "translation": "기본 설정"
+    }
+  ],
+  "entries": [
+    {
+      "section": "Main",
+      "key": "Show Info",
+      "source_display_name": "Show Info",
+      "source_description": "Display synced brightness meters for remote players in the That's Lit HUD.",
+      "translation_display_name": "원격 플레이어 정보 표시",
+      "translation_description": "다른 플레이어의 동기화된 밝기 계기판을 That's Lit HUD에 표시합니다.",
+      "values": []
+    },
+    {
+      "section": "Main",
+      "key": "LogPackets",
+      "source_display_name": "LogPackets",
+      "source_description": "Log sent, relayed, and received sync packets to the BepInEx log.",
+      "translation_display_name": "패킷 로그 기록",
+      "translation_description": "송신·중계·수신한 동기화 패킷을 BepInEx 로그에 기록합니다.",
+      "values": []
+    },
+    {
+      "section": "Main",
+      "key": "DebugLog",
+      "source_display_name": "DebugLog",
+      "source_description": "Log player proxy setup and sync lifecycle debug messages.",
+      "translation_display_name": "디버그 로그 기록",
+      "translation_description": "플레이어 프록시 설정과 동기화 생명주기의 디버그 메시지를 로그에 기록합니다.",
+      "values": []
+    }
+  ]
+}

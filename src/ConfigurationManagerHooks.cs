@@ -336,6 +336,8 @@ namespace SPT.ModKoreanAddon
             {
                 var sourceText = __result.text;
                 var translated = profiles.ResolveValue(activeValueSource, __0, sourceText);
+                if (string.IsNullOrEmpty(translated))
+                    translated = HideoutLastStandNativeLocaleHooks.TranslateChoice(activeValueSource, __0, sourceText);
                 if (!string.IsNullOrEmpty(translated)) __result.text = translated;
             }
             catch { }
@@ -474,6 +476,23 @@ namespace SPT.ModKoreanAddon
                     var original = originals.GetValue(setting, CaptureOriginalDisplayState);
                     var source = InspectSetting(setting, original);
                     if (source == null) continue;
+
+                    // The 1.0.0 native locale supplies F12 labels and descriptions.
+                    // Re-query the actual current language on panel rebuild: the mod
+                    // updates label attributes on Loc.Changed but its descriptions
+                    // were fixed when Config.Bind was first called. Only 1.0.0 and
+                    // the exact original ConfigDefinition identities are eligible.
+                    var nativeDisplay = HideoutLastStandNativeLocaleHooks.ResolveNativeConfigDisplay(source);
+                    if (nativeDisplay != null)
+                    {
+                        if (!string.IsNullOrEmpty(nativeDisplay.category) &&
+                            SetStringMember(setting, "Category", nativeDisplay.category)) changed++;
+                        if (!string.IsNullOrEmpty(nativeDisplay.display_name) &&
+                            SetStringMember(setting, "DispName", nativeDisplay.display_name)) changed++;
+                        if (!string.IsNullOrEmpty(nativeDisplay.description) &&
+                            SetStringMember(setting, "Description", nativeDisplay.description)) changed++;
+                        continue;
+                    }
 
                     if (!korean)
                     {

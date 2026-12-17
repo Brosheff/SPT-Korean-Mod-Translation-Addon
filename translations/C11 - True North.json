@@ -3069,12 +3069,13 @@
       {
         "key": "6973e015a991f8f91bc3934c Description",
         "source": "AARSight",
-        "translation": "AAR 조준기"
+        "translation": "나이트 피전(Night Fision)의 가늠자입니다. 최대 내구성과 저조도에서 선명하고 또렷한 조준 상을 위해, 특수 슬리브에 수납된 스위스제 트리튬 바이얼을 사용합니다."
       },
       {
         "key": "6973e0169fa0f88e07c3934e Description",
         "source": "A rear sight by Night Fision. They feature Swiss tritium vials housed in a specialized sleeve for maximum durability and a crisp, defined sight picture in low-light conditions.",
-        "translation": "나이트 피전(Night Fision)의 가늠자입니다. 최대 내구성과 저조도에서 선명하고 또렷한 조준 상을 위해, 특수 슬리브에 수납된 스위스제 트리튬 바이얼을 사용합니다."
+        "translation": "나이트 피전(Night Fision)의 가늠자입니다. 최대 내구성과 저조도에서 선명하고 또렷한 조준 상을 위해, 특수 슬리브에 수납된 스위스제 트리튬 바이얼을 사용합니다.",
+        "name_key": "6973e015a991f8f91bc3934c Name"
       },
       {
         "key": "6973e016fcdc3bb09ec3934d ShortName",
@@ -11272,6 +11273,36 @@
         "source": "TX22 Cap",
         "translation": "TX22 덮개",
         "match_mode": "item_decorated"
+      },
+      {
+        "key": "6973e015a991f8f91bc3934c ShortName",
+        "source": "AARSight",
+        "translation": "나이트 피전 가늠자",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6985167dfe2708752bde0b8e ShortName",
+        "source": "LMGHANDLE",
+        "translation": "LMG 손잡이",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6a2dcf2e11cf8134015c0563 ShortName",
+        "source": "BNVG test",
+        "translation": "BNVG 시험용",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6aa58d6c394c0807cb0af580 ShortName",
+        "source": "ECOTI test",
+        "translation": "ECOTI 시험용",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6aa58e595da66037460af585 ShortName",
+        "source": "DUAL FLIR test",
+        "translation": "듀얼 FLIR 시험용",
+        "match_mode": "exact"
       }
     ],
     "small_ui": [
@@ -11357,6 +11388,42 @@
         "id": "r014",
         "source": " save & exit",
         "translation": " 저장 후 종료",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r015",
+        "source": "Unity Adapter",
+        "translation": "유니티 어댑터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r016",
+        "source": "AMP Arms",
+        "translation": "AMP 암",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r017",
+        "source": "RACLINK (on AMP)",
+        "translation": "RACLINK (AMP 장착)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r018",
+        "source": "RAC Headset",
+        "translation": "RAC 헤드셋",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r019",
+        "source": "RAC Headset Arms",
+        "translation": "RAC 헤드셋 암",
+        "match_mode": "exact"
+      },
+      {
+        "id": "r020",
+        "source": "AMP Arms (on Unity)",
+        "translation": "AMP 암 (유니티 장착)",
         "match_mode": "exact"
       }
     ]

@@ -2,9 +2,9 @@
   "schema_version": 1,
   "target_spt": "4.1.6",
   "plugin_guid": "com.lennoxp90.coti",
-  "plugin_name": "ECOTI 3.4.1",
-  "mod_version": "3.4.1",
-  "_note": "SPT 4.1.6 F12 Configuration Manager display-only Korean translation, checked against ECOTI 3.4.1 CotiF12Config.cs. Previous-version entries retained as inert fallbacks; runtime keys and saved values unchanged.",
+  "plugin_name": "ECOTI 3.7.0",
+  "mod_version": "3.7.0",
+  "_note": "SPT 4.1.6 / ECOTI 3.7.0 original CotiF12Config.cs and CotiHeatColour.cs. 38 registered settings (37 visible, 1 hidden); 39 older/other-branch entries preserved as inert; names, descriptions and enum values translated for display only. C# build and in-game presentation not verified.",
   "categories": [
     {
       "source": "Controls",
@@ -37,6 +37,10 @@
     {
       "source": "Power Sequence",
       "translation": "전원 작동 순서"
+    },
+    {
+      "source": "Colour",
+      "translation": "색상"
     }
   ],
   "entries": [
@@ -484,7 +488,16 @@
     {
       "section": "Image",
       "key": "Glass",
-      "values": [],
+      "values": [
+        {
+          "source": "Plain",
+          "translation": "일반"
+        },
+        {
+          "source": "Reflections",
+          "translation": "반사 표시"
+        }
+      ],
       "source_display_name": "Glass",
       "source_description": "Glass blocks heat. Plain shows it blank. Reflections also mirrors the bodies in front of it, you included, faintly face-on and strongly at a shallow angle, as real glass does to a thermal imager.",
       "translation_display_name": "유리 열상 처리",
@@ -556,7 +569,16 @@
     {
       "section": "Controls",
       "key": "Thermal Mode",
-      "values": [],
+      "values": [
+        {
+          "source": "Outline",
+          "translation": "윤곽선"
+        },
+        {
+          "source": "Full",
+          "translation": "전체 채움"
+        }
+      ],
       "source_display_name": "Thermal Mode",
       "source_description": "Outline draws only the edges of hot things; Full adds a dimmer fill inside them (see Image, Full Mode Fill). Mode Toggle changes this, for the goggle ECOTI and the thermal riser alike, and both power up in it.",
       "translation_display_name": "열상 모드",
@@ -632,6 +654,207 @@
       "source_description": "Switches the thermal riser on the weapon in your hands on and off. It is the only key that does, and it never touches the ECOTI on your goggles; the two can be on together. Shift is also EFT's Sprint, so pressing this while moving forward starts a sprint. Keep a modifier, for the same reason as Power Toggle.",
       "translation_display_name": "열상 라이저 전원 전환",
       "translation_description": "손에 든 무기의 열상 라이저만 켜고 끕니다. 고글에 장착한 ECOTI 전원에는 영향을 주지 않으며 두 장치를 동시에 켤 수 있습니다. Shift는 게임의 달리기 키이므로 전진 중 함께 누르면 달리기가 시작됩니다. 다른 전원 단축키와 마찬가지로 보조키를 함께 지정하십시오.",
+      "values": []
+    },
+    {
+      "section": "Image",
+      "key": "Glass Reflection Brightness",
+      "source_display_name": "Glass Reflection Brightness",
+      "source_description": "How bright glass reflections draw while Glass is Reflections, as a share of the reflected heat's own brightness. The same reflections show and outline at any value; lower only dims them.",
+      "translation_display_name": "유리 반사 밝기",
+      "translation_description": "'Glass'를 'Reflections'로 설정했을 때 유리에 반사된 열상이 얼마나 밝게 표시될지 조절합니다. 반사 대상의 열상 밝기에 곱해지는 비율입니다. 반사되는 대상이나 윤곽선의 표시 조건은 변하지 않으며 밝기만 낮아집니다.",
+      "values": []
+    },
+    {
+      "section": "Image",
+      "key": "Hide Dead Bodies",
+      "source_display_name": "Hide Dead Bodies",
+      "source_description": "Dead bodies read cold, at the air's temperature, in the goggle ECOTI, the thermal riser and the thermal scope rings alike. They still block what is behind them. Takes up to half a second to apply.",
+      "translation_display_name": "시체 열상 숨기기",
+      "translation_description": "고글 ECOTI, 열상 라이저, 열상 스코프 링 모두에서 시체가 주변 공기와 같은 온도로 표시되도록 합니다. 시체는 뒤에 있는 물체의 열상을 계속 가립니다. 적용되기까지 최대 0.5초가 걸릴 수 있습니다.",
+      "values": []
+    },
+    {
+      "section": "Colour",
+      "key": "COTI Colour",
+      "source_display_name": "COTI Colour",
+      "source_description": "The heat colour of the ECOTI on your goggles. Default follows the night vision tube's colour. Custom uses the colour below. RainbowWave sweeps a rainbow across the heat, RainbowStatic holds one still.",
+      "translation_display_name": "고글 ECOTI 색상 모드",
+      "translation_description": "고글 ECOTI의 열상 색상을 정합니다. 기본 모드에서는 야간투시경 관의 색상을 따릅니다. Custom은 아래에서 지정한 색상을 사용합니다. RainbowWave는 열상에 무지개 색상이 흐르고, RainbowStatic은 무지개 색상을 고정합니다.",
+      "values": [
+        {
+          "source": "Default",
+          "translation": "기본값"
+        },
+        {
+          "source": "Custom",
+          "translation": "사용자 지정"
+        },
+        {
+          "source": "RainbowWave",
+          "translation": "흐르는 무지개"
+        },
+        {
+          "source": "RainbowStatic",
+          "translation": "고정 무지개"
+        }
+      ]
+    },
+    {
+      "section": "Colour",
+      "key": "COTI Custom Colour",
+      "source_display_name": "COTI Custom Colour",
+      "source_description": "The heat colour while COTI Colour is Custom. It replaces the night vision's own colour where heat shows. Alpha is ignored: Heat Brightness and Overlay Intensity set how strongly it draws.",
+      "translation_display_name": "고글 ECOTI 사용자 지정 색상",
+      "translation_description": "'COTI Colour'를 Custom으로 설정했을 때 사용하는 열상 색상입니다. 열상이 표시되는 부분에서 야간투시경 본래 색상을 대체합니다. 알파 값은 무시하며 표시 강도는 Heat Brightness와 Overlay Intensity로 조절합니다.",
+      "values": [
+        {
+          "source": "Default",
+          "translation": "기본값"
+        },
+        {
+          "source": "Custom",
+          "translation": "사용자 지정"
+        },
+        {
+          "source": "RainbowWave",
+          "translation": "흐르는 무지개"
+        },
+        {
+          "source": "RainbowStatic",
+          "translation": "고정 무지개"
+        }
+      ]
+    },
+    {
+      "section": "Colour",
+      "key": "COTI Rainbow Speed",
+      "source_display_name": "COTI Rainbow Speed",
+      "source_description": "How fast the rainbow moves across the heat while COTI Colour is RainbowWave, in colour cycles per second.",
+      "translation_display_name": "고글 ECOTI 무지개 변화 속도",
+      "translation_description": "'COTI Colour'가 RainbowWave일 때 열상에 무지개 색상이 흐르는 속도입니다. 초당 색상 순환 횟수로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "Colour",
+      "key": "Thermal Riser Colour",
+      "source_display_name": "Thermal Riser Colour",
+      "source_description": "The heat colour of the thermal riser. Default is white-hot. Custom uses the colour below. RainbowWave sweeps a rainbow across the heat, RainbowStatic holds one still.",
+      "translation_display_name": "열상 라이저 색상 모드",
+      "translation_description": "열상 라이저의 열상 색상을 정합니다. 기본 모드에서는 백색 열상으로 표시합니다. Custom은 아래에서 지정한 색상을 사용합니다. RainbowWave는 열상에 무지개 색상이 흐르고, RainbowStatic은 무지개 색상을 고정합니다.",
+      "values": [
+        {
+          "source": "Default",
+          "translation": "기본값"
+        },
+        {
+          "source": "Custom",
+          "translation": "사용자 지정"
+        },
+        {
+          "source": "RainbowWave",
+          "translation": "흐르는 무지개"
+        },
+        {
+          "source": "RainbowStatic",
+          "translation": "고정 무지개"
+        }
+      ]
+    },
+    {
+      "section": "Colour",
+      "key": "Thermal Riser Custom Colour",
+      "source_display_name": "Thermal Riser Custom Colour",
+      "source_description": "The heat colour while Thermal Riser Colour is Custom. It replaces the night vision's own colour where heat shows. Alpha is ignored: Heat Brightness and Overlay Intensity set how strongly it draws.",
+      "translation_display_name": "열상 라이저 사용자 지정 색상",
+      "translation_description": "'Thermal Riser Colour'를 Custom으로 설정했을 때 사용하는 열상 색상입니다. 열상이 표시되는 부분에서 야간투시경 본래 색상을 대체합니다. 알파 값은 무시하며 표시 강도는 Heat Brightness와 Overlay Intensity로 조절합니다.",
+      "values": [
+        {
+          "source": "Default",
+          "translation": "기본값"
+        },
+        {
+          "source": "Custom",
+          "translation": "사용자 지정"
+        },
+        {
+          "source": "RainbowWave",
+          "translation": "흐르는 무지개"
+        },
+        {
+          "source": "RainbowStatic",
+          "translation": "고정 무지개"
+        }
+      ]
+    },
+    {
+      "section": "Colour",
+      "key": "Thermal Riser Rainbow Speed",
+      "source_display_name": "Thermal Riser Rainbow Speed",
+      "source_description": "How fast the rainbow moves across the heat while Thermal Riser Colour is RainbowWave, in colour cycles per second.",
+      "translation_display_name": "열상 라이저 무지개 변화 속도",
+      "translation_description": "'Thermal Riser Colour'가 RainbowWave일 때 열상에 무지개 색상이 흐르는 속도입니다. 초당 색상 순환 횟수로 지정합니다.",
+      "values": []
+    },
+    {
+      "section": "Colour",
+      "key": "Thermal Scope Ring Colour",
+      "source_display_name": "Thermal Scope Ring Colour",
+      "source_description": "The heat colour of the thermal scope rings. Default is white-hot. Custom uses the colour below. RainbowWave sweeps a rainbow across the heat, RainbowStatic holds one still.",
+      "translation_display_name": "열상 스코프 링 색상 모드",
+      "translation_description": "열상 스코프 링의 열상 색상을 정합니다. 기본 모드에서는 백색 열상으로 표시합니다. Custom은 아래에서 지정한 색상을 사용합니다. RainbowWave는 열상에 무지개 색상이 흐르고, RainbowStatic은 무지개 색상을 고정합니다.",
+      "values": [
+        {
+          "source": "Default",
+          "translation": "기본값"
+        },
+        {
+          "source": "Custom",
+          "translation": "사용자 지정"
+        },
+        {
+          "source": "RainbowWave",
+          "translation": "흐르는 무지개"
+        },
+        {
+          "source": "RainbowStatic",
+          "translation": "고정 무지개"
+        }
+      ]
+    },
+    {
+      "section": "Colour",
+      "key": "Thermal Scope Ring Custom Colour",
+      "source_display_name": "Thermal Scope Ring Custom Colour",
+      "source_description": "The heat colour while Thermal Scope Ring Colour is Custom. It replaces the night vision's own colour where heat shows. Alpha is ignored: Heat Brightness and Overlay Intensity set how strongly it draws.",
+      "translation_display_name": "열상 스코프 링 사용자 지정 색상",
+      "translation_description": "'Thermal Scope Ring Colour'를 Custom으로 설정했을 때 사용하는 열상 색상입니다. 열상이 표시되는 부분에서 야간투시경 본래 색상을 대체합니다. 알파 값은 무시하며 표시 강도는 Heat Brightness와 Overlay Intensity로 조절합니다.",
+      "values": [
+        {
+          "source": "Default",
+          "translation": "기본값"
+        },
+        {
+          "source": "Custom",
+          "translation": "사용자 지정"
+        },
+        {
+          "source": "RainbowWave",
+          "translation": "흐르는 무지개"
+        },
+        {
+          "source": "RainbowStatic",
+          "translation": "고정 무지개"
+        }
+      ]
+    },
+    {
+      "section": "Colour",
+      "key": "Thermal Scope Ring Rainbow Speed",
+      "source_display_name": "Thermal Scope Ring Rainbow Speed",
+      "source_description": "How fast the rainbow moves across the heat while Thermal Scope Ring Colour is RainbowWave, in colour cycles per second.",
+      "translation_display_name": "열상 스코프 링 무지개 변화 속도",
+      "translation_description": "'Thermal Scope Ring Colour'가 RainbowWave일 때 열상에 무지개 색상이 흐르는 속도입니다. 초당 색상 순환 횟수로 지정합니다.",
       "values": []
     }
   ]

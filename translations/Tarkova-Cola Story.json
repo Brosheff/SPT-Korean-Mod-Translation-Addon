@@ -1,0 +1,710 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.tarkovacola.server",
+  "mod_name": "Tarkova-Cola",
+  "mod_version": "4.0.2",
+  "channels": {
+    "locale": [
+      {
+        "key": "6a1c00000000000000000e01 name",
+        "source": "Cold Cargo",
+        "translation": "차가운 화물",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000000e01 description",
+        "source": "Listen. There is a new crew in town and they call themselves the Bottlers. Ex-PMCs, both sides, the kind who stopped caring about flags the day the money stopped coming. They got their hands on a shipment of very strange sodas. One can makes you reload like a machine, another lets you run all day... I thought it was a fairy tale, until I saw one of them jump off a roof and walk away whistling.\n\nThey have dug in at the Reserve base, by the old rail depot. One of them carries an envelope that belongs to me: papers from a deal that went sour. Find their post, take the envelope off them and bring it here. And be careful, friend: whatever they drink, it is real.",
+        "translation": "이봐, 친구. 요즘 이 동네에 '보틀러'라는 새 조직이 나타났어. 양쪽 진영 출신의 전직 PMC들이지. 돈이 끊긴 날부터 어느 깃발 아래 싸우는지는 관심도 없어진 놈들이야. 녀석들이 아주 기묘한 음료가 실린 화물을 손에 넣었다더군. 하나를 마시면 기계처럼 재장전하고, 다른 걸 마시면 하루 종일 달릴 수 있다지... 헛소문인 줄 알았는데, 그중 하나가 지붕에서 뛰어내리고는 휘파람까지 불며 걸어가는 걸 직접 봤어.\n\n녀석들은 리저브 기지의 오래된 철도 차량기지 근처에 진을 쳤어. 그중 한 놈이 내 물건인 봉투를 갖고 있지. 거래가 틀어지면서 잃어버린 서류가 들어 있어. 놈들의 거점을 찾아 봉투를 빼앗아 가져와. 조심하고, 친구. 저놈들이 마시는 물건은 진짜야.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000000e01 successMessageText",
+        "source": "So it is true... these papers are not mine at all. Recipes, numbers, a stamp from a lab nobody talks about. Keep this between us. Take your money, and take this: with the right ingredients you can brew a couple of those sodas yourself, in your own hideout.",
+        "translation": "그러니까 이게 사실이었군... 잠깐, 이 서류는 내 것이 아닌데? 제조법에 숫자들, 아무도 입에 올리지 않는 연구소의 도장까지 찍혀 있잖아. 이건 우리끼리만 알자고. 보수는 챙기고, 이것도 가져가. 재료만 갖추면 네 은신처에서도 그 음료 몇 가지를 직접 만들 수 있어.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000000e01 startedMessageText",
+        "source": "The Bottlers are at Reserve. Four of them, each one with a bottle in the belly. Do not let them land the first shot.",
+        "translation": "보틀러는 리저브에 있어. 네 명이고, 하나같이 뱃속에 음료를 채워 넣었지. 놈들이 먼저 쏘게 두지 마.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000000e11",
+        "source": "Reach level 12",
+        "translation": "레벨 12 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520102",
+        "source": "Locate the Bottlers' post at Reserve",
+        "translation": "리저브에서 보틀러의 거점 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000000e12",
+        "source": "Find the sealed envelope",
+        "translation": "봉인된 봉투 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000000e13",
+        "source": "Hand over the sealed envelope to Skier",
+        "translation": "봉인된 봉투를 스키어에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510200 name",
+        "source": "The Formula",
+        "translation": "제조법",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510200 description",
+        "source": "Skier came to me with a pile of papers he did not understand. I do. These are production notes, and the stamp belongs to the old research wing of the Health Resort on the shore. Someone there was trying to make soldiers who do not tire, do not bleed, do not fall. They called the drinks perks. Ridiculous name, brilliant chemistry.\n\nThe Bottlers went back to the resort to take what was left. Their courier carries a laboratory notebook with the rest of the formula. I want that notebook. Not for them, not for Skier: for the people this city keeps breaking. Bring it to me and I will teach you two more recipes.",
+        "translation": "스키어가 뜻도 모르는 서류 더미를 가져왔습니다. 하지만 저는 이해할 수 있어요. 제조 공정에 관한 기록이고, 도장은 해안가 보건 휴양지의 옛 연구동에서 사용하던 것입니다. 누군가 그곳에서 지치지도, 피를 흘리지도, 쓰러지지도 않는 병사를 만들려고 했군요. 그들은 이 음료를 '퍼크'라고 불렀습니다. 이름은 우스꽝스럽지만, 화학 기술은 놀라울 정도예요.\n\n보틀러는 남은 자료를 가져가려고 다시 휴양지로 돌아갔습니다. 운반책이 나머지 제조법이 적힌 실험 노트를 지니고 있어요. 그 노트를 가져와 주세요. 보틀러나 스키어를 위해서가 아닙니다. 이 도시에서 고통받는 사람들을 위해서예요. 가져오시면 제조법 두 가지를 더 알려드리겠습니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510200 successMessageText",
+        "source": "Look at these annotations... dosage, half-life, side effects. Somebody wrote 'subject flew off the balcony, laughed' in the margin. This is enough to brew Juggernog and PHD Flopper safely. The recipes are yours; use the Nutrition Unit.",
+        "translation": "이 주석들을 보세요... 투여량, 반감기, 부작용까지 적혀 있군요. 누군가 여백에 '피험자가 발코니 밖으로 날아갔으나 웃고 있었음'이라고 써 두었네요. 이 정도면 저거노그와 PHD 플로퍼를 안전하게 만들 수 있겠어요. 제조법을 드리겠습니다. 은신처의 영양 관리 시설을 이용하세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510200 startedMessageText",
+        "source": "The Bottlers are inside the Health Resort, west wing. The courier with the notebook will not leave his friends' side.",
+        "translation": "보틀러는 보건 휴양지 서관 안에 있습니다. 노트를 지닌 운반책은 동료들 곁을 떠나지 않을 거예요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520201",
+        "source": "Reach level 13",
+        "translation": "레벨 13 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520202",
+        "source": "Locate the Bottlers inside the Health Resort",
+        "translation": "보건 휴양지 내부의 보틀러 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520204",
+        "source": "Find the laboratory notebook",
+        "translation": "실험실 노트 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520205",
+        "source": "Hand over the laboratory notebook to Therapist",
+        "translation": "실험실 노트를 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520220",
+        "source": "Complete \"Cold Cargo\"",
+        "translation": "\"차가운 화물\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510300 name",
+        "source": "Bottling Line",
+        "translation": "병입 생산 라인",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510300 description",
+        "source": "A formula is useless without a way to bottle it. The Bottlers do not brew by hand: they run a small bottling line in the Customs factory, and the schematics travel with one of their men. Get me those schematics. While you are at it, I need parts to build our own line: a printed circuit board, two silicone tubes and a car battery.\n\nWhen this is done, the city will have its sodas without having to beg those thugs for them.",
+        "translation": "병에 담을 방법이 없다면 제조법도 쓸모없습니다. 보틀러는 수작업으로 음료를 만들지 않아요. 세관 공장에서 소규모 병입 생산 라인을 운영하고 있고, 그 설계도를 부하 한 명이 가지고 다닙니다. 설계도를 가져와 주세요. 그 김에 우리도 생산 라인을 만들 수 있도록 인쇄회로기판 하나, 실리콘 튜브 두 개, 자동차 배터리 하나를 구해 주세요.\n\n이 일을 마치면 도시 사람들도 그 폭력배들에게 구걸하지 않고 음료를 구할 수 있을 겁니다.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510300 successMessageText",
+        "source": "Circuit board, tubes, battery and the schematics... yes. The line works. Now we can bottle the last two recipes: Widow's Wine and Deadshot Daiquiri. And now that the Bottlers know who you are, they will be waiting for you.",
+        "translation": "회로기판, 튜브, 배터리, 그리고 설계도까지... 네, 좋습니다. 생산 라인이 작동하네요. 이제 마지막 두 제조법인 위도우즈 와인과 데드샷 다이키리도 병에 담을 수 있겠어요. 하지만 보틀러도 이제 당신이 누군지 압니다. 기다리고 있을 거예요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510300 startedMessageText",
+        "source": "The Bottlers' line is at the Customs factory. Bring the schematics and the parts, in any order.",
+        "translation": "보틀러의 생산 라인은 세관 공장에 있습니다. 설계도와 부품은 순서에 상관없이 가져오셔도 됩니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520301",
+        "source": "Reach level 14",
+        "translation": "레벨 14 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520302",
+        "source": "Locate the Bottlers' bottling line at the Customs factory",
+        "translation": "세관 공장에서 보틀러의 병입 생산 라인 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520304",
+        "source": "Find the bottling schematics",
+        "translation": "병입 생산 라인 설계도 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520305",
+        "source": "Hand over the bottling schematics to Therapist",
+        "translation": "병입 생산 라인 설계도를 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520310",
+        "source": "Hand over a printed circuit board",
+        "translation": "인쇄회로기판 1개 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520311",
+        "source": "Hand over 2 silicone tubes",
+        "translation": "실리콘 튜브 2개 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520312",
+        "source": "Hand over a car battery",
+        "translation": "자동차 배터리 1개 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520320",
+        "source": "Complete \"The Formula\"",
+        "translation": "\"제조법\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510400 name",
+        "source": "Fast Hands",
+        "translation": "재빠른 손",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510400 description",
+        "source": "The Bottlers who drink Speed Cola reload faster than you can blink. A squad of them is unloading crates in the OLI warehouse at Interchange, and their shipment manifest says where every can of Speed Cola goes.\n\nEvery Bottler in that squad has Speed Cola in the blood, and it shows. Bring me what their courier carries and I will finally be able to sell Speed Cola myself, fresh and safe, to anyone who needs it.",
+        "translation": "스피드 콜라를 마신 보틀러는 눈 깜짝할 사이에 재장전합니다. 녀석들 한 분대가 인터체인지의 OLI 창고에서 상자를 내리고 있는데, 운송 명세서에는 스피드 콜라 캔마다 어디로 보내지는지가 기록되어 있어요.\n\n그 분대의 보틀러는 모두 스피드 콜라를 마신 상태라 전투에서도 그 효과가 드러날 겁니다. 운반책이 지닌 것을 가져와 주시면 저도 필요한 사람 누구에게나 신선하고 안전한 스피드 콜라를 판매할 수 있을 거예요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510400 successMessageText",
+        "source": "This is it. With this I can bottle Speed Cola in my own clinic. From today you will find it on my shelf. Thank you, and drink responsibly.",
+        "translation": "바로 이거군요. 이 자료만 있으면 제 진료소에서도 스피드 콜라를 병에 담을 수 있겠어요. 오늘부터 제 판매 목록에서 찾으실 수 있을 겁니다. 고맙습니다. 지나치게 마시지는 마세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510400 startedMessageText",
+        "source": "Expect long bursts and very short reloads. Fight them at range, or do not fight them at all.",
+        "translation": "긴 연사와 아주 빠른 재장전에 대비하세요. 원거리에서 싸우거나, 아예 교전을 피하는 편이 좋습니다.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520401",
+        "source": "Reach level 15",
+        "translation": "레벨 15 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520402",
+        "source": "Locate the Bottlers' Speed Cola squad",
+        "translation": "보틀러의 스피드 콜라 분대 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520404",
+        "source": "Find the Speed Cola shipment manifest",
+        "translation": "스피드 콜라 운송 명세서 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520405",
+        "source": "Hand over the Speed Cola shipment manifest to Therapist",
+        "translation": "스피드 콜라 운송 명세서를 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520420",
+        "source": "Complete \"Bottling Line\"",
+        "translation": "\"병입 생산 라인\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510500 name",
+        "source": "Long Haul",
+        "translation": "장거리 운송",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510500 description",
+        "source": "Stamin-Up turns a tired soldier into a marathon runner. The Bottlers carry it through the Woods, to the lumber mill, on foot, so nobody can track their trucks. Their route map shows every stash on the way.\n\nEvery Bottler in that squad has Stamin-Up in the blood, and it shows. Bring me what their courier carries and I will finally be able to sell Stamin-Up myself, fresh and safe, to anyone who needs it.",
+        "translation": "스태미나 업은 지친 병사도 마라톤 선수처럼 달리게 만듭니다. 보틀러는 차량 이동 경로를 추적당하지 않으려고 우즈의 제재소까지 이 음료를 걸어서 운반하고 있어요. 운송 경로 지도에는 이동 중 숨겨 둔 물품의 위치가 모두 표시되어 있습니다.\n\n그 분대의 보틀러는 모두 스태미나 업을 마신 상태라 전투에서도 그 효과가 드러날 겁니다. 운반책이 지닌 것을 가져와 주시면 저도 필요한 사람 누구에게나 신선하고 안전한 스태미나 업을 판매할 수 있을 거예요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510500 successMessageText",
+        "source": "This is it. With this I can bottle Stamin-Up in my own clinic. From today you will find it on my shelf. Thank you, and drink responsibly.",
+        "translation": "바로 이거군요. 이 자료만 있으면 제 진료소에서도 스태미나 업을 병에 담을 수 있겠어요. 오늘부터 제 판매 목록에서 찾으실 수 있을 겁니다. 고맙습니다. 지나치게 마시지는 마세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510500 startedMessageText",
+        "source": "They will run circles around you. Do not chase them through the trees: let them come.",
+        "translation": "녀석들은 당신 주위를 빙빙 돌며 달릴 겁니다. 나무 사이로 쫓아가지 말고, 다가오게 두세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520501",
+        "source": "Reach level 16",
+        "translation": "레벨 16 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520502",
+        "source": "Locate the Bottlers' Stamin-Up squad",
+        "translation": "보틀러의 스태미나 업 분대 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520504",
+        "source": "Find the Stamin-Up route map",
+        "translation": "스태미나 업 운송 경로 지도 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520505",
+        "source": "Hand over the Stamin-Up route map to Therapist",
+        "translation": "스태미나 업 운송 경로 지도를 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520520",
+        "source": "Complete \"Bottling Line\"",
+        "translation": "\"병입 생산 라인\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510600 name",
+        "source": "Meat Wall",
+        "translation": "인간 방벽",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510600 description",
+        "source": "Juggernog makes a man take three bullets and keep walking. The Bottlers are testing a stronger batch in the Concordia apartments, on the Streets of Tarkov, and one of them carries a sealed sample.\n\nEvery Bottler in that squad has Juggernog in the blood, and it shows. Bring me what their courier carries and I will finally be able to sell Juggernog myself, fresh and safe, to anyone who needs it.",
+        "translation": "저거노그를 마신 사람은 총알을 세 발이나 맞고도 걸어갈 수 있습니다. 보틀러는 타르코프 시내의 콩코르디아 아파트에서 더 강력한 제조분을 시험하고 있고, 그중 한 명이 밀봉된 시료를 갖고 있습니다.\n\n그 분대의 보틀러는 모두 저거노그를 마신 상태라 전투에서도 그 효과가 드러날 겁니다. 운반책이 지닌 것을 가져와 주시면 저도 필요한 사람 누구에게나 신선하고 안전한 저거노그를 판매할 수 있을 거예요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510600 successMessageText",
+        "source": "This is it. With this I can bottle Juggernog in my own clinic. From today you will find it on my shelf. Thank you, and drink responsibly.",
+        "translation": "바로 이거군요. 이 자료만 있으면 제 진료소에서도 저거노그를 병에 담을 수 있겠어요. 오늘부터 제 판매 목록에서 찾으실 수 있을 겁니다. 고맙습니다. 지나치게 마시지는 마세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510600 startedMessageText",
+        "source": "Aim for the head and bring more ammunition than you think you need.",
+        "translation": "머리를 노리세요. 탄약도 평소 필요하다고 생각하는 양보다 넉넉하게 가져가시고요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520601",
+        "source": "Reach level 18",
+        "translation": "레벨 18 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520602",
+        "source": "Locate the Bottlers' Juggernog squad",
+        "translation": "보틀러의 저거노그 분대 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520604",
+        "source": "Find the Juggernog lab sample",
+        "translation": "저거노그 실험실 시료 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520605",
+        "source": "Hand over the Juggernog lab sample to Therapist",
+        "translation": "저거노그 실험실 시료를 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520620",
+        "source": "Complete \"Bottling Line\"",
+        "translation": "\"병입 생산 라인\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510700 name",
+        "source": "Zero Gravity",
+        "translation": "무중력",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510700 description",
+        "source": "PHD Flopper laughs at falls and explosions. The Bottlers keep their test log in the chalet by the Lighthouse, where they throw volunteers off the cliffs to see who gets back up.\n\nEvery Bottler in that squad has PHD Flopper in the blood, and it shows. Bring me what their courier carries and I will finally be able to sell PHD Flopper myself, fresh and safe, to anyone who needs it.",
+        "translation": "PHD 플로퍼는 낙하와 폭발에도 끄떡없게 합니다. 보틀러는 등대 근처 샬레에 시험 기록을 보관하고 있는데, 누가 다시 일어나는지 확인하려고 자원자들을 절벽에서 밀어 떨어뜨리고 있습니다.\n\n그 분대의 보틀러는 모두 PHD 플로퍼를 마신 상태라 전투에서도 그 효과가 드러날 겁니다. 운반책이 지닌 것을 가져와 주시면 저도 필요한 사람 누구에게나 신선하고 안전한 PHD 플로퍼를 판매할 수 있을 거예요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510700 successMessageText",
+        "source": "This is it. With this I can bottle PHD Flopper in my own clinic. From today you will find it on my shelf. Thank you, and drink responsibly.",
+        "translation": "바로 이거군요. 이 자료만 있으면 제 진료소에서도 PHD 플로퍼를 병에 담을 수 있겠어요. 오늘부터 제 판매 목록에서 찾으실 수 있을 겁니다. 고맙습니다. 지나치게 마시지는 마세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510700 startedMessageText",
+        "source": "Grenades will not help you here. They will shrug them off.",
+        "translation": "여기서는 수류탄이 통하지 않을 겁니다. 녀석들은 폭발에도 별다른 피해를 받지 않을 거예요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520701",
+        "source": "Reach level 20",
+        "translation": "레벨 20 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520702",
+        "source": "Locate the Bottlers' PHD Flopper squad",
+        "translation": "보틀러의 PHD 플로퍼 분대 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520704",
+        "source": "Find the PHD Flopper test log",
+        "translation": "PHD 플로퍼 시험 기록 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520705",
+        "source": "Hand over the PHD Flopper test log to Therapist",
+        "translation": "PHD 플로퍼 시험 기록을 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520720",
+        "source": "Complete \"Bottling Line\"",
+        "translation": "\"병입 생산 라인\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510800 name",
+        "source": "Black Widow",
+        "translation": "검은 과부거미",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510800 description",
+        "source": "Widow's Wine turns every hit into a trap. The Bottlers hide their web canisters at the power station on the shore. One canister is enough to synthesize the drink for good.\n\nEvery Bottler in that squad has Widow's Wine in the blood, and it shows. Bring me what their courier carries and I will finally be able to sell Widow's Wine myself, fresh and safe, to anyone who needs it.",
+        "translation": "위도우즈 와인은 공격을 받을 때마다 적을 함정에 빠뜨립니다. 보틀러는 해안가 발전소에 거미줄 용기를 숨겨 두고 있습니다. 용기 하나만 있어도 이 음료를 안정적으로 합성할 수 있어요.\n\n그 분대의 보틀러는 모두 위도우즈 와인을 마신 상태라 전투에서도 그 효과가 드러날 겁니다. 운반책이 지닌 것을 가져와 주시면 저도 필요한 사람 누구에게나 신선하고 안전한 위도우즈 와인을 판매할 수 있을 거예요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510800 successMessageText",
+        "source": "This is it. With this I can bottle Widow's Wine in my own clinic. From today you will find it on my shelf. Thank you, and drink responsibly.",
+        "translation": "바로 이거군요. 이 자료만 있으면 제 진료소에서도 위도우즈 와인을 병에 담을 수 있겠어요. 오늘부터 제 판매 목록에서 찾으실 수 있을 겁니다. 고맙습니다. 지나치게 마시지는 마세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510800 startedMessageText",
+        "source": "If they hit you, you will feel your legs turn to glue. Keep your distance and keep moving.",
+        "translation": "놈들의 공격을 받으면 다리가 풀에 붙은 것처럼 굳어 버릴 겁니다. 거리를 유지하면서 계속 움직이세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520801",
+        "source": "Reach level 22",
+        "translation": "레벨 22 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520802",
+        "source": "Locate the Bottlers' Widow's Wine squad",
+        "translation": "보틀러의 위도우즈 와인 분대 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520804",
+        "source": "Find the Widow's Wine web canister",
+        "translation": "위도우즈 와인 거미줄 용기 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520805",
+        "source": "Hand over the Widow's Wine web canister to Therapist",
+        "translation": "위도우즈 와인 거미줄 용기를 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520820",
+        "source": "Complete \"Bottling Line\"",
+        "translation": "\"병입 생산 라인\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510900 name",
+        "source": "Hawkeye",
+        "translation": "매의 눈",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510900 description",
+        "source": "Deadshot Daiquiri steadies the hand and the eye. The Bottlers' marksmen have taken the dorms at Customs, and their scope log holds the last piece of the recipe.\n\nEvery Bottler in that squad has Deadshot Daiquiri in the blood, and it shows. Bring me what their courier carries and I will finally be able to sell Deadshot Daiquiri myself, fresh and safe, to anyone who needs it.",
+        "translation": "데드샷 다이키리는 손과 시선을 안정시켜 줍니다. 보틀러의 저격수들이 세관 기숙사를 점거했고, 조준경 기록에 제조법의 마지막 단서가 들어 있습니다.\n\n그 분대의 보틀러는 모두 데드샷 다이키리를 마신 상태라 전투에서도 그 효과가 드러날 겁니다. 운반책이 지닌 것을 가져와 주시면 저도 필요한 사람 누구에게나 신선하고 안전한 데드샷 다이키리를 판매할 수 있을 거예요.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510900 successMessageText",
+        "source": "This is it. With this I can bottle Deadshot Daiquiri in my own clinic. From today you will find it on my shelf. Thank you, and drink responsibly.",
+        "translation": "바로 이거군요. 이 자료만 있으면 제 진료소에서도 데드샷 다이키리를 병에 담을 수 있겠어요. 오늘부터 제 판매 목록에서 찾으실 수 있을 겁니다. 고맙습니다. 지나치게 마시지는 마세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510900 startedMessageText",
+        "source": "Their bullets go through armor like paper. Do not trust your plate to save you.",
+        "translation": "녀석들의 총알은 방어구를 종이처럼 뚫습니다. 방탄판이 당신을 지켜 줄 거라고 믿지 마세요.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520901",
+        "source": "Reach level 24",
+        "translation": "레벨 24 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520902",
+        "source": "Locate the Bottlers' Deadshot Daiquiri squad",
+        "translation": "보틀러의 데드샷 다이키리 분대 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520904",
+        "source": "Find the Deadshot Daiquiri scope log",
+        "translation": "데드샷 다이키리 조준경 기록 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520905",
+        "source": "Hand over the Deadshot Daiquiri scope log to Therapist",
+        "translation": "데드샷 다이키리 조준경 기록을 테라피스트에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520920",
+        "source": "Complete \"Bottling Line\"",
+        "translation": "\"병입 생산 라인\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000510a00 name",
+        "source": "Last Call",
+        "translation": "마지막 주문",
+        "match_mode": "exact",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6a1c00000000000000510a00 description",
+        "source": "You have been busy, friend. Therapist sells the sodas now, the Bottlers are bleeding, and their boss is not happy. They call him the Bartender. He drinks every perk they ever brewed, all at once, and he has holed up in the underground command post at Reserve with his last loyal men.\n\nHe keeps the master formula on him, the original, the one everything else was copied from. Kill him, take it, and bring it to me. After that, the Bottlers are a story people tell around barrels. And you will be the one who ended it.",
+        "translation": "요즘 꽤 바쁘게 지냈군, 친구. 이제 테라피스트가 그 음료를 팔고 있고, 보틀러는 크게 당했지. 그 두목도 단단히 화가 났어. 놈들은 그자를 '바텐더'라고 부르더군. 지금껏 만든 퍼크를 한꺼번에 전부 들이마시고, 마지막 충성파들과 함께 리저브의 지하 지휘소에 틀어박혔어.\n\n놈은 모든 제조법의 원본인 마스터 제조법을 갖고 있어. 그놈을 죽이고 제조법을 빼앗아 내게 가져와. 그럼 보틀러는 모닥불 옆에서나 이야기되는 옛날이야기가 되겠지. 끝장을 낸 사람은 바로 네가 될 거고.",
+        "match_mode": "exact",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6a1c00000000000000510a00 successMessageText",
+        "source": "The master formula. Hah! I will sell copies to everyone and nobody will ever corner this market again. Here, a little thank-you from the both of us: a crate of every soda and enough coins to make the Bartender cry, if he still could.",
+        "translation": "마스터 제조법이군. 하! 이걸 복제해서 누구에게나 팔아 버리면 누구도 다시는 이 시장을 독점하지 못하겠지. 자, 우리 둘이 준비한 작은 답례야. 모든 종류의 음료가 든 상자에 동전도 넉넉히 넣었지. 바텐더가 살아 있다면 울어 버릴 만큼 말이야.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000510a00 startedMessageText",
+        "source": "The Bartender is in the Reserve command bunker. Every perk at once: he hits hard, runs fast, takes a beating and does not care about grenades. Bring friends, or a plan.",
+        "translation": "바텐더는 리저브의 지휘 벙커 안에 있어. 모든 퍼크를 한꺼번에 마신 상태지. 공격은 강력하고, 빠르게 달리고, 총알도 잘 버티고, 수류탄에도 끄떡없어. 동료를 데려가든지 계획을 제대로 세워.",
+        "match_mode": "exact",
+        "display_type": "default"
+      },
+      {
+        "key": "6a1c00000000000000520a01",
+        "source": "Reach level 28",
+        "translation": "레벨 28 달성하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a02",
+        "source": "Locate the Bartender's hideout at Reserve",
+        "translation": "리저브에서 바텐더의 은신처 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a04",
+        "source": "Find the master formula",
+        "translation": "마스터 제조법 찾기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a05",
+        "source": "Hand over the master formula to Skier",
+        "translation": "마스터 제조법을 스키어에게 건네주기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a20",
+        "source": "Complete \"Fast Hands\"",
+        "translation": "\"재빠른 손\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a21",
+        "source": "Complete \"Long Haul\"",
+        "translation": "\"장거리 운송\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a22",
+        "source": "Complete \"Meat Wall\"",
+        "translation": "\"인간 방벽\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a23",
+        "source": "Complete \"Zero Gravity\"",
+        "translation": "\"무중력\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a24",
+        "source": "Complete \"Black Widow\"",
+        "translation": "\"검은 과부거미\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      },
+      {
+        "key": "6a1c00000000000000520a25",
+        "source": "Complete \"Hawkeye\"",
+        "translation": "\"매의 눈\" 완료하기",
+        "match_mode": "exact",
+        "display_type": "quest_objective"
+      }
+    ],
+    "server_messages": [
+      {
+        "id": "tarkovacola.refund.1",
+        "source": "Tarkova-Cola: tu perk ha vuelto. / Your perk came back.",
+        "translation": "Tarkova-Cola: 특전 음료가 반환되었습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "tarkovacola.refund.2",
+        "source": "Widow's Bite (Tarkova-Cola): tu granada ha vuelto. / Your grenade came back.",
+        "translation": "과부거미의 이빨(Tarkova-Cola): 수류탄이 반환되었습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "tarkovacola.refund.3",
+        "source": "Ofrenda (Tarkova-Cola): lo que llevabas en los bolsillos y el chaleco. / Offering (Tarkova-Cola): what you carried in your pockets and rig.",
+        "translation": "툼스톤 소다 공물(Tarkova-Cola): 주머니와 전술 조끼에 넣어 두었던 물품을 돌려드립니다.",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

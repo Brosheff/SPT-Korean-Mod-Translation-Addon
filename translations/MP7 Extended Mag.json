@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.20fpsguy.mp7extendedmag",
+  "mod_name": "MP7 Extended Mag",
+  "mod_version": "1.0.0",
+  "channels": {
+    "locale": [
+      {
+        "key": "bb16a44aa61800ad2a1186fd Name",
+        "source": "HK MP7 4.6x30 60-round magazine",
+        "translation": "60발, HK MP7 4.6x30 탄창",
+        "match_mode": "exact",
+        "display_type": "item_name",
+        "seed_missing": true
+      },
+      {
+        "key": "bb16a44aa61800ad2a1186fd ShortName",
+        "source": "MP7 60",
+        "translation": "MP7 60발",
+        "match_mode": "exact",
+        "seed_missing": true
+      },
+      {
+        "key": "bb16a44aa61800ad2a1186fd Description",
+        "source": "An extended 60-round 4.6x30 magazine for the MP7 SMGs. Heavier and slower to load than the standard magazines.",
+        "translation": "MP7 기관단총용 4.6x30 구경 60발 확장 탄창입니다. 기본 탄창보다 무겁고 장전하는 데 더 오래 걸립니다.",
+        "match_mode": "exact",
+        "display_type": "item_description",
+        "seed_missing": true
+      }
+    ]
+  }
+}

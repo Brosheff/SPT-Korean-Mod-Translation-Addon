@@ -186,6 +186,20 @@
         "match_mode": "template"
       },
       {
+        "id": "sain451_show_developer_options",
+        "source": "Show Developer Options",
+        "translation": "개발자 옵션 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 PresetEditorDefaults.DevBotConfigs; F6 고급 옵션 토글 표시명"
+      },
+      {
+        "id": "sain451_developer_options_description",
+        "source": "You shouldn't change any of these unless you know exactly what it does based on exploring SAIN's codebase.",
+        "translation": "SAIN 소스 코드를 살펴보고 각 설정이 어떤 역할을 하는지 정확히 이해한 경우가 아니라면 변경하지 마세요.",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 PresetEditorDefaults.DevBotConfigs; F6 고급 옵션 툴팁"
+      },
+      {
         "id": "b21_home",
         "source": "Home",
         "translation": "홈",
@@ -8368,6 +8382,356 @@
         "translation": "근거리 빠른 반응이 적용될 수 있는 최대 거리입니다. 거리에 따라 반응 속도가 달라집니다. 예: 최대 거리를 20m로 설정하면 적이 10m 거리에 있을 때 평소보다 2배 빠르게 반응하고, 15m 거리에 있으면 1.5배 빠르게 반응합니다. 적이 20m 이상 떨어져 있으면 효과가 적용되지 않습니다.",
         "match_mode": "exact",
         "note": "SAIN 4.5.1 SAINAimingSettings 연결 문자열의 실제 런타임 설명"
+      },
+      {
+        "id": "sain451_hearing_environment_modifier_minimum",
+        "source": "Environment Modifier Minimum",
+        "translation": "환경 보정 계수 최솟값",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 HearingSettings.MIN_ENVIRONMENT_MOD; F6 전역 설정·개발자 옵션에서 표시"
+      },
+      {
+        "id": "sain451_hearing_min_modifier",
+        "source": "Minimum Hear Modifier",
+        "translation": "청각 보정 계수 최솟값",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 HearingSettings.HEAR_MODIFIER_MIN_CLAMP; F6 전역 설정·개발자 옵션에서 표시"
+      },
+      {
+        "id": "sain451_hearing_min_modifier_desc",
+        "source": "Final Multiplier will not go below this value.",
+        "translation": "최종 보정 배율은 이 값보다 작아지지 않습니다.",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 HEAR_MODIFIER_MIN_CLAMP 툴팁"
+      },
+      {
+        "id": "sain451_hearing_max_modifier",
+        "source": "Maximum Hear Modifier",
+        "translation": "청각 보정 계수 최댓값",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 HearingSettings.HEAR_MODIFIER_MAX_CLAMP; F6 전역 설정·개발자 옵션에서 표시"
+      },
+      {
+        "id": "sain451_hearing_max_modifier_desc",
+        "source": "Final Multiplier will not go above this value.",
+        "translation": "최종 보정 배율은 이 값보다 커지지 않습니다.",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 HEAR_MODIFIER_MAX_CLAMP 툴팁"
+      },
+      {
+        "id": "sain451_r005_draw_debug_gizmos",
+        "source": "Draw Debug Gizmos",
+        "translation": "디버그 기즈모 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_transform_gizmos",
+        "source": "Draw Transform Gizmos",
+        "translation": "트랜스폼 기즈모 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_player_navmesh_sampling_gizmos",
+        "source": "Draw Player Navmesh Sampling Gizmos",
+        "translation": "플레이어 내비메시 샘플링 기즈모 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_line_of_sight_checks",
+        "source": "Draw Line of Sight Checks",
+        "translation": "시야선 검사 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_volumetric_light_gizmos",
+        "source": "Draw Volumetric Light Gizmos",
+        "translation": "체적광 기즈모 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_door_links",
+        "source": "Draw Door Links",
+        "translation": "문 연결 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_recoil_gizmos",
+        "source": "Draw Recoil Gizmos",
+        "translation": "반동 기즈모 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_aim_gizmos",
+        "source": "Draw Aim Gizmos",
+        "translation": "조준 기즈모 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_blind_corner_raycasts",
+        "source": "Draw Blind Corner Raycasts",
+        "translation": "시야 사각지대 레이캐스트 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_search_peek_start_and_end_gizmos",
+        "source": "Draw Search Peek Start and End Gizmos",
+        "translation": "수색 중 엄폐물 확인 시작·종료 기즈모 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_gizmos 화면 문자열. [Name], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_global_debug_mode",
+        "source": "Global Debug Mode",
+        "translation": "전역 디버그 모드",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_global_performance_profiling_mode",
+        "source": "Global Performance Profiling Mode",
+        "translation": "전역 성능 프로파일링 모드",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_enables_function_sampling_for_unity_profiling",
+        "source": "Enables function sampling for Unity Profiling.",
+        "translation": "Unity 프로파일링을 위한 함수 샘플링을 활성화합니다.",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_test_bot_sprint_pathfinder",
+        "source": "Test Bot Sprint Pathfinder",
+        "translation": "봇 전력 질주 경로 탐색 테스트",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_test_bot_crawling",
+        "source": "Test Bot Crawling",
+        "translation": "봇 포복 테스트",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_test_grenade_throw",
+        "source": "Test Grenade Throw",
+        "translation": "수류탄 투척 테스트",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_draw_debug_labels",
+        "source": "Draw Debug Labels",
+        "translation": "디버그 레이블 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_debug_external",
+        "source": "Debug External",
+        "translation": "외부 디버그",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_debug_recoil_calculations",
+        "source": "Debug Recoil Calculations",
+        "translation": "반동 계산 디버그",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_debug_aim_calculations",
+        "source": "Debug Aim Calculations",
+        "translation": "조준 계산 디버그",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_debug_hearing_calc_results",
+        "source": "Debug Hearing Calc Results",
+        "translation": "청각 계산 결과 디버그",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_debug_extracts",
+        "source": "Debug Extracts",
+        "translation": "탈출구 디버그",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_logs 화면 문자열. [Name]/[Description], [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_info",
+        "source": "Overlay_Info",
+        "translation": "오버레이 정보",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_info_expanded",
+        "source": "Overlay_Info_Expanded",
+        "translation": "오버레이 정보 펼침",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_search",
+        "source": "Overlay_Search",
+        "translation": "오버레이 수색",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_enemylists",
+        "source": "Overlay_EnemyLists",
+        "translation": "오버레이 적 목록",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_enemyinfo",
+        "source": "Overlay_EnemyInfo",
+        "translation": "오버레이 적 정보",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_enemyinfo_expanded",
+        "source": "Overlay_EnemyInfo_Expanded",
+        "translation": "오버레이 적 정보 펼침",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_decisions",
+        "source": "Overlay_Decisions",
+        "translation": "오버레이 행동 판단",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_aiminfo",
+        "source": "OverLay_AimInfo",
+        "translation": "오버레이 조준 정보",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_alwaysshowclosesthumaninfo",
+        "source": "OverLay_AlwaysShowClosestHumanInfo",
+        "translation": "가장 가까운 인간 대상 정보 항상 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay_alwaysshowmainplayerinfo",
+        "source": "OverLay_AlwaysShowMainPlayerInfo",
+        "translation": "주 플레이어 정보 항상 표시",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_overlay_fields 화면 문자열. 필드명 fallback / [Hidden] 없음; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_debug",
+        "source": "Debug",
+        "translation": "디버그",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_group 화면 문자열. GeneralSettings.Debug 필드명 fallback; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_logs",
+        "source": "Logs",
+        "translation": "로그",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_subgroups 화면 문자열. DebugSettings 필드명 fallback; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_gizmos",
+        "source": "Gizmos",
+        "translation": "기즈모",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_subgroups 화면 문자열. DebugSettings 필드명 fallback; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_overlay",
+        "source": "Overlay",
+        "translation": "오버레이",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_subgroups 화면 문자열. DebugSettings 필드명 fallback; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_force_bots_to_say_phrase",
+        "source": "Force Bots to Say Phrase",
+        "translation": "봇에게 지정 대사 발화 강제",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_force_etagstatus_for_phrase",
+        "source": "Force ETagStatus for Phrase",
+        "translation": "대사 발화 상태(ETagStatus) 강제",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_with_group_delay",
+        "source": "With Group Delay?",
+        "translation": "분대별 발화 지연을 적용하시겠습니까?",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_say_phrase",
+        "source": "Say Phrase",
+        "translation": "대사 발화",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_force_sain_bot_decisions",
+        "source": "Force SAIN Bot Decisions",
+        "translation": "SAIN 봇 행동 판단 강제",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_force_solo_decision",
+        "source": "Force Solo Decision",
+        "translation": "단독 행동 판단 강제",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_force_squad_decision",
+        "source": "Force Squad Decision",
+        "translation": "분대 행동 판단 강제",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r005_force_self_decision",
+        "source": "Force Self Decision",
+        "translation": "개별 행동 판단 강제",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 F6 debug_force_menus 화면 문자열. SAINPlugin.DebugMode true, 직접 F6 메뉴 표시; 내부 설정값·enum은 변경하지 않음"
+      },
+      {
+        "id": "sain451_r007_developer_badge",
+        "source": "Developer",
+        "translation": "개발자",
+        "match_mode": "exact",
+        "note": "SAIN 4.5.1 AttributesGUI.StartConfigEntry: DeveloperOption이며 AdvancedOption이 아닌 F6 설정 행에 표시하는 배지; 설정 필드/값은 원문 그대로 유지."
       }
     ]
   }

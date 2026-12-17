@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "bastudio.thatslit.sync",
+  "mod_name": "That's Lit Sync",
+  "mod_version": "1.416.2",
+  "channels": {
+    "small_ui": [
+      {
+        "id": "thatslit_r004_sync_001",
+        "source": "  !Brightness Module OFF!",
+        "translation": "  !밝기 모듈 꺼짐!",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_sync_002",
+        "source": " !Non-Proxy!",
+        "translation": " !프록시 미사용!",
+        "match_mode": "segment"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "thatslit_r004_sync_notice_001",
+        "source": "That's Lit brightness is disabled locally.",
+        "translation": "로컬에서 That's Lit 밝기 기능이 비활성화되어 있습니다.",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

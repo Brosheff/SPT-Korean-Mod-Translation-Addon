@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "source3.make_shotguns_great_again",
   "mod_name": "Make Shotguns Great Again!",
-  "mod_version": "1.20.0",
+  "mod_version": "1.21.0",
   "channels": {
     "locale": [
       {
@@ -64,8 +64,8 @@
       },
       {
         "key": "6995e5f38ebb130aec79e509 Description",
-        "source": "A field-expedient 5.45x39mm cartridge, handcrafted by frontline troops to counter small UAVs. The standard projectile has been replaced with a crimped plastic container holding lead buckshot. While effective against fragile electronics at point-blank range, it generates insufficient gas pressure to reliably cycle the bolt and rapidly fouls the barrel. High malfunction risk.",
-        "translation": "소형 무인항공기(UAV)에 대응하기 위해 최전선 병력이 현장에서 손수 개조한 5.45x39mm 탄약입니다. 기존 탄두 대신 납 산탄이 들어 있는 압착 플라스틱 용기를 사용합니다. 매우 가까운 거리에서는 취약한 전자장비에 효과적이지만, 가스 압력이 부족해 노리쇠를 안정적으로 작동시키지 못하며 총열 오염도 빠르게 진행됩니다. 기능 불량 위험이 높습니다."
+        "source": "A field-expedient 5.45x39mm cartridge, handcrafted by frontline troops to counter small UAVs. The standard bullet has been replaced by a column of 4.5 mm steel ball bearings wrapped in wire and heat-shrink tubing, crimped into the case like a bullet. Effective against fragile electronics at point-blank range, but it generates too little gas pressure to reliably cycle the bolt, and the plastic quickly fouls the barrel. High malfunction risk.",
+        "translation": "소형 무인항공기(UAV)에 대응하기 위해 전방 병사들이 수작업으로 제작한 5.45×39mm 급조 탄약입니다. 일반 탄두 대신 4.5mm 강철 구슬 여러 개를 철사와 열수축 튜브로 감싼 뒤 탄두처럼 탄피에 고정했습니다. 근거리에서는 취약한 전자 장비에 효과적이지만 노리쇠를 안정적으로 작동시키기에는 가스 압력이 부족하고, 플라스틱 잔여물이 총열에 빠르게 쌓입니다. 기능 고장 위험이 높습니다."
       },
       {
         "key": "6a8103f0d6a84f2c8b6e5104 Name",
@@ -1452,8 +1452,8 @@
       },
       {
         "key": "Caliber410g",
-        "source": ".410/76",
-        "translation": ".410/76",
+        "source": ".410",
+        "translation": ".410",
         "match_mode": "exact"
       },
       {
@@ -1795,6 +1795,780 @@
         "translation": "15",
         "match_mode": "exact",
         "display_type": "item_name"
+      },
+      {
+        "key": "85124e4f409be0759ef98003 Name",
+        "source": "MTs-255-20 20ga shotgun",
+        "translation": "MTs-255-20 20게이지 리볼버식 산탄총",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "85124e4f409be0759ef98003 ShortName",
+        "source": "MTs-255-20",
+        "translation": "MTs-255-20"
+      },
+      {
+        "key": "85124e4f409be0759ef98003 Description",
+        "source": "The 20 gauge version of the MTs-255 revolver shotgun, made by TsKIB SOO in Tula, with a five-round cylinder. Lighter than the MTs-255-12 and with less recoil. It uses its own 20 gauge cylinder, barrel, choke, stock and forestock.",
+        "translation": "툴라의 TsKIB SOO에서 제작한 MTs-255 리볼버식 산탄총의 20게이지형으로, 5발들이 회전식 약실을 갖추고 있습니다. MTs-255-12보다 가볍고 반동이 작습니다. 20게이지 전용 회전식 약실, 총열, 초크, 개머리판 및 앞손잡이를 사용합니다."
+      },
+      {
+        "key": "c3e269b1aa2850bbfb0f24a9 Name",
+        "source": "MTs-255-20 20ga 755mm barrel with rib",
+        "translation": "MTs-255-20 20게이지 755mm 리브 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "c3e269b1aa2850bbfb0f24a9 ShortName",
+        "source": "MTs-255-20 755mm",
+        "translation": "MTs-255-20 755mm"
+      },
+      {
+        "key": "c3e269b1aa2850bbfb0f24a9 Description",
+        "source": "A 755mm ribbed 20 gauge barrel for the MTs-255-20. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "MTs-255-20용 755mm 20게이지 리브 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "a4f92b9476b59e2739ff6eab Name",
+        "source": "MTs-255-20 20ga choke",
+        "translation": "MTs-255-20 20게이지 초크",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "a4f92b9476b59e2739ff6eab ShortName",
+        "source": "MTs-20 choke",
+        "translation": "MTs-20 초크"
+      },
+      {
+        "key": "a4f92b9476b59e2739ff6eab Description",
+        "source": "The factory choke of the MTs-255-20 barrel.",
+        "translation": "MTs-255-20 총열에 사용하는 공장 출고형 초크입니다."
+      },
+      {
+        "key": "2435f2c6d8cb89121ea80320 Name",
+        "source": "MTs-255-20 wooden stock",
+        "translation": "MTs-255-20 목제 개머리판",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "2435f2c6d8cb89121ea80320 ShortName",
+        "source": "MTs-255-20 wood",
+        "translation": "MTs-255-20 목제"
+      },
+      {
+        "key": "2435f2c6d8cb89121ea80320 Description",
+        "source": "The factory wooden stock of the MTs-255-20. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "MTs-255-20의 기본 목제 개머리판입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "60ed42ba988835bfdfe7057e Name",
+        "source": "MTs-255-20 beechwood forestock",
+        "translation": "MTs-255-20 너도밤나무 앞손잡이",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "60ed42ba988835bfdfe7057e ShortName",
+        "source": "MTs-255-20 beech",
+        "translation": "MTs-255-20 너도밤"
+      },
+      {
+        "key": "60ed42ba988835bfdfe7057e Description",
+        "source": "The factory beechwood forestock of the MTs-255-20. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "MTs-255-20의 기본 너도밤나무 앞손잡이입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "1e69c04fbed542a806cf89a3 Name",
+        "source": "MTs-255-20 20ga cylinder",
+        "translation": "MTs-255-20 20게이지 회전식 약실",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "1e69c04fbed542a806cf89a3 ShortName",
+        "source": "255-20 cyl.",
+        "translation": "255-20 약실"
+      },
+      {
+        "key": "1e69c04fbed542a806cf89a3 Description",
+        "source": "The five-round 20 gauge cylinder of the MTs-255-20.",
+        "translation": "MTs-255-20에 사용하는 5발들이 20게이지 회전식 약실입니다."
+      },
+      {
+        "key": "92d8f9f79de51f76d21969af Name",
+        "source": "Dracarys GEN-12 12ga 178mm barrel",
+        "translation": "드라카리스 GEN-12 12게이지 178mm 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "92d8f9f79de51f76d21969af ShortName",
+        "source": "GEN-12 178mm",
+        "translation": "GEN-12 178mm"
+      },
+      {
+        "key": "92d8f9f79de51f76d21969af Description",
+        "source": "A 178mm (7\") barrel for the Dracarys GEN-12, threaded for Saiga-12 pattern muzzle devices. Shorter and handier than the 10.5\" barrel, at the cost of velocity and a wider pattern. Only fits handguards that leave the muzzle threads uncovered.",
+        "translation": "드라카리스 GEN-12용 178mm(7인치) 총열입니다. Saiga-12 규격의 총구 장치를 장착할 수 있는 나사산이 있습니다. 10.5인치 총열보다 짧고 다루기 쉽지만 탄속이 낮아지고 산탄 분산도가 커집니다. 총구 나사산을 가리지 않는 총열덮개에만 호환됩니다."
+      },
+      {
+        "key": "880271055d4dc2c3c0f0f34b Name",
+        "source": "Dracarys GEN-12 12ga 114mm barrel",
+        "translation": "드라카리스 GEN-12 12게이지 114mm 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "880271055d4dc2c3c0f0f34b ShortName",
+        "source": "GEN-12 114mm",
+        "translation": "GEN-12 114mm"
+      },
+      {
+        "key": "880271055d4dc2c3c0f0f34b Description",
+        "source": "A 114mm (4.5\") barrel for the Dracarys GEN-12, threaded for Saiga-12 pattern muzzle devices. Shorter and handier than the 10.5\" barrel, at the cost of velocity and a wider pattern. Only fits handguards that leave the muzzle threads uncovered.",
+        "translation": "드라카리스 GEN-12용 114mm(4.5인치) 총열입니다. Saiga-12 규격의 총구 장치를 장착할 수 있는 나사산이 있습니다. 10.5인치 총열보다 짧고 다루기 쉽지만 탄속이 낮아지고 산탄 분산도가 커집니다. 총구 나사산을 가리지 않는 총열덮개에만 호환됩니다."
+      },
+      {
+        "key": "db66562b032f565e0a9c3687 Name",
+        "source": "TTI Dracarys GEN-12 6\" M-LOK handguard (JW4 Grey)",
+        "translation": "TTI 드라카리스 GEN-12 6인치 엠락 총열덮개 (JW4 그레이)",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "db66562b032f565e0a9c3687 ShortName",
+        "source": "GEN-12 6\" Grey",
+        "translation": "GEN-12 6인치 그레이"
+      },
+      {
+        "key": "db66562b032f565e0a9c3687 Description",
+        "source": "A 6\" M-LOK handguard for the Dracarys GEN-12 in JW4 Grey, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels.",
+        "translation": "JW4 그레이 색상의 드라카리스 GEN-12용 6인치 엠락 총열덮개입니다. 상단 전체 길이의 레일과 양쪽 측면 및 하단 엠락 슬롯을 갖추고 있습니다. 7인치 총열용으로 제작되었지만 더 긴 총열에도 장착할 수 있습니다."
+      },
+      {
+        "key": "5c354bba6b26ac23c62096a7 Name",
+        "source": "TTI Dracarys GEN-12 6\" M-LOK handguard (Black)",
+        "translation": "TTI 드라카리스 GEN-12 6인치 엠락 총열덮개 (검은색)",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "5c354bba6b26ac23c62096a7 ShortName",
+        "source": "GEN-12 6\" Black",
+        "translation": "GEN-12 6인치 블랙"
+      },
+      {
+        "key": "5c354bba6b26ac23c62096a7 Description",
+        "source": "A 6\" M-LOK handguard for the Dracarys GEN-12 in Black, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels.",
+        "translation": "검은색 드라카리스 GEN-12용 6인치 엠락 총열덮개입니다. 상단 전체 길이의 레일과 양쪽 측면 및 하단 엠락 슬롯을 갖추고 있습니다. 7인치 총열용으로 제작되었지만 더 긴 총열에도 장착할 수 있습니다."
+      },
+      {
+        "key": "ad23abdbdea254f0e4ecde32 Name",
+        "source": "TTI Dracarys GEN-12 6\" M-LOK handguard (FDE)",
+        "translation": "TTI 드라카리스 GEN-12 6인치 엠락 총열덮개 (사막색)",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "ad23abdbdea254f0e4ecde32 ShortName",
+        "source": "GEN-12 6\" FDE",
+        "translation": "GEN-12 6인치 FDE"
+      },
+      {
+        "key": "ad23abdbdea254f0e4ecde32 Description",
+        "source": "A 6\" M-LOK handguard for the Dracarys GEN-12 in FDE, with a full-length top rail and M-LOK slots on both sides and the bottom. Made for the 7\" barrel; also fits the longer barrels.",
+        "translation": "사막색 드라카리스 GEN-12용 6인치 엠락 총열덮개입니다. 상단 전체 길이의 레일과 양쪽 측면 및 하단 엠락 슬롯을 갖추고 있습니다. 7인치 총열용으로 제작되었지만 더 긴 총열에도 장착할 수 있습니다."
+      },
+      {
+        "key": "ff62ae5eb214827af6380e4a Name",
+        "source": "TTI Dracarys GEN-12 4\" M-LOK handguard (JW4 Grey)",
+        "translation": "TTI 드라카리스 GEN-12 4인치 엠락 총열덮개 (JW4 그레이)",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "ff62ae5eb214827af6380e4a ShortName",
+        "source": "GEN-12 4\" Grey",
+        "translation": "GEN-12 4인치 그레이"
+      },
+      {
+        "key": "ff62ae5eb214827af6380e4a Description",
+        "source": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in JW4 Grey, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads.",
+        "translation": "JW4 그레이 색상의 드라카리스 GEN-12용 짧은 4인치 엠락 총열덮개입니다. 상단 레일과 양쪽 측면 및 하단 엠락 슬롯이 있습니다. 4.5인치 총열용으로 제작되어 총구 나사산을 덮지 않습니다."
+      },
+      {
+        "key": "727231e3935e5e987ff45903 Name",
+        "source": "TTI Dracarys GEN-12 4\" M-LOK handguard (Black)",
+        "translation": "TTI 드라카리스 GEN-12 4인치 엠락 총열덮개 (검은색)",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "727231e3935e5e987ff45903 ShortName",
+        "source": "GEN-12 4\" Black",
+        "translation": "GEN-12 4인치 블랙"
+      },
+      {
+        "key": "727231e3935e5e987ff45903 Description",
+        "source": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in Black, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads.",
+        "translation": "검은색 드라카리스 GEN-12용 짧은 4인치 엠락 총열덮개입니다. 상단 레일과 양쪽 측면 및 하단 엠락 슬롯이 있습니다. 4.5인치 총열용으로 제작되어 총구 나사산을 덮지 않습니다."
+      },
+      {
+        "key": "52ede9dde9671ded9d3ce2ee Name",
+        "source": "TTI Dracarys GEN-12 4\" M-LOK handguard (FDE)",
+        "translation": "TTI 드라카리스 GEN-12 4인치 엠락 총열덮개 (사막색)",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "52ede9dde9671ded9d3ce2ee ShortName",
+        "source": "GEN-12 4\" FDE",
+        "translation": "GEN-12 4인치 FDE"
+      },
+      {
+        "key": "52ede9dde9671ded9d3ce2ee Description",
+        "source": "A short 4\" M-LOK handguard for the Dracarys GEN-12 in FDE, with a top rail and M-LOK slots on both sides and the bottom. Made for the 4.5\" barrel: it stops short of the muzzle threads.",
+        "translation": "사막색 드라카리스 GEN-12용 짧은 4인치 엠락 총열덮개입니다. 상단 레일과 양쪽 측면 및 하단 엠락 슬롯이 있습니다. 4.5인치 총열용으로 제작되어 총구 나사산을 덮지 않습니다."
+      },
+      {
+        "key": "54899a3ca38b6579d143b2ba Name",
+        "source": "Mossberg 590 20ga pump-action shotgun",
+        "translation": "모스버그 590 20게이지 펌프액션 산탄총",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "54899a3ca38b6579d143b2ba ShortName",
+        "source": "590 20ga",
+        "translation": "590 20게이지"
+      },
+      {
+        "key": "54899a3ca38b6579d143b2ba Description",
+        "source": "The 20 gauge version of the Mossberg 590 pump-action shotgun, with a 20 inch barrel, Ghost Ring sights and an 8-shell magazine tube. The 20 gauge receiver is smaller than the 12 gauge one, so the 590A1 stocks and forends do not fit: it uses its own 20 gauge parts.",
+        "translation": "모스버그 590 펌프액션 산탄총의 20게이지형입니다. 20인치 총열, 고스트 링 조준기와 8발들이 관형 탄창을 갖추고 있습니다. 20게이지 총몸은 12게이지형보다 작으므로 590A1 개머리판과 앞손잡이를 사용할 수 없고 전용 20게이지 부품을 사용합니다."
+      },
+      {
+        "key": "baa265ed81003f37b9f0e011 Name",
+        "source": "Mossberg 590 20ga 20 inch barrel",
+        "translation": "모스버그 590 20게이지 20인치 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "baa265ed81003f37b9f0e011 ShortName",
+        "source": "590-20 20\"",
+        "translation": "590-20 20인치"
+      },
+      {
+        "key": "baa265ed81003f37b9f0e011 Description",
+        "source": "A 20 inch (508mm) 20 gauge barrel for the Mossberg 590 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "모스버그 590 20게이지용 20인치(508mm) 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "3df651a7fa9f25ab307391a3 Name",
+        "source": "Mossberg 590 20ga polymer stock",
+        "translation": "모스버그 590 20게이지 폴리머 개머리판",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "3df651a7fa9f25ab307391a3 ShortName",
+        "source": "590-20",
+        "translation": "590-20"
+      },
+      {
+        "key": "3df651a7fa9f25ab307391a3 Description",
+        "source": "The factory polymer stock of the Mossberg 590 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "모스버그 590 20게이지의 기본 폴리머 개머리판입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "4807c99974ce5bc96d765b45 Name",
+        "source": "Mossberg 590 20ga SpeedFeed short handguard",
+        "translation": "모스버그 590 20게이지 스피드피드 단축 앞손잡이",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "4807c99974ce5bc96d765b45 ShortName",
+        "source": "590-20 SFeed",
+        "translation": "590-20 SFeed"
+      },
+      {
+        "key": "4807c99974ce5bc96d765b45 Description",
+        "source": "The factory SpeedFeed short pump forend of the Mossberg 590 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "모스버그 590 20게이지의 기본 스피드피드 단축 펌프 앞손잡이입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "e9eff41ec145122c612700a0 Name",
+        "source": "Mossberg 590 20ga 8-shell magazine cap",
+        "translation": "8발, 모스버그 590 20게이지 관형 탄창",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "e9eff41ec145122c612700a0 ShortName",
+        "source": "590-20x8",
+        "translation": "590-20×8"
+      },
+      {
+        "key": "e9eff41ec145122c612700a0 Description",
+        "source": "An 8-shell 20 gauge magazine tube for the Mossberg 590 20ga.",
+        "translation": "모스버그 590 20게이지용 8발들이 20게이지 관형 탄창입니다."
+      },
+      {
+        "key": "82ecd0686ed651062108094f Name",
+        "source": "Saiga-20K 20ga semi-automatic shotgun",
+        "translation": "사이가-20K 20게이지 반자동 산탄총",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "82ecd0686ed651062108094f ShortName",
+        "source": "Saiga-20K",
+        "translation": "사이가-20K"
+      },
+      {
+        "key": "82ecd0686ed651062108094f Description",
+        "source": "A semi-automatic 20 gauge shotgun of the Kalashnikov family made by Izhmash, with a folding stock and a short 430mm barrel. Lighter and softer-shooting than the Saiga-12K. Its receiver is smaller than the Saiga-12 one, so it takes its own dust cover, handguard, rear sight, muzzle devices and 20 gauge magazines; AK pistol grips, stocks and dovetail sights still fit.",
+        "translation": "이즈마시에서 제작한 칼라시니코프 계열의 20게이지 반자동 산탄총입니다. 접이식 개머리판과 짧은 430mm 총열이 있습니다. 사이가-12K보다 가볍고 사격 반동이 작습니다. 20게이지 총몸이 사이가-12형보다 작으므로 전용 먼지덮개, 총열덮개, 가늠자, 총구 장치 및 20게이지 탄창을 사용합니다. AK 권총손잡이와 개머리판, 도브테일 조준경은 호환됩니다."
+      },
+      {
+        "key": "66af294d51f9f83cf354b4e3 Name",
+        "source": "Saiga-20 thread protector",
+        "translation": "사이가-20 총구 나사산 보호캡",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "66af294d51f9f83cf354b4e3 ShortName",
+        "source": "S-20 thr.",
+        "translation": "S-20 나사산"
+      },
+      {
+        "key": "66af294d51f9f83cf354b4e3 Description",
+        "source": "The factory muzzle thread protector of the Saiga-20K. It does not fit the Saiga-12 thread.",
+        "translation": "사이가-20K의 기본 총구 나사산 보호캡입니다. 사이가-12 나사산에는 호환되지 않습니다."
+      },
+      {
+        "key": "5aaf2671768fe4425c219d10 Name",
+        "source": "SilencerCo Salvo 12 Saiga-20 thread adapter",
+        "translation": "실렌서코 살보 12 사이가-20 나사산 어댑터",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "5aaf2671768fe4425c219d10 ShortName",
+        "source": "S-20 thr. adpt.",
+        "translation": "S-20 나사산 어댑터"
+      },
+      {
+        "key": "5aaf2671768fe4425c219d10 Description",
+        "source": "A 20 gauge version of the SilencerCo Salvo 12 thread adapter for the Saiga. It fits 20 gauge barrels and muzzle threads only. The SilencerCo Salvo 12 suppressor mounts on it: its bore is wide enough for 20 gauge shot.",
+        "translation": "사이가용 실렌서코 살보 12 나사산 어댑터의 20게이지형입니다. 20게이지 총열과 총구 나사산에만 맞습니다. 여기에 실렌서코 살보 12 소음기를 장착할 수 있으며, 내경이 충분히 넓어 20게이지 산탄이 통과할 수 있습니다."
+      },
+      {
+        "key": "76a6e4f175665c7136c77ee4 Name",
+        "source": "Saiga-20 dust cover",
+        "translation": "사이가-20 총몸 먼지덮개",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "76a6e4f175665c7136c77ee4 ShortName",
+        "source": "S-20 DC",
+        "translation": "S-20 먼지덮개"
+      },
+      {
+        "key": "76a6e4f175665c7136c77ee4 Description",
+        "source": "The factory receiver dust cover of the Saiga-20K. The Saiga-20 receiver is narrower than the Saiga-12 one, so the covers do not swap.",
+        "translation": "사이가-20K의 기본 총몸 먼지덮개입니다. 사이가-20 총몸은 사이가-12형보다 좁기 때문에 서로 호환되지 않습니다."
+      },
+      {
+        "key": "3e21104841819e03db32746c Name",
+        "source": "Saiga-20 polymer handguard",
+        "translation": "사이가-20 폴리머 총열덮개",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "3e21104841819e03db32746c ShortName",
+        "source": "Saiga-20",
+        "translation": "사이가-20"
+      },
+      {
+        "key": "3e21104841819e03db32746c Description",
+        "source": "The factory polymer handguard of the Saiga-20K. It does not fit the Saiga-12.",
+        "translation": "사이가-20K의 기본 폴리머 총열덮개입니다. 사이가-12에는 장착할 수 없습니다."
+      },
+      {
+        "key": "fd5dc592f2114785c9546ee4 Name",
+        "source": "Saiga-20 rear sight",
+        "translation": "사이가-20 가늠자",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "fd5dc592f2114785c9546ee4 ShortName",
+        "source": "S-20 RS",
+        "translation": "S-20 가늠자"
+      },
+      {
+        "key": "fd5dc592f2114785c9546ee4 Description",
+        "source": "The factory rear sight of the Saiga-20K.",
+        "translation": "사이가-20K의 기본 가늠자입니다."
+      },
+      {
+        "key": "417ae1b30e47cd74e1d18792 Name",
+        "source": "Saiga-20 20ga 5-round magazine",
+        "translation": "5발, 사이가-20 20게이지 탄창",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "417ae1b30e47cd74e1d18792 ShortName",
+        "source": "S-20 x5",
+        "translation": "S-20×5"
+      },
+      {
+        "key": "417ae1b30e47cd74e1d18792 Description",
+        "source": "The factory 5-round 20 gauge box magazine of the Saiga-20K.",
+        "translation": "사이가-20K의 기본 5발들이 20게이지 박스형 탄창입니다."
+      },
+      {
+        "key": "90b332ec286b029da03666a7 Name",
+        "source": "Saiga-20 20ga 8-round magazine",
+        "translation": "8발, 사이가-20 20게이지 탄창",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "90b332ec286b029da03666a7 ShortName",
+        "source": "S-20 x8",
+        "translation": "S-20×8"
+      },
+      {
+        "key": "90b332ec286b029da03666a7 Description",
+        "source": "The factory 8-round 20 gauge box magazine of the Saiga-20K.",
+        "translation": "사이가-20K의 기본 8발들이 20게이지 박스형 탄창입니다."
+      },
+      {
+        "key": "1eaefce0d760a85eae1ac887 Name",
+        "source": "MP-155 20ga semi-automatic shotgun",
+        "translation": "MP-155 20게이지 반자동 산탄총",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "1eaefce0d760a85eae1ac887 ShortName",
+        "source": "MP-155 20ga",
+        "translation": "MP-155 20게이지"
+      },
+      {
+        "key": "1eaefce0d760a85eae1ac887 Description",
+        "source": "The 20 gauge version of the IzhMekh MP-155 gas-operated semi-automatic shotgun, chambered for 20/70 and planned since the start of the MP-155 project. Lighter than the 12 gauge MP-155 and with less recoil. It uses its own 20 gauge barrel, magazine tube and walnut furniture.",
+        "translation": "이즈메흐 MP-155 가스 작동식 반자동 산탄총의 20게이지형으로, 20/70 탄약을 사용하며 MP-155 개발 초기부터 계획된 형식입니다. 12게이지 MP-155보다 가볍고 반동이 적습니다. 전용 20게이지 총열, 관형 탄창 및 호두나무제 부품을 사용합니다."
+      },
+      {
+        "key": "f5165b452cec17faa85c79bd Name",
+        "source": "MP-155 20ga 510mm barrel",
+        "translation": "MP-155 20게이지 510mm 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "f5165b452cec17faa85c79bd ShortName",
+        "source": "MP155-20 510mm",
+        "translation": "MP155-20 510mm"
+      },
+      {
+        "key": "f5165b452cec17faa85c79bd Description",
+        "source": "A 510mm 20 gauge barrel for the MP-155 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "MP-155 20게이지용 510mm 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "3456da9e1b57f60ca3fe145d Name",
+        "source": "MP-155 20ga walnut stock",
+        "translation": "MP-155 20게이지 호두나무 개머리판",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "3456da9e1b57f60ca3fe145d ShortName",
+        "source": "155-20 walnut",
+        "translation": "155-20 호두나무"
+      },
+      {
+        "key": "3456da9e1b57f60ca3fe145d Description",
+        "source": "The factory walnut stock of the MP-155 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "MP-155 20게이지의 기본 호두나무 개머리판입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "4e9503a229dcfc6faf466afa Name",
+        "source": "MP-155 20ga walnut forestock",
+        "translation": "MP-155 20게이지 호두나무 앞손잡이",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "4e9503a229dcfc6faf466afa ShortName",
+        "source": "MP155-20 walnut",
+        "translation": "MP155-20 호두나무"
+      },
+      {
+        "key": "4e9503a229dcfc6faf466afa Description",
+        "source": "The factory walnut forestock of the MP-155 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "MP-155 20게이지의 기본 호두나무 앞손잡이입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "0ff2461ecc23a7bba12261ac Name",
+        "source": "MP-155 20ga 6-shell magazine",
+        "translation": "6발, MP-155 20게이지 관형 탄창",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "0ff2461ecc23a7bba12261ac ShortName",
+        "source": "MP155-20x6",
+        "translation": "MP155-20×6"
+      },
+      {
+        "key": "0ff2461ecc23a7bba12261ac Description",
+        "source": "A 6-shell 20 gauge magazine tube for the MP-155 20ga.",
+        "translation": "MP-155 20게이지용 6발들이 20게이지 관형 탄창입니다."
+      },
+      {
+        "key": "6bc647295268317b11ba9a99 Name",
+        "source": "Remington Model 870 20ga pump-action shotgun",
+        "translation": "레밍턴 모델 870 20게이지 펌프액션 산탄총",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "6bc647295268317b11ba9a99 ShortName",
+        "source": "M870 20ga",
+        "translation": "M870 20게이지"
+      },
+      {
+        "key": "6bc647295268317b11ba9a99 Description",
+        "source": "The 20 gauge version of the Remington Model 870 pump-action shotgun, built on the smaller 20 gauge receiver. Lighter and softer-shooting than the 12 gauge, it is a common choice for home defense and hunting. It takes only 20 gauge barrels, magazine tubes, stocks and forends: the 12 gauge parts do not fit.",
+        "translation": "크기가 작은 20게이지 총몸을 바탕으로 제작한 레밍턴 모델 870 펌프액션 산탄총의 20게이지형입니다. 12게이지형보다 가볍고 반동이 작아 가정 방어와 사냥에 널리 쓰입니다. 20게이지 전용 총열, 관형 탄창, 개머리판 및 앞손잡이만 사용할 수 있으며 12게이지 부품은 호환되지 않습니다."
+      },
+      {
+        "key": "66c4524b9ce9a00f6a05471d Name",
+        "source": "M870 20ga 508mm barrel with a fixed sight",
+        "translation": "M870 20게이지 508mm 고정 가늠쇠 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "66c4524b9ce9a00f6a05471d ShortName",
+        "source": "M870-20 508mm FS",
+        "translation": "M870-20 508mm 가늠쇠"
+      },
+      {
+        "key": "66c4524b9ce9a00f6a05471d Description",
+        "source": "A 508mm (20 inch) 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "레밍턴 모델 870 20게이지용 508mm(20인치) 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "34e1b9aed4b1fdccdb39b6d3 Name",
+        "source": "M870 20ga 355mm barrel",
+        "translation": "M870 20게이지 355mm 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "34e1b9aed4b1fdccdb39b6d3 ShortName",
+        "source": "M870-20 355mm",
+        "translation": "M870-20 355mm"
+      },
+      {
+        "key": "34e1b9aed4b1fdccdb39b6d3 Description",
+        "source": "A 355mm (14 inch) 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "레밍턴 모델 870 20게이지용 355mm(14인치) 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "7aa86af358e997ae1dfa8bb4 Name",
+        "source": "M870 20ga 508mm barrel",
+        "translation": "M870 20게이지 508mm 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "7aa86af358e997ae1dfa8bb4 ShortName",
+        "source": "M870-20 508mm",
+        "translation": "M870-20 508mm"
+      },
+      {
+        "key": "7aa86af358e997ae1dfa8bb4 Description",
+        "source": "A 508mm (20 inch) threaded-choke 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "레밍턴 모델 870 20게이지용 508mm(20인치) 나사식 초크 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "e9450bca07828a42188fa300 Name",
+        "source": "M870 20ga 660mm vent rib barrel",
+        "translation": "M870 20게이지 660mm 통기형 리브 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "e9450bca07828a42188fa300 ShortName",
+        "source": "M870-20 660mm",
+        "translation": "M870-20 660mm"
+      },
+      {
+        "key": "e9450bca07828a42188fa300 Description",
+        "source": "A 660mm (26 inch) vent rib 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "레밍턴 모델 870 20게이지용 660mm(26인치) 통기형 리브 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "3026a436838f29054b6b1720 Name",
+        "source": "M870 20ga sawed-off 325mm barrel",
+        "translation": "M870 20게이지 절단형 325mm 총열",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "3026a436838f29054b6b1720 ShortName",
+        "source": "M870-20 325mm",
+        "translation": "M870-20 325mm"
+      },
+      {
+        "key": "3026a436838f29054b6b1720 Description",
+        "source": "A sawed-off 325mm 20 gauge barrel for the Remington Model 870 20ga. Made for the 20 gauge version only: it does not fit 12 gauge weapons.",
+        "translation": "레밍턴 모델 870 20게이지용 325mm 절단형 총열입니다. 20게이지형 전용이며 12게이지 무기에는 장착할 수 없습니다."
+      },
+      {
+        "key": "6745ba6175292f7420032730 Name",
+        "source": "M870 20ga SPS polymer stock",
+        "translation": "M870 20게이지 SPS 폴리머 개머리판",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "6745ba6175292f7420032730 ShortName",
+        "source": "M870-20 SPS",
+        "translation": "M870-20 SPS"
+      },
+      {
+        "key": "6745ba6175292f7420032730 Description",
+        "source": "The factory SPS polymer stock of the Remington Model 870 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "레밍턴 모델 870 20게이지의 기본 SPS 폴리머 개머리판입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "da1e1d4cab26ca1bdee81dcf Name",
+        "source": "M870 20ga SpeedFeed Short handguard",
+        "translation": "M870 20게이지 스피드피드 단축 총열덮개",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "da1e1d4cab26ca1bdee81dcf ShortName",
+        "source": "870-20 SFeed",
+        "translation": "870-20 SFeed"
+      },
+      {
+        "key": "da1e1d4cab26ca1bdee81dcf Description",
+        "source": "The factory SpeedFeed Short pump forend of the Remington Model 870 20ga. Made for the smaller 20 gauge receiver, it does not fit the 12 gauge version.",
+        "translation": "레밍턴 모델 870 20게이지의 기본 스피드피드 단축 펌프 앞손잡이입니다. 크기가 작은 20게이지 총몸에 맞게 제작되어 12게이지형에는 장착할 수 없습니다."
+      },
+      {
+        "key": "40af0c21a01a0cefbc3c023f Name",
+        "source": "M870 20ga 4-shell magazine cap",
+        "translation": "4발, M870 20게이지 관형 탄창",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "40af0c21a01a0cefbc3c023f ShortName",
+        "source": "M870-20x4",
+        "translation": "M870-20×4"
+      },
+      {
+        "key": "40af0c21a01a0cefbc3c023f Description",
+        "source": "A 4-shell 20 gauge magazine tube for the Remington Model 870 20ga.",
+        "translation": "레밍턴 모델 870 20게이지용 4발들이 20게이지 관형 탄창입니다."
+      },
+      {
+        "key": "0726021306d99482627c94ce Name",
+        "source": "M870 20ga 7-shell magazine",
+        "translation": "7발, M870 20게이지 관형 탄창",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "0726021306d99482627c94ce ShortName",
+        "source": "M870-20x7",
+        "translation": "M870-20×7"
+      },
+      {
+        "key": "0726021306d99482627c94ce Description",
+        "source": "A 7-shell 20 gauge magazine tube for the Remington Model 870 20ga.",
+        "translation": "레밍턴 모델 870 20게이지용 7발들이 20게이지 관형 탄창입니다."
+      },
+      {
+        "key": "1eb9ad20b31cbd5b6b6dbdd8 Name",
+        "source": "M870 20ga 10-shell magazine",
+        "translation": "10발, M870 20게이지 관형 탄창",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "1eb9ad20b31cbd5b6b6dbdd8 ShortName",
+        "source": "M870-20x10",
+        "translation": "M870-20×10"
+      },
+      {
+        "key": "1eb9ad20b31cbd5b6b6dbdd8 Description",
+        "source": "A 10-shell 20 gauge magazine tube for the Remington Model 870 20ga.",
+        "translation": "레밍턴 모델 870 20게이지용 10발들이 20게이지 관형 탄창입니다."
+      },
+      {
+        "key": "436f8124763327e90d0e9910 Name",
+        "source": "Remington Tactical Choke 20ga",
+        "translation": "레밍턴 택티컬 초크 20게이지",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "436f8124763327e90d0e9910 ShortName",
+        "source": "RTC 20ga",
+        "translation": "RTC 20게이지"
+      },
+      {
+        "key": "436f8124763327e90d0e9910 Description",
+        "source": "A 20 gauge version of the Remington Tactical Choke. It fits 20 gauge barrels and muzzle threads only.",
+        "translation": "레밍턴 택티컬 초크의 20게이지형입니다. 20게이지 총열과 총구 나사산에만 호환됩니다."
+      },
+      {
+        "key": "ef55024e9f8c90b774307d5a Name",
+        "source": "SilencerCo Salvo 12 20ga choke adapter",
+        "translation": "실렌서코 살보 12 20게이지 초크 어댑터",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "ef55024e9f8c90b774307d5a ShortName",
+        "source": "20ga adpt.",
+        "translation": "20게이지 어댑터"
+      },
+      {
+        "key": "ef55024e9f8c90b774307d5a Description",
+        "source": "A 20 gauge version of the SilencerCo Salvo 12 choke adapter. It fits 20 gauge barrels and muzzle threads only. The SilencerCo Salvo 12 suppressor mounts on it: its bore is wide enough for 20 gauge shot.",
+        "translation": "실렌서코 살보 12 초크 어댑터의 20게이지형입니다. 20게이지 총열과 총구 나사산에만 맞습니다. 여기에 실렌서코 살보 12 소음기를 장착할 수 있으며, 내경이 충분히 넓어 20게이지 산탄이 통과할 수 있습니다."
+      },
+      {
+        "key": "06056ea731c1afad42cd6ef6 Name",
+        "source": "ME Cylinder 20ga muzzle adapter",
+        "translation": "ME 실린더 20게이지 총구 어댑터",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "06056ea731c1afad42cd6ef6 ShortName",
+        "source": "Cylinder 20ga",
+        "translation": "실린더 20게이지"
+      },
+      {
+        "key": "06056ea731c1afad42cd6ef6 Description",
+        "source": "A 20 gauge version of the ME Cylinder muzzle adapter. It fits 20 gauge barrels and muzzle threads only. It takes 20 gauge muzzle brakes and the Hexagon 12K suppressor.",
+        "translation": "ME 실린더 총구 어댑터의 20게이지형입니다. 20게이지 총열과 총구 나사산에만 맞습니다. 20게이지 총구제퇴기와 헥사곤 12K 소음기를 장착할 수 있습니다."
+      },
+      {
+        "key": "d645fb3c97adcbb3dd45ffa3 Name",
+        "source": "GK-02 20ga muzzle brake",
+        "translation": "GK-02 20게이지 총구제퇴기",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "d645fb3c97adcbb3dd45ffa3 ShortName",
+        "source": "GK-02 20ga",
+        "translation": "GK-02 20게이지"
+      },
+      {
+        "key": "d645fb3c97adcbb3dd45ffa3 Description",
+        "source": "A 20 gauge version of the GK-02 muzzle brake. It fits 20 gauge barrels and muzzle threads only.",
+        "translation": "GK-02 총구제퇴기의 20게이지형입니다. 20게이지 총열과 총구 나사산에만 호환됩니다."
+      },
+      {
+        "key": "021759f0cd517f267d343833 Name",
+        "source": "Tromix Monster Claw 20ga muzzle brake",
+        "translation": "트로믹스 몬스터 클로 20게이지 총구제퇴기",
+        "match_mode": "item_decorated"
+      },
+      {
+        "key": "021759f0cd517f267d343833 ShortName",
+        "source": "MClaw 20ga",
+        "translation": "MClaw 20게이지"
+      },
+      {
+        "key": "021759f0cd517f267d343833 Description",
+        "source": "A 20 gauge version of the Tromix Monster Claw muzzle brake. It fits 20 gauge barrels and muzzle threads only.",
+        "translation": "트로믹스 몬스터 클로 총구제퇴기의 20게이지형입니다. 20게이지 총열과 총구 나사산에만 호환됩니다."
+      },
+      {
+        "key": "e67112fa120b55abc5742e43",
+        "source": "Shorty",
+        "translation": "단축형",
+        "match_mode": "exact"
       }
     ],
     "notifications": [
@@ -1882,6 +2656,44 @@
         "translation": "탄창에 탄약이 최소 1발 남아 있어야 합니다",
         "match_mode": "segment"
       }
+    ],
+    "notification_terms": [
+        {
+            "id": "msga_state_misfire",
+            "source": "Misfire",
+            "translation": "불발",
+            "match_mode": "exact"
+        },
+        {
+            "id": "msga_state_jam",
+            "source": "Jam",
+            "translation": "탄 걸림",
+            "match_mode": "exact"
+        },
+        {
+            "id": "msga_state_hardslide",
+            "source": "HardSlide",
+            "translation": "노리쇠 걸림(심각)",
+            "match_mode": "exact"
+        },
+        {
+            "id": "msga_state_softslide",
+            "source": "SoftSlide",
+            "translation": "노리쇠 걸림(경미)",
+            "match_mode": "exact"
+        },
+        {
+            "id": "msga_state_feed",
+            "source": "Feed",
+            "translation": "급탄 불량",
+            "match_mode": "exact"
+        },
+        {
+            "id": "msga_reason_weapon_changed",
+            "source": "weapon changed or raid ended",
+            "translation": "무기를 변경했거나 레이드가 종료되었습니다",
+            "match_mode": "exact"
+        }
     ]
   }
 }

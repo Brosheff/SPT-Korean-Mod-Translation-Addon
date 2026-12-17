@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "com.vinihns.lotsofammo",
   "mod_name": "Lots of Ammo",
-  "mod_version": "2.0.0",
+  "mod_version": "2.0.1",
   "channels": {
     "locale": [
       {
@@ -723,6 +723,386 @@
         "key": "4c22baa7918ff03793b0a92f Description",
         "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. A special hot load made for the mod: a 350-grain bullet with a copper jacket and an exposed hardened steel penetrator, over a powder charge well above factory pressure. It defeats heavy armor, but the recoil is brutal and it punishes the barrel and the action.",
         "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약입니다. 오늘날에도 대형 수렵 동물을 사냥할 때 무연화약을 장전해 사용합니다. 이 모드를 위해 특별히 제작한 고압 장약 탄약으로, 공장 생산 탄약의 약실 압력을 크게 초과하는 화약을 장전했습니다. 350그레인 탄두에는 구리 피갑과 외부에 노출된 경화 강철 관통자가 사용됩니다. 두꺼운 방탄 장비도 관통하지만 반동이 매우 강하고 총열과 작동 기구에 큰 부담을 줍니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "01b37432195bc7af465f4608 Name",
+        "source": "9x19mm Red Tracer",
+        "translation": "9x19mm Red Tracer",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "01b37432195bc7af465f4608 ShortName",
+        "source": "RT",
+        "translation": "RT",
+        "match_mode": "exact"
+      },
+      {
+        "key": "01b37432195bc7af465f4608 Description",
+        "source": "A 9x19mm Parabellum Red Tracer cartridge. Intended for target designation and fire adjustment in battle (Trace color: Red). Despite featuring a steel core, the bullet in this cartridge still has difficulties piercing basic ballistic body protection, however, it can provide a significant stopping power effect on the target.",
+        "translation": "9x19mm 파라벨럼 적색 예광탄입니다. 전투 중 표적 지시와 탄착 수정에 사용합니다(예광 색상: 빨간색). 강철 탄심을 사용하지만 기본적인 탄도 방호 장비조차 관통하기 어렵습니다. 다만 목표에 상당한 저지 효과를 줄 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "08c9452dddd67cd307a232cb Name",
+        "source": ".30-06 Springfield Core-Lokt PSP",
+        "translation": ".30-06 Springfield Core-Lokt PSP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "08c9452dddd67cd307a232cb ShortName",
+        "source": "PSP",
+        "translation": "PSP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "08c9452dddd67cd307a232cb Description",
+        "source": "A .30-06 Springfield (7.62x63mm) Remington Core-Lokt hunting cartridge with a 180-grain pointed soft point bullet whose jacket is locked to the lead core, muzzle velocity about 823 m/s. A classic deer and elk load: deep wound channel, but little use against body armor.",
+        "translation": ".30-06 스프링필드(7.62x63mm) 레밍턴 코어-록트 수렵용 탄약으로, 피갑이 납 탄심에 고정된 180그레인 첨두형 소프트 포인트(SP) 탄두를 사용하며 초속은 약 823m입니다. 사슴과 엘크 사냥에 널리 쓰이는 전통적인 탄약입니다. 깊은 상처 통로를 만들지만 방탄복을 상대로는 별 효과가 없습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "2a5faa7ede22e3b4fa88454a Name",
+        "source": ".380 ACP CBC Gold Hex",
+        "translation": ".380 ACP CBC Gold Hex",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "2a5faa7ede22e3b4fa88454a ShortName",
+        "source": "Gold Hex",
+        "translation": "Gold Hex",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2a5faa7ede22e3b4fa88454a Description",
+        "source": "A .380 ACP (9x17mm) CBC EXPO +P Gold Hex cartridge with an 85 grain (5.5 gram) jacketed hollow point bullet whose cavity has a hexagonal shape, in a brass case. A +P load at about 323 m/s for personal defense. Manufactured by CBC.",
+        "translation": ".380 ACP(9x17mm) CBC EXPO +P 골드 헥스 탄약입니다. 황동 탄피에 공동이 육각형인 85그레인(5.5g) 피갑 할로 포인트(HP) 탄두를 사용합니다. 호신용 +P 장약으로 탄속은 약 323m/s입니다. CBC에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "2eb0cac6b76045bab388b160 Name",
+        "source": ".45-70 Govt Black Powder",
+        "translation": ".45-70 Govt Black Powder",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "2eb0cac6b76045bab388b160 ShortName",
+        "source": "BP 405",
+        "translation": "BP 405",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2eb0cac6b76045bab388b160 Description",
+        "source": "The .45-70 Government (11.63x53mmR) is a black powder cartridge adopted by the US Army in 1873 for the Springfield \"Trapdoor\" rifle, still loaded today with smokeless powder for hunting heavy game. The original military carbine load of the 1880s: a 405-grain bare lead round-nose bullet in a copper case with an external primer, pushed by a reduced charge of 55 grains of black powder at about 350 m/s. Slow and dirty, but cheap.",
+        "translation": ".45-70 거버먼트(11.63x53mmR)는 1873년 미 육군이 스프링필드 \"트랩도어\" 소총용으로 채택한 흑색화약 탄약으로, 오늘날에도 대형 수렵 동물 사냥에 무연화약을 장전해 사용합니다. 이 탄약은 1880년대의 원래 군용 기병총 장약을 재현한 것으로, 외부 뇌관이 달린 구리 탄피에 노출된 납으로 만든 405그레인 둥근 탄두를 사용합니다. 감량한 흑색화약 55그레인을 장전해 탄속은 약 350m/s입니다. 느리고 발사 잔여물이 많지만 저렴합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "423ee9e111cdb91a788eb503 Name",
+        "source": ".380 ACP PBK gzh",
+        "translation": ".380 ACP PBK gzh",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "423ee9e111cdb91a788eb503 ShortName",
+        "source": "PBK",
+        "translation": "PBK",
+        "match_mode": "exact"
+      },
+      {
+        "key": "423ee9e111cdb91a788eb503 Description",
+        "source": "A .380 ACP (9x17mm) PBK gzh armor-piercing cartridge with a lightweight 3.6 gram bullet with a high-hardness steel core, an exposed tip and a bimetallic jacket. A high-pressure load at about 440 m/s with very little stopping power; it is made to defeat body armor.",
+        "translation": ".380 ACP(9x17mm) PBK gzh 철갑탄입니다. 단단한 강철 탄심과 노출된 탄두 끝부분, 바이메탈 피갑을 갖춘 가벼운 3.6g 탄두를 사용합니다. 고압 장약으로 탄속은 약 440m/s이며 저지력은 매우 낮습니다. 방탄복 관통을 목적으로 제작되었습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "472d144a8b50fcd4a23b484f Name",
+        "source": ".30-06 Springfield M2 Ball",
+        "translation": ".30-06 Springfield M2 Ball",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "472d144a8b50fcd4a23b484f ShortName",
+        "source": "M2 Ball",
+        "translation": "M2 Ball",
+        "match_mode": "exact"
+      },
+      {
+        "key": "472d144a8b50fcd4a23b484f Description",
+        "source": "A .30-06 Springfield (7.62x63mm) M2 Ball cartridge, the US service round of World War II and Korea, with a 152-grain flat-base full metal jacket bullet with a lead core, muzzle velocity about 835 m/s.",
+        "translation": ".30-06 스프링필드(7.62x63mm) M2 볼 탄약입니다. 제2차 세계대전과 한국전쟁 당시 미군 제식탄으로, 납 탄심을 사용한 152그레인 평저형 풀 메탈 재킷(FMJ) 탄두가 들어 있으며 탄속은 약 835m/s입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "73cf66ecb0eca4965e06361b Name",
+        "source": ".303 British G Mk 8 Tracer",
+        "translation": ".303 British G Mk 8 Tracer",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "73cf66ecb0eca4965e06361b ShortName",
+        "source": "G Mk 8",
+        "translation": "G Mk 8",
+        "match_mode": "exact"
+      },
+      {
+        "key": "73cf66ecb0eca4965e06361b Description",
+        "source": "A .303 British (7.7x56mm R) G Mk 8 tracer cartridge with a blunt 169-grain bullet, muzzle velocity about 722 m/s. The standard British ground and naval tracer from 1945, marked with a red primer ring: it ignites dark for the first 90 meters and then burns bright red out to about 900 meters.",
+        "translation": ".303 브리티시(7.7x56mm R) G Mk 8 예광탄입니다. 169그레인 둔두형 탄두를 사용하며 탄속은 약 722m/s입니다. 1945년부터 영국 지상군과 해군이 사용한 표준 예광탄으로, 뇌관 둘레의 빨간색 띠로 구별합니다. 발사 후 첫 90m 구간에서는 빛이 거의 보이지 않다가 이후 약 900m까지 밝은 빨간색 예광을 냅니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "7991784067e0516ca504cf79 Name",
+        "source": ".410/76 'FRAG-410'",
+        "translation": ".410/76 'FRAG-410'",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "7991784067e0516ca504cf79 ShortName",
+        "source": "FRAG-410",
+        "translation": "FRAG-410",
+        "match_mode": "exact"
+      },
+      {
+        "key": "7991784067e0516ca504cf79 Description",
+        "source": "An experimental .410/76 shell with a small high-explosive warhead in place of a slug. The warhead arms a few meters from the muzzle and detonates on impact, throwing shrapnel and a concussive blast. Do not fire it at point-blank range: the blast can hurt the shooter.",
+        "translation": "슬러그 대신 소형 고폭탄두를 탑재한 실험용 .410/76 산탄입니다. 탄두는 총구에서 몇 미터 떨어진 지점에서 안전장치가 해제되어 충격 시 폭발하며, 파편과 강한 폭압을 발생시킵니다. 매우 가까운 거리에서 발사하지 마십시오. 폭발로 사수도 다칠 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "7ecbb8b8befda84c0caa8508 Name",
+        "source": ".303 British Mk VII Ball",
+        "translation": ".303 British Mk VII Ball",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "7ecbb8b8befda84c0caa8508 ShortName",
+        "source": "Mk VII",
+        "translation": "Mk VII",
+        "match_mode": "exact"
+      },
+      {
+        "key": "7ecbb8b8befda84c0caa8508 Description",
+        "source": "A .303 British (7.7x56mm R) Mk VII Ball cartridge, the British and Commonwealth service round of both World Wars, with a 174-grain flat-base full metal jacket bullet, muzzle velocity about 744 m/s. The front of the core is aluminum or fiber and the rear is lead, so the bullet tends to tumble early in tissue.",
+        "translation": ".303 브리티시(7.7x56mm R) Mk VII 볼 탄약입니다. 두 차례 세계대전에서 영국과 영연방군이 사용한 제식탄으로, 174그레인 평저형 풀 메탈 재킷(FMJ) 탄두를 사용하며 탄속은 약 744m/s입니다. 탄심 앞쪽은 알루미늄이나 섬유로, 뒤쪽은 납으로 만들어져 인체 조직에 들어가면 비교적 일찍 전도되는 경향이 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "843aa35a6956ee8cc296885a Name",
+        "source": ".303 British W Mk 1z AP",
+        "translation": ".303 British W Mk 1z AP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "843aa35a6956ee8cc296885a ShortName",
+        "source": "W Mk 1z",
+        "translation": "W Mk 1z",
+        "match_mode": "exact"
+      },
+      {
+        "key": "843aa35a6956ee8cc296885a Description",
+        "source": "A .303 British (7.7x56mm R) W Mk 1z armor-piercing cartridge with a 174-grain bullet with a steel core in a lead sleeve, muzzle velocity about 762 m/s. Identified by the green ring around the primer, it was specified to defeat 10 mm of armor plate at 91 meters.",
+        "translation": ".303 브리티시(7.7x56mm R) W Mk 1z 철갑탄입니다. 납 슬리브로 감싼 강철 탄심이 있는 174그레인 탄두를 사용하며 탄속은 약 762m/s입니다. 뇌관 주변의 녹색 띠로 식별하며, 91m 거리에서 두께 10mm의 장갑판을 관통하도록 규정되었습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "9b75fda339030986366d60a0 Name",
+        "source": ".30-06 Springfield M2 AP",
+        "translation": ".30-06 Springfield M2 AP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "9b75fda339030986366d60a0 ShortName",
+        "source": "M2 AP",
+        "translation": "M2 AP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "9b75fda339030986366d60a0 Description",
+        "source": "A .30-06 Springfield (7.62x63mm) M2 armor-piercing cartridge with a black tip and a 166-grain bullet with a hardened steel core, muzzle velocity about 828 m/s. The standard US AP round of World War II and Korea, specified to defeat 10.7 mm of armor plate at 91 meters.",
+        "translation": ".30-06 스프링필드(7.62x63mm) M2 철갑탄입니다. 탄두 끝부분이 검은색이며 경화 강철 탄심을 사용한 166그레인 탄두가 들어 있습니다. 탄속은 약 828m/s입니다. 제2차 세계대전과 한국전쟁 당시 미군의 표준 철갑탄으로, 91m 거리에서 두께 10.7mm의 장갑판을 관통하도록 규정되었습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "9e2ec44fa1652a02245e6372 Name",
+        "source": ".380 ACP HST Micro",
+        "translation": ".380 ACP HST Micro",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "9e2ec44fa1652a02245e6372 ShortName",
+        "source": "HST Micro",
+        "translation": "HST Micro",
+        "match_mode": "exact"
+      },
+      {
+        "key": "9e2ec44fa1652a02245e6372 Description",
+        "source": "A .380 ACP (9x17mm) Federal HST Micro cartridge with a 99 grain (6.4 gram) jacketed hollow point bullet with a large, deep cavity and radial cuts in the nose, in a nickel-plated brass case, muzzle velocity about 285 m/s. Intended for personal defense. Manufactured by Federal.",
+        "translation": ".380 ACP(9x17mm) 페더럴 HST 마이크로 탄약입니다. 깊고 넓은 공동과 탄두 앞부분의 방사형 절개가 있는 99그레인(6.4g) 피갑 할로 포인트(HP) 탄두를 니켈 도금 황동 탄피에 장전했으며, 탄속은 약 285m/s입니다. 호신용으로 제작되었습니다. 페더럴에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "a0ae9869d401be5ee7f1a218 Name",
+        "source": ".410/76 AP-410 armor-piercing slug",
+        "translation": ".410/76 AP-410 armor-piercing slug",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a0ae9869d401be5ee7f1a218 ShortName",
+        "source": "AP-410",
+        "translation": "AP-410",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a0ae9869d401be5ee7f1a218 Description",
+        "source": "A .410/76 armor-piercing slug: a hardened steel penetrator in a sabot that falls away at the muzzle, 8.5 grams at about 500 m/s. A scaled-down take on the AP-20 12/70 slug, built to punch through body armor and barriers that stop plain lead slugs.",
+        "translation": ".410/76 철갑 슬러그탄입니다. 총구에서 분리되는 분리식 사보 안에 경화 강철 관통자를 넣었으며, 탄두 무게는 8.5g, 탄속은 약 500m/s입니다. 12/70 AP-20 슬러그를 축소한 형태로, 일반 납 슬러그를 막는 방탄복과 장애물도 관통하도록 제작되었습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "ad351ce53c8957d0166f4771 Name",
+        "source": ".380 ACP CBC ETOG",
+        "translation": ".380 ACP CBC ETOG",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "ad351ce53c8957d0166f4771 ShortName",
+        "source": "ETOG",
+        "translation": "ETOG",
+        "match_mode": "exact"
+      },
+      {
+        "key": "ad351ce53c8957d0166f4771 Description",
+        "source": "A .380 ACP (9x17mm) CBC ETOG cartridge (Encamisado Total OGival) with a 6.2 gram (95 grain) full metal jacket round-nose bullet in a brass case, muzzle velocity about 290 m/s. A plain practice load for the range. Manufactured by CBC.",
+        "translation": ".380 ACP(9x17mm) CBC ETOG(Encamisado Total OGival) 탄약입니다. 황동 탄피에 6.2g(95그레인) 둥근 머리 형태의 풀 메탈 재킷(FMJ) 탄두를 사용하며, 탄속은 약 290m/s입니다. 사격장 연습용 일반 탄약입니다. CBC에서 제조합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "b6b025b308d30e4a1ab61b12 Name",
+        "source": ".410/65 000 buckshot Magnum",
+        "translation": ".410/65 000 buckshot Magnum",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "b6b025b308d30e4a1ab61b12 ShortName",
+        "source": ".410 000 Mag",
+        "translation": ".410 000 Mag",
+        "match_mode": "exact"
+      },
+      {
+        "key": "b6b025b308d30e4a1ab61b12 Description",
+        "source": "A high-pressure .410/65 load with three 000 buckshot pellets in a case with a tall brass head. Loaded hot: about 400 m/s against 330 m/s for standard .410 buckshot, so each pellet hits harder and carries farther, with a noticeably sharper recoil.",
+        "translation": "높은 황동 베이스가 있는 탄피에 000 벅샷 탄환 3발을 장전한 고압 .410/65 탄약입니다. 표준 .410 벅샷의 약 330m/s보다 빠른 약 400m/s로 발사되므로 각 탄환의 타격력이 강하고 유효 거리가 늘어나지만 반동도 눈에 띄게 강합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "c02906ffd139830b9ccfb831 Name",
+        "source": ".380 ACP AP 4.5",
+        "translation": ".380 ACP AP 4.5",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "c02906ffd139830b9ccfb831 ShortName",
+        "source": "AP 4.5",
+        "translation": "AP 4.5",
+        "match_mode": "exact"
+      },
+      {
+        "key": "c02906ffd139830b9ccfb831 Description",
+        "source": "A .380 ACP (9x17mm) armor-piercing cartridge with a 4.5 gram bullet with a hardened steel core in a brass jacket, loaded to +P pressure, muzzle velocity about 365 m/s. Gives up stopping power for penetration against soft body armor at close range.",
+        "translation": ".380 ACP(9x17mm) 철갑탄입니다. 황동 피갑과 경화 강철 탄심을 갖춘 4.5g 탄두를 사용하며, +P 압력으로 장전되어 탄속은 약 365m/s입니다. 근거리에서 연질 방탄복을 관통하기 위해 저지력을 희생했습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "d3df42e5726f078825dac891 Name",
+        "source": ".410/76 flechette",
+        "translation": ".410/76 flechette",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "d3df42e5726f078825dac891 ShortName",
+        "source": "Flechette",
+        "translation": "Flechette",
+        "match_mode": "exact"
+      },
+      {
+        "key": "d3df42e5726f078825dac891 Description",
+        "source": "A .410/76 shell loaded with seven sharp steel flechettes in place of lead shot. Slim darts that keep their line better than round pellets and bite deeper into cover and armor.",
+        "translation": "납 산탄 대신 날카로운 강철 플레셰트 7개를 장전한 .410/76 산탄입니다. 가느다란 다트형 발사체는 둥근 산탄보다 비행 방향을 잘 유지하며 엄폐물과 방탄 장비를 더 깊이 관통합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "de167707a9d90fa565ef4edb Name",
+        "source": ".380 ACP Xtreme Penetrator",
+        "translation": ".380 ACP Xtreme Penetrator",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "de167707a9d90fa565ef4edb ShortName",
+        "source": ".380 XP",
+        "translation": ".380 XP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "de167707a9d90fa565ef4edb Description",
+        "source": "A .380 ACP (9x17mm) Underwood load with a 90 grain (5.8 gram) Lehigh Defense Xtreme Penetrator in a nickel-plated brass case, muzzle velocity about 335 m/s. A lead-free solid copper bullet, turned from bar stock, with a flat nose cut with channels. It does not expand and keeps all of its weight, driving deeper than a jacketed hollow point.",
+        "translation": ".380 ACP(9x17mm) 언더우드 탄약입니다. 니켈 도금 황동 탄피에 리하이 디펜스 익스트림 페네트레이터 90그레인(5.8g) 탄두를 사용하며 탄속은 약 335m/s입니다. 막대 소재를 절삭 가공한 납을 사용하지 않은 단일 구리 탄두로, 평평한 탄두 앞부분에 홈이 파여 있습니다. 팽창하지 않고 무게를 그대로 유지하므로 피갑 할로 포인트 탄두보다 깊이 관통합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "fd16f1d2f5e33873bcaa0c4b Name",
+        "source": ".303 British Sellier & Bellot SP",
+        "translation": ".303 British Sellier & Bellot SP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "fd16f1d2f5e33873bcaa0c4b ShortName",
+        "source": "S&B SP",
+        "translation": "S&B SP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "fd16f1d2f5e33873bcaa0c4b Description",
+        "source": "A .303 British (7.7x56mm R) Sellier & Bellot hunting cartridge with a 180-grain soft point bullet with an exposed lead nose, muzzle velocity about 726 m/s. Built for controlled expansion on game: a wide wound channel, but little use against body armor.",
+        "translation": ".303 브리티시(7.7x56mm R) 셀리에 & 벨로트 수렵용 탄약입니다. 납으로 된 탄두 앞부분이 노출된 180그레인 소프트 포인트(SP) 탄두를 사용하며 탄속은 약 726m/s입니다. 사냥감에 맞으면 탄두가 제어된 형태로 팽창하도록 설계되어 넓은 상처 통로를 만들지만 방탄복을 상대로는 별 효과가 없습니다.",
         "match_mode": "exact",
         "display_type": "item_description"
       }

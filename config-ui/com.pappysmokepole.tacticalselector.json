@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "plugin_guid": "com.pappysmokepole.tacticalselector",
+  "plugin_name": "PappySmokePole-TacticalSelector",
+  "mod_version": "1.2.1",
+  "categories": [
+    {
+      "source": "1. General",
+      "translation": "1. 일반"
+    },
+    {
+      "source": "2. Menu",
+      "translation": "2. 선택 메뉴"
+    },
+    {
+      "source": "3. Debug",
+      "translation": "3. 디버그"
+    }
+  ],
+  "entries": [
+    {
+      "section": "1. General",
+      "key": "Enabled",
+      "source_display_name": "Enabled",
+      "source_description": "Hold the tactical key to pick one device. A short tap keeps the vanilla toggle-all behavior.",
+      "translation_display_name": "장치 선택 기능 사용",
+      "translation_description": "전술 장치 키를 길게 눌러 장치 하나를 선택합니다. 짧게 누르면 기본 게임처럼 모든 장치를 함께 켜거나 끕니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Tactical Key",
+      "source_display_name": "Tactical Key",
+      "source_description": "Must match your in-game 'Tactical device' key binding. If they differ the mod stays out of the way.",
+      "translation_display_name": "전술 장치 키",
+      "translation_description": "게임 내 전술 장치 키 설정과 같아야 합니다. 서로 다르면 이 모드는 키 입력에 개입하지 않습니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Hold Time",
+      "source_display_name": "Hold Time",
+      "source_description": "Seconds the key must be held before the selector opens. Shorter = vanilla tap.",
+      "translation_display_name": "길게 누르기 시간",
+      "translation_description": "장치 선택 메뉴가 열릴 때까지 키를 누르고 있어야 하는 시간(초)입니다. 이보다 짧게 누르면 기본 게임의 전환 동작을 수행합니다.",
+      "values": []
+    },
+    {
+      "section": "1. General",
+      "key": "Minimum Devices",
+      "source_display_name": "Minimum Devices",
+      "source_description": "Only open the selector when the weapon has at least this many devices. With fewer, T works like vanilla.",
+      "translation_display_name": "선택 메뉴 최소 장치 수",
+      "translation_description": "무기에 장착된 장치가 지정한 개수 이상일 때만 선택 메뉴를 엽니다. 더 적으면 T 키는 기본 게임처럼 작동합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Menu",
+      "key": "Mouse Sensitivity",
+      "source_display_name": "Mouse Sensitivity",
+      "source_description": "How fast the mouse moves the selector cursor.",
+      "translation_display_name": "마우스 감도",
+      "translation_description": "마우스 움직임에 따른 장치 선택 커서의 이동 속도를 설정합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Menu",
+      "key": "Center Deadzone",
+      "source_display_name": "Center Deadzone",
+      "source_description": "Fraction of the ring radius treated as 'nothing selected'. Releasing in the center cancels.",
+      "translation_display_name": "중앙 무선택 영역",
+      "translation_description": "선택된 장치가 없는 것으로 처리할 중앙 영역의 반지름 비율입니다. 중앙에서 키를 놓으면 선택을 취소합니다.",
+      "values": []
+    },
+    {
+      "section": "2. Menu",
+      "key": "Menu Scale",
+      "source_display_name": "Menu Scale",
+      "source_description": "Size of the selector.",
+      "translation_display_name": "선택 메뉴 크기",
+      "translation_description": "장치 선택 메뉴의 크기를 조절합니다.",
+      "values": []
+    },
+    {
+      "section": "3. Debug",
+      "key": "Debug Logging",
+      "source_display_name": "Debug Logging",
+      "source_description": "Log selector actions to LogOutput.log.",
+      "translation_display_name": "디버그 기록",
+      "translation_description": "장치 선택 동작을 LogOutput.log에 기록합니다.",
+      "values": []
+    }
+  ]
+}

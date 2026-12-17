@@ -150,14 +150,23 @@ namespace SPT.ModKoreanAddon
                         requireLiteral: false);
             }
 
-            // Equipment sticker start-position captions are display data created in Plugin's
-            // instance constructor, not GUI literals. Patch only that constructor so a late-loaded
-            // future instance starts localized without translating unrelated words such as "Back".
+            // The immutable StartDecalTransform names are read by the equipment editor
+            // when it draws placement buttons. Translate the *caption* at this exact
+            // consumer, never the underlying transform (also passed to SwitchStartTransform).
+            // Likewise, the SelectBone StringCache holds a display string across redraws;
+            // translate its result on display so changing language works without modifying
+            // a cached bone-path key or a saved decal.
             if (assembly.GetName().Name == "7Bpencil.EquipmentStickers")
             {
-                var pluginType = assembly.GetType("SevenBoldPencil.EquipmentStickers.Plugin", false);
-                if (pluginType != null)
-                    PatchConstructors(pluginType, PlacementChannel, PlacementTranspilerMethod, ref count, ref failed);
+                var editorType = assembly.GetType("SevenBoldPencil.EquipmentStickers.CamoEditor", false);
+                const BindingFlags flags = BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.DeclaredOnly;
+                if (editorType != null)
+                {
+                    PatchMethod(editorType.GetMethod("DrawStartTransformsList", flags), PlacementChannel,
+                        PlacementCaptionTranspilerMethod, ref count, ref failed, requireLiteral: false);
+                    PatchMethod(editorType.GetMethod("DrawDecalEditUI_Transform", flags), UiChannel,
+                        BoneCaptionTranspilerMethod, ref count, ref failed, requireLiteral: false);
+                }
             }
 
             // BepInEx normally runs plugin Awake methods before Start. Some UI labels therefore
@@ -179,7 +188,7 @@ namespace SPT.ModKoreanAddon
                     case "7Bpencil.WeaponCamoAndStickers":
                         return RefreshMainEditorResources(assembly);
                     case "7Bpencil.MaterialEditor":
-                        return RefreshStaticStringArray(assembly, "SevenBoldPencil.MaterialEditor.CamoEditor", "SettingsScreens");
+                        return RefreshMaterialEditorResources(assembly);
                     case "7Bpencil.EquipmentStickers":
                         return RefreshEquipmentState(assembly);
                     default:
@@ -196,7 +205,35 @@ namespace SPT.ModKoreanAddon
 
         private static int RefreshMainEditorResources(Assembly assembly)
         {
-            var pluginType = assembly.GetType("SevenBoldPencil.WeaponCamoAndStickers.Plugin", false);
+            // 1.22.0-preview.6: the five displayed toolbar arrays belong to CamoEditor,
+            // not Plugin.CamoEditorResources. The paired *Typed arrays hold selection IDs;
+            // never translate or reorder those arrays or change the selected indices.
+            const string editorType = "SevenBoldPencil.WeaponCamoAndStickers.CamoEditor";
+            var count = 0;
+            count += RefreshStaticStringArray(assembly, editorType, "DecalSettingsToolbar_Paint_Weapons");
+            count += RefreshStaticStringArray(assembly, editorType, "DecalSettingsToolbar_Eraser_Weapons");
+            count += RefreshStaticStringArray(assembly, editorType, "DecalSettingsToolbar_Paint");
+            count += RefreshStaticStringArray(assembly, editorType, "DecalSettingsToolbar_Eraser");
+            count += RefreshStaticStringArray(assembly, editorType, "DecalTypesToolbar");
+
+            // Refresh GUIContent created earlier in a live main editor as well.
+            count += RefreshActiveEditorTooltips(assembly, "SevenBoldPencil.WeaponCamoAndStickers.Plugin");
+            return count;
+        }
+
+        private static int RefreshMaterialEditorResources(Assembly assembly)
+        {
+            // MaterialEditor owns its own CamoEditor instance, while its GUIContent
+            // comes from WeaponCamoAndStickers.CamoEditorStyle. Both need refreshing
+            // on language changes, including while the material editor is open.
+            var count = RefreshStaticStringArray(assembly, "SevenBoldPencil.MaterialEditor.CamoEditor", "SettingsScreens");
+            count += RefreshActiveEditorTooltips(assembly, "SevenBoldPencil.MaterialEditor.Plugin");
+            return count;
+        }
+
+        private static int RefreshActiveEditorTooltips(Assembly assembly, string pluginTypeName)
+        {
+            var pluginType = assembly.GetType(pluginTypeName, false);
             if (pluginType == null) return 0;
 
             const BindingFlags staticFlags = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
@@ -204,29 +241,15 @@ namespace SPT.ModKoreanAddon
             var instance = pluginType.GetField("Instance", staticFlags)?.GetValue(null);
             if (instance == null) return 0;
 
-            var resources = pluginType.GetField("CamoEditorResources", instanceFlags)?.GetValue(instance);
-            if (resources == null) return 0;
-
-            var resourceType = resources.GetType();
-            var count = 0;
-            count += RefreshStringArrayField(resources, resourceType, "DecalSettingsToolbar", instanceFlags);
-            count += RefreshStringArrayField(resources, resourceType, "DecalTypesToolbar", instanceFlags);
-
-            // CamoEditorStyle stores UnityEngine.GUIContent.tooltip strings once when the
-            // editor opens. Reconcile those cached captions as well when Korean mode
-            // changes, without touching GUIContent.text, textures, or click behavior.
-            // Source 1.20.0: Plugin.CamoEditor is Option<CamoEditor> with public
-            // HasValue/Value fields; CamoEditor.CamoEditorStyle is a public field.
+            // SevenBoldPencil.Common.Option<T> exposes readonly HasValue/Value fields.
             var editorOption = pluginType.GetField("CamoEditor", instanceFlags)?.GetValue(instance);
             var optionType = editorOption?.GetType();
             var hasEditor = optionType?.GetField("HasValue", instanceFlags)?.GetValue(editorOption);
-            if (hasEditor is bool isPresent && isPresent)
-            {
-                var editor = optionType.GetField("Value", instanceFlags)?.GetValue(editorOption);
-                var style = editor?.GetType().GetField("CamoEditorStyle", instanceFlags)?.GetValue(editor);
-                count += RefreshEditorTooltips(style);
-            }
-            return count;
+            if (!(hasEditor is bool isPresent) || !isPresent) return 0;
+
+            var editor = optionType.GetField("Value", instanceFlags)?.GetValue(editorOption);
+            var style = editor?.GetType().GetField("CamoEditorStyle", instanceFlags)?.GetValue(editor);
+            return RefreshEditorTooltips(style);
         }
 
         private static int RefreshEditorTooltips(object style)
@@ -291,94 +314,13 @@ namespace SPT.ModKoreanAddon
 
         private static int RefreshEquipmentState(Assembly assembly)
         {
-            var count = RefreshStaticStringDictionaryValues(assembly, "SevenBoldPencil.EquipmentStickers.DecalStringCache", "BonesReadableNames");
-
-            var pluginType = assembly.GetType("SevenBoldPencil.EquipmentStickers.Plugin", false);
-            if (pluginType == null) return count;
-            const BindingFlags staticFlags = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
-            const BindingFlags instanceFlags = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
-            object instance;
-            object placements;
-            try
-            {
-                instance = pluginType.GetField("Instance", staticFlags)?.GetValue(null);
-                placements = instance == null ? null : pluginType.GetField("StartDecalTransforms", instanceFlags)?.GetValue(instance);
-            }
-            catch { return count; }
-
-            if (!(placements is IDictionary dictionary)) return count;
-            foreach (DictionaryEntry entry in dictionary)
-            {
-                if (entry.Value is Array array) count += RefreshPlacementArray(array);
-            }
-            return count;
-        }
-
-        private static int RefreshPlacementArray(Array array)
-        {
-            var count = 0;
-            for (var i = 0; i < array.Length; i++)
-            {
-                var value = array.GetValue(i);
-                if (value is Array nested)
-                {
-                    count += RefreshPlacementArray(nested);
-                    continue;
-                }
-                if (value == null || value.GetType().FullName != "SevenBoldPencil.EquipmentStickers.StartDecalTransform") continue;
-
-                var property = value.GetType().GetProperty("Name", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-                if (property == null || !property.CanRead || !property.CanWrite) continue;
-                string current;
-                try { current = property.GetValue(value, null) as string; }
-                catch { continue; }
-                if (current == null) continue;
-
-                var source = profiles?.RestoreExact(ProfileId, PlacementChannel, current) ?? current;
-                var desired = LocaleMode.IsKoreanMode()
-                    ? (profiles?.Translate(ProfileId, PlacementChannel, source) ?? source)
-                    : source;
-                if (string.Equals(current, desired, StringComparison.Ordinal)) continue;
-                try
-                {
-                    // StartDecalTransform is a record struct. Set on the boxed copy, then write
-                    // that copy back into the leaf array so the mutation is retained.
-                    property.SetValue(value, desired, null);
-                    array.SetValue(value, i);
-                    count++;
-                }
-                catch { }
-            }
-            return count;
-        }
-
-        private static int RefreshStaticStringDictionaryValues(Assembly assembly, string typeName, string fieldName)
-        {
-            var type = assembly.GetType(typeName, false);
-            if (type == null) return 0;
-
-            const BindingFlags flags = BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
-            IDictionary dictionary;
-            try { dictionary = type.GetField(fieldName, flags)?.GetValue(null) as IDictionary; }
-            catch { return 0; }
-            if (dictionary == null) return 0;
-
-            // Snapshot keys first so value replacement cannot invalidate an implementation's enumerator.
-            var keys = new object[dictionary.Keys.Count];
-            dictionary.Keys.CopyTo(keys, 0);
-            var count = 0;
-            foreach (var key in keys)
-            {
-                if (!(dictionary[key] is string current)) continue;
-                var source = profiles?.RestoreExact(ProfileId, UiChannel, current) ?? current;
-                var desired = LocaleMode.IsKoreanMode()
-                    ? (profiles?.Translate(ProfileId, UiChannel, source) ?? source)
-                    : source;
-                if (string.Equals(current, desired, StringComparison.Ordinal)) continue;
-                dictionary[key] = desired;
-                count++;
-            }
-            return count;
+            // EquipmentStickers has no StartDecalTransforms field in 1.22.0-preview.6.
+            // Its arrays belong to DecalTransformsPerBodyPart / DecalTransformsPerItemType
+            // and contain immutable geometry + the original names consumed by selection.
+            // Do not change those objects, their bones, or the BonesReadableNames cache.
+            // GUI button captions are translated at their read sites above; only the
+            // current editor's display-only tooltips need a language-change refresh.
+            return RefreshActiveEditorTooltips(assembly, "SevenBoldPencil.EquipmentStickers.Plugin");
         }
 
         private static Type[] SafeTypes(Assembly assembly)
@@ -402,11 +344,13 @@ namespace SPT.ModKoreanAddon
 
         private static readonly HarmonyMethod UiTranspilerMethod = MakeTranspiler(nameof(TranslateUiLiterals));
         private static readonly HarmonyMethod ExternalTranspilerMethod = MakeTranspiler(nameof(TranslateExternalLiterals));
-        private static readonly HarmonyMethod PlacementTranspilerMethod = MakeTranspiler(nameof(TranslatePlacementLiterals));
+        private static readonly HarmonyMethod PlacementCaptionTranspilerMethod = MakeTranspiler(nameof(TranslatePlacementCaptions));
+        private static readonly HarmonyMethod BoneCaptionTranspilerMethod = MakeTranspiler(nameof(TranslateBoneCaptions));
         private static readonly HarmonyMethod ContextCaptionTranspilerMethod = MakeTranspiler(nameof(TranslateContextCaption));
         private static readonly MethodInfo UiRuntimeTranslator = typeof(ModUiLiteralHooks).GetMethod(nameof(TranslateUiRuntime), BindingFlags.Static | BindingFlags.NonPublic);
         private static readonly MethodInfo ExternalRuntimeTranslator = typeof(ModUiLiteralHooks).GetMethod(nameof(TranslateExternalRuntime), BindingFlags.Static | BindingFlags.NonPublic);
         private static readonly MethodInfo PlacementRuntimeTranslator = typeof(ModUiLiteralHooks).GetMethod(nameof(TranslatePlacementRuntime), BindingFlags.Static | BindingFlags.NonPublic);
+        private static readonly MethodInfo BoneCaptionRuntimeTranslator = typeof(ModUiLiteralHooks).GetMethod(nameof(TranslateBoneCaptionRuntime), BindingFlags.Static | BindingFlags.NonPublic);
 
         private static HarmonyMethod MakeTranspiler(string name)
         {
@@ -629,9 +573,67 @@ namespace SPT.ModKoreanAddon
             return TranslateLiterals(instructions, ExternalChannel, ExternalRuntimeTranslator);
         }
 
-        private static IEnumerable<CodeInstruction> TranslatePlacementLiterals(IEnumerable<CodeInstruction> instructions)
+        // Translate exactly the display read of StartDecalTransform.Name. A missing or
+        // changed getter is fail-open; do not guess at the shape of a future version.
+        private static IEnumerable<CodeInstruction> TranslatePlacementCaptions(IEnumerable<CodeInstruction> instructions)
         {
-            return TranslateLiterals(instructions, PlacementChannel, PlacementRuntimeTranslator);
+            var codes = instructions.ToList();
+            var matches = new List<int>();
+            for (var i = 0; i < codes.Count; i++)
+            {
+                var c = codes[i];
+                if ((c.opcode == OpCodes.Call || c.opcode == OpCodes.Callvirt)
+                    && c.operand is MethodInfo method
+                    && method.Name == "get_Name" && method.ReturnType == typeof(string)
+                    && method.DeclaringType?.FullName == "SevenBoldPencil.EquipmentStickers.StartDecalTransform")
+                    matches.Add(i);
+            }
+            if (matches.Count != 1) return codes;
+            codes.Insert(matches[0] + 1, new CodeInstruction(OpCodes.Call, PlacementRuntimeTranslator));
+            return codes;
+        }
+
+        // The source StringCache<string>.Get returns a cached combined caption. The
+        // numeric StringCache<float> results must remain unchanged. This is scoped to
+        // CamoEditor.DrawDecalEditUI_Transform by registration above.
+        private static IEnumerable<CodeInstruction> TranslateBoneCaptions(IEnumerable<CodeInstruction> instructions)
+        {
+            var codes = instructions.ToList();
+            var matches = new List<int>();
+            for (var i = 0; i < codes.Count; i++)
+            {
+                var c = codes[i];
+                if ((c.opcode != OpCodes.Call && c.opcode != OpCodes.Callvirt)
+                    || !(c.operand is MethodInfo method)
+                    || method.Name != "Get" || method.ReturnType != typeof(string)) continue;
+                var owner = method.DeclaringType;
+                if (owner == null || !owner.IsGenericType ||
+                    owner.GetGenericTypeDefinition().FullName != "SevenBoldPencil.Common.StringCache`1") continue;
+                if (owner.GetGenericArguments()[0] == typeof(string)) matches.Add(i);
+            }
+            if (matches.Count != 1) return codes;
+            codes.Insert(matches[0] + 1, new CodeInstruction(OpCodes.Call, BoneCaptionRuntimeTranslator));
+            return codes;
+        }
+
+        private static string TranslateBoneCaptionRuntime(string current)
+        {
+            if (string.IsNullOrEmpty(current) || profiles == null) return current;
+            const string sourcePrefix = "Select Bone | ";
+            var localizedPrefix = profiles.Translate(ProfileId, UiChannel, sourcePrefix);
+            string suffix;
+            if (current.StartsWith(sourcePrefix, StringComparison.Ordinal))
+                suffix = current.Substring(sourcePrefix.Length);
+            else if (!string.IsNullOrEmpty(localizedPrefix) &&
+                     current.StartsWith(localizedPrefix, StringComparison.Ordinal))
+                suffix = current.Substring(localizedPrefix.Length);
+            else return current;
+
+            // Source strings and both cached-language variants are accepted, but
+            // paths/selection values never enter this display-only method.
+            var sourceBone = profiles.RestoreExact(ProfileId, UiChannel, suffix);
+            if (!LocaleMode.IsKoreanMode()) return sourcePrefix + sourceBone;
+            return localizedPrefix + profiles.Translate(ProfileId, UiChannel, sourceBone);
         }
 
         private static string TranslateUiRuntime(string source)
@@ -646,7 +648,11 @@ namespace SPT.ModKoreanAddon
 
         private static string TranslatePlacementRuntime(string source)
         {
-            return TranslateRuntime(source, PlacementChannel);
+            if (source == null || profiles == null) return source;
+            var original = profiles.RestoreExact(ProfileId, PlacementChannel, source);
+            return LocaleMode.IsKoreanMode()
+                ? profiles.Translate(ProfileId, PlacementChannel, original)
+                : original;
         }
 
         private static string TranslateRuntime(string source, string channel)

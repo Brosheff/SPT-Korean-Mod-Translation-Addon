@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "bastudio.thatslit",
+  "mod_name": "That's Lit",
+  "mod_version": "1.416.2",
+  "channels": {
+    "small_ui": [
+      {
+        "id": "thatslit_r004_core_001",
+        "source": "  [That's Lit] The HUD can be configured in plugin settings.",
+        "translation": "  [That's Lit] HUD는 플러그인 설정에서 조정할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_002",
+        "source": "  [That's Lit] Brightness module is disabled in configs or not supported on this map.",
+        "translation": "  [That's Lit] 설정에서 밝기 모듈이 꺼져 있거나 이 지도에서는 지원되지 않습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_003",
+        "source": "  [PROXY]",
+        "translation": "  [프록시]",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_004",
+        "source": "  CLEAR ☀☀☀",
+        "translation": "  맑음 ☀☀☀",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_005",
+        "source": "  CLEAR ☀☀",
+        "translation": "  맑음 ☀☀",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_006",
+        "source": "  CLEAR ☀",
+        "translation": "  맑음 ☀",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_007",
+        "source": "  CLOUDY ☁☁☁",
+        "translation": "  흐림 ☁☁☁",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_008",
+        "source": "  CLOUDY ☁☁",
+        "translation": "  흐림 ☁☁",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_009",
+        "source": "  CLOUDY ☁",
+        "translation": "  흐림 ☁",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_core_010",
+        "source": "  FOLIAGE  ",
+        "translation": "  수풀    ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_011",
+        "source": "  TERRAIN  ",
+        "translation": "  지형    ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_012",
+        "source": "  IMPACT: ",
+        "translation": "  영향도: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_013",
+        "source": " AMB: ",
+        "translation": " 주변광: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_014",
+        "source": " LIT: ",
+        "translation": " 조명: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_015",
+        "source": " (SAMPLE)",
+        "translation": " (표본)",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_016",
+        "source": "  AFFECTED: ",
+        "translation": "  영향 대상: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_017",
+        "source": "  ENCOUNTER: ",
+        "translation": "  조우: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_018",
+        "source": "  V.HINT: ",
+        "translation": "  시야 힌트: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_019",
+        "source": "  V.CANCEL: ",
+        "translation": "  시야 취소: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_020",
+        "source": "  SIG.D: ",
+        "translation": "  위험 신호: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_021",
+        "source": "  LAST SHOT: ",
+        "translation": "  최근 발사: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_022",
+        "source": "  LAST_PARTS: ",
+        "translation": "  최근 노출 부위: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_023",
+        "source": "  G.OVL: ",
+        "translation": "  전체 미탐지: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_024",
+        "source": "  V.DIS.COMP: ",
+        "translation": "  시야 거리 보정: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_025",
+        "source": "  Focus: ",
+        "translation": "  시선: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_026",
+        "source": "  TERRAIN: ",
+        "translation": "  지형: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_027",
+        "source": "  FOLIAGE: ",
+        "translation": "  수풀: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_028",
+        "source": " RAT: ",
+        "translation": " 은폐: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_029",
+        "source": "  FOG: ",
+        "translation": "  안개: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_030",
+        "source": " / RAIN: ",
+        "translation": " / 비: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_031",
+        "source": " / CLOUD: ",
+        "translation": " / 구름: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_032",
+        "source": " / TIME: ",
+        "translation": " / 시간: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_033",
+        "source": " / WINTER: ",
+        "translation": " / 겨울: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_034",
+        "source": "  POSE: ",
+        "translation": "  자세: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_035",
+        "source": " SPEED: ",
+        "translation": " 속도: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_036",
+        "source": " INSIDE: ",
+        "translation": " 실내: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_037",
+        "source": " OVH: ",
+        "translation": " 상부광: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_038",
+        "source": " BNKR: ",
+        "translation": " 벙커: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_039",
+        "source": "  Caution: ",
+        "translation": "  경계: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_040",
+        "source": " SNP: ",
+        "translation": " 저격수: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_041",
+        "source": "  FL: ",
+        "translation": "  손전등: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_042",
+        "source": "  HINT:",
+        "translation": "  힌트:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_043",
+        "source": "  F.L:",
+        "translation": "  강제 시선:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_044",
+        "source": "  S.L:",
+        "translation": "  측면 시선:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_045",
+        "source": " Throttle: ",
+        "translation": " 갱신 제한: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_046",
+        "source": "  Update:",
+        "translation": "  갱신:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_047",
+        "source": "  FUpdate:",
+        "translation": "  고정 갱신:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_048",
+        "source": "  Foliage:",
+        "translation": "  수풀:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_049",
+        "source": "  Terrain:",
+        "translation": "  지형:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_050",
+        "source": "  SeenCoef:",
+        "translation": "  탐지 계수:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_051",
+        "source": "  Encountering:",
+        "translation": "  조우:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_052",
+        "source": "  ExtraVisDis:",
+        "translation": "  추가 시야 거리:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_053",
+        "source": "  ScoreCalculator:",
+        "translation": "  점수 계산:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_054",
+        "source": "  Info(+Debug):",
+        "translation": "  정보(+디버그):",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_055",
+        "source": "  BlindFire:",
+        "translation": "  블라인드 사격:",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_056",
+        "source": "  DETAIL (SAMPLE): ",
+        "translation": "  지형 세부값 (표본): ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_057",
+        "source": " Detail#",
+        "translation": " 지형 세부#",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_058",
+        "source": "  PIXELS: ",
+        "translation": "  픽셀: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_059",
+        "source": " (AVG Sample)",
+        "translation": " (평균 표본)",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_060",
+        "source": "  AvgLum: ",
+        "translation": "  평균 휘도: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_061",
+        "source": "  AvgLumMF: ",
+        "translation": "  다중 프레임 평균 휘도: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_062",
+        "source": "   Sun: ",
+        "translation": "   태양: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_063",
+        "source": " Moon: ",
+        "translation": " 달: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "thatslit_r004_core_064",
+        "source": "  SCORE : ",
+        "translation": "  점수 : ",
+        "match_mode": "segment"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "thatslit_r004_notice_001",
+        "source": "[That's Lit] Fika detected, but That's Lit Sync is not installed. Download the separate That's Lit Sync addon (ThatsLitSync_*_Fika2.4.zip) and extract it into your SPT root folder so lighting and grass concealment sync properly without losing extra FPS per player.",
+        "translation": "[That's Lit] Fika가 감지되었지만 That's Lit Sync가 설치되지 않았습니다. 조명과 풀 은폐 효과를 플레이어 사이에 동기화하려면 별도 That's Lit Sync 애드온(ThatsLitSync_*_Fika2.4.zip)을 다운로드해 SPT 루트 폴더에 압축을 푸십시오. 이 애드온을 사용하면 플레이어별 추가 FPS 손실 없이 동기화할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "thatslit_r004_notice_002",
+        "source": "[That's Lit] Benchmark stopwatch is not stopped! ({id})",
+        "translation": "[That's Lit] 벤치마크 스톱워치가 멈추지 않았습니다! ({id})",
+        "match_mode": "template"
+      },
+      {
+        "id": "thatslit_r004_notice_003",
+        "source": "That's Lit: Missing terrain detail: {name}",
+        "translation": "That's Lit: 지형 세부 정보가 없습니다: {name}",
+        "match_mode": "template"
+      },
+      {
+        "id": "thatslit_r004_notice_004",
+        "source": "[That's Lit] Unknown device or mode: {id} {name} mode {mode}",
+        "translation": "[That's Lit] 알 수 없는 장비 또는 모드: {id} {name} 모드 {mode}",
+        "match_mode": "template"
+      }
+    ],
+    "error_screens": [
+      {
+        "id": "thatslit_r004_version_message",
+        "source": "ERROR: This version of {name} v{version} was built for Tarkov {built}, but you are running {current}. Please download the correct plugin version.",
+        "translation": "오류: {name} v{version}은 타르코프 {built} 버전용이지만 현재 실행 버전은 {current}입니다. 올바른 플러그인 버전을 다운로드하십시오.",
+        "match_mode": "template"
+      },
+      {
+        "id": "thatslit_r004_version_disabled",
+        "source": "Plugin has been disabled!",
+        "translation": "플러그인이 비활성화되었습니다!",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "target_spt": "4.1.6",
+  "mod_id": "com.sankese.m1garand",
+  "mod_name": "Sankese M1 Garand",
+  "mod_version": "1.0.0",
+  "channels": {
+    "locale": [
+      {
+        "key": "b933dea9d45b55d672763a75 Name",
+        "source": ".30-06 Springfield M2 Ball",
+        "translation": ".30-06 Springfield M2 Ball",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "b933dea9d45b55d672763a75 ShortName",
+        "source": "M2 Ball",
+        "translation": "M2 Ball",
+        "match_mode": "exact"
+      },
+      {
+        "key": "b933dea9d45b55d672763a75 Description",
+        "source": "The standard US service round of the Second World War and Korea: a 150-grain flat-base full metal jacket bullet at about 850 m/s. Heavier-hitting than 7.62x51 M80, with similar penetration.",
+        "translation": "제2차 세계대전과 한국전쟁에서 미군이 사용한 표준 제식탄입니다. 무게 약 150그레인의 평저형 완전피갑탄을 약 850m/s로 발사합니다. 7.62x51 M80보다 타격력이 크며, 관통력은 비슷합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "3ad1f0e0733aa074715ff82e Name",
+        "source": ".30-06 Springfield M2 AP",
+        "translation": ".30-06 Springfield M2 AP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "3ad1f0e0733aa074715ff82e ShortName",
+        "source": "M2 AP",
+        "translation": "M2 AP",
+        "match_mode": "exact"
+      },
+      {
+        "key": "3ad1f0e0733aa074715ff82e Description",
+        "source": "Armor-piercing .30-06 with a hardened tungsten-chrome steel core and a black tip, issued for use against light armor and cover.",
+        "translation": "검은색 탄두 끝과 경화된 텅스텐·크롬강 탄심을 갖춘 .30-06 철갑탄입니다. 경장갑과 엄폐물을 관통하는 용도로 지급되었습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "a0830d226dae278c792be385 Name",
+        "source": ".30-06 Springfield M25 Tracer",
+        "translation": ".30-06 Springfield M25 Tracer",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a0830d226dae278c792be385 ShortName",
+        "source": "M25 T",
+        "translation": "M25 T",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a0830d226dae278c792be385 Description",
+        "source": ".30-06 tracer with an orange-red trace, loaded one in every few rounds of an en-bloc clip to mark the fall of shot.",
+        "translation": "주황빛 붉은색 탄도 궤적을 남기는 .30-06 예광탄입니다. 탄착 위치를 확인할 수 있도록 엔블록 클립에 여러 발당 한 발씩 섞어 장전했습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "bb2aa3668d60154ea46badb5 Name",
+        "source": ".30-06 Springfield 180 gr SP",
+        "translation": ".30-06 Springfield 180 gr SP",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "bb2aa3668d60154ea46badb5 ShortName",
+        "source": "SP 180",
+        "translation": "SP 180",
+        "match_mode": "exact"
+      },
+      {
+        "key": "bb2aa3668d60154ea46badb5 Description",
+        "source": "A heavy 180-grain soft-point hunting load. Devastating against unprotected targets, poor against armor.",
+        "translation": "무게 180그레인의 탄두를 사용하는 중량형 소프트포인트 수렵탄입니다. 방호 장비가 없는 표적에는 매우 강력하지만 장갑 관통력은 낮습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "a1fc8c7e3112a4ea78a65e7b Name",
+        "source": "M1 Garand .30-06 8-round en-bloc clip",
+        "translation": "8발, M1 개런드 .30-06 엔블록 클립",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a1fc8c7e3112a4ea78a65e7b ShortName",
+        "source": "M1 clip",
+        "translation": "M1 클립",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a1fc8c7e3112a4ea78a65e7b Description",
+        "source": "A spring-steel en-bloc clip holding eight rounds of .30-06. It goes into the rifle with the rounds and is thrown out with a ping when the last one is fired.",
+        "translation": "스프링강으로 제작된 .30-06 탄약 8발용 엔블록 클립입니다. 탄약과 함께 소총 안에 삽입되며, 마지막 탄을 발사하면 특유의 금속성 소리와 함께 튀어나옵니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "3bea9c276a38a5e8736f7761 Name",
+        "source": "M1 Garand Mk 2 7.62x51 8-round en-bloc clip",
+        "translation": "8발, M1 개런드 Mk 2 7.62x51 엔블록 클립",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "3bea9c276a38a5e8736f7761 ShortName",
+        "source": "Mk 2 clip",
+        "translation": "Mk 2 클립",
+        "match_mode": "exact"
+      },
+      {
+        "key": "3bea9c276a38a5e8736f7761 Description",
+        "source": "An eight-round en-bloc clip for the 7.62x51 NATO M1 Garand conversions. It goes into the rifle with the rounds and is thrown out with a ping when the last one is fired.",
+        "translation": "7.62x51 NATO 탄약을 사용하는 개조형 M1 개런드용 8발 엔블록 클립입니다. 탄약과 함께 소총 안에 삽입되며, 마지막 탄을 발사하면 특유의 금속성 소리와 함께 튀어나옵니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "357190ea1fb5455ba5e59798 Name",
+        "source": "M1 Garand walnut stock",
+        "translation": "M1 개런드 호두나무 개머리판",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "357190ea1fb5455ba5e59798 ShortName",
+        "source": "M1 stock",
+        "translation": "M1 개머리판",
+        "match_mode": "exact"
+      },
+      {
+        "key": "357190ea1fb5455ba5e59798 Description",
+        "source": "The original walnut stock of the M1 Garand, with its handguards and lower band.",
+        "translation": "총열덮개와 하부 밴드가 포함된 M1 개런드의 원형 호두나무 개머리판입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "42ee54749b953c0a17fabc68 Name",
+        "source": "M1 Garand 24 inch barrel",
+        "translation": "M1 개런드 24인치 총열",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "42ee54749b953c0a17fabc68 ShortName",
+        "source": "M1 24\"",
+        "translation": "M1 24인치",
+        "match_mode": "exact"
+      },
+      {
+        "key": "42ee54749b953c0a17fabc68 Description",
+        "source": "The 24-inch barrel of the M1 Garand with its gas cylinder and front sight. The gas plug takes M14-pattern muzzle devices.",
+        "translation": "가스 실린더와 가늠쇠가 포함된 M1 개런드의 24인치 총열입니다. 가스 플러그에는 M14 계열 총구장치를 장착할 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "6ed317a8d193196593412e2b Name",
+        "source": "M1 Garand rear aperture sight",
+        "translation": "M1 개런드 후방 조리개식 가늠자",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "6ed317a8d193196593412e2b ShortName",
+        "source": "M1 RS",
+        "translation": "M1 후방 가늠자",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6ed317a8d193196593412e2b Description",
+        "source": "The M1 Garand rear aperture sight, adjustable for windage and elevation.",
+        "translation": "풍향과 높낮이를 조절할 수 있는 M1 개런드용 후방 조리개식 가늠자입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "1c2dabf91cebda0ddaea191e Name",
+        "source": "M1 Garand scout rail",
+        "translation": "M1 개런드 스카우트 레일",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "1c2dabf91cebda0ddaea191e ShortName",
+        "source": "M1 scout",
+        "translation": "M1 스카우트",
+        "match_mode": "exact"
+      },
+      {
+        "key": "1c2dabf91cebda0ddaea191e Description",
+        "source": "A forward-mounted Picatinny rail that replaces the M1 Garand's rear handguard top, for scout and red-dot optics ahead of the receiver.",
+        "translation": "M1 개런드의 후방 총열덮개 윗부분을 대체하는 전방 장착형 피카티니 레일입니다. 총몸 앞쪽에 스카우트 조준경이나 도트 사이트를 장착할 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "a5d6799dc3d36fa0a9c85b3b Name",
+        "source": "M1 Garand foregrip rail",
+        "translation": "M1 개런드 전방손잡이 레일",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "a5d6799dc3d36fa0a9c85b3b ShortName",
+        "source": "M1 FG rail",
+        "translation": "M1 손잡이 레일",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a5d6799dc3d36fa0a9c85b3b Description",
+        "source": "A short Picatinny rail clamped under the M1 Garand's handguard for a vertical or angled foregrip.",
+        "translation": "M1 개런드의 총열덮개 아래에 고정하는 짧은 피카티니 레일입니다. 수직 또는 경사형 전방손잡이를 장착할 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "ad4dbd0060a7ed2b05764707 Name",
+        "source": "M1 Garand light/laser rail",
+        "translation": "M1 개런드 조명·레이저 레일",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "ad4dbd0060a7ed2b05764707 ShortName",
+        "source": "M1 LL rail",
+        "translation": "M1 조명 레일",
+        "match_mode": "exact"
+      },
+      {
+        "key": "ad4dbd0060a7ed2b05764707 Description",
+        "source": "A clamp-on rail for the M1 Garand's front handguard, with Picatinny sections on both sides for a light and a laser.",
+        "translation": "M1 개런드의 전방 총열덮개에 고정하는 레일입니다. 양쪽의 피카티니 레일에 전술 조명과 레이저 장치를 장착할 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "dc117bc2934d8ae7871c339f Name",
+        "source": "M1 Garand T37 flash hider",
+        "translation": "M1 개런드 T37 소염기",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "dc117bc2934d8ae7871c339f ShortName",
+        "source": "T37",
+        "translation": "T37",
+        "match_mode": "exact"
+      },
+      {
+        "key": "dc117bc2934d8ae7871c339f Description",
+        "source": "The T37 flash hider for the M1 Garand, fitted over the gas cylinder plug to cut the muzzle flash.",
+        "translation": "총구 화염을 줄이기 위해 가스 실린더 플러그 위에 장착하는 M1 개런드용 T37 소염기입니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "cada1f8565d7ccd586b3b568 Name",
+        "source": "M1 Garand rear handguard",
+        "translation": "M1 개런드 후방 총열덮개",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "cada1f8565d7ccd586b3b568 ShortName",
+        "source": "M1 RHG",
+        "translation": "M1 후방 덮개",
+        "match_mode": "exact"
+      },
+      {
+        "key": "cada1f8565d7ccd586b3b568 Description",
+        "source": "The wooden rear handguard of the M1 Garand, over the operating rod. Swap it for the scout rail to mount an optic ahead of the receiver.",
+        "translation": "작동봉 위를 덮는 M1 개런드의 목제 후방 총열덮개입니다. 스카우트 레일로 교체하면 총몸 앞쪽에 조준경을 장착할 수 있습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "583ec7ce3546f4d6487511f0 Name",
+        "source": "M7 rifle grenade launcher",
+        "translation": "M7 총류탄발사기",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "583ec7ce3546f4d6487511f0 ShortName",
+        "source": "M7",
+        "translation": "M7",
+        "match_mode": "exact"
+      },
+      {
+        "key": "583ec7ce3546f4d6487511f0 Description",
+        "source": "The M7 grenade launcher for the M1 Garand: a spigot that clamps over the gas cylinder. With it fitted, an M9A1 rifle grenade can be loaded into the chamber (with its blank cartridge) and fired by the rifle. Without it, the rifle will not fire a rifle grenade.",
+        "translation": "M1 개런드의 가스 실린더 위에 고정하는 삽입식 M7 총류탄발사기입니다. 장착하면 공포탄 약협이 결합된 M9A1 총류탄을 약실에 장전해 발사할 수 있습니다. 장착하지 않으면 총류탄을 발사할 수 없습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "74e2b919b4063fdf2930ae02 Name",
+        "source": "M9A1 rifle grenade (with M3 grenade cartridge)",
+        "translation": "M9A1 rifle grenade (with M3 grenade cartridge)",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "74e2b919b4063fdf2930ae02 ShortName",
+        "source": "M9A1",
+        "translation": "M9A1",
+        "match_mode": "exact"
+      },
+      {
+        "key": "74e2b919b4063fdf2930ae02 Description",
+        "source": "A high-explosive anti-tank rifle grenade for the M7 launcher, issued with the M3 .30-06 grenade cartridge that fires it. Load it straight into the chamber of an M1 Garand fitted with the M7 launcher. Arms after a short flight and explodes on impact.",
+        "translation": "M7 발사기에 사용하는 대전차 고폭 총류탄입니다. 발사에 필요한 M3 .30-06 총류탄용 공포탄이 함께 제공됩니다. M7 발사기를 장착한 M1 개런드의 약실에 직접 장전하세요. 짧은 비행 후 신관이 활성화되며 충격을 받으면 폭발합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "b01832d4a093119e0736c08b Name",
+        "source": "M1 Garand .30-06 rifle",
+        "translation": "M1 개런드 .30-06 반자동 소총",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "b01832d4a093119e0736c08b ShortName",
+        "source": "M1 Garand",
+        "translation": "M1 개런드",
+        "match_mode": "exact"
+      },
+      {
+        "key": "b01832d4a093119e0736c08b Description",
+        "source": "The US service rifle of the Second World War and Korea: a gas-operated semi-automatic rifle in .30-06 Springfield, fed from an eight-round en-bloc clip that is thrown out with its famous ping when the last round is fired. Heavy, rugged and accurate.",
+        "translation": "제2차 세계대전과 한국전쟁 당시 미군의 제식소총입니다. .30-06 스프링필드 탄약을 사용하는 가스 작동식 반자동 소총으로, 8발 엔블록 클립을 사용합니다. 마지막 탄을 발사하면 클립이 특유의 금속성 소리와 함께 튀어나옵니다. 무겁지만 튼튼하고 명중률이 높습니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      },
+      {
+        "key": "89460e6ee6bc1b395a274ae5 Name",
+        "source": "M1 Garand Mk 2 Mod 0 7.62x51 rifle",
+        "translation": "M1 개런드 Mk 2 Mod 0 7.62x51 반자동 소총",
+        "match_mode": "item_decorated",
+        "display_type": "item_name"
+      },
+      {
+        "key": "89460e6ee6bc1b395a274ae5 ShortName",
+        "source": "M1 Mk 2",
+        "translation": "M1 Mk 2",
+        "match_mode": "exact"
+      },
+      {
+        "key": "89460e6ee6bc1b395a274ae5 Description",
+        "source": "A US Navy conversion of the M1 Garand to 7.62x51 NATO, made to use the new standard round in the rifles already in service. Same rifle, same en-bloc clip system, with eight-round 7.62x51 clips.",
+        "translation": "기존 M1 개런드에서 새 표준탄인 7.62x51 NATO 탄약을 사용하도록 미 해군이 개조한 소총입니다. 원형과 동일한 소총 및 엔블록 클립 장전 방식을 유지하면서 7.62x51 탄약용 8발 클립을 사용합니다.",
+        "match_mode": "exact",
+        "display_type": "item_description"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "m1garand.m7.required",
+        "source": "Fit the M7 grenade launcher to fire a rifle grenade",
+        "translation": "총류탄을 발사하려면 M7 유탄발사기를 장착해야 합니다.",
+        "match_mode": "exact"
+      }
+    ]
+  }
+}

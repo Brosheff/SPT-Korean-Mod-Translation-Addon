@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "Icebreaker",
   "mod_name": "MANIMAL'S ICEBREAKER BACKPORT",
-  "mod_version": "1.1.3",
+  "mod_version": "1.2.5",
   "channels": {
     "locale": [
       {
@@ -290,8 +290,8 @@
       },
       {
         "key": "Icebreaker_UI_Fare_NotEnough",
-        "source": "The smugglers want {0:N0} roubles for the crossing ({1:N0} carried)",
-        "translation": "밀수꾼들이 건너가는 대가로 {0:N0}루블을 요구합니다. (소지 금액: {1:N0})"
+        "source": "The smugglers want {0:N0} roubles ({1:N0} carried) or a Sudak-Tudak kit for the crossing",
+        "translation": "밀수꾼들은 건너가는 대가로 {0:N0}루블(소지 금액: {1:N0})이나 Sudak-Tudak 해양 수리 키트 하나를 요구합니다."
       },
       {
         "key": "Icebreaker_UI_Hatch_Melt",
@@ -912,6 +912,752 @@
         "translation": "블랙 디비전",
         "match_mode": "exact",
         "display_type": "default"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada501 name",
+        "source": "Pay the Fare!",
+        "translation": "뱃삯을 내!",
+        "display_type": "quest_title"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada501 description",
+        "source": "Sup, brother! Heard you've started taking boat rides somewhere with the smugglers. You planning to get out of Tarkov by water or something? Hope you know about the naval blockade...\n\nAnd I hope you're not counting on the smugglers' boats being in perfect condition. If you really need to travel by water on their boats, you won't get far without the right tools. I'm telling you that straight, unlike those guys.\n\nBut you're in luck, ahper! My guys recently cracked open one of the railcars headed either to the port or the Norvinsky pier, and what do you know, it was packed with special repair kits for watercraft! All kinds of patches, sealants, and other stuff.\n\nI think you know where I'm going with this, huh? Let's help each other out, and we'll both come out ahead. I could really use some of the tools that aren't included in those kits.",
+        "translation": "어이, 형제! 요즘 밀수꾼들 배를 타고 어디 좀 다닌다며? 설마 바다로 타르코프를 빠져나갈 생각이야? 해상 봉쇄가 있다는 건 알겠지…\n\n그 밀수꾼들 배가 멀쩡할 거라고 기대하진 마. 그런 배로 물길을 오가려면 제대로 된 공구가 없이는 오래 못 버텨. 다른 녀석들과 달리 난 솔직히 말해 주는 거야.\n\n그런데 운이 좋군, 형제! 얼마 전에 내 부하들이 항구인지 노르빈스크 부두인지로 향하던 화물 열차의 차량 하나를 열어 봤는데, 글쎄 수상 운송 장비용 특수 수리 키트가 잔뜩 실려 있더라고! 보수용 패치에 실란트에, 별별 물건이 다 있었지.\n\n이쯤 되면 무슨 얘기인지 알겠지? 서로 도와서 둘 다 이득을 보자고. 마침 난 그 키트에 들어 있지 않은 공구 몇 가지가 필요하거든.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada501 successMessageText",
+        "source": "Now that's the kind of deal I like. As long as people have something to trade, guys like you and me will always come out on top!\n\nHere are your kits. And if you need more, you know who to come to.",
+        "translation": "바로 이런 거래가 마음에 든단 말이지. 거래할 물건만 있다면 너나 나 같은 사람은 언제나 이득을 보게 돼 있어!\n\n자, 여기 네 수리 키트야. 더 필요하면 누구를 찾아와야 할지 알지?"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada502",
+        "source": "Find the item in raid: Pipe grip wrench",
+        "translation": "레이드에서 파이프 그립 렌치 찾기"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada503",
+        "source": "Hand over the item",
+        "translation": "물품 건네주기"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada504",
+        "source": "Find the item in raid: Ratchet wrench",
+        "translation": "레이드에서 래칫 렌치 찾기"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada505",
+        "source": "Hand over the item",
+        "translation": "물품 건네주기"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada506",
+        "source": "Find the item in raid: Electric drill",
+        "translation": "레이드에서 전동 드릴 찾기"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada507",
+        "source": "Hand over the item",
+        "translation": "물품 건네주기"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada520 description",
+        "source": "So, make it where you wanted to go by that hovercraft? If you wanna keep reaching your destinations safely by water, you're gonna need more marine repair kits. I'm having some trouble getting certain materials and tools right now, so I'm willing to make a trade.",
+        "translation": "그래서, 호버크래프트로 가려던 곳에는 잘 도착했어? 앞으로도 물길로 목적지까지 안전하게 가려면 해양 수리 키트가 더 필요할 거야. 요즘 내가 재료와 공구 몇 가지를 구하기가 어려워서 말이지. 물물교환할 생각은 있어.",
+        "display_type": "quest_description"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada520 successMessageText",
+        "source": "Good stuff. Even if you don't need them right now, you can stockpile these kits for later. They'll come in handy either way!",
+        "translation": "좋아! 지금 당장 쓸 일이 없더라도 키트는 나중을 위해 모아 둬. 언젠가는 분명 도움이 될 테니까!"
+      },
+      {
+        "key": "6b09d210a3f2b67dccada520 changeQuestMessageText",
+        "source": "If you don't have anything like that on hand, we can work out another deal. Don't sweat it, brother!",
+        "translation": "그런 물건이 당장 없다면 다른 거래 조건을 생각해 보자고. 너무 걱정하지 마, 형제!"
+      },
+      {
+        "key": "9a449693dff5334122ed7388 ShortName",
+        "source": "BBQ-S44",
+        "translation": "BBQ-S44"
+      },
+      {
+        "key": "00f4d6c0be366bfe684ba29c",
+        "source": "So, did the smugglers pull off the commander's rescue?",
+        "translation": "밀수꾼들이 지휘관 구출에 성공했어?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "60fe158c6da93b653b15a977",
+        "source": "Yeah. Didn't go clean, they took losses. But they got their commander out.",
+        "translation": "그래. 순탄하진 않았어. 희생자도 나왔지만 지휘관은 구해 냈지.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "4c38c7f9c1959adc297266fe",
+        "source": "So now they've got time to help me?",
+        "translation": "그럼 이제 날 도와줄 여유가 생긴 거야?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "90318986e439526e74fd0e79",
+        "source": "Honestly, I didn't even think the smugglers stood a chance against the Rogues.",
+        "translation": "솔직히 밀수꾼들이 로그를 상대로 버틸 거라곤 생각도 못 했어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "e3f85d6111df366a44496f62",
+        "source": "Can't promise anything. You chose to get involved in all this. But I'm heading over there anyway, I'll ask about your situation too.",
+        "translation": "장담은 못 해. 이 일에 발을 들인 건 네 선택이잖아. 그래도 어차피 그쪽에 갈 테니 네 사정도 한번 물어볼게.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "aa8e7bcf69f70c30c6de7b15",
+        "source": "Anything I can do to influence that?",
+        "translation": "그쪽 마음을 움직일 방법은 없을까?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "f87646615d4a351a4aef16e9",
+        "source": "They lost a lot of people, but they handled the Rogues for now. So there'll be mourning... and celebration. You get what I'm saying?",
+        "translation": "사람을 많이 잃었지만 당장은 로그를 막아 냈어. 그러니 추모도 해야 하고... 축하도 해야겠지. 무슨 말인지 알겠어?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "046f12e733f76be697e7c89a",
+        "source": "Bring something to the table.",
+        "translation": "뭐라도 가져가라는 거군.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "3412d56a3e5846906f819270",
+        "source": "Exactly! Bring some supplies, it'll help. I don't have time to deal with that myself.",
+        "translation": "바로 그거야! 물자 좀 가져오면 도움이 될 거야. 난 직접 챙길 시간이 없어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "901ce9b5e467a0480936add3",
+        "source": "Alright, I'll get what I can.",
+        "translation": "알았어. 구할 수 있는 만큼 가져올게.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "400abf3af5a8809b46e0babd",
+        "source": "I'm not your grocery run. Ask someone else.",
+        "translation": "내가 무슨 장보기 심부름꾼이야? 다른 사람한테 부탁해.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "1b27f7a686bcd3bf2f3fa007",
+        "source": "Don't forget the moonshine!",
+        "translation": "밀주도 잊지 마!",
+        "match_mode": "exact"
+      },
+      {
+        "key": "4af2f451a3f0783914b8b5e5",
+        "source": "Brought some stuff. Is that enough?",
+        "translation": "물건 좀 가져왔는데. 이 정도면 돼?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "c2e020d8b3f3f392e12da082",
+        "source": "Let's see what you've got.",
+        "translation": "뭘 가져왔는지 보자.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "bb22517a912ae59f4ead36f5",
+        "source": "Brought some sausage, thought it might help. (Hand over the sausage)",
+        "translation": "소시지를 좀 가져왔어. 도움이 될 것 같아서. (소시지 건네주기)",
+        "match_mode": "exact"
+      },
+      {
+        "key": "d38bb3c6540eb72a18e1d045",
+        "source": "Been eating this crap my whole life, still don't trust what's in it. Alright, toss it here.",
+        "translation": "평생 이딴 걸 먹고 살았지만 뭐가 들어 있는지는 아직도 못 믿겠어. 좋아, 이리 줘.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "e5f984c6725c393bf4868270",
+        "source": "Here are some crackers for snacks. (Hand over the croutons)",
+        "translation": "안주로 먹을 크루통을 가져왔어. (크루통 건네주기)",
+        "match_mode": "exact"
+      },
+      {
+        "key": "d0ed247b38b92491ffb3195b",
+        "source": "Some snacks'll do! Give'em here...",
+        "translation": "안주라면 괜찮지! 이리 줘...",
+        "match_mode": "exact"
+      },
+      {
+        "key": "4c2cfe72d8690dc98019e480",
+        "source": "Found some moonshine. (Hand over the bottle of moonshine)",
+        "translation": "밀주를 구했어. (밀주 한 병 건네주기)",
+        "match_mode": "exact"
+      },
+      {
+        "key": "d8ab5e718729cf02222241ff",
+        "source": "You got the Hatchling? Fuck yeah man, put it down carefully.",
+        "translation": "Fierce Hatchling 밀주를 구해 왔다고? 젠장, 끝내주네! 조심해서 내려놔.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "62701f99681e0f87f8da2c43",
+        "source": "Got some vodka. (Hand over the bottle of vodka)",
+        "translation": "보드카를 좀 가져왔어. (보드카 한 병 건네주기)",
+        "match_mode": "exact"
+      },
+      {
+        "key": "dd40a658b3eab7f5d655664d",
+        "source": "Splendid!",
+        "translation": "훌륭해!",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8a9105ccb8cab1f5f6181d66",
+        "source": "So is that enough?",
+        "translation": "그래서, 이 정도면 충분해?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "18f1bbf30296f08b96bc5a8f",
+        "source": "I'll come back with the rest.",
+        "translation": "나머지도 가져올게.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2a2f0e419718941062603e36",
+        "source": "Yeah, that'll do.",
+        "translation": "그래, 그 정도면 돼.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "3a430cf76e3022b87f86b4c5",
+        "source": "Guessing it'll take some time for the answer?",
+        "translation": "답을 듣기까지 좀 걸리겠지?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "cb2de2be793c74f89599d5c6",
+        "source": "Hell if I know. For now, keep using the hovercraft and handle your business on the ship. Come back later, we'll have a clear answer then.",
+        "translation": "나도 몰라. 일단 호버크래프트를 타고 배에서 볼일이나 봐. 나중에 다시 와. 그땐 확실한 답을 줄 수 있을 거야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "ae1e11f2a20a9d3a08f9b20c",
+        "source": "Got the lot. Moonshine included.",
+        "translation": "전부 가져왔어. 밀주도 포함해서.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "913a4481850f52917aa3697b",
+        "source": "That's a decent haul of grub you brought. With stuff like this, the conversation will go a lot easier. By the next time we meet, I should have something for you about your request.",
+        "translation": "먹을 걸 꽤 푸짐하게 가져왔네. 이 정도면 얘기도 훨씬 잘 풀릴 거야. 다음에 만날 땐 네 부탁에 대한 답을 가져올 수 있겠어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a41f9b86201dd52f244d72e4",
+        "source": "You deal with transport, right? Any chance you've got a boat? I need to reach a ship out in the gulf.",
+        "translation": "운송 일을 하는 거지? 혹시 배도 있어? 만에 떠 있는 선박까지 가야 해.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "ca74addc73896b98dd3bc547",
+        "source": "Nah man. I barely got this BTR back on its feet, no time for boats.",
+        "translation": "아니, 친구. 이 BTR도 겨우 다시 굴러가게 만들었는데, 배까지 신경 쓸 겨를은 없어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "455a62e8fac83e882e9a120e",
+        "source": "You know anyone who could help?",
+        "translation": "도움받을 만한 사람 알아?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2a140af5cd2f70ea78a58fce",
+        "source": "Picked up some parts from smugglers before, they've got all kinds of junk lying around. Might have something that floats too.",
+        "translation": "전에 밀수꾼들한테 부품을 산 적이 있어. 온갖 잡동사니를 쌓아 두더라고. 물에 뜨는 것도 있을지 몰라.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "f28b6edea7c204770b5656c2",
+        "source": "Can you put me in touch with them?",
+        "translation": "그 사람들과 연락할 수 있게 해 줄래?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "f8b7a5ee175790a5a65e9aba",
+        "source": "They don't usually deal with your kind. But I can ask around.",
+        "translation": "원래 너 같은 사람과는 거래를 잘 안 해. 그래도 한번 물어볼게.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "19bfdadfdf8e4777db7a4fcc",
+        "source": "And you'd do that just like that?",
+        "translation": "아무 대가 없이 도와주겠다고?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "9e52ccadbdccc7953658b1b2",
+        "source": "Relax man, I'll be heading that way anyway. But you could do something to improve your chances.",
+        "translation": "진정해, 어차피 그쪽으로 갈 일이 있어. 하지만 네가 가능성을 높일 방법은 있지.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "262eb1a40835df2487c9537d",
+        "source": "What do you need?",
+        "translation": "뭘 해 주면 되는데?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "766e2561d8263f85e2143554",
+        "source": "They've got a stash where too many outsiders have been showing up lately. You clear out those guests, I'll let the smugglers know it was you who helped.",
+        "translation": "그놈들 은닉처에 요즘 외지인들이 너무 많이 찾아온대. 그 불청객들을 치워 주면 네가 도와줬다고 밀수꾼들한테 전해 줄게.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "79a3e9bc403151fb8c726146",
+        "source": "Alright. Where is this camp?",
+        "translation": "알았어. 그 야영지가 어디야?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "f5e3f60b6b57a9ea7ac15a00",
+        "source": "Not right now.",
+        "translation": "지금은 안 돼.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "c0131602379e485fd9381c7a",
+        "source": "North of the port terminal, around where the health resort is.",
+        "translation": "항구 터미널 북쪽, 요양원 부근이야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "dbe0813dd108b09abe59cf8e",
+        "source": "How do I find it exactly?",
+        "translation": "정확히 어디로 가면 돼?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "bfe294c1a68d37e8f7f9a6f4",
+        "source": "Got it. When should I expect to hear back from you?",
+        "translation": "알겠어. 언제쯤 연락을 받을 수 있을까?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "887498f86c2a8375dbc07406",
+        "source": "Go down from the resort toward customs, there's a big open field. Past that you'll see a few hangars with shipping containers.",
+        "translation": "요양원에서 세관 쪽으로 내려가면 넓은 들판이 나와. 그 너머로 화물 컨테이너가 있는 격납고 몇 동이 보일 거야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "72d4c21fa6a1f6c0687e40d3",
+        "source": "By the time you're done and back, I'll have info for you.",
+        "translation": "네가 일을 마치고 돌아올 때쯤이면 알아낸 게 있을 거야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "00b996ec3406e285a100ffde",
+        "source": "Still working on that camp.",
+        "translation": "아직 그 야영지 일을 처리하는 중이야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6931762844407b69803fd1d2",
+        "source": "I cleared the smugglers' camp. Did you talk to them?",
+        "translation": "밀수꾼 야영지를 정리했어. 그쪽과 얘기해 봤어?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "0684e3edf924ea3656654dce",
+        "source": "Yeah. And if it wasn't for you, they wouldn't have even bothered talking.",
+        "translation": "그래. 네가 도와주지 않았으면 아예 얘기도 안 하려고 했을 거야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "d8858d7a6d88bcfaa8726583",
+        "source": "So they're ready to provide transport?",
+        "translation": "그럼 이동 수단을 내주겠대?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "f4bddcebb848d668bb984980",
+        "source": "Yup. They've got a hovercraft. They'll pick you up from the coast. But there's a catch.",
+        "translation": "응. 호버크래프트가 있대. 해안에서 널 태워 줄 거야. 하지만 조건이 하나 있어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "1949efb2f9d7e3c3f9929c24",
+        "source": "Not gonna be free?",
+        "translation": "공짜는 아니라는 거지?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8373ef8beead45b863ed9b3e",
+        "source": "That's not a catch, that's just how business works around here! I mean something else.",
+        "translation": "그건 조건도 아니지. 여기선 원래 돈 내고 거래하는 거야! 내가 말하는 건 다른 문제야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "addf64347ee5c9e5306592bd",
+        "source": "What's the problem then?",
+        "translation": "그럼 무슨 문제인데?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6bc455c297f2a5b4981790e1",
+        "source": "They need that craft in a lot of places, and nobody knows what's waiting on that ship of yours. So they're only willing to drop you off, not pick you back up.",
+        "translation": "그놈들은 그 호버크래프트를 여기저기 써야 하고, 네가 가려는 배에서 무슨 일이 벌어질지도 몰라. 그래서 데려다주기만 하고 돌아올 때는 태워 주지 않겠대.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "e3f240925e2cb6716066ea66",
+        "source": "And how is that supposed to help me?",
+        "translation": "그럼 나한테 무슨 도움이 되라는 거야?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "0682e136a59e0ec6dad0527f",
+        "source": "Call it what you want. They're not sticking around while you poke through every corner out there. Those are the terms, and you're not getting a better deal right now.",
+        "translation": "뭐라고 하든 상관없어. 네가 배 안을 구석구석 뒤지는 동안 기다려 줄 생각은 없다는 거지. 조건은 그거고, 지금은 이보다 나은 거래도 없어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6cd54f4932b23510e1b51d96",
+        "source": "So I'll have to find another way to exfil from the ship.",
+        "translation": "그럼 배에서 탈출할 다른 방법을 찾아야겠네.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "199b4227df7dd6aa46d59373",
+        "source": "Yeah. But they won't screw you on the insertion, don't worry. When you're ready, head to the shore, find the hovercraft, and bring cash.",
+        "translation": "그래. 그래도 들어가는 길에 뒤통수칠 놈들은 아니니 걱정 마. 준비되면 해안으로 가서 호버크래프트를 찾아. 현금도 챙기고.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "1551e64cf5031a1fe926d9bf",
+        "source": "So, how did it go with the smugglers? You didn't forget about my transport?",
+        "translation": "그래서 밀수꾼들과 얘기는 어떻게 됐어? 내 이동 수단 건은 안 잊었지?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "183d6d862adea67db133924f",
+        "source": "So, how did it go with the smugglers? You didn't forget about my transport?",
+        "translation": "그래서 밀수꾼들과 얘기는 어떻게 됐어? 내 이동 수단 건은 안 잊었지?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "94b57bbc925722b7c2886b59",
+        "source": "Of course I didn't! I'll tell you everything... Ugh... You got anything for a hangover?",
+        "translation": "당연히 안 잊었지! 전부 얘기해 줄게... 으윽... 숙취에 좋은 거 뭐 없냐?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "de7063df520ec89d94fc173e",
+        "source": "Here, this should sort you out. (Hand over something for the hangover)",
+        "translation": "자, 이거면 좀 나아질 거야. (숙취 해소용 물품 건네주기)",
+        "match_mode": "exact"
+      },
+      {
+        "key": "129f38bc307f7db2d4cdf07a",
+        "source": "No, nothing on me.",
+        "translation": "아니, 지금 가진 건 없어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "7d2d192c97b962fbbfdd2a93",
+        "source": "Well, shit... Fine, I'll live.",
+        "translation": "젠장... 뭐, 괜찮아. 죽진 않겠지.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "9fdb17e7301b983e1f1707fc",
+        "source": "Now that's service. Alright, where were we...",
+        "translation": "이야, 이런 대접이라니. 좋아, 어디까지 얘기했더라...",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8a11d734fda11bc2243a1af6",
+        "source": "So what about my transport to the icebreaker?",
+        "translation": "그래서 쇄빙선까지 가는 교통편은 어떻게 됐어?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "59d6f137f563b21824e1f04c",
+        "source": "You did a lot to wrap up that Rogue mess. So yeah, I worked something out.",
+        "translation": "네가 그 로그 문제를 정리하는 데 큰 몫을 했잖아. 그래서 나도 얘기를 좀 해 봤지.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "93ad360d476960f713d872fc",
+        "source": "They're gonna move the hovercraft to a better spot?",
+        "translation": "호버크래프트를 좀 더 나은 곳으로 옮겨 준대?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "802e411b820b7bb17e42fa5e",
+        "source": "Even better! They're ready to drop you onto the icebreaker straight from your base. Or whatever you call that basement of yours.",
+        "translation": "그보다 더 좋지! 네 은신처에서 곧바로 쇄빙선에 내려주겠대. 네가 지하실이라고 부르는 그곳 말이야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "5bb554672d6fde718c72a3c0",
+        "source": "Perfect! Do they need time to prepare everything?",
+        "translation": "끝내주네! 준비하는 데 시간이 좀 필요하대?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "4da7d0b0b869436de69546d7",
+        "source": "Sounds too good to be true. I'm not giving them my hideout coordinates.",
+        "translation": "너무 좋은 조건인데. 내 은신처 위치까지 알려줄 순 없어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "04b1edf1504d462203b2642b",
+        "source": "They're already working on it while we're talking. So don't worry, it'll be ready when you get back. Just be ready to pay.",
+        "translation": "우리가 이야기하는 동안에도 벌써 준비하고 있어. 걱정 마, 네가 돌아올 때쯤엔 다 끝나 있을 거야. 대신 돈 낼 준비는 해 둬.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2bf0a22fd1aafe664ba5386d",
+        "source": "Figures... Well, thanks for the help.",
+        "translation": "그럴 줄 알았지... 아무튼 도와줘서 고마워.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "04bd9f816b7285b53fa78f51",
+        "source": "Figures... I'll check back with you.",
+        "translation": "그럴 줄 알았지... 나중에 다시 물어볼게.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "4f92b33a8cab329eab1f91e1",
+        "source": "The smugglers are ready to help you, but not for free. So if you're ready to pay, we can get you to Icebreaker straight from your little basement. Just give me a heads-up in advance, alright?",
+        "translation": "밀수꾼들은 널 도와줄 준비가 됐어. 물론 공짜는 아니지. 돈만 낼 준비가 됐다면 네 지하실에서 바로 쇄빙선까지 데려다줄 수 있어. 미리 얘기만 해 줘, 알았지?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "56aafc8e6a57788cbf0378e0",
+        "source": "I cut down the Rogue numbers. Did that change anything?",
+        "translation": "로그 놈들 수를 좀 줄였어. 상황이 달라졌나?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "900cecbdbadf0c939cc86c12",
+        "source": "Didn't expect you to help that much, honestly. Smugglers themselves asked me where the hell that kind of backup came from.",
+        "translation": "솔직히 네가 그렇게까지 도울 줄은 몰랐어. 밀수꾼들조차 어디서 그런 지원군이 왔냐고 나한테 묻더라.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2ee7c8c77259377ba8049036",
+        "source": "So there's a chance now for an easier route to the icebreaker?",
+        "translation": "그럼 이제 쇄빙선까지 좀 더 편하게 갈 길이 생길 수도 있겠네?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "2481312032632af6dec646ee",
+        "source": "Don't rush it, man. Right now the Rogues are holding one of the smuggler commanders at their base, and that's a big problem.",
+        "translation": "성급하게 굴지 마, 친구. 지금 로그들이 자기네 기지에 밀수꾼 지휘관 하나를 붙잡아 두고 있어. 그게 큰 문제야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "fbf9c92d01cfd65c42030736",
+        "source": "You want me to run a solo extraction from their base?",
+        "translation": "나 혼자 그 기지에 들어가서 구출하라는 거야?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "7274025d32056349f368025f",
+        "source": "If anyone tries to storm that place, they'll ice the commander right away. But the guys have a plan.",
+        "translation": "누가 그곳을 기습하기만 해도 놈들은 그 지휘관부터 죽여 버릴 거야. 그래도 밀수꾼들한테 계획이 있긴 해.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "fe725b51ff57a0abbd8f94c6",
+        "source": "So what do you need from me?",
+        "translation": "그럼 난 뭘 하면 되는데?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "70414f8cb7e4f79d79c9afdb",
+        "source": "Need you to check the route from the nature reserve area to the water treatment plant. If they pull their guy out, they'll remember you helped.",
+        "translation": "자연보호구역에서 정수장까지 이어지는 경로를 확인해 줘. 그 친구들이 지휘관을 구해 낸다면 네 도움을 기억할 거야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "4af2cfd1bd200ed73263ae8c",
+        "source": "So just walk the path from woods to the lighthouse?",
+        "translation": "그러니까 숲에서 등대까지 걸어서 길을 확인하라는 거야?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "9ecf62f1ebdf7518a0f73b42",
+        "source": "Main thing is to make sure the route's clear and nothing unexpected is waiting there. Mark the start and end with IR strobes so they know you actually checked it.",
+        "translation": "가장 중요한 건 경로에 위험 요소나 예상치 못한 문제가 없는지 확인하는 거야. 시작점과 끝점에 IR 스트로브를 설치해서 직접 확인했다는 걸 보여 줘.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a8812a75b0a971ca261d9346",
+        "source": "Okay. Then go right back to you?",
+        "translation": "알겠어. 그럼 바로 너한테 돌아오면 돼?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "901cf19b317d8718f7e9dff8",
+        "source": "Not while their commander's still breathing. Later.",
+        "translation": "그쪽 지휘관이 아직 살아 있는 동안엔 안 하겠어. 나중에.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "551eeee80eee1fddddbdc110",
+        "source": "Hold your horses. Better wait until they finish their operation. Do your thing on that ship for now, then come back.",
+        "translation": "서두르지 마. 그쪽 작전이 끝날 때까지 기다리는 게 나아. 지금은 그 배에서 네 할 일이나 하고, 나중에 다시 와.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "e01f7a0d458db903ef405247",
+        "source": "Still walking the route.",
+        "translation": "아직 경로를 확인하고 있어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "88d8c08fcb8bda3c365f5a04",
+        "source": "Route's marked. Strobes on both ends, and nothing waiting in between.",
+        "translation": "경로에 표시해 뒀어. 양 끝에 스트로브를 설치했고, 그 사이엔 아무 위험도 없었어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8a754375ffafb5bb75d5d991",
+        "source": "Passing it on. If they get their man back, you'll have people owing you favours instead of bullets.",
+        "translation": "전해 줄게. 밀수꾼들이 자기네 사람을 구해 내면, 널 향해 총을 쏘는 대신 네게 신세를 진 사람들이 생기는 거지.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "8e4e10a6c18d4c390c0a29dd",
+        "source": "Listen, is there any chance to work something out with the smugglers for a more convenient way to reach the ship?",
+        "translation": "있잖아, 밀수꾼들과 얘기해서 배까지 좀 더 편하게 갈 방법을 마련할 순 없을까?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "6e825f2498c5ad44a9ca6a94",
+        "source": "Something wrong with the hovercraft we arranged for you?",
+        "translation": "우리가 마련해 준 호버크래프트에 무슨 문제라도 있어?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "94746837a85f80fdba38268e",
+        "source": "The pickup point's bad. Too risky.",
+        "translation": "태워 주는 장소가 별로야. 너무 위험해.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "a891ed97a9e16462852c3db4",
+        "source": "Told you already, they're not exactly fans of your kind...",
+        "translation": "전에도 말했잖아. 그놈들이 너 같은 부류를 그리 좋아하지는 않는다고...",
+        "match_mode": "exact"
+      },
+      {
+        "key": "b9a1786e47ebac11eb5690c0",
+        "source": "I wouldn't be asking if it wasn't important. I'm ready to pay well and put in the work if it makes getting to the icebreaker easier.",
+        "translation": "중요한 일이 아니었으면 부탁도 안 했지. 쇄빙선에 더 편하게 갈 수만 있다면 돈도 넉넉히 내고, 시키는 일도 할 생각이야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "b650a9af55982ba8388503dd",
+        "source": "We've got a whole damn icebreaker sitting around now? And Rosatom just decided to leave something that big in Tarkov?",
+        "translation": "지금 거대한 쇄빙선이 하나 생겼다는 거야? 로사톰이 그렇게 큰 걸 타르코프에 그냥 두고 갔다고?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "59a4b5677a658fbaa88a1140",
+        "source": "Yeah, but it's a private ship. Nothing to do with the government.",
+        "translation": "그래. 하지만 민간 선박이야. 정부와는 관계없어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "19558361325fc436c5464b21",
+        "source": "Then I'm not asking whose it is. I'd like to stay alive, if you catch my drift.",
+        "translation": "그럼 누구 배인지는 안 물을게. 나도 목숨은 부지하고 싶거든. 무슨 뜻인지 알지?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "c8fd653a3169a8d1a9dac372",
+        "source": "So what about transport? Can you find out if there's a better route?",
+        "translation": "그래서 교통편은? 더 나은 경로가 있는지 알아봐 줄래?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "f6dfb5a58b27f64e50d9b21c",
+        "source": "If I were you, I'd drop it right now. They've got some shit going on with those USEC defectors, so they've got zero time for you and your requests.",
+        "translation": "나라면 지금 당장 포기하겠어. USEC 이탈자들 때문에 그쪽도 골치 아픈 일이 있어서, 네 부탁 들어줄 겨를이 전혀 없어.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "3cde7199a9fd62014c93088a",
+        "source": "Then maybe I help them deal with those USECs?",
+        "translation": "그럼 내가 그 USEC 놈들 문제를 해결해 주면 될까?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "d400bfcb7b5e26ab3df346b3",
+        "source": "Even if I pay a lot?",
+        "translation": "돈을 많이 줘도?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "b4bcfd7231ad05a39c75e781",
+        "source": "Hell if I know. If you're that desperate, go help. No one's stopping you.",
+        "translation": "내가 알게 뭐야. 그렇게 절박하면 가서 도와줘. 말리는 사람은 없으니까.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "78c40e44ae074dac12e7695a",
+        "source": "What exactly is going on with the Rogues?",
+        "translation": "로그들한테 정확히 무슨 일이 있는 거야?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "30f0c73136883a00f5783400",
+        "source": "Don't know the details, and I'm not getting into it. Go ask them yourself, they'll shoot you first and ask questions never.",
+        "translation": "자세한 건 몰라. 끼어들 생각도 없고. 직접 가서 물어봐. 놈들은 네 질문을 듣기도 전에 총부터 쏠 테지만.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "57eb3c167642e8459fe40ece",
+        "source": "Got it. If I thin out some of those Rogues, the smugglers won't mind, right?",
+        "translation": "알겠어. 내가 로그 몇 놈을 줄여 주면 밀수꾼들도 싫어하진 않겠지?",
+        "match_mode": "exact"
+      },
+      {
+        "key": "346d9b7486b08f6c3dce0cc8",
+        "source": "I already told you, do what you want. I've got enough shit on my plate as it is.",
+        "translation": "말했잖아. 네 마음대로 하라고. 난 지금도 골칫거리가 산더미야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "5a18a909bb0c4029d7afc66e",
+        "source": "Alright. I'll come back once I deal with the Rogues.",
+        "translation": "좋아. 로그 놈들을 처리하고 다시 올게.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "ad772bba7a93ff3766e6ddc4",
+        "source": "Still working through the Rogues.",
+        "translation": "아직 로그 놈들을 처리하는 중이야.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "d22e0435ff1975a7958c404b",
+        "source": "The Rogues are thinned out. That should buy the smugglers some breathing room.",
+        "translation": "로그 놈들 수를 줄여 놨어. 이젠 밀수꾼들도 좀 숨통이 트이겠지.",
+        "match_mode": "exact"
+      },
+      {
+        "key": "cffef4041c32303b4f23fdff",
+        "source": "That's a dent in them, alright. I'll pass the word along. They should be a lot more talkative now.",
+        "translation": "그래, 제대로 타격을 줬네. 소식 전해 줄게. 이제 그쪽도 대화에 좀 더 적극적으로 나올 거야.",
+        "match_mode": "exact"
       }
     ],
     "notifications": [
@@ -919,6 +1665,170 @@
         "id": "requires_toolkit",
         "source": "Requires toolkit",
         "translation": "공구 세트가 필요합니다.",
+        "match_mode": "exact"
+      }
+    ],
+    "small_ui": [
+      {
+        "id": "repair.panel.progress",
+        "source": "Repairing objective {0:F1}",
+        "translation": "목표 수리 중 {0:F1}",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.01",
+        "source": "icebreaker fog tuner (F9)",
+        "translation": "쇄빙선 안개 조정 (F9)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.02",
+        "source": "=== CUTSCENE PROFILE — edits only the cutscene look ===",
+        "translation": "=== 컷신 프로필 — 컷신 화면의 안개만 조정 ===",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.03",
+        "source": "volumetric fog enabled",
+        "translation": "체적 안개 활성화",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.04",
+        "source": "— shape —",
+        "translation": "— 형태 —",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.05",
+        "source": "density",
+        "translation": "밀도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.06",
+        "source": "noise strength",
+        "translation": "노이즈 강도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.07",
+        "source": "noise scale (billow size)",
+        "translation": "노이즈 크기 (안개 덩어리 크기)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.08",
+        "source": "height (m)",
+        "translation": "높이 (m)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.09",
+        "source": "baseline Y (m)",
+        "translation": "기준 높이 Y (m)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.10",
+        "source": "max fog length (m)",
+        "translation": "최대 안개 거리 (m)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.11",
+        "source": "wall ramp width (opaque at max len)",
+        "translation": "벽면 감쇠 구간 (최대 거리에서 불투명)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.12",
+        "source": "wall darkness (0=black gloom)",
+        "translation": "벽면 어두움 (0=검은 암부)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.13",
+        "source": "void edge sharpness",
+        "translation": "빈 영역 경계 선명도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.14",
+        "source": "void blend (bridge gaps)",
+        "translation": "빈 영역 혼합 (틈새 연결)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.15",
+        "source": "void DEBUG (paint voids red)",
+        "translation": "빈 영역 디버그 (빨간색 표시)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.16",
+        "source": "deep obscurance (darken w/ depth)",
+        "translation": "깊이 차폐 (깊을수록 어둡게)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.17",
+        "source": "sky haze",
+        "translation": "하늘 연무",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.18",
+        "source": "alpha",
+        "translation": "알파 (불투명도)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.19",
+        "source": "wind speed",
+        "translation": "바람 속도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.20",
+        "source": "— color —",
+        "translation": "— 색상 —",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.21",
+        "source": "— perf / misc —",
+        "translation": "— 성능 / 기타 —",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.22",
+        "source": "downsampling",
+        "translation": "다운샘플링",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.23",
+        "source": "weather desaturate (-1 = vanilla)",
+        "translation": "날씨 채도 감소 (-1=기본 게임)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fog.tuner.24",
+        "source": "DUMP to log",
+        "translation": "설정값을 로그에 기록",
+        "match_mode": "exact"
+      },
+      {
+        "id": "fika.bodydiag.captured",
+        "source": "BodyDiag captured '{name}' — in the log",
+        "translation": "몸체 진단: '{name}' 상태를 기록했습니다. 로그를 확인하세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "fika.bodydiag.missing",
+        "source": "BodyDiag: no observed player found",
+        "translation": "몸체 진단: 관찰 중인 플레이어를 찾을 수 없습니다.",
         "match_mode": "exact"
       }
     ]

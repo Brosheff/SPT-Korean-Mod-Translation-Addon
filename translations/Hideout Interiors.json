@@ -3,7 +3,7 @@
   "target_spt": "4.1.6",
   "mod_id": "jrs.hideoutinteriors",
   "mod_name": "Hideout Interiors",
-  "mod_version": "0.1.0",
+  "mod_version": "1.2.0",
   "channels": {
     "small_ui": [
       {
@@ -305,6 +305,1458 @@
         "source": "Search...",
         "translation": "검색...",
         "match_mode": "exact"
+      },
+      {
+        "id": "hi120-ui-media-dimmer",
+        "source": "DIMMER",
+        "translation": "어둡게",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-ui-media-brighter",
+        "source": "BRIGHTER",
+        "translation": "밝게",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-ui-media-poster",
+        "source": "Poster",
+        "translation": "포스터",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hi120-ui-media-tv",
+        "source": "TV screen",
+        "translation": "TV 화면",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hi120-ui-media-computer",
+        "source": "Computer",
+        "translation": "컴퓨터",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hi120-ui-media-open-folder",
+        "source": "Open the media folder",
+        "translation": "미디어 폴더 열기",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hi120-ui-media-drag",
+        "source": "drag in, then click it",
+        "translation": "끌어온 뒤 클릭",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hi120-ui-media-photos",
+        "source": "your pictures and videos",
+        "translation": "내 사진과 동영상",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hi120-ui-media-tab",
+        "source": "Media",
+        "translation": "미디어",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-ui-fav-tab",
+        "source": "Favourites",
+        "translation": "즐겨찾기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-ui-recent-tab",
+        "source": "Recent",
+        "translation": "최근 사용",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-ui-layouts-tab",
+        "source": "Layouts",
+        "translation": "배치 목록",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-063",
+        "source": "HIDE",
+        "translation": "숨기기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-064",
+        "source": "DUPLICATE",
+        "translation": "복제",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-065",
+        "source": "DECORATE (H)",
+        "translation": "꾸미기 (H)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-066",
+        "source": "Search your files...",
+        "translation": "파일 검색...",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-067",
+        "source": "Lighting",
+        "translation": "조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-068",
+        "source": "Kitchen",
+        "translation": "주방",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-069",
+        "source": "Medical",
+        "translation": "의료 용품",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-070",
+        "source": "Weapons & gear",
+        "translation": "무기 및 장비",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-071",
+        "source": "Gym & range",
+        "translation": "체력 단련 및 사격장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-072",
+        "source": "Clothing",
+        "translation": "의류",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-073",
+        "source": "Books & paper",
+        "translation": "책과 문서",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-074",
+        "source": "Decoration",
+        "translation": "장식품",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-075",
+        "source": "Seasonal",
+        "translation": "계절 장식",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-076",
+        "source": "Pets",
+        "translation": "반려동물",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-077",
+        "source": "Bathroom",
+        "translation": "욕실",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-078",
+        "source": "Pipes & cables",
+        "translation": "배관 및 케이블",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-079",
+        "source": "Building & tools",
+        "translation": "건축 및 도구",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-080",
+        "source": "Rooms & walls",
+        "translation": "방 및 벽",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-081",
+        "source": "Prefabs",
+        "translation": "프리팹",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r037-082",
+        "source": "Placed",
+        "translation": "배치한 물건",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-001",
+        "source": "LIBRARY",
+        "translation": "라이브러리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-002",
+        "source": "PASTE",
+        "translation": "붙여넣기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-003",
+        "source": "BACK",
+        "translation": "뒤로",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-004",
+        "source": "FORWARD",
+        "translation": "앞으로",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-005",
+        "source": "RELOAD",
+        "translation": "새로고침",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-006",
+        "source": "HOME",
+        "translation": "홈",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-007",
+        "source": "PAUSE",
+        "translation": "일시정지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-008",
+        "source": "-10 s",
+        "translation": "10초 전",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-009",
+        "source": "+10 s",
+        "translation": "10초 후",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-010",
+        "source": "MUTE",
+        "translation": "음소거",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-011",
+        "source": "PREV",
+        "translation": "이전",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-012",
+        "source": "NEXT",
+        "translation": "다음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-013",
+        "source": "SAVE",
+        "translation": "저장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-014",
+        "source": "SMALLER",
+        "translation": "축소",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-015",
+        "source": "BIGGER",
+        "translation": "확대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-016",
+        "source": "OWN SHAPE",
+        "translation": "원래 비율",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-017",
+        "source": "FRAME",
+        "translation": "프레임",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-018",
+        "source": "ADD TO LIST",
+        "translation": "목록에 추가",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-019",
+        "source": "ALL FILES",
+        "translation": "모든 파일",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-020",
+        "source": "EVERY 10 s",
+        "translation": "10초마다",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-021",
+        "source": "NO LIST",
+        "translation": "목록 없음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-022",
+        "source": "WHOLE PAGE",
+        "translation": "전체 페이지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-023",
+        "source": "FOLDER",
+        "translation": "폴더",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-024",
+        "source": "USE",
+        "translation": "사용",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-025",
+        "source": "WATCH",
+        "translation": "시청",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-026",
+        "source": "PLAY",
+        "translation": "재생",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-027",
+        "source": "MUTED",
+        "translation": "음소거 중",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-028",
+        "source": "SAVED",
+        "translation": "저장됨",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-029",
+        "source": "VIDEO ONLY",
+        "translation": "영상만",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-030",
+        "source": "COMPUTER",
+        "translation": "컴퓨터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-031",
+        "source": "POSTER",
+        "translation": "포스터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-032",
+        "source": "TV SCREEN",
+        "translation": "TV 화면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-033",
+        "source": "REMOVE",
+        "translation": "제거",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-034",
+        "source": "VIDEO",
+        "translation": "동영상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-035",
+        "source": "PICTURE",
+        "translation": "사진",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-036",
+        "source": "No bookmarks yet: SAVE keeps the page you're on.",
+        "translation": "저장한 북마크가 없습니다. 현재 페이지를 보관하려면 저장을 누르세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-037",
+        "source": "Nothing here yet. Put pictures and videos in the media folder (FOLDER opens it), or SAVE what's on now to keep its link.",
+        "translation": "항목이 없습니다. 미디어 폴더에 사진이나 동영상을 넣거나(폴더 버튼으로 열기), 현재 링크를 저장하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-038",
+        "source": "Click here: an address or a search",
+        "translation": "여기를 눌러 주소나 검색어를 입력하세요",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-039",
+        "source": "Click here: a link to a video, YouTube, Twitch, a stream... or words to search YouTube for (Ctrl+V pastes)",
+        "translation": "여기를 눌러 동영상·YouTube·Twitch·스트리밍 링크 또는 YouTube 검색어를 입력하세요(Ctrl+V: 붙여넣기)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-040",
+        "source": "Click here and paste a link to a picture (Ctrl+V), or pick one of your files from LIBRARY",
+        "translation": "여기를 눌러 사진 링크를 붙여넣거나(Ctrl+V) 라이브러리에서 파일을 선택하세요",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-041",
+        "source": "FRAME: OWN",
+        "translation": "프레임: 원래 모양",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-042",
+        "source": "FRAME: NONE",
+        "translation": "프레임: 없음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-043",
+        "source": "FRAME: BLACK",
+        "translation": "프레임: 검정",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-044",
+        "source": "FRAME: WHITE",
+        "translation": "프레임: 흰색",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-045",
+        "source": "FRAME: WOOD",
+        "translation": "프레임: 나무",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-046",
+        "source": "FRAME: DARK WOOD",
+        "translation": "프레임: 짙은 나무",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-047",
+        "source": "FRAME: GOLD",
+        "translation": "프레임: 금색",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-048",
+        "source": "FRAME: SILVER",
+        "translation": "프레임: 은색",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r038-ui-049",
+        "source": "BRIGHTER {percent}%",
+        "translation": "밝게 {percent}%",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r038-ui-050",
+        "source": "EVERY {seconds} s",
+        "translation": "{seconds}초마다",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r038-ui-051",
+        "source": "EVERY {minutes} min",
+        "translation": "{minutes}분마다",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r038-ui-052",
+        "source": "LIST OF {count}: CLEAR",
+        "translation": "목록 {count}개: 비우기",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r039-status-001",
+        "source": "<b>USING THE COMPUTER</b> · the mouse and keyboard work the page · click the bar's box (Ctrl+L) for an address or a search\nEsc, DONE or a click off the screen: done · wheel: scroll",
+        "translation": "<b>컴퓨터 사용 중</b> · 마우스와 키보드로 페이지를 조작합니다 · 주소나 검색어를 입력하려면 상단 막대의 입력창을 클릭하세요(Ctrl+L)\nEsc·완료 또는 화면 밖 클릭: 종료 · 마우스 휠: 스크롤",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r039-status-002",
+        "source": "<b>WATCHING THE SCREEN</b> · the mouse and keyboard work the page · the bar's box takes a link, or words to search YouTube for\nWHOLE PAGE shows the page round the video (to sign in, to pick another) · Esc, DONE or a click off the screen: done",
+        "translation": "<b>화면 시청 중</b> · 마우스와 키보드로 페이지를 조작합니다 · 상단 막대의 입력창에 링크나 YouTube 검색어를 입력할 수 있습니다\n전체 페이지: 동영상 주변 페이지 표시(로그인·다른 동영상 선택) · Esc·완료 또는 화면 밖 클릭: 종료",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r039-status-003",
+        "source": "<b>WATCHING THE SCREEN</b> · Space: pause · left / right: skip 10 s · up / down: volume · [ and ]: dimmer / brighter · M: mute · , and .: the channel before / after\nThe bar's box takes a link, a file from the media folder, or words to search YouTube for · Esc, DONE or a click off the screen: done",
+        "translation": "<b>화면 시청 중</b> · Space: 일시정지 · 왼쪽/오른쪽: 10초 건너뛰기 · 위/아래: 음량 · [ / ]: 어둡게/밝게 · M: 음소거 · , / .: 이전/다음 채널\n상단 막대의 입력창에 링크·미디어 폴더의 파일 또는 YouTube 검색어를 입력할 수 있습니다 · Esc·완료 또는 화면 밖 클릭: 종료",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r039-status-004",
+        "source": "<b>THE POSTER</b> · type or paste a link to a picture in the bar's box, or pick one from LIBRARY · FRAME, size and the list are on the bar\nEsc or a click off it: done",
+        "translation": "<b>포스터</b> · 상단 막대의 입력창에 사진 링크를 입력하거나 붙여넣으세요. 또는 라이브러리에서 선택할 수 있습니다 · 프레임·크기·목록은 상단 막대에서 조절합니다\nEsc 또는 포스터 밖 클릭: 종료",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r039-status-005",
+        "source": "Esc or a click off it: done",
+        "translation": "Esc 또는 화면 밖 클릭: 종료",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r039-status-006",
+        "source": "<color=#ffb840>VIEW: FRONT</color>",
+        "translation": "<color=#ffb840>시점: 정면</color>",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-007",
+        "source": "<color=#ffb840>VIEW: BACK</color>",
+        "translation": "<color=#ffb840>시점: 후면</color>",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-008",
+        "source": "<color=#ffb840>VIEW: SIDE</color>",
+        "translation": "<color=#ffb840>시점: 측면</color>",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-009",
+        "source": "<color=#ffb840>VIEW: OTHER SIDE</color>",
+        "translation": "<color=#ffb840>시점: 반대 측면</color>",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-010",
+        "source": "<color=#ffb840>VIEW: TOP</color>",
+        "translation": "<color=#ffb840>시점: 위쪽</color>",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-011",
+        "source": "<color=#ffb840>VIEW: ORBIT</color>",
+        "translation": "<color=#ffb840>시점: 궤도</color>",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-012",
+        "source": "<color=#ffb840>VIEW: OVERVIEW</color>",
+        "translation": "<color=#ffb840>시점: 전체 보기</color>",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-013",
+        "source": " · right-drag: orbit · wheel: closer · WASD: slide · Q/E: round · F: look at selection · Esc: overview\n",
+        "translation": " · 오른쪽 드래그: 시점 회전 · 휠: 확대·축소 · WASD: 이동 · Q/E: 회전 · F: 선택 물건 보기 · Esc: 전체 보기\n",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-014",
+        "source": "\nType, then Enter · Ctrl+V: paste · Esc or a click: never mind",
+        "translation": "\n입력 후 Enter: 확인 · Ctrl+V: 붙여넣기 · Esc 또는 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-015",
+        "source": " · belongs to ",
+        "translation": " · 소속 구역: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-016",
+        "source": "\nLet go to keep · Ctrl: steps of a tenth · Right-click: cancel",
+        "translation": "\n버튼 놓기: 적용 · Ctrl: 0.1단위 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-017",
+        "source": "\nLet go to put down · Ctrl: 15° steps · Right-click: cancel",
+        "translation": "\n버튼 놓기: 회전 적용 · Ctrl: 15° 간격 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-018",
+        "source": "\nLet go to put down · Ctrl: 5 cm steps · Right-click: cancel",
+        "translation": "\n버튼 놓기: 이동 적용 · Ctrl: 5cm 간격 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-019",
+        "source": "Click to put down",
+        "translation": "클릭: 배치",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-020",
+        "source": "Let go to put down",
+        "translation": "버튼 놓기: 배치",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-021",
+        "source": " · on {name} (Alt: not fitted)",
+        "translation": " · {name} 위에 배치(Alt: 맞춤 해제)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-022",
+        "source": " · flat on walls, standing on floors · R: turn on the wall",
+        "translation": " · 벽에는 평평하게, 바닥에는 세워서 배치 · R: 벽 위에서 회전",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-023",
+        "source": " · R: turn (Shift+R: 15°)",
+        "translation": " · R: 회전(Shift+R: 15°)",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-082",
+        "source": "(?<context> · N: snapping \\(| · snapping to )a (?<centimeters>[0-9]+) cm grid and other things\\' edges",
+        "translation": "{context}{centimeters}cm 간격 격자 및 다른 물건의 모서리",
+        "match_mode": "regex_segment"
+      },
+      {
+        "id": "hideout-r039-status-083",
+        "source": "(?<context> · N: snapping \\(| · snapping to )a (?<centimeters>[0-9]+) cm grid",
+        "translation": "{context}{centimeters}cm 간격 격자",
+        "match_mode": "regex_segment"
+      },
+      {
+        "id": "hideout-r039-status-084",
+        "source": "(?<context> · N: snapping \\(| · snapping to )other things' edges",
+        "translation": "{context}다른 물건의 모서리",
+        "match_mode": "regex_segment"
+      },
+      {
+        "id": "hideout-r039-status-024",
+        "source": " · snapping to {mode} (Alt: not)",
+        "translation": " · {mode}에 스냅(Alt: 스냅 해제)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-063",
+        "source": "\nClick a thing to select · drag (Shift+drag from anywhere) to box-select · drag from the panel to add (posters, screens and computers: the Media tab) · Ctrl+V: what's copied (things, a layout, a link) · Ctrl+Z / Ctrl+Y: undo, redo · N: snapping (",
+        "translation": "\n물건 클릭: 선택 · 드래그(Shift+드래그: 어디서나): 범위 선택 · 패널에서 드래그: 물건 추가(포스터·화면·컴퓨터는 미디어 탭) · Ctrl+V: 복사한 물건·배치·링크 붙여넣기 · Ctrl+Z / Ctrl+Y: 실행 취소/다시 실행 · N: 스냅 (",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-025",
+        "source": " · N: snapping",
+        "translation": " · N: 스냅 설정",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-026",
+        "source": " · T: whom it belongs to · Right-click: cancel",
+        "translation": " · T: 소속 구역 변경 · 오른쪽 클릭: 취소",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-027",
+        "source": " · let go over the panel: put back",
+        "translation": " · 패널 위에서 놓기: 원위치",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-028",
+        "source": " · all of it · ",
+        "translation": " · 전체 · ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-029",
+        "source": " · along its own ",
+        "translation": " · 자체 축 방향 ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-030",
+        "source": "\nDrag the middle block: all of it bigger or smaller (Ctrl: steps of a tenth) · ",
+        "translation": "\n중앙 블록 드래그: 전체 확대·축소(Ctrl: 0.1단위) · ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-031",
+        "source": "\nDrag a handle: all of them bigger or smaller (Ctrl: steps of a tenth) · ",
+        "translation": "\n핸들 드래그: 모두 확대·축소(Ctrl: 0.1단위) · ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-032",
+        "source": "\nDrag the {axis} handle to stretch it along its own {along} (Ctrl: steps of a tenth) · ",
+        "translation": "\n{axis}축 핸들 드래그: 자체 {along}축 방향 크기 조절(Ctrl: 0.1단위) · ",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-033",
+        "source": " · turning about ",
+        "translation": " · 회전 축: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-034",
+        "source": " · along {axis} {distance} m · at ",
+        "translation": " · {axis}축 방향 {distance} m · 위치 ",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-035",
+        "source": " · at X ",
+        "translation": " · 위치 X ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-036",
+        "source": "\nDrag the {axis} ring to turn about {along} (Ctrl: 15° steps) · ",
+        "translation": "\n{axis}축 회전 고리 드래그: {along}축을 중심으로 회전(Ctrl: 15° 간격) · ",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-037",
+        "source": "\nDrag the {axis} arrow to move along {along} only (Ctrl: 5 cm steps) · ",
+        "translation": "\n{axis}축 화살표 드래그: {along}축 방향으로만 이동(Ctrl: 5cm 간격) · ",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-038",
+        "source": ": move arrows",
+        "translation": ": 이동 화살표",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-039",
+        "source": ": turn rings",
+        "translation": ": 회전 고리",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-040",
+        "source": ": size handles",
+        "translation": ": 크기 조절 핸들",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-041",
+        "source": "\nClick: the {name} belongs to {target} from now on (outlined with it, moving with it)",
+        "translation": "\n클릭: {name}의 소속 구역을 {target}(으)로 변경(윤곽선과 이동이 해당 구역을 따름)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-042",
+        "source": "\nClick: the {count} selected things belong to {target} from now on (outlined with it, moving with it)",
+        "translation": "\n클릭: 선택한 물건 {count}개의 소속 구역을 {target}(으)로 변경(윤곽선과 이동이 해당 구역을 따름)",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-043",
+        "source": "\nSelect things first, then click this icon to give them to {target}",
+        "translation": "\n물건을 먼저 선택한 다음 이 아이콘을 클릭하면 소속 구역이 {target}(으)로 변경됩니다.",
+        "match_mode": "segment_template"
+      },
+      {
+        "id": "hideout-r039-status-044",
+        "source": "(?<count>[0-9]+) SELECTED</b>",
+        "translation": "물건 {count}개 선택</b>",
+        "match_mode": "regex_segment"
+      },
+      {
+        "id": "hideout-r039-status-045",
+        "source": "(?<count>[0-9]+) THINGS</b>",
+        "translation": "물건 {count}개</b>",
+        "match_mode": "regex_segment"
+      },
+      {
+        "id": "hideout-r039-status-046",
+        "source": "\nDrag · R: turn · +/-: size · ",
+        "translation": "\n드래그: 이동 · R: 회전 · +/-: 크기 조절 · ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-060",
+        "source": "\nClick to select · Shift+click or Shift+drag to add · drag on the floor to box-select · Ctrl+A: all on screen · Esc: done",
+        "translation": "\n클릭: 선택 · Shift+클릭/드래그: 추가 선택 · 바닥에서 드래그: 범위 선택 · Ctrl+A: 화면의 모든 물건 선택 · Esc: 종료",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-074",
+        "source": "Click to select: its bar (what's on it, its size, its sound) is along the top",
+        "translation": "클릭: 선택 · 화면 내용·크기·소리를 조절하는 막대는 위쪽에 있습니다",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-075",
+        "source": "Click to select · Shift+click or Shift+drag to add",
+        "translation": "클릭: 선택 · Shift+클릭/드래그: 추가 선택",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-076",
+        "source": "Click again: paste a link · drag to move · Ctrl+D: copy",
+        "translation": "다시 클릭: 링크 붙여넣기 · 드래그: 이동 · Ctrl+D: 복제",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-077",
+        "source": "Click again: use it · drag to move · Ctrl+D: copy",
+        "translation": "다시 클릭: 사용 · 드래그: 이동 · Ctrl+D: 복제",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-078",
+        "source": "Click again: watch it · drag to move · Ctrl+D: copy",
+        "translation": "다시 클릭: 시청 · 드래그: 이동 · Ctrl+D: 복제",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-079",
+        "source": "Click again (or I): open or shut · drag to move · Ctrl+D: copy",
+        "translation": "다시 클릭(또는 I): 열기/닫기 · 드래그: 이동 · Ctrl+D: 복제",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-080",
+        "source": "Drag to move · O: its light's switch (its bar is along the top) · Ctrl+D: copy",
+        "translation": "드래그: 이동 · O: 조명 전환(조작 막대는 위쪽) · Ctrl+D: 복제",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-081",
+        "source": "Drag to move · arrows to move exactly · Ctrl+D: copy",
+        "translation": "드래그: 이동 · 화살표: 정밀 이동 · Ctrl+D: 복제",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-047",
+        "source": " · Ctrl+D: copy",
+        "translation": " · Ctrl+D: 복제",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-048",
+        "source": " · click it again: paste a link",
+        "translation": " · 다시 클릭: 링크 붙여넣기",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-049",
+        "source": " · click it again (U): use it",
+        "translation": " · 다시 클릭(U): 사용",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-050",
+        "source": " · click it again (U): watch it",
+        "translation": " · 다시 클릭(U): 시청",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-051",
+        "source": " · Ctrl+V: the copied link · P: pause · M: mute",
+        "translation": " · Ctrl+V: 복사한 링크 · P: 일시정지 · M: 음소거",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-052",
+        "source": " · Ctrl+V: a screen on it playing the copied link",
+        "translation": " · Ctrl+V: 복사한 링크를 재생하는 화면 배치",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-053",
+        "source": " · O: light switch",
+        "translation": " · O: 조명 스위치",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-054",
+        "source": " · Ctrl+G: group · Tools tab: line up, space, flip",
+        "translation": " · Ctrl+G: 그룹화 · 도구 탭: 정렬·간격·뒤집기",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-055",
+        "source": " · F2: name · X / Z: flip",
+        "translation": " · F2: 이름 · X / Z: 뒤집기",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-056",
+        "source": " · L: lock · Ctrl+Z: undo · Delete: ",
+        "translation": " · L: 잠금 · Ctrl+Z: 실행 취소 · Delete: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-057",
+        "source": "Delete: remove",
+        "translation": "Delete: 제거",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-058",
+        "source": "Delete: hide",
+        "translation": "Delete: 숨기기",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-059",
+        "source": " · Backspace: the game's spot",
+        "translation": " · Backspace: 게임 기본 위치",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-061",
+        "source": "<b>DECOR MODE</b> · what you put down belongs to ",
+        "translation": "<b>꾸미기 모드</b> · 배치한 물건의 소속 구역: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-062",
+        "source": " (T to change)",
+        "translation": " (T: 변경)",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-064",
+        "source": ") · V: camera views · C: photo mode · H: hide the panel · the Tools tab has the rest · Esc: done",
+        "translation": ") · V: 카메라 시점 · C: 사진 모드 · H: 패널 숨기기 · 나머지 기능은 도구 탭 · Esc: 종료",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-065",
+        "source": " · group \"",
+        "translation": " · 그룹 \"",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-066",
+        "source": " · light off",
+        "translation": " · 조명 꺼짐",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-067",
+        "source": " · open",
+        "translation": " · 열림",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-068",
+        "source": " · wanders",
+        "translation": " · 돌아다님",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-069",
+        "source": " · stopped",
+        "translation": " · 멈춤",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-070",
+        "source": " · nothing on it",
+        "translation": " · 표시 중인 미디어 없음",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-085",
+        "source": " · (?<x>[0-9]+(?:\\.[0-9]+)?) x its size(?<after>\\n|$)",
+        "translation": " · 원래 크기의 {x}배{after}",
+        "match_mode": "regex_segment"
+      },
+      {
+        "id": "hideout-r039-status-086",
+        "source": " x its size\n",
+        "translation": " × 원래 크기\n",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-087",
+        "source": ", mirrored\n",
+        "translation": ", 좌우 반전\n",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r039-status-088",
+        "source": "<b>MOVING ",
+        "translation": "<b>이동 중: ",
+        "match_mode": "segment"
+      },
+      {
+        "id": "hideout-r041-audit-ui-001",
+        "source": "No favourites yet. Right-click a thing in any tab to make it one: it's here from then on (its name is amber wherever it shows).",
+        "translation": "즐겨찾기가 없습니다. 아무 탭에서나 물건을 마우스 오른쪽 버튼으로 클릭해 즐겨찾기에 추가하세요. 이후 이곳에 표시되며, 물건 이름은 다른 탭에서도 주황색으로 나타납니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-002",
+        "source": "Nothing taken from the panel yet. The things you put in show here, the last first.",
+        "translation": "패널에서 꺼내 배치한 물건이 아직 없습니다. 배치하면 가장 최근에 놓은 물건부터 여기에 표시됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-003",
+        "source": "EDIT",
+        "translation": "편집",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-004",
+        "source": "SNAP WHILE CARRYING  (N · Alt: not this once)",
+        "translation": "물건 이동 중 스냅  (N · Alt: 이번만 끄기)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-005",
+        "source": "LINE UP THE SELECTION",
+        "translation": "선택한 물건 정렬",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-006",
+        "source": "GROUPS AND LOCKS",
+        "translation": "그룹 및 잠금",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-007",
+        "source": "WHAT THINGS DO",
+        "translation": "물건 상호작용",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-008",
+        "source": "KEEP AND SHARE",
+        "translation": "저장 및 공유",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-009",
+        "source": "CAMERA",
+        "translation": "카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-010",
+        "source": "Along X",
+        "translation": "X축 기준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-011",
+        "source": "Along Y",
+        "translation": "Y축 기준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-012",
+        "source": "Along Z",
+        "translation": "Z축 기준",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-013",
+        "source": "Space evenly",
+        "translation": "간격 균등 배치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-014",
+        "source": "In a row",
+        "translation": "일렬 배치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-015",
+        "source": "Flip",
+        "translation": "반전",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-016",
+        "source": "In photo mode: WASD and Q / E fly, right-drag looks, the wheel zooms, Space takes a picture, Shift+1 to 9 keep a camera spot, 1 to 9 fly to it, T tours them all.",
+        "translation": "사진 모드: WASD와 Q/E로 이동하고, 마우스 오른쪽 드래그로 시점을 조정하며, 휠로 확대·축소합니다. Space로 사진을 찍고, Shift+1~9로 카메라 위치를 저장하고, 1~9로 해당 위치로 이동합니다. T로 저장한 위치를 차례로 둘러봅니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-017",
+        "source": "Nothing put in yet: drag a thing in from one of the other tabs.",
+        "translation": "아직 배치한 물건이 없습니다. 다른 탭에서 물건을 끌어와 배치하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-018",
+        "source": "A layout is every thing you've moved, hidden and put in. Save a few (\"cozy\", \"gym focus\") and swap between them, or send the file to someone.",
+        "translation": "배치에는 이동·숨김·추가한 모든 물건의 상태가 저장됩니다. 여러 배치(예: \"아늑한 공간\", \"운동실 중심\")를 저장하고 전환하거나 파일을 다른 사람에게 보낼 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-019",
+        "source": "A prefab is a few things kept as they stand to one another: a finished desk, a row of lockers. Select them, then SAVE.",
+        "translation": "프리팹은 여러 물건의 상대적 배치를 함께 저장한 것입니다(예: 완성된 책상, 나란히 놓인 사물함). 물건을 선택한 다음 저장하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-020",
+        "source": "UNDO  Ctrl+Z",
+        "translation": "실행 취소  Ctrl+Z",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-021",
+        "source": "REDO  Ctrl+Y",
+        "translation": "다시 실행  Ctrl+Y",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-022",
+        "source": "DUPLICATE  Ctrl+D",
+        "translation": "복제  Ctrl+D",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-023",
+        "source": "RENAME  F2",
+        "translation": "이름 변경  F2",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-024",
+        "source": "OFF",
+        "translation": "끔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-025",
+        "source": "GRID",
+        "translation": "격자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-026",
+        "source": "EDGES",
+        "translation": "모서리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-027",
+        "source": "BOTH",
+        "translation": "둘 다",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-028",
+        "source": "DROP ONTO WHAT'S UNDER IT  B",
+        "translation": "아래 물건 위에 놓기  B",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-029",
+        "source": "LOW",
+        "translation": "낮게",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-030",
+        "source": "MIDDLE",
+        "translation": "중앙",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-031",
+        "source": "HIGH",
+        "translation": "높게",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-032",
+        "source": "BOTTOMS",
+        "translation": "바닥면 맞춤",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-033",
+        "source": "TOPS",
+        "translation": "윗면 맞춤",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-034",
+        "source": "ALONG X",
+        "translation": "X축 방향",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-035",
+        "source": "ALONG Z",
+        "translation": "Z축 방향",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-036",
+        "source": "ACROSS X  (X)",
+        "translation": "X축을 가로질러  (X)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-037",
+        "source": "ACROSS Z  (Z)",
+        "translation": "Z축을 가로질러  (Z)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-038",
+        "source": "GROUP  Ctrl+G",
+        "translation": "그룹화  Ctrl+G",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-039",
+        "source": "UNGROUP  Ctrl+Shift+G",
+        "translation": "그룹 해제  Ctrl+Shift+G",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-040",
+        "source": "LOCK / UNLOCK  L",
+        "translation": "잠금 / 해제  L",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-041",
+        "source": "UNLOCK ALL  Shift+L",
+        "translation": "모두 잠금 해제  Shift+L",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-042",
+        "source": "LIGHT SWITCH  O",
+        "translation": "조명 켜기/끄기  O",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-043",
+        "source": "OPEN / PLAY  I",
+        "translation": "열기 / 재생  I",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-044",
+        "source": "WANDER  J",
+        "translation": "이동 동작  J",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-045",
+        "source": "SAVE SELECTION AS A PREFAB  Ctrl+S",
+        "translation": "선택한 물건을 프리팹으로 저장  Ctrl+S",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-046",
+        "source": "COPY SELECTION  Ctrl+C",
+        "translation": "선택한 물건 복사  Ctrl+C",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-047",
+        "source": "PASTE  Ctrl+V",
+        "translation": "붙여넣기  Ctrl+V",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-048",
+        "source": "SAVE THIS LAYOUT...",
+        "translation": "현재 배치 저장...",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-049",
+        "source": "COPY LAYOUT",
+        "translation": "배치 복사",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-050",
+        "source": "PHOTO MODE  C",
+        "translation": "사진 모드  C",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-051",
+        "source": "SAVE THIS LAYOUT AS...",
+        "translation": "현재 배치를 다른 이름으로 저장...",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-052",
+        "source": "COPY",
+        "translation": "복사",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-053",
+        "source": "OPEN FOLDER",
+        "translation": "폴더 열기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-054",
+        "source": "SAVE THE SELECTION AS A PREFAB...",
+        "translation": "선택한 물건을 프리팹으로 저장...",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-055",
+        "source": "COPY  Ctrl+C",
+        "translation": "복사  Ctrl+C",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-056",
+        "source": "Save this layout as",
+        "translation": "배치 이름을 입력하세요",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-057",
+        "source": "Grid {centimeters} cm",
+        "translation": "격자 간격 {centimeters}cm",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-059",
+        "source": "DECORATIONS · {count} found · click one to select it",
+        "translation": "장식품 · 검색 결과 {count}개 · 물건을 클릭해 선택",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-058",
+        "source": "DECORATIONS · {count} · click one to select it",
+        "translation": "장식품 · {count}개 · 물건을 클릭해 선택",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-060",
+        "source": "GROUPS · {count}",
+        "translation": "그룹 · {count}개",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-061",
+        "source": "THE HIDEOUT'S OWN, LOCKED · {count}",
+        "translation": "은신처 기본 물건(잠김) · {count}개",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-062",
+        "source": "SAVED LAYOUTS · {count} · click one to load it (Ctrl+Z: yours back)",
+        "translation": "저장한 배치 · {count}개 · 클릭해 불러오기(Ctrl+Z: 이전 배치로 복원)",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-063",
+        "source": "PREFABS · {count} · drag one into the hideout",
+        "translation": "프리팹 · {count}개 · 끌어서 은신처에 배치",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-064",
+        "source": "Save these {count} thing(s) as a prefab called",
+        "translation": "물건 {count}개의 프리팹 이름을 입력하세요",
+        "match_mode": "template"
+      },
+      {
+        "id": "hideout-r041-audit-ui-065",
+        "source": "LOOK",
+        "translation": "보기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hideout-r041-audit-ui-066",
+        "source": "DELETE",
+        "translation": "삭제",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-panel-001",
+        "source": "SIZE",
+        "translation": "크기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-panel-002",
+        "source": "VIEW",
+        "translation": "시점",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-panel-003",
+        "source": "OVERVIEW",
+        "translation": "전체 보기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-panel-004",
+        "source": "ORBIT",
+        "translation": "궤도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-panel-005",
+        "source": "FRONT",
+        "translation": "정면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-panel-006",
+        "source": "SIDE",
+        "translation": "측면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-panel-007",
+        "source": "TOP",
+        "translation": "위쪽",
+        "match_mode": "exact"
       }
     ],
     "notifications": [
@@ -337,8 +1789,3459 @@
         "source": "{count} things belong to {area} now.",
         "translation": "물건 {count}개의 소속 구역이 {area}(으)로 변경되었습니다.",
         "match_mode": "template"
+      },
+      {
+        "id": "hi120-notify-snap-off",
+        "source": "Snapping: off.",
+        "translation": "배치 맞춤: 끔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-notify-snap-grid",
+        "source": "Snapping: a {size} cm grid.",
+        "translation": "배치 맞춤: {size}cm 격자",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-notify-snap-edges",
+        "source": "Snapping: other things' edges.",
+        "translation": "배치 맞춤: 다른 물건의 가장자리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-notify-snap-both",
+        "source": "Snapping: a {size} cm grid and other things' edges.",
+        "translation": "배치 맞춤: {size}cm 격자와 물건의 가장자리",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-notify-stand",
+        "source": "Nothing under it to stand on.",
+        "translation": "아래에 물건을 지탱할 곳이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-notify-name",
+        "source": "Select a thing to name it.",
+        "translation": "이름을 지정할 물건을 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-notify-group",
+        "source": "Select two things or more, then Ctrl+G to group them.",
+        "translation": "물건 두 개 이상을 선택한 다음 Ctrl+G로 그룹화하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-notify-locked-none",
+        "source": "Nothing is locked.",
+        "translation": "잠긴 물건이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-notify-unlocked",
+        "source": "Everything is unlocked.",
+        "translation": "모든 물건의 잠금을 해제했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-notify-not-group",
+        "source": "Nothing selected is in a group.",
+        "translation": "선택한 물건 중 그룹에 속한 것이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-001",
+        "source": "Select 2 things or more to line them up.",
+        "translation": "두 개 이상의 물건을 선택해야 정렬할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-002",
+        "source": "Select 3 things or more to space them evenly.",
+        "translation": "세 개 이상의 물건을 선택해야 간격을 균등하게 맞출 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-003",
+        "source": "Select 2 things or more to put them in a row.",
+        "translation": "두 개 이상의 물건을 선택해야 일렬로 배치할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-004",
+        "source": "Select something to flip it.",
+        "translation": "뒤집을 물건을 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-005",
+        "source": "Select something to drop it onto what's under it.",
+        "translation": "아래 물건 위로 내려놓을 물건을 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-006",
+        "source": "{count} things are the group \"{name}\": a click on one picks them all (Alt+click: just the one). Ctrl+Shift+G takes it apart.",
+        "translation": "물건 {count}개를 \"{name}\" 그룹으로 묶었습니다. 하나를 클릭하면 전체가 선택됩니다(Alt+클릭: 해당 물건만 선택). Ctrl+Shift+G: 그룹 해제.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-007",
+        "source": "The group \"{name}\" is taken apart.",
+        "translation": "\"{name}\" 그룹을 해제했습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-008",
+        "source": "{count} groups are taken apart.",
+        "translation": "그룹 {count}개를 해제했습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-009",
+        "source": "Select things to lock them.",
+        "translation": "잠글 물건을 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-010",
+        "source": "{count} thing(s) locked: the mouse looks past them. The Placed tab lists them (click one there, then L), or Shift+L unlocks everything.",
+        "translation": "물건 {count}개를 잠갔습니다. 잠근 물건은 마우스 선택 대상에서 제외됩니다. 배치됨 탭에서 선택한 뒤 L로 해제하거나 Shift+L로 모두 해제할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-011",
+        "source": "{count} thing(s) unlocked.",
+        "translation": "물건 {count}개의 잠금을 해제했습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-012",
+        "source": "The hideout is as the game has it: {things} thing(s) back, {copies} decoration(s) gone. Ctrl+Z brings it all back.",
+        "translation": "은신처를 게임 기본 상태로 복원했습니다. 물건 {things}개를 원래대로 돌리고 장식품 {copies}개를 제거했습니다. Ctrl+Z로 되돌릴 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-013",
+        "source": "Select things first, then Ctrl+D to copy them.",
+        "translation": "먼저 물건을 선택한 뒤 Ctrl+D로 복제하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-014",
+        "source": "{name} is part of {area}: it can be moved, but not copied.",
+        "translation": "{name}은(는) {area} 구역 소속이므로 이동할 수는 있지만 복제할 수 없습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-015",
+        "source": "Your hideout can only have {limit} of {name}.",
+        "translation": "은신처에는 {name}을(를) 최대 {limit}개까지 둘 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-016",
+        "source": "Your hideout can only have {limit} of {name}. Move the ones you have, or select one and press Delete.",
+        "translation": "은신처에는 {name}을(를) 최대 {limit}개까지 둘 수 있습니다. 기존 물건을 이동하거나 선택 후 Delete로 제거하세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-017",
+        "source": "Nothing to undo.",
+        "translation": "되돌릴 작업이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-018",
+        "source": "Undone (Ctrl+Y: redo).",
+        "translation": "작업을 되돌렸습니다(Ctrl+Y: 다시 실행).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-019",
+        "source": "Nothing to redo.",
+        "translation": "다시 실행할 작업이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-020",
+        "source": "Redone.",
+        "translation": "작업을 다시 실행했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-021",
+        "source": "That layout couldn't be read.",
+        "translation": "해당 배치 데이터를 읽지 못했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-022",
+        "source": "{name} is a favourite: it's in the Favourites tab.",
+        "translation": "{name}을(를) 즐겨찾기에 추가했습니다. 즐겨찾기 탭에서 확인할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-023",
+        "source": "{name} isn't a favourite any more.",
+        "translation": "{name}을(를) 즐겨찾기에서 제거했습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-024",
+        "source": "That one isn't showing in the hideout now (the area it belongs to isn't built, or is at another level).",
+        "translation": "현재 은신처에서 이 물건을 표시할 수 없습니다(소속 구역이 아직 건설되지 않았거나 다른 레벨에 있습니다).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-025",
+        "source": "Click DELETE again to delete \"{filename}\" for good.",
+        "translation": "\"{filename}\"을(를) 영구 삭제하려면 DELETE를 다시 누르세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-026",
+        "source": "Layout \"{name}\" saved: {items} thing(s) moved or hidden, {decor} decoration(s). It's in the Layouts tab.",
+        "translation": "\"{name}\" 배치를 저장했습니다. 이동·숨김 물건 {items}개, 장식품 {decor}개. 배치 탭에서 확인할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-027",
+        "source": "The layout couldn't be saved (see the log).",
+        "translation": "배치를 저장하지 못했습니다(로그를 확인하세요).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-028",
+        "source": "Layout \"{name}\" loaded: {items} thing(s) moved or hidden, {decor} decoration(s). Ctrl+Z puts yours back.",
+        "translation": "\"{name}\" 배치를 불러왔습니다. 이동·숨김 물건 {items}개, 장식품 {decor}개. Ctrl+Z로 이전 상태를 복원할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-029",
+        "source": "Layout \"{name}\" loaded: {items} thing(s) moved or hidden, {decor} decoration(s) ({missing} wait for an area that isn't built). Ctrl+Z puts yours back.",
+        "translation": "\"{name}\" 배치를 불러왔습니다. 이동·숨김 물건 {items}개, 장식품 {decor}개(그중 {missing}개는 미건설 구역을 기다리는 중). Ctrl+Z로 이전 상태를 복원할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-030",
+        "source": "The layout is copied as text: paste it to someone, and they PASTE it in their Layouts tab.",
+        "translation": "배치를 텍스트로 복사했습니다. 다른 사람에게 보내면 상대방은 배치 탭의 붙여넣기 기능으로 적용할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-031",
+        "source": "What's copied isn't a layout: COPY one first (here or in someone else's game).",
+        "translation": "클립보드의 내용은 배치 데이터가 아닙니다. 먼저 이곳이나 다른 사람의 게임에서 배치를 복사하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-032",
+        "source": "Select the things to keep together first, then save them as a prefab.",
+        "translation": "프리팹으로 함께 저장할 물건을 먼저 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-033",
+        "source": "Prefab \"{name}\" saved ({count} thing(s)): drag it in from the Prefabs tab.",
+        "translation": "\"{name}\" 프리팹을 저장했습니다(물건 {count}개). 프리팹 탭에서 끌어와 배치하세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-034",
+        "source": "The prefab couldn't be saved (see the log).",
+        "translation": "프리팹을 저장하지 못했습니다(로그를 확인하세요).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-035",
+        "source": "Select things first, then Ctrl+C to copy them.",
+        "translation": "먼저 물건을 선택한 뒤 Ctrl+C로 복사하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-036",
+        "source": "{count} thing(s) copied: Ctrl+V puts them in (in anyone's hideout: it's text).",
+        "translation": "물건 {count}개를 복사했습니다. Ctrl+V로 배치할 수 있으며, 텍스트이므로 다른 사람의 은신처에서도 사용할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-037",
+        "source": "\"{filename}\" couldn't be read as a prefab.",
+        "translation": "\"{filename}\" 파일을 프리팹으로 읽지 못했습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-038",
+        "source": "{missing} of its {total} thing(s) aren't in this hideout (another mod's, or more than it can have) and were left out.",
+        "translation": "물건 {total}개 중 {missing}개는 이 은신처에 없거나 다른 모드의 물건이거나 수량 제한을 초과해 제외했습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-039",
+        "source": "Nothing selected has a light in it. The Lighting tab has lamps, and a Light and a Spotlight of your own.",
+        "translation": "선택한 물건에 조명이 없습니다. 조명 탭에서 램프나 직접 설정할 수 있는 조명·스포트라이트를 배치할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-040",
+        "source": "Put pictures (.png, .jpg) and videos (.mp4, .webm) in BepInEx/plugins/HideoutInteriors/media: they show in the Media tab and in every poster's and screen's LIBRARY.",
+        "translation": "사진(.png, .jpg)과 영상(.mp4, .webm)을 BepInEx/plugins/HideoutInteriors/media에 넣으면 미디어 탭과 포스터·화면의 라이브러리에 표시됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-041",
+        "source": "Couldn't load {name}: {error}",
+        "translation": "{name}을(를) 불러오지 못했습니다: {error}",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-042",
+        "source": "Couldn't play {name}: {error}",
+        "translation": "{name}을(를) 재생하지 못했습니다: {error}",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-043",
+        "source": "Copy a link to a picture or video first (or type one in the Media tab's box).",
+        "translation": "먼저 사진이나 영상 링크를 복사하거나 미디어 탭 입력란에 입력하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-044",
+        "source": "Showing {name}.",
+        "translation": "{name}을(를) 표시합니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-045",
+        "source": "{count} posters and screens show {name}.",
+        "translation": "포스터·화면 {count}개에서 {name}을(를) 표시합니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-046",
+        "source": "A screen on {tv} plays {name}. Arrows and +/- to fine-tune.",
+        "translation": "{tv}에 설치된 화면에서 {name}을(를) 재생합니다. 방향키와 +/-로 위치를 미세 조정하세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-047",
+        "source": "Select posters, TV screens or TVs to put the link on, or drag a poster or screen in.",
+        "translation": "링크를 적용할 포스터·TV 화면·TV를 선택하거나 포스터 또는 화면을 끌어와 배치하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-048",
+        "source": "Put something on it first, then ADD TO LIST: it goes through its list in order.",
+        "translation": "먼저 미디어를 표시한 다음 목록에 추가하세요. 재생 목록에 있는 순서대로 표시됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-049",
+        "source": "That's in its list already.",
+        "translation": "이미 재생 목록에 있는 항목입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-050",
+        "source": "Its list has one thing in it. Put something else on (the box, LIBRARY, NEXT) and ADD TO LIST again: it shows them in turn.",
+        "translation": "재생 목록에 항목이 1개 있습니다. 입력란·라이브러리·다음 버튼으로 다른 미디어를 표시한 뒤 목록에 추가하면 순서대로 표시됩니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-051",
+        "source": "Its list has {count}: it shows them in turn (videos to their end, pictures {seconds} s each).",
+        "translation": "재생 목록에 {count}개가 있습니다. 영상은 끝날 때까지, 사진은 각각 {seconds}초 동안 순서대로 표시됩니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-052",
+        "source": "Its list has {count}: it shows them in turn (pictures {seconds} s each).",
+        "translation": "재생 목록에 {count}개가 있습니다. 사진을 각각 {seconds}초씩 순서대로 표시합니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-053",
+        "source": "The media folder needs two files or more to go through (FOLDER opens it).",
+        "translation": "미디어 폴더를 순서대로 재생하려면 파일이 2개 이상 필요합니다(폴더 버튼으로 열 수 있습니다).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-054",
+        "source": "It goes through the media folder's {count} files in turn.",
+        "translation": "미디어 폴더의 파일 {count}개를 순서대로 표시합니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-055",
+        "source": "Select a TV screen that's playing a video to pause it.",
+        "translation": "일시 정지할 영상을 재생 중인 TV 화면을 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-056",
+        "source": "Select a TV screen that's playing a video to mute it.",
+        "translation": "음소거할 영상을 재생 중인 TV 화면을 선택하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-057",
+        "source": "Sound off.",
+        "translation": "음소거했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-058",
+        "source": "Sound on.",
+        "translation": "소리를 켰습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-059",
+        "source": "There's nothing on it to save yet.",
+        "translation": "아직 저장할 미디어가 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-060",
+        "source": "Saved: it's in every LIBRARY, and PREV / NEXT go through what's saved.",
+        "translation": "저장했습니다. 모든 라이브러리에서 볼 수 있으며 이전/다음 버튼으로 저장된 항목을 이동할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-061",
+        "source": "Nothing to go through yet: SAVE keeps what's on now as a channel, and the media folder's files are channels too.",
+        "translation": "이동할 미디어 채널이 없습니다. 저장 버튼으로 현재 표시 중인 항목을 채널로 저장하거나 미디어 폴더의 파일을 사용할 수 있습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-062",
+        "source": "Copy a link first (in your browser: right-click a picture or video, copy its address), then PASTE.",
+        "translation": "브라우저에서 사진이나 영상을 우클릭해 주소를 복사한 다음 붙여넣기를 누르세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-063",
+        "source": "There's no {filename} in the media folder.",
+        "translation": "미디어 폴더에 {filename} 파일이 없습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-064",
+        "source": "A poster needs a link to a picture (.png or .jpg), or a file from the media folder: LIBRARY lists them.",
+        "translation": "포스터에는 사진 링크(.png 또는 .jpg)나 미디어 폴더의 파일이 필요합니다. 라이브러리에서 목록을 확인하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-065",
+        "source": "Select a TV screen or a computer, then press U (or click it again) to use it.",
+        "translation": "TV 화면이나 컴퓨터를 선택한 뒤 U를 누르거나 다시 클릭하여 사용하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-066",
+        "source": "Select a thing, then I: a door opens, a thing with animations plays or stops.",
+        "translation": "물건을 선택한 뒤 I를 누르세요. 문을 열거나 애니메이션을 재생·정지합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-067",
+        "source": "Of the hideout's own things, its doors open and things with animations stop and start. To open anything else like a door, copy it (Ctrl+D) and press I on the copy.",
+        "translation": "은신처의 기본 문은 열 수 있고 애니메이션이 있는 물건은 재생·정지할 수 있습니다. 그 밖의 물건을 문처럼 열려면 Ctrl+D로 복제한 뒤 복제본에서 I를 누르세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-068",
+        "source": "Nothing selected opens or plays.",
+        "translation": "선택한 물건에서 열거나 재생할 동작이 없습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-069",
+        "source": "Its animations play.",
+        "translation": "애니메이션을 재생합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-070",
+        "source": "Its animations are stopped.",
+        "translation": "애니메이션을 정지했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-071",
+        "source": "Open.",
+        "translation": "열었습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-072",
+        "source": "Shut.",
+        "translation": "닫았습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-073",
+        "source": "Stopped.",
+        "translation": "정지했습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-074",
+        "source": "Going again.",
+        "translation": "다시 움직입니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-075",
+        "source": "Select a decoration (a copy from the panel) to have it wander about. The hideout's own things stay where the game has them: copy one first (Ctrl+D).",
+        "translation": "돌아다니게 할 장식품(패널에서 복제한 물건)을 선택하세요. 은신처 기본 물건은 이동할 수 없으므로 먼저 Ctrl+D로 복제해야 합니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-076",
+        "source": "It wanders about within a few steps of where it stands, once it isn't selected. Put it somewhere else and it wanders from there.",
+        "translation": "선택을 해제하면 현재 위치 주변을 조금씩 돌아다닙니다. 다른 곳으로 옮기면 그 위치를 중심으로 돌아다닙니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-077",
+        "source": "It stays put.",
+        "translation": "제자리에 머뭅니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-078",
+        "source": "Photo mode. WASD, Q / E: fly · right-drag: look · wheel: zoom · {photoKey}: take a picture · Shift+1 to 9: keep this camera spot · 1 to 9: fly to it · T: tour the spots · Esc: done",
+        "translation": "사진 모드. WASD, Q/E: 이동 · 우클릭 드래그: 시점 · 휠: 확대/축소 · {photoKey}: 사진 촬영 · Shift+1~9: 카메라 위치 저장 · 1~9: 저장 위치로 이동 · T: 위치 순회 · Esc: 종료",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-079",
+        "source": "The picture couldn't be taken (see the log).",
+        "translation": "사진을 촬영하지 못했습니다(로그를 확인하세요).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-080",
+        "source": "Camera spot {spot} kept ({count} in all). {slot} flies back to it; T tours them.",
+        "translation": "카메라 위치 {spot}번을 저장했습니다(총 {count}개). {slot}번 키로 돌아가거나 T로 순회할 수 있습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-081",
+        "source": "Camera spot {spot} forgotten.",
+        "translation": "카메라 위치 {spot}번을 삭제했습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-082",
+        "source": "No camera spot {spot} yet: Shift+{slot} keeps where the camera is now.",
+        "translation": "카메라 위치 {spot}번은 아직 저장되지 않았습니다. Shift+{slot}로 현재 위치를 저장하세요.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-083",
+        "source": "A tour needs two camera spots or more: fly somewhere and press Shift+1, somewhere else and Shift+2...",
+        "translation": "위치를 순회하려면 카메라 위치가 2개 이상 필요합니다. 한 곳에서 Shift+1, 다른 곳에서 Shift+2로 저장하세요.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-teammate-default",
+        "source": "A teammate's hideout layout is in your Layouts tab.",
+        "translation": "팀원의 은신처 배치가 내 배치 탭에 저장되었습니다.",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-084",
+        "source": "{player}'s hideout layout is in your Layouts tab.",
+        "translation": "{player}의 은신처 배치가 내 배치 탭에 저장되었습니다.",
+        "match_mode": "template"
+      },
+      {
+        "id": "hi120-r040-notify-085",
+        "source": "The camera views couldn't be set up (see the log).",
+        "translation": "카메라 시점을 설정하지 못했습니다(로그를 확인하세요).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-086",
+        "source": "Web pages need the browser folder that comes with Hideout Interiors (BepInEx/plugins/HideoutInteriors/browser).",
+        "translation": "웹페이지를 보려면 Hideout Interiors에 포함된 브라우저 폴더가 필요합니다(BepInEx/plugins/HideoutInteriors/browser).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-087",
+        "source": "The browser for web pages wouldn't start (see the log).",
+        "translation": "웹페이지 브라우저를 시작하지 못했습니다(로그를 확인하세요).",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-notify-088",
+        "source": "Web pages: {error}",
+        "translation": "웹페이지: {error}",
+        "match_mode": "template"
       }
     ],
-    "decor_names": []
+    "decor_names": [
+      {
+        "id": "hi120-r040-decor-01",
+        "source": "Poster",
+        "translation": "포스터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-decor-02",
+        "source": "TV screen",
+        "translation": "TV 화면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-decor-03",
+        "source": "Computer",
+        "translation": "컴퓨터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-decor-04",
+        "source": "Light",
+        "translation": "조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-decor-05",
+        "source": "Spotlight",
+        "translation": "스포트라이트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-decor-06",
+        "source": "Light (yours to set)",
+        "translation": "조명(직접 설정)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r040-decor-07",
+        "source": "Spotlight (yours to set)",
+        "translation": "스포트라이트(직접 설정)",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-001",
+        "source": "Old armchair",
+        "translation": "낡은 안락의자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-002",
+        "source": "Armchair",
+        "translation": "안락의자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-003",
+        "source": "Bean bag",
+        "translation": "빈백",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-004",
+        "source": "Metal bunk bed",
+        "translation": "철제 이층 침대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-005",
+        "source": "Metal bed",
+        "translation": "철제 침대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-006",
+        "source": "Bed",
+        "translation": "침대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-007",
+        "source": "Bed sheet",
+        "translation": "침대 시트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-008",
+        "source": "Mattress",
+        "translation": "매트리스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-009",
+        "source": "Sofa section",
+        "translation": "조립식 소파 한 칸",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-010",
+        "source": "Sofa",
+        "translation": "소파",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-011",
+        "source": "School desk",
+        "translation": "학교 책상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-012",
+        "source": "Changing room bench",
+        "translation": "탈의실 벤치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-013",
+        "source": "Bench",
+        "translation": "벤치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-014",
+        "source": "Nightstand",
+        "translation": "침대 협탁",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-015",
+        "source": "Coffee table",
+        "translation": "거실 탁자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-016",
+        "source": "Old table top",
+        "translation": "낡은 탁자 상판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-017",
+        "source": "Old side table",
+        "translation": "낡은 보조 탁자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-018",
+        "source": "Old table",
+        "translation": "낡은 탁자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-019",
+        "source": "Office desk",
+        "translation": "사무용 책상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-020",
+        "source": "Plank table",
+        "translation": "널빤지 탁자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-021",
+        "source": "Metal table",
+        "translation": "철제 탁자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-022",
+        "source": "Folding table",
+        "translation": "접이식 탁자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-023",
+        "source": "Table",
+        "translation": "탁자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-024",
+        "source": "Folding chair",
+        "translation": "접이식 의자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-025",
+        "source": "Office chair",
+        "translation": "사무용 의자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-026",
+        "source": "Broken chair",
+        "translation": "부서진 의자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-027",
+        "source": "Chair",
+        "translation": "의자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-028",
+        "source": "Stool",
+        "translation": "등받이 없는 의자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-029",
+        "source": "Wardrobe",
+        "translation": "옷장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-030",
+        "source": "Metal cupboard",
+        "translation": "철제 수납장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-031",
+        "source": "Cupboard",
+        "translation": "수납장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-032",
+        "source": "Wardrobe shelf",
+        "translation": "옷장 선반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-033",
+        "source": "Persian rug",
+        "translation": "페르시아 양탄자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-034",
+        "source": "Hideout rug",
+        "translation": "은신처 양탄자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-035",
+        "source": "Rug",
+        "translation": "양탄자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-036",
+        "source": "Rolled-up rugs",
+        "translation": "말아 놓은 양탄자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-037",
+        "source": "Curtains",
+        "translation": "커튼",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-038",
+        "source": "Pillows",
+        "translation": "베개 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-039",
+        "source": "Cushion",
+        "translation": "쿠션",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-040",
+        "source": "Blanket",
+        "translation": "담요",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-041",
+        "source": "Shop counter",
+        "translation": "매장 계산대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-042",
+        "source": "Pram",
+        "translation": "유모차",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-043",
+        "source": "Desk lamp",
+        "translation": "책상 스탠드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-044",
+        "source": "Cartridge lamp",
+        "translation": "탄피 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-045",
+        "source": "Bunker lamp",
+        "translation": "벙커 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-046",
+        "source": "Broken strip light",
+        "translation": "고장 난 막대 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-047",
+        "source": "Strip light",
+        "translation": "막대 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-048",
+        "source": "Ceiling lamp",
+        "translation": "천장 램프",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-049",
+        "source": "Ceiling light",
+        "translation": "천장등",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-050",
+        "source": "Track spotlight",
+        "translation": "레일 스포트라이트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-051",
+        "source": "Track light",
+        "translation": "레일 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-052",
+        "source": "Lab ceiling lamp",
+        "translation": "연구실 천장등",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-053",
+        "source": "Panel light",
+        "translation": "패널 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-054",
+        "source": "Light stand",
+        "translation": "조명 거치대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-055",
+        "source": "Floor lamp",
+        "translation": "장스탠드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-056",
+        "source": "Exit sign",
+        "translation": "비상구 표지판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-057",
+        "source": "Candle",
+        "translation": "양초",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-058",
+        "source": "Glow stick",
+        "translation": "야광봉",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-059",
+        "source": "Camping lamp",
+        "translation": "캠핑 랜턴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-060",
+        "source": "Blue light",
+        "translation": "파란 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-061",
+        "source": "Green light",
+        "translation": "초록 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-062",
+        "source": "Red light",
+        "translation": "빨간 조명",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-063",
+        "source": "Energy-saving bulb",
+        "translation": "절전형 전구",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-064",
+        "source": "Light switch",
+        "translation": "전등 스위치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-065",
+        "source": "Wooden shelf",
+        "translation": "나무 선반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-066",
+        "source": "Shop shelving",
+        "translation": "매장 진열대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-067",
+        "source": "Shelf",
+        "translation": "선반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-068",
+        "source": "Shelves",
+        "translation": "다단 선반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-069",
+        "source": "Shelving rack",
+        "translation": "선반형 수납대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-070",
+        "source": "Corner rack",
+        "translation": "모서리 선반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-071",
+        "source": "Closed box",
+        "translation": "닫힌 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-072",
+        "source": "Plastic crate",
+        "translation": "플라스틱 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-073",
+        "source": "Shoe box",
+        "translation": "신발 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-074",
+        "source": "Crushed cardboard box",
+        "translation": "찌그러진 골판지 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-075",
+        "source": "Open cardboard box",
+        "translation": "열린 골판지 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-076",
+        "source": "Cardboard boxes",
+        "translation": "골판지 상자 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-077",
+        "source": "Cardboard box",
+        "translation": "골판지 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-078",
+        "source": "Stacked boxes",
+        "translation": "쌓아 놓은 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-079",
+        "source": "Small metal box",
+        "translation": "작은 철제 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-080",
+        "source": "Metal box",
+        "translation": "철제 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-081",
+        "source": "Broken wooden crate",
+        "translation": "부서진 나무 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-082",
+        "source": "Wooden crate",
+        "translation": "나무 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-083",
+        "source": "Small wooden crate",
+        "translation": "작은 나무 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-084",
+        "source": "Rifle crate",
+        "translation": "소총 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-085",
+        "source": "Weapon crate",
+        "translation": "무기 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-086",
+        "source": "122 mm shell crate",
+        "translation": "122mm 포탄 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-087",
+        "source": "Grenade box",
+        "translation": "수류탄 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-088",
+        "source": "Wooden ammo box",
+        "translation": "나무 탄약 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-089",
+        "source": "Gun rack",
+        "translation": "총기 거치대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-090",
+        "source": "Large gun safe",
+        "translation": "대형 총기 금고",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-091",
+        "source": "Pistol safe",
+        "translation": "권총 금고",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-092",
+        "source": "Tall gun safe",
+        "translation": "키 큰 총기 금고",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-093",
+        "source": "Valberg safe",
+        "translation": "Valberg 금고",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-094",
+        "source": "Plastic case",
+        "translation": "플라스틱 케이스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-095",
+        "source": "Suitcase",
+        "translation": "여행 가방",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-096",
+        "source": "Plastic container",
+        "translation": "플라스틱 용기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-097",
+        "source": "Food barrel",
+        "translation": "식품 보관통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-098",
+        "source": "Lidded metal barrel",
+        "translation": "뚜껑 달린 철제 드럼통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-099",
+        "source": "Metal barrel",
+        "translation": "철제 드럼통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-100",
+        "source": "Plastic barrel",
+        "translation": "플라스틱 드럼통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-101",
+        "source": "Pile of barrels",
+        "translation": "드럼통 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-102",
+        "source": "Barrels on a pallet",
+        "translation": "팔레트 위 드럼통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-103",
+        "source": "Pallet",
+        "translation": "팔레트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-104",
+        "source": "Child's backpack",
+        "translation": "어린이용 배낭",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-105",
+        "source": "Sports bag",
+        "translation": "스포츠 가방",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-106",
+        "source": "Secure container Kappa",
+        "translation": "Kappa 보안 컨테이너",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-107",
+        "source": "THICC item case",
+        "translation": "THICC 아이템 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-108",
+        "source": "THICC weapon case",
+        "translation": "THICC 무기 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-109",
+        "source": "Weapon case",
+        "translation": "무기 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-110",
+        "source": "Pistol case",
+        "translation": "권총 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-111",
+        "source": "Magazine case",
+        "translation": "탄창 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-112",
+        "source": "Ammunition case",
+        "translation": "탄약 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-113",
+        "source": "Small S I C C case",
+        "translation": "소형 S I C C 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-114",
+        "source": "Hard case",
+        "translation": "하드 케이스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-115",
+        "source": "Double gun case",
+        "translation": "총기 2정용 케이스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-116",
+        "source": "Plano pistol case",
+        "translation": "Plano 권총 케이스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-117",
+        "source": "Key board",
+        "translation": "열쇠걸이 판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-118",
+        "source": "Medbag SMU06",
+        "translation": "SMU06 의료 가방",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-119",
+        "source": "Medcase",
+        "translation": "의약품 보관함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-120",
+        "source": "Lab fridge",
+        "translation": "실험실 냉장고",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-121",
+        "source": "First aid kit",
+        "translation": "구급상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-122",
+        "source": "Analgin",
+        "translation": "아날긴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-123",
+        "source": "Car first aid kit",
+        "translation": "차량용 구급상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-124",
+        "source": "Bandage",
+        "translation": "붕대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-125",
+        "source": "IFAK",
+        "translation": "IFAK 구급키트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-126",
+        "source": "Splint",
+        "translation": "부목",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-127",
+        "source": "Augmentin",
+        "translation": "오구멘틴",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-128",
+        "source": "IV drip",
+        "translation": "수액 세트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-129",
+        "source": "Vial rack",
+        "translation": "약병 거치대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-130",
+        "source": "Vial",
+        "translation": "약병",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-131",
+        "source": "Microscope",
+        "translation": "현미경",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-132",
+        "source": "Lab scales",
+        "translation": "실험용 저울",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-133",
+        "source": "Lab equipment",
+        "translation": "실험 장비",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-134",
+        "source": "Medical supplies",
+        "translation": "의료 용품",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-135",
+        "source": "Bandage roll",
+        "translation": "두루마리 붕대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-136",
+        "source": "Toolbox",
+        "translation": "공구함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-137",
+        "source": "Broom",
+        "translation": "빗자루",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-138",
+        "source": "Metal jerrycan",
+        "translation": "철제 연료통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-139",
+        "source": "Plastic jerrycan",
+        "translation": "플라스틱 연료통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-140",
+        "source": "Pliers",
+        "translation": "펜치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-141",
+        "source": "Screwdriver",
+        "translation": "드라이버",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-142",
+        "source": "Toolset",
+        "translation": "공구 세트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-143",
+        "source": "Wrench",
+        "translation": "렌치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-144",
+        "source": "Duct tape",
+        "translation": "덕트 테이프",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-145",
+        "source": "Insulating tape",
+        "translation": "절연 테이프",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-146",
+        "source": "Bolts",
+        "translation": "볼트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-147",
+        "source": "Nuts",
+        "translation": "너트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-148",
+        "source": "Bolts and nuts",
+        "translation": "볼트와 너트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-149",
+        "source": "Nails",
+        "translation": "못",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-150",
+        "source": "Pressure gauge",
+        "translation": "압력계",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-151",
+        "source": "Thermometer",
+        "translation": "온도계",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-152",
+        "source": "WD-40",
+        "translation": "WD-40 윤활제",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-153",
+        "source": "Chain",
+        "translation": "사슬",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-154",
+        "source": "Matches",
+        "translation": "성냥",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-155",
+        "source": "Gunpowder",
+        "translation": "화약",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-156",
+        "source": "Shovel",
+        "translation": "삽",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-157",
+        "source": "Mop",
+        "translation": "대걸레",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-158",
+        "source": "Brush",
+        "translation": "솔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-159",
+        "source": "Plastic bucket",
+        "translation": "플라스틱 양동이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-160",
+        "source": "Bucket",
+        "translation": "양동이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-161",
+        "source": "Vice",
+        "translation": "바이스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-162",
+        "source": "Grindstone",
+        "translation": "숫돌",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-163",
+        "source": "Floor cloth",
+        "translation": "바닥 걸레",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-164",
+        "source": "Beer keg",
+        "translation": "맥주통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-165",
+        "source": "Wood stove",
+        "translation": "장작 난로",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-166",
+        "source": "Electric kettle",
+        "translation": "전기 주전자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-167",
+        "source": "Electric stove",
+        "translation": "전기레인지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-168",
+        "source": "Microwave",
+        "translation": "전자레인지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-169",
+        "source": "Cooker hood",
+        "translation": "레인지 후드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-170",
+        "source": "Fridge",
+        "translation": "냉장고",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-171",
+        "source": "Pot",
+        "translation": "냄비",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-172",
+        "source": "Frying pan",
+        "translation": "프라이팬",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-173",
+        "source": "Teapot",
+        "translation": "찻주전자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-174",
+        "source": "Stack of plates",
+        "translation": "쌓아 놓은 접시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-175",
+        "source": "Broken plates",
+        "translation": "깨진 접시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-176",
+        "source": "Plate",
+        "translation": "접시",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-177",
+        "source": "Mug",
+        "translation": "머그잔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-178",
+        "source": "Fork",
+        "translation": "포크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-179",
+        "source": "Spoon",
+        "translation": "숟가락",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-180",
+        "source": "Mess tins",
+        "translation": "반합",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-181",
+        "source": "Tray of mess tins",
+        "translation": "반합이 놓인 쟁반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-182",
+        "source": "Camping stove",
+        "translation": "캠핑용 버너",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-183",
+        "source": "Water cooler",
+        "translation": "냉온수기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-184",
+        "source": "Vegetable basket",
+        "translation": "채소 바구니",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-185",
+        "source": "Pizza box",
+        "translation": "피자 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-186",
+        "source": "Empty can",
+        "translation": "빈 캔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-187",
+        "source": "Canned vegetables",
+        "translation": "채소 통조림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-188",
+        "source": "Oat flakes",
+        "translation": "압착 귀리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-189",
+        "source": "Apple juice",
+        "translation": "사과 주스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-190",
+        "source": "Canned beef stew",
+        "translation": "소고기 스튜 통조림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-191",
+        "source": "Army juice",
+        "translation": "군용 주스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-192",
+        "source": "MRE",
+        "translation": "MRE 전투식량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-193",
+        "source": "Oatmeal",
+        "translation": "오트밀",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-194",
+        "source": "Iskra ration",
+        "translation": "이스크라 전투식량",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-195",
+        "source": "Squash spread",
+        "translation": "호박 스프레드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-196",
+        "source": "Sugar",
+        "translation": "설탕",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-197",
+        "source": "Broken bottle",
+        "translation": "깨진 병",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-198",
+        "source": "Baltika beer",
+        "translation": "발티카 맥주",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-199",
+        "source": "Beer bottle",
+        "translation": "맥주병",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-200",
+        "source": "Bottle",
+        "translation": "병",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-201",
+        "source": "Wine bottle",
+        "translation": "와인병",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-202",
+        "source": "Broken champagne bottle",
+        "translation": "깨진 샴페인 병",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-203",
+        "source": "Glass",
+        "translation": "유리잔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-204",
+        "source": "Ashtray",
+        "translation": "재떨이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-205",
+        "source": "Moonshine still",
+        "translation": "밀주 증류기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-206",
+        "source": "Body bag",
+        "translation": "시신 가방",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-207",
+        "source": "Bin bag",
+        "translation": "쓰레기봉투",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-208",
+        "source": "Broken glass",
+        "translation": "깨진 유리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-209",
+        "source": "Paper litter",
+        "translation": "종이 쓰레기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-210",
+        "source": "Pile of cardboard",
+        "translation": "골판지 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-211",
+        "source": "Pile of concrete",
+        "translation": "콘크리트 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-212",
+        "source": "Pile of junk",
+        "translation": "잡동사니 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-213",
+        "source": "Pile of scrap metal",
+        "translation": "고철 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-214",
+        "source": "Pile of paint cans",
+        "translation": "페인트통 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-215",
+        "source": "Pile of broken tiles",
+        "translation": "깨진 타일 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-216",
+        "source": "Pile of scrap",
+        "translation": "폐자재 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-217",
+        "source": "Paint can",
+        "translation": "페인트통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-218",
+        "source": "Spray can",
+        "translation": "스프레이 캔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-219",
+        "source": "Scrap pipe",
+        "translation": "폐파이프",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-220",
+        "source": "Metal rod",
+        "translation": "금속 봉",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-221",
+        "source": "Metal bar",
+        "translation": "쇠막대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-222",
+        "source": "Metal disc",
+        "translation": "금속 원판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-223",
+        "source": "Scrap metal",
+        "translation": "고철",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-224",
+        "source": "Brick rubble",
+        "translation": "벽돌 잔해",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-225",
+        "source": "Loose bricks",
+        "translation": "흩어진 벽돌",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-226",
+        "source": "Broken tiles",
+        "translation": "깨진 타일",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-227",
+        "source": "Wood splinters",
+        "translation": "나무 파편",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-228",
+        "source": "Firewood pile",
+        "translation": "장작 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-229",
+        "source": "Firewood",
+        "translation": "장작",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-230",
+        "source": "Sack of coal",
+        "translation": "석탄 자루",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-231",
+        "source": "Pile of driftwood",
+        "translation": "떠내려온 나무 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-232",
+        "source": "Rubbish pile",
+        "translation": "쓰레기 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-233",
+        "source": "Litter",
+        "translation": "쓰레기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-234",
+        "source": "Shopping bag litter",
+        "translation": "버려진 쇼핑백",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-235",
+        "source": "Old batteries",
+        "translation": "폐건전지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-236",
+        "source": "Pile of tyres",
+        "translation": "타이어 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-237",
+        "source": "Tractor tyre",
+        "translation": "트랙터 타이어",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-238",
+        "source": "Shopping trolley",
+        "translation": "쇼핑 카트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-239",
+        "source": "Wheelie bin",
+        "translation": "바퀴 달린 쓰레기통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-240",
+        "source": "Dead Scav",
+        "translation": "스캐브 시신",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-241",
+        "source": "Campfire",
+        "translation": "모닥불",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-242",
+        "source": "Fire barrel",
+        "translation": "드럼통 화로",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-243",
+        "source": "Rubble",
+        "translation": "잔해",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-244",
+        "source": "Oil stain",
+        "translation": "기름 얼룩",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-245",
+        "source": "Weapon board",
+        "translation": "무기 걸이판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-246",
+        "source": "Weapon showcase",
+        "translation": "무기 진열장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-247",
+        "source": "Weapon stand",
+        "translation": "무기 거치대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-248",
+        "source": "Mannequin stand",
+        "translation": "마네킹 받침대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-249",
+        "source": "Mannequin",
+        "translation": "마네킹",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-250",
+        "source": "Ammo box",
+        "translation": "탄약 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-251",
+        "source": "VOG-25 grenade",
+        "translation": "VOG-25 유탄",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-252",
+        "source": "Cartridge",
+        "translation": "탄약",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-253",
+        "source": "Spent rifle cases",
+        "translation": "소총 탄피",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-254",
+        "source": "Spent shotgun shells",
+        "translation": "산탄총 탄피",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-255",
+        "source": "AK-74 magazine",
+        "translation": "AK-74 탄창",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-256",
+        "source": "AUG magazine",
+        "translation": "AUG 탄창",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-257",
+        "source": "FAL magazine",
+        "translation": "FAL 탄창",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-258",
+        "source": "MP5 magazine",
+        "translation": "MP5 탄창",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-259",
+        "source": "AK handguard",
+        "translation": "AK 총열덮개",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-260",
+        "source": "AKS-74U",
+        "translation": "AKS-74U 소총",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-261",
+        "source": "6B23 body armour",
+        "translation": "6B23 방탄복",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-262",
+        "source": "6B2 body armour",
+        "translation": "6B2 방탄복",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-263",
+        "source": "Hexatac plate carrier",
+        "translation": "Hexatac 플레이트 캐리어",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-264",
+        "source": "OTV body armour",
+        "translation": "OTV 방탄복",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-265",
+        "source": "Backpack",
+        "translation": "배낭",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-266",
+        "source": "Ballistic mask",
+        "translation": "방탄 마스크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-267",
+        "source": "Gas mask",
+        "translation": "방독면",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-268",
+        "source": "Headset",
+        "translation": "헤드셋",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-269",
+        "source": "ComTac II headset",
+        "translation": "ComTac II 헤드셋",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-270",
+        "source": "Helmet",
+        "translation": "헬멧",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-271",
+        "source": "Wrecked armour plate",
+        "translation": "파손된 방탄판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-272",
+        "source": "Armour plate",
+        "translation": "방탄판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-273",
+        "source": "Chest rig",
+        "translation": "체스트 리그",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-274",
+        "source": "Velcro patches",
+        "translation": "벨크로 패치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-275",
+        "source": "PC tower",
+        "translation": "컴퓨터 본체",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-276",
+        "source": "Monitor",
+        "translation": "모니터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-277",
+        "source": "Keyboard",
+        "translation": "키보드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-278",
+        "source": "Computer mouse",
+        "translation": "컴퓨터 마우스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-279",
+        "source": "Open laptop",
+        "translation": "펼친 노트북",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-280",
+        "source": "Laptop",
+        "translation": "노트북",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-281",
+        "source": "Flat-screen TV",
+        "translation": "평면 TV",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-282",
+        "source": "Old TV",
+        "translation": "구형 TV",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-283",
+        "source": "PlayStation 4",
+        "translation": "플레이스테이션 4",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-284",
+        "source": "Stereo",
+        "translation": "오디오",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-285",
+        "source": "Speakers",
+        "translation": "스피커",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-286",
+        "source": "Radio station",
+        "translation": "무전기 기지국",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-287",
+        "source": "Radio handset",
+        "translation": "무전기 송수화기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-288",
+        "source": "Radio set",
+        "translation": "무전기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-289",
+        "source": "Printer",
+        "translation": "프린터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-290",
+        "source": "Typewriter",
+        "translation": "타자기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-291",
+        "source": "Security camera",
+        "translation": "감시 카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-292",
+        "source": "Street camera",
+        "translation": "거리 감시 카메라",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-293",
+        "source": "Circuit boards",
+        "translation": "회로 기판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-294",
+        "source": "Electronics box",
+        "translation": "전자 부품 상자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-295",
+        "source": "Mining rig",
+        "translation": "채굴기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-296",
+        "source": "Headphones",
+        "translation": "헤드폰",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-297",
+        "source": "CD",
+        "translation": "콤팩트디스크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-298",
+        "source": "Hard disk",
+        "translation": "하드 디스크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-299",
+        "source": "Solar generator",
+        "translation": "태양광 발전기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-300",
+        "source": "Generator",
+        "translation": "발전기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-301",
+        "source": "Old battery",
+        "translation": "낡은 배터리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-302",
+        "source": "Car battery",
+        "translation": "자동차 배터리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-303",
+        "source": "Power supply",
+        "translation": "전원 공급 장치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-304",
+        "source": "Hard drive",
+        "translation": "하드 드라이브",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-305",
+        "source": "SSD",
+        "translation": "SSD 저장 장치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-306",
+        "source": "Modem",
+        "translation": "모뎀",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-307",
+        "source": "SAS drive",
+        "translation": "SAS 드라이브",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-308",
+        "source": "USB adapter",
+        "translation": "USB 어댑터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-309",
+        "source": "Flash drive",
+        "translation": "USB 메모리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-310",
+        "source": "Wall socket",
+        "translation": "벽 콘센트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-311",
+        "source": "Switchboard",
+        "translation": "배전반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-312",
+        "source": "Switch box",
+        "translation": "스위치 박스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-313",
+        "source": "Knife switch",
+        "translation": "나이프 스위치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-314",
+        "source": "Fuse cabinet",
+        "translation": "퓨즈 수납반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-315",
+        "source": "Fuse box",
+        "translation": "퓨즈함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-316",
+        "source": "Electrical cabinet",
+        "translation": "전기 제어함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-317",
+        "source": "Electrical panel",
+        "translation": "전기 패널",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-318",
+        "source": "Patch panel",
+        "translation": "패치 패널",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-319",
+        "source": "Alarm panel",
+        "translation": "경보 제어반",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-320",
+        "source": "Door phone",
+        "translation": "인터폰",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-321",
+        "source": "Electric heater",
+        "translation": "전기난로",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-322",
+        "source": "Heater",
+        "translation": "난방기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-323",
+        "source": "Fan",
+        "translation": "선풍기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-324",
+        "source": "Range monitors",
+        "translation": "사격장 모니터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-325",
+        "source": "Barbell",
+        "translation": "바벨",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-326",
+        "source": "Dumbbells",
+        "translation": "덤벨",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-327",
+        "source": "Weight machine",
+        "translation": "웨이트 기구",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-328",
+        "source": "Punching bag",
+        "translation": "샌드백",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-329",
+        "source": "Weight bench",
+        "translation": "웨이트 벤치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-330",
+        "source": "Training bench",
+        "translation": "운동용 벤치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-331",
+        "source": "Gym mat",
+        "translation": "운동 매트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-332",
+        "source": "Rubber floor tile",
+        "translation": "고무 바닥 타일",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-333",
+        "source": "Rubber floor tiles",
+        "translation": "고무 바닥 타일 묶음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-334",
+        "source": "Basketball",
+        "translation": "농구공",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-335",
+        "source": "Football",
+        "translation": "축구공",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-336",
+        "source": "Metal target",
+        "translation": "금속 표적",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-337",
+        "source": "Paper target",
+        "translation": "종이 표적",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-338",
+        "source": "Broken target stand",
+        "translation": "파손된 표적 거치대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-339",
+        "source": "Target stand",
+        "translation": "표적 거치대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-340",
+        "source": "Popper target",
+        "translation": "넘어지는 표적",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-341",
+        "source": "Popper targets",
+        "translation": "넘어지는 표적 세트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-342",
+        "source": "Target rail",
+        "translation": "표적 레일",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-343",
+        "source": "Rail targets",
+        "translation": "레일식 표적",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-344",
+        "source": "Generator exhaust",
+        "translation": "발전기 배기관",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-345",
+        "source": "Floor drain",
+        "translation": "바닥 배수구",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-346",
+        "source": "Big water filter",
+        "translation": "대형 정수 필터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-347",
+        "source": "Water filter",
+        "translation": "정수 필터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-348",
+        "source": "Water system",
+        "translation": "급수 설비",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-349",
+        "source": "Pump",
+        "translation": "펌프",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-350",
+        "source": "Air filter unit",
+        "translation": "공기 여과 장치",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-351",
+        "source": "Air filter",
+        "translation": "공기 필터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-352",
+        "source": "Vent box",
+        "translation": "환기함",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-353",
+        "source": "Vent duct",
+        "translation": "환기 덕트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-354",
+        "source": "Vent pipe",
+        "translation": "환기관",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-355",
+        "source": "Broken pipe",
+        "translation": "파손된 배관",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-356",
+        "source": "Pipe",
+        "translation": "배관",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-357",
+        "source": "Pipe joint",
+        "translation": "배관 연결부",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-358",
+        "source": "Valve",
+        "translation": "밸브",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-359",
+        "source": "Fuel hose",
+        "translation": "연료 호스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-360",
+        "source": "Tube",
+        "translation": "튜브",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-361",
+        "source": "Steel cable",
+        "translation": "강철 케이블",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-362",
+        "source": "Cable",
+        "translation": "케이블",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-363",
+        "source": "Cable on the floor",
+        "translation": "바닥에 놓인 케이블",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-364",
+        "source": "Cable clips",
+        "translation": "케이블 고정 클립",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-365",
+        "source": "Cables",
+        "translation": "케이블 묶음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-366",
+        "source": "Diesel tank",
+        "translation": "경유 탱크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-367",
+        "source": "Petrol tank",
+        "translation": "휘발유 탱크",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-368",
+        "source": "Vent hood",
+        "translation": "환기 후드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-369",
+        "source": "Washing machine",
+        "translation": "세탁기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-370",
+        "source": "Tumble dryer",
+        "translation": "의류 건조기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-371",
+        "source": "Towel",
+        "translation": "수건",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-372",
+        "source": "Towel hook",
+        "translation": "수건걸이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-373",
+        "source": "Sink",
+        "translation": "세면대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-374",
+        "source": "Metal sink",
+        "translation": "금속 세면대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-375",
+        "source": "Shower cubicle",
+        "translation": "샤워 부스",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-376",
+        "source": "Shower",
+        "translation": "샤워기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-377",
+        "source": "Wooden toilet",
+        "translation": "나무 화장실",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-378",
+        "source": "Toilet",
+        "translation": "변기",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-379",
+        "source": "Portable toilet",
+        "translation": "이동식 화장실",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-380",
+        "source": "Toilet roll pack",
+        "translation": "두루마리 휴지 묶음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-381",
+        "source": "Toilet roll",
+        "translation": "두루마리 휴지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-382",
+        "source": "Soap",
+        "translation": "비누",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-383",
+        "source": "Sponge",
+        "translation": "스펀지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-384",
+        "source": "Toothpaste",
+        "translation": "치약",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-385",
+        "source": "Jacket",
+        "translation": "재킷",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-386",
+        "source": "Trousers",
+        "translation": "바지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-387",
+        "source": "Shirt",
+        "translation": "셔츠",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-388",
+        "source": "Gloves",
+        "translation": "장갑",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-389",
+        "source": "Pile of clothes",
+        "translation": "옷 더미",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-390",
+        "source": "Folded clothes",
+        "translation": "개어 놓은 옷",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-391",
+        "source": "Socks",
+        "translation": "양말",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-392",
+        "source": "Boot",
+        "translation": "부츠 한 짝",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-393",
+        "source": "Boots",
+        "translation": "부츠 한 켤레",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-394",
+        "source": "Trainers",
+        "translation": "운동화",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-395",
+        "source": "Clothes on a hanger",
+        "translation": "옷걸이에 걸린 옷",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-396",
+        "source": "Coat hanger",
+        "translation": "옷걸이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-397",
+        "source": "Coat hooks",
+        "translation": "벽걸이 옷걸이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-398",
+        "source": "Open book",
+        "translation": "펼친 책",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-399",
+        "source": "Row of books",
+        "translation": "나란히 꽂힌 책",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-400",
+        "source": "Few books",
+        "translation": "책 몇 권",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-401",
+        "source": "Fallen books",
+        "translation": "쓰러진 책",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-402",
+        "source": "Books",
+        "translation": "책 여러 권",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-403",
+        "source": "Book",
+        "translation": "책",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-404",
+        "source": "Magazine",
+        "translation": "잡지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-405",
+        "source": "Newspaper litter",
+        "translation": "버려진 신문지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-406",
+        "source": "Newspaper",
+        "translation": "신문",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-407",
+        "source": "Scattered papers",
+        "translation": "흩어진 종이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-408",
+        "source": "Paper on the wall",
+        "translation": "벽에 붙인 종이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-409",
+        "source": "Papers",
+        "translation": "서류",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-410",
+        "source": "Folder",
+        "translation": "서류철",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-411",
+        "source": "Child's drawing",
+        "translation": "아이의 그림",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-412",
+        "source": "Factory map",
+        "translation": "공장 지도",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-413",
+        "source": "Whiteboard",
+        "translation": "화이트보드",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-414",
+        "source": "Fire safety poster",
+        "translation": "화재 예방 포스터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-415",
+        "source": "Sports poster",
+        "translation": "스포츠 포스터",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-417",
+        "source": "Factory sign",
+        "translation": "공장 표지판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-418",
+        "source": "Diary",
+        "translation": "일기장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-419",
+        "source": "Copy paper",
+        "translation": "복사용지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-420",
+        "source": "Pen",
+        "translation": "펜",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-421",
+        "source": "Pencil cup",
+        "translation": "연필꽂이",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-422",
+        "source": "Pencil",
+        "translation": "연필",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-423",
+        "source": "Cactus",
+        "translation": "선인장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-424",
+        "source": "Vase",
+        "translation": "꽃병",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-425",
+        "source": "Dry bush",
+        "translation": "마른 덤불",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-426",
+        "source": "Branches",
+        "translation": "나뭇가지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-427",
+        "source": "Deer antlers",
+        "translation": "사슴뿔",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-428",
+        "source": "Toy dinosaur",
+        "translation": "장난감 공룡",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-429",
+        "source": "Cat figurine",
+        "translation": "고양이 장식상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-430",
+        "source": "Horse figurine",
+        "translation": "말 장식상",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-431",
+        "source": "Piggy bank",
+        "translation": "돼지 저금통",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-432",
+        "source": "Picture frame",
+        "translation": "액자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-433",
+        "source": "Mirror",
+        "translation": "거울",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-434",
+        "source": "Wall clock",
+        "translation": "벽시계",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-435",
+        "source": "Firefighter figure",
+        "translation": "소방관 모형",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-436",
+        "source": "Cat house",
+        "translation": "고양이 집",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-437",
+        "source": "Pet ball",
+        "translation": "반려동물용 공",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-438",
+        "source": "Pet bed",
+        "translation": "반려동물 침대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-439",
+        "source": "Pet bowl",
+        "translation": "반려동물 밥그릇",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-440",
+        "source": "Pet carrier",
+        "translation": "반려동물 이동장",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-441",
+        "source": "Bag of pet food",
+        "translation": "반려동물 사료 포대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-442",
+        "source": "Toy mouse",
+        "translation": "장난감 쥐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-443",
+        "source": "Litter tray",
+        "translation": "고양이 화장실",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-444",
+        "source": "Christmas tree",
+        "translation": "크리스마스트리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-445",
+        "source": "Garland",
+        "translation": "장식용 화환",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-446",
+        "source": "Pumpkin",
+        "translation": "호박",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-447",
+        "source": "Bat",
+        "translation": "박쥐",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-448",
+        "source": "Candlestick",
+        "translation": "촛대",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-449",
+        "source": "Balloon",
+        "translation": "풍선",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-450",
+        "source": "Support bracket",
+        "translation": "지지 브래킷",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-451",
+        "source": "Railing",
+        "translation": "난간",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-452",
+        "source": "Metal grate",
+        "translation": "금속 격자판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-453",
+        "source": "Ladder",
+        "translation": "사다리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-454",
+        "source": "Stepladder",
+        "translation": "접이식 사다리",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-455",
+        "source": "Metal door",
+        "translation": "철문",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-456",
+        "source": "Grille door",
+        "translation": "철창문",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-457",
+        "source": "Wooden door",
+        "translation": "나무 문",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-458",
+        "source": "Bunker door",
+        "translation": "벙커 문",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-459",
+        "source": "Turnstile",
+        "translation": "회전식 출입문",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-460",
+        "source": "Wooden plank",
+        "translation": "널빤지",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-461",
+        "source": "Wooden board",
+        "translation": "나무 판자",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-462",
+        "source": "Wooden planks",
+        "translation": "널빤지 묶음",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-463",
+        "source": "Plywood sheet",
+        "translation": "합판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-464",
+        "source": "Black wall panel",
+        "translation": "검은 벽 패널",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-465",
+        "source": "Tarp",
+        "translation": "방수포",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-466",
+        "source": "Plastic sheeting",
+        "translation": "비닐 시트",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-467",
+        "source": "Metal patch",
+        "translation": "금속 덧판",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-468",
+        "source": "Metal frame",
+        "translation": "금속 골조",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-469",
+        "source": "Brick wall",
+        "translation": "벽돌벽",
+        "match_mode": "exact"
+      },
+      {
+        "id": "hi120-r042-name-470",
+        "source": "Bundle of mesh",
+        "translation": "철망 묶음",
+        "match_mode": "exact"
+      }
+    ]
   }
 }
